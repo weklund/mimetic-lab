@@ -18,7 +18,7 @@ These are claims S1 to S4 in [`claims/claims.yaml`](../claims/claims.yaml). A pr
 1. **Mimetic network** (Sack Def. 1): every node has exactly one outgoing object link and one outgoing mediation link (functions `obj, med : N → N`). Objects are nodes; persons and things are not distinguished.
 2. **Equilibrium** (Def. 2): every node desires what its mediator desires, `obj n = obj (med n)`.
 3. **Mutual mediator set, MMS** (Def. 3): a set closed under `med`.
-4. **Minimum MMS** (Def. 4): a nonempty MMS that cannot be partitioned into two nonempty disjoint MMSs. Lean takes "minimum" to mean indecomposable. Sack's two recorded readings are the whole weak component and the mediation cycle alone. The only-if-minimum partition theorem (`existence_equilibrium_no_narcissism_only_if_minimum`, and the lemma `exists_minimum_mms_partition`) is false under the smallest or minimal reading (the mediation cycle alone): a node off every mediation cycle belongs to no smallest closed set. If med is a -> b, b -> b, c -> d, d -> d, the smallest closed sets are {b} and {d}, which miss a and c. Informally the same theorem also holds under the weak-component reading, since each part of the covering partition must be a whole weak component (a part containing an off-cycle node contains its mediation path, hence the cycle). That comparison is not proved in Lean; the lemma that every weak component is a minimum MMS is unproved. `convergence_of_desire` (Theorem 1), `non_identity_of_desire` (Theorem 2), and `number_of_objects_bound` (Theorem 5) take a minimum MMS as a hypothesis and still hold under either reading.
+4. **Minimum MMS** (Def. 4): a nonempty MMS that cannot be partitioned into two nonempty disjoint MMSs. Lean takes "minimum" to mean indecomposable. Sack's two recorded readings are the whole weak component and the mediation cycle alone. The cycle-only reading takes a minimum set to be one mediation cycle. The smallest or minimal reading takes a minimum set to be a nonempty med-closed set with no proper nonempty med-closed subset. The only-if-minimum partition theorem (`existence_equilibrium_no_narcissism_only_if_minimum`, and the lemma `exists_minimum_mms_partition`) is false under the cycle-only reading: if med is a -> b, b -> b, c -> d, d -> d, the cycles are {b} and {d}, which miss a and c. It is also false under the smallest or minimal reading. Take med a = b, med b = a, med e = a, med c = d, med d = c, so a and b mediate each other, e points at a, and c and d mediate each other. The inclusion-minimal closed sets are {a, b} and {c, d}, and e is in no minimal closed set: any closed set that contains e also contains a and b, and {a, b} is a smaller closed set. With obj a = obj b = obj e = c and obj c = obj d = a, obj n = obj (med n) for every n and obj n ≠ n for every n, so this is an equilibrium with no narcissism, the hypothesis of that theorem, and the nodes still do not partition into minimal closed sets. Informally the same theorem also holds under the weak-component reading, since each part of the covering partition must be a whole weak component (a part containing an off-cycle node contains its mediation path, hence the cycle). That comparison is not proved in Lean; the lemma that every weak component is a minimum MMS is unproved. `convergence_of_desire` (Theorem 1), `non_identity_of_desire` (Theorem 2), and `number_of_objects_bound` (Theorem 5) hold under either reading only because they take a minimum MMS as a hypothesis.
 
 A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desire itself (`obj n = n`, narcissism). Theorems that exclude self-desire say so.
 
@@ -26,7 +26,7 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 
 ## Status
 
-| Sack | Lean name | Status |
+| Result | Lean name | Status |
 |---|---|---|
 | Theorem 1, Convergence of Desire | `convergence_of_desire` | **Proved.** In equilibrium, all nodes of a minimum MMS desire the same object. |
 | Theorem 1 on weak components (claim S1's wording) | `convergence_on_weak_component` | **Proved.** In equilibrium, nodes in the same weak component of the mediation graph desire the same object. |
@@ -38,6 +38,9 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 | Theorem 4, Existence with Narcissism | `existence_equilibrium_with_narcissism` | **Proved.** Sack's witness: everyone desires one node, which therefore desires itself. True for a trivial reason; its content is the contrast with Theorem 3. |
 | Theorem 5, Number of Objects | `number_of_objects_bound` | **Proved.** In equilibrium, the number of distinct objects is at most the number of parts in any cover of the nodes by minimum MMSs (disjointness not needed). Claim S4's weak-component form follows once weak components are shown to be minimum MMSs. |
 | (lab's reading, not Sack) | `unique_narcissist_of_weakly_connected` | **Proved.** On a weakly connected mediation graph in equilibrium, exactly one node desires itself and every node desires it. This is why Theorem 3 needs two components once self-desire is excluded. In Girard's vocabulary it is the coquette; that reading is the lab's. |
+| O5, synchronous: all nodes updated each step | `period_at_most_2` | **Proved.** Finite simple graph, binary labels, strict majority, tie keeps own label. Schedule: synchronous: all nodes updated each step. From any initial state the trajectory eventually has period dividing 2 (a fixed point or a 2-cycle). This is the synchronous scope of claim O5: all agents update at once from the same start-of-step state. The 2-cycle (`k2_state01_period_exactly_two`) is a synchronous phenomenon. Sequential, asynchronous, and random-order update are not covered by that period bound. |
+| Sequential majority, arbitrary schedule | `seqRun_eventually_constant` | **Proved.** Same graph and rule. Schedule: sequential: one node updated per step, by an arbitrary schedule σ : ℕ → V. The run is eventually constant. At most `G.edgeFinset.card` steps change the state (`seqRun_changes_le_card_edges`). This is not claim O5. It says nothing about the synchronous dynamics, where period 2 can occur, and nothing about Girard's theory. |
+| Sequential majority, fair schedule | `seqRun_fair_fixedPoint` | **Proved.** Schedule: sequential: one node updated per step, by an arbitrary schedule σ : ℕ → V, and fair (every node is updated at infinitely many times). The eventual state is a fixed point of the synchronous majority rule (`step G s = s`). This is not claim O5. |
 
 ### How "proved" is checked
 
@@ -65,7 +68,9 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 ## Files
 
 - `SackTheorem/MimeticNetwork.lean`: definitions and proofs
-- `SackTheorem/AxiomAudit.lean`: axiom pins for every proved theorem
+- `SackTheorem/AxiomAudit.lean`: axiom pins for every proved theorem in `MimeticNetwork.lean`
+- `SackTheorem/MajorityImitation.lean`: binary majority imitation, synchronous period dividing 2 and sequential fixed points
+- `SackTheorem/MajorityImitationAxiomAudit.lean`: axiom pins for every proved theorem in `MajorityImitation.lean`
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
 ## License

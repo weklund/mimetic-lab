@@ -43,6 +43,9 @@ or about continuous hostility, multiplying attraction, or scapegoat mechanisms.
   eventually has period dividing 2 (a fixed point or a 2-cycle), together with
   explicit split fixed points, so unanimity is not inevitable under this rule.
   This is not G4's inevitable unanimity (see O6 for the split examples).
+- A separate block proves sequential update (one node per step). That block
+  says nothing about the synchronous dynamics above, and nothing about
+  Girard's theory. It is a property of this model only.
 
 A pass upgrades only this formalization of the majority rule, never G4 or any Girard claim.
 
@@ -68,6 +71,30 @@ A pass upgrades only this formalization of the majority rule, never G4 or any Gi
 
 3. **Corollary**: there exist a graph and an initial state such that unanimity
    never occurs (uses the fixed point proofs).
+
+## Sequential update
+
+Separate from the synchronous rule above. At each time exactly one node,
+chosen by a schedule `σ : ℕ → V`, updates by `majorityRule`, and every other
+node keeps its label.
+
+4. **Eventually constant, arbitrary order** (`seqRun_eventually_constant`).
+   Schedule: sequential: one node updated per step, by an arbitrary schedule
+   σ : ℕ → V. The run is eventually constant. The proof is an edge energy
+   `E(s) = -∑_{edges} spin(u) * spin(v)` (spins in `{+1, -1}`, no self term).
+   A step that changes the state drops `E` by at least 2, and `E` is bounded
+   below, so only finitely many steps change the state. At most as many
+   changing steps as the graph has edges (`seqRun_changes_le_card_edges`).
+
+5. **Fixed point, fair order** (`seqRun_fair_fixedPoint`). Schedule: sequential:
+   one node updated per step, by an arbitrary schedule σ : ℕ → V, and fair
+   (every node is chosen at infinitely many times). The eventual state is a
+   fixed point of the synchronous `step`.
+
+This says nothing about the synchronous dynamics, where period 2 can occur
+(`k2_state01_period_exactly_two`), and nothing about Girard's theory. It is a
+property of this model only. Literature context only: the sequential Lyapunov
+argument of Goles-Chacc, Fogelman-Soulie and Pellegrin (1985).
 -/
 
 @[expose] public section
@@ -657,6 +684,624 @@ theorem k2_state01_period_exactly_two :
   match v with
   | 0 => decide
   | 1 => decide
+
+/-!
+### Sequential majority
+
+Schedule: sequential: one node updated per step, by an arbitrary schedule
+σ : ℕ → V. `seqRun_eventually_constant` allows any such schedule.
+`seqRun_fair_fixedPoint` also requires the schedule to be fair: every node
+occurs at infinitely many times. Neither theorem is about synchronous update
+(see `k2_state01_period_exactly_two`) and neither is about Girard's theory.
+-/
+
+/-- Update only `v` by `majorityRule`. Every other node keeps its label. -/
+def seqStep (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) (v : V) : State V :=
+  fun u => if u = v then majorityRule G s v else s u
+
+@[simp] lemma seqStep_self (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) (v : V) : seqStep G s v v = majorityRule G s v := by
+  simp [seqStep]
+
+lemma seqStep_of_ne (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) {u v : V} (h : u ≠ v) : seqStep G s v u = s u := by
+  simp [seqStep, h]
+
+lemma seqStep_eq_iff (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) (v : V) :
+    seqStep G s v = s ↔ majorityRule G s v = s v := by
+  constructor
+  · intro h
+    have := congrFun h v
+    simpa [seqStep] using this
+  · intro h
+    funext u
+    by_cases hu : u = v
+    · subst hu
+      simp [seqStep, h]
+    · simp [seqStep, hu]
+
+/-- The trajectory of sequential majority along a schedule `σ`.
+Time `0` is `s0`. At time `t` the single node `σ t` updates. -/
+def seqRun (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s0 : State V) (σ : ℕ → V) : ℕ → State V
+  | 0 => s0
+  | t + 1 => seqStep G (seqRun G s0 σ t) (σ t)
+
+@[simp] lemma seqRun_zero (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s0 : State V) (σ : ℕ → V) : seqRun G s0 σ 0 = s0 := rfl
+
+@[simp] lemma seqRun_succ (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s0 : State V) (σ : ℕ → V) (t : ℕ) :
+    seqRun G s0 σ (t + 1) = seqStep G (seqRun G s0 σ t) (σ t) := rfl
+
+/-- A schedule is fair when every node is selected at infinitely many times. -/
+def isFairSchedule {V : Type*} (σ : ℕ → V) : Prop :=
+  ∀ v : V, ∀ T : ℕ, ∃ t : ℕ, T ≤ t ∧ σ t = v
+
+/-- Product of the endpoint spins of an undirected edge. -/
+def edgeSpin (s : State V) (e : Sym2 V) : ℤ :=
+  Sym2.lift ⟨fun u v => toSpin (s u) * toSpin (s v),
+    fun u v => mul_comm (toSpin (s u)) (toSpin (s v))⟩ e
+
+@[simp] lemma edgeSpin_mk (s : State V) (u v : V) :
+    edgeSpin s s(u, v) = toSpin (s u) * toSpin (s v) := by
+  simp [edgeSpin, Sym2.lift_mk]
+
+lemma abs_edgeSpin (s : State V) (e : Sym2 V) : |edgeSpin s e| = 1 := by
+  induction e using Sym2.inductionOn with
+  | hf u v =>
+    rw [edgeSpin_mk, abs_mul, abs_toSpin, abs_toSpin, mul_one]
+
+/-- Sequential energy `E(s) = -∑_{edges} spin(u) * spin(v)`.
+Spins are `±1` and there is no self term: a simple graph has no loops.
+Each edge contributes `+1` or `-1`, so `-|E(G)| ≤ E(s) ≤ |E(G)|`. -/
+def seqEnergy (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] (s : State V) : ℤ :=
+  - ∑ e ∈ G.edgeFinset, edgeSpin s e
+
+lemma abs_seqEnergy_le (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] (s : State V) :
+    |seqEnergy G s| ≤ (G.edgeFinset.card : ℤ) := by
+  unfold seqEnergy
+  rw [abs_neg]
+  calc |∑ e ∈ G.edgeFinset, edgeSpin s e|
+      ≤ ∑ e ∈ G.edgeFinset, |edgeSpin s e| := Finset.abs_sum_le_sum_abs _ _
+    _ = ∑ _e ∈ G.edgeFinset, (1 : ℤ) := by
+        apply Finset.sum_congr rfl
+        intro e _
+        exact abs_edgeSpin s e
+    _ = (G.edgeFinset.card : ℤ) := by simp
+
+lemma seqEnergy_le_card (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] (s : State V) :
+    seqEnergy G s ≤ (G.edgeFinset.card : ℤ) :=
+  le_of_abs_le (abs_seqEnergy_le G s)
+
+lemma seqEnergy_ge_neg_card (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] (s : State V) :
+    -(G.edgeFinset.card : ℤ) ≤ seqEnergy G s :=
+  neg_le_of_abs_le (abs_seqEnergy_le G s)
+
+/-- Sum of `spin(u) * spin(v)` over ordered adjacent pairs. Each undirected edge is counted twice. -/
+def orderedSpinSum (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] (s : State V) : ℤ :=
+  ∑ v : V, ∑ u ∈ G.neighborFinset v, toSpin (s u) * toSpin (s v)
+
+lemma sum_incidence_edgeSpin (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) (v : V) :
+    ∑ e ∈ G.incidenceFinset v, edgeSpin s e =
+      ∑ u ∈ G.neighborFinset v, toSpin (s u) * toSpin (s v) := by
+  classical
+  refine Finset.sum_bij'
+    (fun e he => G.otherVertexOfIncident (G.mem_incidenceFinset.mp he))
+    (fun u _hu => s(v, u))
+    ?hi ?hj ?left_inv ?right_inv ?hfg
+  · intro e he
+    have hmem : e ∈ G.incidenceSet v := G.mem_incidenceFinset.mp he
+    rw [G.mem_neighborFinset]
+    exact (G.mem_neighborSet v (G.otherVertexOfIncident hmem)).mp (G.incidence_other_prop hmem)
+  · intro u hu
+    rw [G.mem_incidenceFinset, G.mem_incidence_iff_neighbor]
+    exact (G.mem_neighborFinset v u).mp hu
+  · intro e he
+    have hmem : e ∈ G.incidenceSet v := G.mem_incidenceFinset.mp he
+    simp [SimpleGraph.otherVertexOfIncident, Sym2.other_spec' hmem.2]
+  · intro u hu
+    have hu' : u ∈ G.neighborSet v :=
+      (G.mem_neighborSet v u).mpr ((G.mem_neighborFinset v u).mp hu)
+    convert G.incidence_other_neighbor_edge hu' using 1
+  · intro e he
+    have hmem : e ∈ G.incidenceSet v := G.mem_incidenceFinset.mp he
+    have hspec : s(v, G.otherVertexOfIncident hmem) = e := by
+      simp [SimpleGraph.otherVertexOfIncident, Sym2.other_spec' hmem.2]
+    calc edgeSpin s e
+        = edgeSpin s s(v, G.otherVertexOfIncident hmem) := congrArg (edgeSpin s) hspec.symm
+      _ = toSpin (s v) * toSpin (s (G.otherVertexOfIncident hmem)) := by rw [edgeSpin_mk]
+      _ = toSpin (s (G.otherVertexOfIncident hmem)) * toSpin (s v) := by ring
+
+lemma orderedSpinSum_eq_two_edgeSpin (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj]
+    [DecidableEq V] (s : State V) :
+    orderedSpinSum G s = 2 * ∑ e ∈ G.edgeFinset, edgeSpin s e := by
+  classical
+  have hinc : orderedSpinSum G s =
+      ∑ v : V, ∑ e ∈ G.incidenceFinset v, edgeSpin s e := by
+    unfold orderedSpinSum
+    apply Finset.sum_congr rfl
+    intro v _
+    exact (sum_incidence_edgeSpin G s v).symm
+  rw [hinc]
+  simp_rw [G.incidenceFinset_eq_filter]
+  conv_lhs =>
+    arg 2
+    ext v
+    rw [Finset.sum_filter]
+  rw [Finset.sum_comm]
+  have hterm : ∀ e ∈ G.edgeFinset,
+      ∑ v : V, (if v ∈ e then edgeSpin s e else 0) = 2 * edgeSpin s e := by
+    intro e he
+    have hnot : ¬ e.IsDiag := G.not_isDiag_of_mem_edgeFinset he
+    have hcard : e.toFinset.card = 2 := Sym2.card_toFinset_of_not_isDiag e hnot
+    have hsum : ∑ v : V, (if v ∈ e then edgeSpin s e else 0) =
+        ∑ v ∈ e.toFinset, edgeSpin s e := by
+      rw [← Finset.sum_filter]
+      congr 1
+      ext v
+      simp [Sym2.mem_toFinset]
+    rw [hsum, Finset.sum_const, hcard]
+    simp
+  calc ∑ e ∈ G.edgeFinset, ∑ v : V, (if v ∈ e then edgeSpin s e else 0)
+      = ∑ e ∈ G.edgeFinset, 2 * edgeSpin s e := Finset.sum_congr rfl hterm
+    _ = 2 * ∑ e ∈ G.edgeFinset, edgeSpin s e := by rw [Finset.mul_sum]
+
+lemma two_mul_seqEnergy (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) :
+    2 * seqEnergy G s = - orderedSpinSum G s := by
+  rw [orderedSpinSum_eq_two_edgeSpin, seqEnergy]
+  ring
+
+lemma toSpin_neg_of_ne {a b : BinaryLabel} (h : a ≠ b) : toSpin a = - toSpin b := by
+  match a, b with
+  | 0, 0 => exact (h rfl).elim
+  | 0, 1 => simp [toSpin]
+  | 1, 0 => simp [toSpin]
+  | 1, 1 => exact (h rfl).elim
+
+/-- A label changes only under a strict majority of the opposite label, so the
+neighbor spin sum is a nonzero integer of the opposite sign. -/
+lemma neighbor_spin_opposes (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) (v : V) (h : majorityRule G s v ≠ s v) :
+    toSpin (s v) * ∑ u ∈ G.neighborFinset v, toSpin (s u) ≤ -1 := by
+  classical
+  have hsum := neighbor_spin_sum G s v
+  have hrule : majorityRule G s v =
+      (if {u ∈ G.neighborFinset v | s u = 0}.card >
+          {u ∈ G.neighborFinset v | s u = 1}.card then 0
+        else if {u ∈ G.neighborFinset v | s u = 1}.card >
+            {u ∈ G.neighborFinset v | s u = 0}.card then 1
+        else s v) := by
+    unfold majorityRule
+    dsimp
+  rw [hrule] at h
+  set zeros : ℕ := {u ∈ G.neighborFinset v | s u = 0}.card
+  set ones : ℕ := {u ∈ G.neighborFinset v | s u = 1}.card
+  by_cases h0 : zeros > ones
+  · rw [ite_eq_left h0] at h
+    have hv : s v = 1 := by
+      match hs : s v with
+      | 0 => exact (h hs.symm).elim
+      | 1 => rfl
+    rw [hsum, hv, toSpin_one]
+    omega
+  · rw [ite_eq_right h0] at h
+    by_cases h1 : ones > zeros
+    · rw [ite_eq_left h1] at h
+      have hv : s v = 0 := by
+        match hs : s v with
+        | 0 => rfl
+        | 1 => exact (h hs.symm).elim
+      rw [hsum, hv, toSpin_zero]
+      omega
+    · rw [ite_eq_right h1] at h
+      exact (h rfl).elim
+
+lemma orderedSpinSum_seqStep (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) (v : V) :
+    orderedSpinSum G (seqStep G s v) - orderedSpinSum G s =
+      2 * (toSpin (seqStep G s v v) - toSpin (s v)) *
+        ∑ u ∈ G.neighborFinset v, toSpin (s u) := by
+  classical
+  let s' := seqStep G s v
+  let δ : ℤ := toSpin (s' v) - toSpin (s v)
+  have hsame : ∀ u, u ≠ v → toSpin (s' u) = toSpin (s u) := by
+    intro u hu
+    simp [s', seqStep, hu]
+  have hsplit : ∀ t : State V,
+      orderedSpinSum G t =
+        (∑ u ∈ G.neighborFinset v, toSpin (t u) * toSpin (t v)) +
+          ∑ w ∈ Finset.univ.erase v,
+            ∑ u ∈ G.neighborFinset w, toSpin (t u) * toSpin (t w) := by
+    intro t
+    unfold orderedSpinSum
+    have hmem : v ∈ (Finset.univ : Finset V) := Finset.mem_univ v
+    conv_lhs => rw [← Finset.add_sum_erase (Finset.univ : Finset V) _ hmem]
+  rw [hsplit s', hsplit s]
+  have hvterm :
+      (∑ u ∈ G.neighborFinset v, toSpin (s' u) * toSpin (s' v)) -
+          (∑ u ∈ G.neighborFinset v, toSpin (s u) * toSpin (s v)) =
+        δ * ∑ u ∈ G.neighborFinset v, toSpin (s u) := by
+    have hrewrite : ∑ u ∈ G.neighborFinset v, toSpin (s' u) * toSpin (s' v) =
+        ∑ u ∈ G.neighborFinset v, toSpin (s u) * toSpin (s' v) := by
+      apply Finset.sum_congr rfl
+      intro u hu
+      have hne : u ≠ v := by
+        intro h
+        exact G.notMem_neighborFinset_self v (h ▸ hu)
+      rw [hsame u hne]
+    rw [hrewrite, ← Finset.sum_sub_distrib]
+    have hterm : ∀ u ∈ G.neighborFinset v,
+        toSpin (s u) * toSpin (s' v) - toSpin (s u) * toSpin (s v) =
+          δ * toSpin (s u) := by
+      intro u _
+      dsimp only [δ]
+      ring
+    rw [Finset.sum_congr rfl hterm, ← Finset.mul_sum]
+  have hrest :
+      (∑ w ∈ Finset.univ.erase v, ∑ u ∈ G.neighborFinset w, toSpin (s' u) * toSpin (s' w)) -
+          (∑ w ∈ Finset.univ.erase v, ∑ u ∈ G.neighborFinset w, toSpin (s u) * toSpin (s w)) =
+        δ * ∑ u ∈ G.neighborFinset v, toSpin (s u) := by
+    rw [← Finset.sum_sub_distrib]
+    have hinner : ∀ w ∈ Finset.univ.erase v,
+        (∑ u ∈ G.neighborFinset w, toSpin (s' u) * toSpin (s' w)) -
+            (∑ u ∈ G.neighborFinset w, toSpin (s u) * toSpin (s w)) =
+          if G.Adj w v then δ * toSpin (s w) else 0 := by
+      intro w hw
+      have hwv : w ≠ v := (Finset.mem_erase.mp hw).1
+      have hwspin : toSpin (s' w) = toSpin (s w) := hsame w hwv
+      rw [hwspin, ← Finset.sum_sub_distrib]
+      have hterm : ∀ u ∈ G.neighborFinset w,
+          toSpin (s' u) * toSpin (s w) - toSpin (s u) * toSpin (s w) =
+            (toSpin (s' u) - toSpin (s u)) * toSpin (s w) := by
+        intro u _
+        ring
+      rw [Finset.sum_congr rfl hterm]
+      by_cases hadj : G.Adj w v
+      · have hvmem : v ∈ G.neighborFinset w := (SimpleGraph.mem_neighborFinset G w v).mpr hadj
+        rw [← Finset.add_sum_erase (G.neighborFinset w) _ hvmem]
+        have hzero : ∑ u ∈ (G.neighborFinset w).erase v,
+            (toSpin (s' u) - toSpin (s u)) * toSpin (s w) = 0 := by
+          apply Finset.sum_eq_zero
+          intro u hu
+          have hne : u ≠ v := (Finset.mem_erase.mp hu).1
+          rw [hsame u hne]
+          ring
+        rw [hzero, add_zero, ite_eq_left hadj]
+      · rw [ite_eq_right hadj]
+        apply Finset.sum_eq_zero
+        intro u hu
+        have hne : u ≠ v := by
+          intro h
+          apply hadj
+          rw [← h]
+          exact (G.mem_neighborFinset w u).mp hu
+        rw [hsame u hne]
+        ring
+    rw [Finset.sum_congr rfl hinner]
+    have hfilter : (Finset.univ.erase v).filter (fun w => G.Adj w v) = G.neighborFinset v := by
+      ext w
+      constructor
+      · intro hw
+        rcases Finset.mem_filter.mp hw with ⟨herase, hadj⟩
+        exact (G.mem_neighborFinset v w).mpr ((G.adj_comm w v).mp hadj)
+      · intro hw
+        have hadj : G.Adj v w := (G.mem_neighborFinset v w).mp hw
+        refine Finset.mem_filter.mpr
+          ⟨Finset.mem_erase.mpr ⟨?_, Finset.mem_univ w⟩, (G.adj_comm v w).mp hadj⟩
+        intro hwv
+        have hvmem : v ∈ G.neighborFinset v := by
+          have hmem : w ∈ G.neighborFinset v := (G.mem_neighborFinset v w).mpr hadj
+          rwa [hwv] at hmem
+        exact G.notMem_neighborFinset_self v hvmem
+    have hsum_ite : ∑ w ∈ Finset.univ.erase v, (if G.Adj w v then δ * toSpin (s w) else 0) =
+        ∑ w ∈ G.neighborFinset v, δ * toSpin (s w) := by
+      rw [← hfilter, Finset.sum_filter]
+    rw [hsum_ite, ← Finset.mul_sum]
+  calc
+      ((∑ u ∈ G.neighborFinset v, toSpin (s' u) * toSpin (s' v)) +
+          ∑ w ∈ Finset.univ.erase v,
+            ∑ u ∈ G.neighborFinset w, toSpin (s' u) * toSpin (s' w)) -
+        ((∑ u ∈ G.neighborFinset v, toSpin (s u) * toSpin (s v)) +
+          ∑ w ∈ Finset.univ.erase v,
+            ∑ u ∈ G.neighborFinset w, toSpin (s u) * toSpin (s w))
+        = ((∑ u ∈ G.neighborFinset v, toSpin (s' u) * toSpin (s' v)) -
+            ∑ u ∈ G.neighborFinset v, toSpin (s u) * toSpin (s v)) +
+          ((∑ w ∈ Finset.univ.erase v,
+              ∑ u ∈ G.neighborFinset w, toSpin (s' u) * toSpin (s' w)) -
+            ∑ w ∈ Finset.univ.erase v,
+              ∑ u ∈ G.neighborFinset w, toSpin (s u) * toSpin (s w)) := by ring
+      _ = (δ * ∑ u ∈ G.neighborFinset v, toSpin (s u)) +
+            (δ * ∑ u ∈ G.neighborFinset v, toSpin (s u)) := by rw [hvterm, hrest]
+      _ = 2 * δ * ∑ u ∈ G.neighborFinset v, toSpin (s u) := by ring
+      _ = 2 * (toSpin (s' v) - toSpin (s v)) *
+            ∑ u ∈ G.neighborFinset v, toSpin (s u) := by
+          dsimp only [δ]
+
+/-- A sequential step that changes the state drops the edge energy by at least 2.
+The updated node has a strict majority of disagreeing neighbors, so the neighbor
+spin sum is a nonzero integer of the opposite sign. -/
+lemma seqEnergy_seqStep_le (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) (v : V) (hchg : seqStep G s v ≠ s) :
+    seqEnergy G (seqStep G s v) ≤ seqEnergy G s - 2 := by
+  classical
+  have hne_label : majorityRule G s v ≠ s v := (seqStep_eq_iff G s v).not.mp hchg
+  have hspin : toSpin (majorityRule G s v) = -toSpin (s v) := by
+    have hlab : seqStep G s v v ≠ s v := by
+      intro h
+      apply hchg
+      funext u
+      by_cases hu : u = v
+      · subst hu
+        exact h
+      · rw [seqStep_of_ne G s hu]
+    rw [seqStep_self] at hlab
+    exact toSpin_neg_of_ne hlab
+  set b : ℤ := toSpin (s v) * ∑ u ∈ G.neighborFinset v, toSpin (s u)
+  have hN : b ≤ -1 := neighbor_spin_opposes G s v hne_label
+  have hord := orderedSpinSum_seqStep G s v
+  have hpair : orderedSpinSum G (seqStep G s v) - orderedSpinSum G s = -4 * b := by
+    rw [hord, seqStep_self, hspin]
+    dsimp [b]
+    ring
+  have hE := two_mul_seqEnergy G s
+  have hE' := two_mul_seqEnergy G (seqStep G s v)
+  have htwo : 2 * (seqEnergy G (seqStep G s v) - seqEnergy G s) = 4 * b := by
+    calc 2 * (seqEnergy G (seqStep G s v) - seqEnergy G s)
+        = 2 * seqEnergy G (seqStep G s v) - 2 * seqEnergy G s := by ring
+      _ = -orderedSpinSum G (seqStep G s v) - (-orderedSpinSum G s) := by rw [hE', hE]
+      _ = -(orderedSpinSum G (seqStep G s v) - orderedSpinSum G s) := by ring
+      _ = -(-4 * b) := by rw [hpair]
+      _ = 4 * b := by ring
+  omega
+
+lemma seqEnergy_toNat_drop (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj] [DecidableEq V]
+    (s : State V) (v : V) (hchg : seqStep G s v ≠ s) :
+    (seqEnergy G (seqStep G s v) + (G.edgeFinset.card : ℤ)).toNat + 2 ≤
+      (seqEnergy G s + (G.edgeFinset.card : ℤ)).toNat := by
+  have hdrop := seqEnergy_seqStep_le G s v hchg
+  have hge' := seqEnergy_ge_neg_card G (seqStep G s v)
+  have hge := seqEnergy_ge_neg_card G s
+  have hle : seqEnergy G (seqStep G s v) + (G.edgeFinset.card : ℤ) + 2 ≤
+      seqEnergy G s + (G.edgeFinset.card : ℤ) := by omega
+  have hnn' : 0 ≤ seqEnergy G (seqStep G s v) + (G.edgeFinset.card : ℤ) := by omega
+  have hnn : 0 ≤ seqEnergy G s + (G.edgeFinset.card : ℤ) := by omega
+  have hcast' := Int.toNat_of_nonneg hnn'
+  have hcast := Int.toNat_of_nonneg hnn
+  omega
+
+/-- Every sequential schedule eventually stops changing the state.
+
+Schedule: sequential: one node updated per step, by an arbitrary schedule σ : ℕ → V.
+The schedule may repeat nodes, skip nodes, or be unfair. This says nothing about the
+synchronous dynamics, where period 2 can occur (`k2_state01_period_exactly_two`),
+and nothing about Girard's theory. It is a property of this model only. -/
+theorem seqRun_eventually_constant (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj]
+    [DecidableEq V] (s0 : State V) (σ : ℕ → V) :
+    ∃ T : ℕ, ∀ t ≥ T, seqRun G s0 σ t = seqRun G s0 σ T := by
+  classical
+  let B : ℤ := (G.edgeFinset.card : ℤ)
+  let ρ : ℕ → State V := seqRun G s0 σ
+  let μ : ℕ → ℕ := fun t => (seqEnergy G (ρ t) + B).toNat
+  have hmono : ∀ t, μ (t + 1) ≤ μ t := by
+    intro t
+    by_cases h : ρ (t + 1) = ρ t
+    · dsimp [μ]
+      rw [h]
+    · have hsucc : ρ (t + 1) = seqStep G (ρ t) (σ t) := rfl
+      have hchg : seqStep G (ρ t) (σ t) ≠ ρ t := by
+        rw [← hsucc]
+        exact h
+      have hdrop := seqEnergy_toNat_drop G (ρ t) (σ t) hchg
+      dsimp [μ, B]
+      rw [hsucc]
+      omega
+  let T : ℕ := Function.argmin μ
+  have hmin : ∀ t, μ T ≤ μ t := by
+    intro t
+    have hnot : ¬ μ t < μ T := by
+      simpa [T] using Function.not_lt_argmin μ t
+    omega
+  have hμ_le : ∀ k, μ (T + k) ≤ μ T := by
+    intro k
+    induction k with
+    | zero => exact le_rfl
+    | succ k ih =>
+      have hidx : T + (k + 1) = T + k + 1 := by omega
+      rw [hidx]
+      exact le_trans (hmono (T + k)) ih
+  have hμ_eq : ∀ k, μ (T + k) = μ (T + k + 1) := by
+    intro k
+    have h1 : μ (T + k + 1) ≤ μ (T + k) := hmono (T + k)
+    have h2 : μ T ≤ μ (T + k + 1) := hmin (T + k + 1)
+    have h3 : μ (T + k) ≤ μ T := hμ_le k
+    omega
+  have hnochange : ∀ k, ρ (T + k + 1) = ρ (T + k) := by
+    intro k
+    by_contra hne
+    have hsucc : ρ (T + k + 1) = seqStep G (ρ (T + k)) (σ (T + k)) := rfl
+    have hchg : seqStep G (ρ (T + k)) (σ (T + k)) ≠ ρ (T + k) := by
+      rw [← hsucc]
+      exact hne
+    have hdrop := seqEnergy_toNat_drop G (ρ (T + k)) (σ (T + k)) hchg
+    have hμdrop : μ (T + k + 1) + 2 ≤ μ (T + k) := by
+      dsimp [μ, B]
+      rw [hsucc]
+      exact hdrop
+    have heq := hμ_eq k
+    omega
+  have hstate : ∀ k, ρ (T + k) = ρ T := by
+    intro k
+    induction k with
+    | zero => rfl
+    | succ k ih =>
+      have hidx : T + (k + 1) = T + k + 1 := by omega
+      rw [hidx, hnochange k, ih]
+  refine ⟨T, ?_⟩
+  intro t ht
+  have hk : t = T + (t - T) := by omega
+  rw [hk]
+  exact hstate (t - T)
+
+/-- A fair sequential schedule reaches a fixed point of the synchronous majority rule.
+
+Schedule: sequential: one node updated per step, by an arbitrary schedule σ : ℕ → V,
+and fair (`isFairSchedule`: every node is updated at infinitely many times).
+Fairness is what turns an eventually constant run into a fixed point of `step`.
+This says nothing about the synchronous dynamics, where period 2 can occur
+(`k2_state01_period_exactly_two`), and nothing about Girard's theory. It is a
+property of this model only. -/
+theorem seqRun_fair_fixedPoint (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj]
+    [DecidableEq V] (s0 : State V) (σ : ℕ → V) (hfair : isFairSchedule σ) :
+    ∃ s : State V, isFixedPoint G s ∧ ∃ T : ℕ, ∀ t ≥ T, seqRun G s0 σ t = s := by
+  obtain ⟨T, hconst⟩ := seqRun_eventually_constant G s0 σ
+  refine ⟨seqRun G s0 σ T, ?_, T, hconst⟩
+  intro v
+  obtain ⟨t, ht, hv⟩ := hfair v T
+  have hstate : seqRun G s0 σ t = seqRun G s0 σ T := hconst t ht
+  have hnext : seqRun G s0 σ (t + 1) = seqRun G s0 σ T :=
+    hconst (t + 1) (le_trans ht (Nat.le_succ t))
+  have hstep : seqStep G (seqRun G s0 σ T) v = seqRun G s0 σ T := by
+    have hsucc := seqRun_succ G s0 σ t
+    rw [hv, hstate] at hsucc
+    rw [hnext] at hsucc
+    exact hsucc.symm
+  unfold step
+  rw [← seqStep_self]
+  exact congrFun hstep v
+
+/-- At most `|E(G)|` sequential steps change the state.
+
+Schedule: sequential: one node updated per step, by an arbitrary schedule σ : ℕ → V.
+The bound counts changing steps, not the time until the run is constant: an unfair
+schedule can leave the state unchanged for arbitrarily long stretches. This says
+nothing about the synchronous dynamics, where period 2 can occur
+(`k2_state01_period_exactly_two`), and nothing about Girard's theory. It is a
+property of this model only. -/
+theorem seqRun_changes_le_card_edges (G : SimpleGraph V) [Fintype V] [DecidableRel G.Adj]
+    [DecidableEq V] (s0 : State V) (σ : ℕ → V) :
+    ∃ changes : Finset ℕ,
+      (∀ t, seqRun G s0 σ (t + 1) ≠ seqRun G s0 σ t ↔ t ∈ changes) ∧
+      changes.card ≤ G.edgeFinset.card := by
+  classical
+  let B : ℤ := (G.edgeFinset.card : ℤ)
+  let ρ : ℕ → State V := seqRun G s0 σ
+  let μ : ℕ → ℕ := fun t => (seqEnergy G (ρ t) + B).toNat
+  have hmono : ∀ t, μ (t + 1) ≤ μ t := by
+    intro t
+    by_cases h : ρ (t + 1) = ρ t
+    · dsimp [μ]
+      rw [h]
+    · have hsucc : ρ (t + 1) = seqStep G (ρ t) (σ t) := rfl
+      have hchg : seqStep G (ρ t) (σ t) ≠ ρ t := by
+        rw [← hsucc]
+        exact h
+      have hdrop := seqEnergy_toNat_drop G (ρ t) (σ t) hchg
+      dsimp [μ, B]
+      rw [hsucc]
+      omega
+  have hdrop2 : ∀ t, ρ (t + 1) ≠ ρ t → μ (t + 1) + 2 ≤ μ t := by
+    intro t hne
+    have hsucc : ρ (t + 1) = seqStep G (ρ t) (σ t) := rfl
+    have hchg : seqStep G (ρ t) (σ t) ≠ ρ t := by
+      rw [← hsucc]
+      exact hne
+    have hdrop := seqEnergy_toNat_drop G (ρ t) (σ t) hchg
+    dsimp [μ, B]
+    rw [hsucc]
+    exact hdrop
+  have hμ0 : μ 0 ≤ 2 * G.edgeFinset.card := by
+    have hle := seqEnergy_le_card G (ρ 0)
+    have hge := seqEnergy_ge_neg_card G (ρ 0)
+    have hnn : 0 ≤ seqEnergy G (ρ 0) + B := by
+      dsimp [B]
+      omega
+    have hcast : ((μ 0 : ℕ) : ℤ) = seqEnergy G (ρ 0) + B := by
+      dsimp [μ]
+      exact Int.toNat_of_nonneg hnn
+    have : (μ 0 : ℤ) ≤ ((2 * G.edgeFinset.card : ℕ) : ℤ) := by
+      rw [hcast]
+      dsimp [B]
+      omega
+    exact Int.ofNat_le.mp this
+  let T : ℕ := Function.argmin μ
+  have hmin : ∀ t, μ T ≤ μ t := by
+    intro t
+    have hnot : ¬ μ t < μ T := by
+      simpa [T] using Function.not_lt_argmin μ t
+    omega
+  have hμ_from : ∀ n, μ n ≤ μ 0 := by
+    intro n
+    induction n with
+    | zero => exact le_rfl
+    | succ n ih =>
+      exact le_trans (hmono n) ih
+  have htele : ∀ n, ∑ t ∈ Finset.range n, (μ t - μ (t + 1)) = μ 0 - μ n := by
+    intro n
+    induction n with
+    | zero => simp
+    | succ n ih =>
+      rw [Finset.sum_range_succ, ih]
+      have h1 : μ (n + 1) ≤ μ n := hmono n
+      have h2 : μ n ≤ μ 0 := hμ_from n
+      omega
+  let changes : Finset ℕ := (Finset.range T).filter (fun t => ρ (t + 1) ≠ ρ t)
+  refine ⟨changes, ?_, ?_⟩
+  · intro t
+    constructor
+    · intro hne
+      have ht : t < T := by
+        by_contra hge
+        have hge' : T ≤ t := by omega
+        have hchain : ∀ k, μ (T + k) ≤ μ T := by
+          intro k
+          induction k with
+          | zero => exact le_rfl
+          | succ k ih =>
+            exact le_trans (hmono (T + k)) ih
+        have : μ t ≤ μ T := by
+          have hsub : t = T + (t - T) := by omega
+          rw [hsub]
+          exact hchain (t - T)
+        have hdrop := hdrop2 t hne
+        have hmin' : μ T ≤ μ (t + 1) := hmin (t + 1)
+        omega
+      exact Finset.mem_filter.mpr ⟨Finset.mem_range.mpr ht, hne⟩
+    · intro ht
+      exact (Finset.mem_filter.mp ht).2
+  · have hsum_changes : ∑ t ∈ changes, (μ t - μ (t + 1)) =
+        ∑ t ∈ Finset.range T, (μ t - μ (t + 1)) := by
+      apply Finset.sum_subset (Finset.filter_subset _ _)
+      intro t ht hnot
+      have heq : ρ (t + 1) = ρ t := by
+        by_contra hne
+        exact hnot (Finset.mem_filter.mpr ⟨ht, hne⟩)
+      dsimp [μ]
+      rw [heq]
+      simp
+    have hge_sum : 2 * changes.card ≤ ∑ t ∈ changes, (μ t - μ (t + 1)) := by
+      have hpoint : ∀ t ∈ changes, 2 ≤ μ t - μ (t + 1) := by
+        intro t ht
+        have hne : ρ (t + 1) ≠ ρ t := (Finset.mem_filter.mp ht).2
+        have hdrop := hdrop2 t hne
+        omega
+      calc 2 * changes.card
+          = ∑ _t ∈ changes, 2 := by
+            rw [Finset.sum_const_nat (fun _ _ => rfl), Nat.mul_comm]
+        _ ≤ ∑ t ∈ changes, (μ t - μ (t + 1)) := Finset.sum_le_sum hpoint
+    have hle_sum : ∑ t ∈ changes, (μ t - μ (t + 1)) ≤ μ 0 := by
+      rw [hsum_changes, htele]
+      exact Nat.sub_le _ _
+    have htwo : 2 * changes.card ≤ 2 * G.edgeFinset.card := by
+      calc 2 * changes.card
+          ≤ ∑ t ∈ changes, (μ t - μ (t + 1)) := hge_sum
+        _ ≤ μ 0 := hle_sum
+        _ ≤ 2 * G.edgeFinset.card := hμ0
+    exact Nat.le_of_mul_le_mul_left htwo (by decide : 0 < 2)
 
 end MajorityImitation
 

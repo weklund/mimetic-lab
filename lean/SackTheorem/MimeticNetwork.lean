@@ -46,20 +46,28 @@ scarcity, rivalry, crisis, or scapegoat, and nothing here claims otherwise.
    that cannot be partitioned into two nonempty disjoint closed sets (Sack's
    Definition 4). Lean takes "minimum" to mean indecomposable. Sack's two
    recorded readings are the whole weak component and the mediation cycle alone.
-   The only-if-minimum partition theorem
-   (`existence_equilibrium_no_narcissism_only_if_minimum`, and the lemma
-   `exists_minimum_mms_partition`) is false under the smallest or minimal
-   reading (the mediation cycle alone): a node off every mediation cycle belongs
-   to no smallest closed set. If med is a -> b, b -> b, c -> d, d -> d, the
-   smallest closed sets are {b} and {d}, which miss a and c. Informally the
-   same theorem also holds under the weak-component reading, since each part of
-   the covering partition must be a whole weak component (a part containing an
-   off-cycle node contains its mediation path, hence the cycle). That
-   comparison is not proved in Lean; the lemma that every weak component is a
-   minimum MMS is unproved. `convergence_of_desire` (Theorem 1),
-   `non_identity_of_desire` (Theorem 2), and `number_of_objects_bound`
-   (Theorem 5) take a minimum MMS as a hypothesis and still hold under either
-   reading.
+   The cycle-only reading takes a minimum set to be one mediation cycle. The
+   smallest or minimal reading takes a minimum set to be a nonempty med-closed
+   set with no proper nonempty med-closed subset. The only-if-minimum partition
+   theorem (`existence_equilibrium_no_narcissism_only_if_minimum`, and the lemma
+   `exists_minimum_mms_partition`) is false under the cycle-only reading: if med
+   is a -> b, b -> b, c -> d, d -> d, the cycles are {b} and {d}, which miss a
+   and c. It is also false under the smallest or minimal reading. Take med a = b,
+   med b = a, med e = a, med c = d, med d = c, so a and b mediate each other, e
+   points at a, and c and d mediate each other. The inclusion-minimal closed sets
+   are {a, b} and {c, d}, and e is in no minimal closed set: any closed set that
+   contains e also contains a and b, and {a, b} is a smaller closed set. With
+   obj a = obj b = obj e = c and obj c = obj d = a, obj n = obj (med n) for every
+   n and obj n ≠ n for every n, so this is an equilibrium with no narcissism, the
+   hypothesis of that theorem, and the nodes still do not partition into minimal
+   closed sets. Informally the same theorem also holds under the weak-component
+   reading, since each part of the covering partition must be a whole weak
+   component (a part containing an off-cycle node contains its mediation path,
+   hence the cycle). That comparison is not proved in Lean; the lemma that every
+   weak component is a minimum MMS is unproved. `convergence_of_desire`
+   (Theorem 1), `non_identity_of_desire` (Theorem 2), and
+   `number_of_objects_bound` (Theorem 5) hold under either reading only because
+   they take a minimum MMS as a hypothesis.
 6. Unproved statements are `proof_wanted`, not theorems with a placeholder proof, so
    nothing can use them. `SackTheorem/AxiomAudit.lean` pins the axioms of every proved
    theorem, and CI rejects placeholder proofs outright.
