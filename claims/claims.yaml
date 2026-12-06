@@ -1,10 +1,41 @@
-# Mimetic Lab claim map v0.2.6 (2026-12-06). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.7 (2026-12-06). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
   M1-black-phase-boundary:
     target: B1
-    needs: [G4, G3, B1, B2, B3, B4]
+    needs: [G4, G3, B1, B2, B4]
+    next: [B3]
+    done_when: >
+      Done when official verdicts (PASS or FAIL, with no provisional reasons)
+      have been issued for every contract-scored claim in needs, under a
+      Lab-accepted contract version, and the scored traces are archived and
+      match the recorded hashes (eval/contract.md, Official verdict). That
+      close condition is not yet met. Roles of needs: B1 is the target,
+      milestone item 2, the Table 2b phase boundary. Item 2 is done when a
+      C-T2b judge exists, it returns an official PASS or FAIL on archived
+      complete traces, and the Lab has accepted the contract version it
+      scores under, including the pending v0.2.1 rule A decision that also
+      covers C-T2. C-T2 (gamma > 1.01 rows) is also a B1 item and shares
+      that official path. C-composite scores B1 only on N = 50, 100, 200
+      (its C-T2b half); its C-T11 half at N = 5 to 40 is B1c, not B1. B2 is the linear-transmission
+      control, scored by the C-T2 rows at gamma <= 1.00, and is done under
+      the same official C-T2 path. G4 is the textual claim B1 and B2 stand
+      in for; it stays in needs as that context, and a B pass never upgrades
+      it. G3 is an assumed-not-tested dependency of B1 and B2
+      (object-rivalry runs); it stays in needs as that dependency, and a B
+      pass never tests or upgrades it. B4 stays in needs because ROADMAP.md's
+      M1 done-when includes C-T10 (Table 10 self-exhaustion) as part of
+      whether Black's code produces Black's tables; B4 is that table, not a
+      test of the boundary. A C-T10 PASS upgrades B4 only, never G6, and
+      does not close item 2. Open path: C-T2b has no judge (eval/judge has
+      judge_table2.py and judge_table10.py only). C-T2's PASS is pending the
+      Lab decision on contract v0.2.1 and is not official. The Table 2 and
+      Table 2b traces archived under eval/traces/v0.2 are evidence, not
+      official verdicts. B3 (Table 3, Appendix D) and B1b (Table 2c) have no
+      contract item and stay in next or as sub-claim context. ROADMAP.md's
+      M1 row currently names C-T2 and C-T10 and does not name C-T2b; that
+      alignment is a separate change.
   M2-sack-lean:
     target: S1
     needs: [G1, S1]
@@ -31,6 +62,7 @@ claims:
     source:
       - "Girard, Violence and the Sacred, trans. Gregory (JHU 1977), p. 145, via Fleming, Rene Girard: Violence and Mimesis (Polity 2004), ch. 1: 'the subject desires the object because the rival desires it.'"
       - "Girard, Deceit, Desire, and the Novel (JHU 1965), ch. 1, pp. 2-3 (Don Quixote and Sancho), via Fleming ch. 1."
+      - "Second Brain, 'Mimetic desire': Girard to Cayley, 'Desire is essentially borrowed desire'; to Robinson, desire is not natural and not animal (vault wording; interviews not reopened for this entry)."
     locator: incomplete (secondhand page numbers; check against print)
     assumptions:
       - Desire can be individuated by object and attributed to a model.
@@ -48,6 +80,8 @@ claims:
       Black-2026: >
         Desire is a prestige-weighted average over neighbors' desire vectors.
         Imitation is continuous and partial (alpha), not all or nothing.
+    review_flags:
+      - "'For at least some objects' is a deliberate weakening of the vault's Girard to Cayley line ('Desire is essentially borrowed desire'), because Girard also grants appetite and need (VS p. 146 via Fleming)."
     status: locator-incomplete
 
   - id: G2
@@ -56,11 +90,12 @@ claims:
     milestone: later
     kind: textual
     statement: >
-      When the distance (social, spiritual, spatial) between subject and mediator is
-      large, imitation does not produce rivalry; when it is small, the mediator
+      When the distance (social, spiritual, spatial; the vault's Cayley page also
+      names time and rank) between subject and mediator is large, imitation does not produce rivalry; when it is small, the mediator
       becomes a rival for the same object.
     source:
       - "Girard, Deceit, Desire, and the Novel, p. 9, via Fleming ch. 1."
+      - "Second Brain, 'Girard, The Scapegoat (CBC Ideas, David Cayley, 2001)': the model 'too far away in space, time, or rank' gives happy imitation, a near model tragic imitation (vault paraphrase of the Cayley interview; transcript not reopened for this entry)."
     locator: incomplete
     assumptions: [Distance is measurable or at least orderable.]
     counterexample: Sustained imitation with small distance and no rivalry, or rivalry under large distance.
@@ -174,11 +209,51 @@ claims:
     priority: P2
     milestone: later
     kind: textual
-    statement: Expelling or killing the single victim ends the crisis and founds a durable order.
-    source: ["Girard, Violence and the Sacred, chs. 1-4; Things Hidden Book I ch. 1. Locators not checked."]
+    statement: >
+      Expelling or killing the single victim ends the crisis and founds a
+      durable order. On this map, "durable order" names the sacred and ritual
+      that, on the vault's record, arise after the killing: the victim is
+      divinized ("The malefactor becomes a benefactor") and ritual repeats the
+      disorder and then the killing with a substitute victim ("We imitate him
+      and that's ritual"). That reading of "durable order" as those products,
+      rather than as a precondition of the first killing, is a lab inference,
+      not a sentence in the vault.
+    source:
+      - "Girard, Violence and the Sacred, chs. 1-4; Things Hidden Book I ch. 1. Locators not checked."
+      - "Second Brain, 'Scapegoat mechanism': the group believes the victim is guilty and that this belief is what makes the reconciliation work; 'To have a scapegoat is, by definition, not to know you have one'; ritual works only while it is misunderstood. Vault wording, not a quotation from Girard; the interview transcripts were not reopened for this entry. This page does not itself state that crises recur, and it does not list misrecognition, the sacred, and ritual as three conditions for resolution."
+      - "Second Brain, 'Girard, The Scapegoat (CBC Ideas, David Cayley, 2001)': after the killing the reviled victim is divinized, 'The malefactor becomes a benefactor'; 'We imitate him and that's ritual'; ritual repeats the disorder and then the killing with a substitute victim; 'Sacrifice works only while it is misunderstood' and, when it is not, 'collapses back into vengeance'; if people stop sacrificing and do not repent, violence 'can grow worse'; Christianity uproots sacrificial protection 'unless it chooses Christian love.' Vault wording."
+      - "Second Brain, 'Girard, Insights (Uncommon Knowledge, Hoover, 2009)': 'The community believed the guilt. That belief is why they invented sacrifice: to repeat what they thought the god was teaching, with more victims.' The vault also writes that people were reconciled into permanent communities by killing a scapegoat together, and records Girard, 'finding out the exact time, it is not my business.' Vault wording. The half-million-year figure is Robinson's, not Girard's."
     locator: incomplete
-    assumptions: [Unanimity precedes expulsion.]
-    counterexample: Unanimous expulsion followed by immediate resumption of crisis without ritual.
+    assumptions:
+      - "Unanimity precedes expulsion."
+      - "Misrecognition (meconnaissance) is the operating and maintenance condition, not a product listed alongside the sacred. The group believes the victim is guilty and does not know it has a scapegoat. On the vault's record this is how the mechanism works and what keeps it working ('To have a scapegoat is, by definition, not to know you have one'; 'Sacrifice works only while it is misunderstood')."
+      - "Lab inference, not vault text: the sacred and ritual are products of the founding murder, not preconditions of it. After the killing the victim is divinized ('The malefactor becomes a benefactor'). Ritual repeats the disorder and then the killing with a substitute victim ('We imitate him and that's ritual'). These outputs are what 'durable order' names in the statement above."
+      - "'Durable' has no time scale in the sources opened. Hoover (2009) says only 'permanent communities.' Any numerical window used in a test (for example Black's min_silence = 500) is a lab modeling choice and must be fixed and labeled before the outcome is scored."
+    counterexample: >
+      A community in which unanimous expulsion of a single victim has
+      occurred, the sacred and ritual have arisen afterward (the victim is
+      divinized, ritual with a substitute is instituted), misrecognition has
+      been marked independently of later peace or crisis, and the same
+      all-against-all crisis nonetheless resumes, within a durability window
+      fixed and labeled before the outcome is scored, as a lab modeling choice.
+      How misrecognition is marked
+      independently: for a historical or textual case, the community's own
+      accounts, coded before the outcome is scored, still treat the victim as
+      guilty and the ritual as a sacred repetition rather than as a known
+      device; for a model, a recorded predicate or state for belief in the
+      victim's guilt, fixed before the post-expulsion window is measured.
+      No such independent mark is defined on this map yet (see review_flags),
+      so this counterexample is not yet operational. Treating a renewed
+      crisis after misrecognition is lost, or after ritual lapses, as not
+      counting against G6 is the lab's framing; the vault never discusses
+      counterexample status. The CBC Ideas 2001 synthesis states a
+      conditional, not a certainty: when sacrifice is no longer
+      misunderstood it "collapses back into vengeance"; if people stop
+      sacrificing and do not repent, violence "can grow worse"; Christianity
+      uproots sacrificial protection "unless it chooses Christian love."
+      A model with no misrecognition, and with no sacred or ritual arising,
+      cannot supply a counterexample to G6 by showing renewed crisis; that
+      is a model-level point and is recorded in the delta below.
     formalization_delta:
       Black-2026: >
         Weakens to transient catharsis: 95% tension drop, then reconvergence by
@@ -186,12 +261,20 @@ claims:
         the model lacks (s4.3). Self-exhaustion only in a window around N = 15 to 50.
         Table 10's predicate weakens "durable" further: classify_exhaustion asks for
         500 silent steps after the last expulsion (min_silence = 500), where s3.11.2
-        prose says 2000+. Black's name for that predicate, "generative founding
+        prose says 2000+. That window is a lab modeling choice, not a time scale
+        from Girard. Black's name for that predicate, "generative founding
         murder", is his label; the contract calls it self-exhaustion viability (D7, B4).
-        Misrecognition (méconnaissance) of the victim is, on Girard's account, part
-        of what makes the founding murder generative (same source as this claim;
-        locator incomplete). Black's model has none of it.
+        Misrecognition (méconnaissance) of the victim is, on Girard's account, how
+        the mechanism works and what keeps it working (same sources as this claim;
+        locator incomplete). Black's model has none of it, and it does not produce
+        the sacred or ritual as outputs. No model on this map has misrecognition,
+        or the sacred and ritual as products of expulsion, so no model result here
+        reaches the counterexample above in either direction.
+    review_flags:
+      - "Open: 'misrecognition intact' is not yet independently observable on this map. No coding rule, measure, or model predicate is defined, and no model here has one. Until it is, a resumed crisis can always be read as a lapse of misrecognition, and the counterexample is not operational. This gap is not closed in this version."
+      - "The structuring of misrecognition as a maintenance condition, and of the sacred and ritual as products that define durable order, is a lab inference from the vault pages named in source. It is not a sentence in the vault, and the Scapegoat mechanism page does not list the three as conditions."
     status: locator-incomplete
+
 
   - id: G7
     title: Texts of persecution share four stereotypes
@@ -212,13 +295,19 @@ claims:
     kind: model
     stands_in_for: G4
     statement: >
-      In Black's AC variant (girard_2x2_v3.py, source=object, spread=attention),
-      with no expulsion, Watts-Strogatz rewire 0.15, k = max(6, min(floor(0.12N), 20))
-      rounded down to even, alpha = 0.15, decay 0.03, 800 steps, seeds 42 + 1000r for
+      Scope: the Table 2b grid only, that is N in {50, 100, 200} and gamma in
+      {1.01, 1.02, 1.03, 1.04, 1.05}. N = 100 and N = 200 were run only at
+      gamma 1.01 to 1.05, and nothing above 1.05 was run at any N in this table,
+      so no claim is made outside the grid. In Black's AC variant
+      (girard_2x2_v3.py, source=object, spread=attention), with no expulsion,
+      Watts-Strogatz rewire 0.15, k = max(6, min(floor(0.12N), 20)) rounded down
+      to even, alpha = 0.15, decay 0.03, 800 steps, seeds 42 + 1000r for
       r = 0..19, and convergence defined as modal-target agreement >= 0.95 for 10
-      consecutive steps: convergence rate is 0% for gamma <= 1.01 and 100% for
-      gamma >= 1.04 at N = 50, 100, 200, with the transition inside [1.02, 1.03]
-      (N=50: 10% at 1.02, 90% at 1.03; N=100 and 200: 0% at 1.02, 100% at 1.03).
+      consecutive steps: the number of converged trials out of 20 in each cell is
+      the printed count. N = 50: 0, 2, 18, 20, 20 at gamma 1.01 to 1.05. N = 100
+      and N = 200: 0, 0, 20, 20, 20 at gamma 1.01 to 1.05. So the transition lies
+      inside [1.02, 1.03], fuzzy at N = 50 (10% at 1.02, 90% at 1.03) and a step
+      at N = 100 and 200 (0% at 1.02, 100% at 1.03).
     source:
       - "Black, draft v18 (Feb 2026), s3.2 Table 2b, paper/paper_draft_18_github.md in github.com/maxwell-black/mimetic-desire-simulation (HEAD 89e7bbb, 2026-04-01)."
       - "Raw: phase_boundary_large_N_results.txt; script: reproduce_table_2b.py."
@@ -259,10 +348,25 @@ claims:
         origin: modeling-convenience
         role: setup
     counterexample: >
-      A rerun of the pinned code and seeds giving any convergence at gamma <= 1.01
-      or less than 100% at gamma >= 1.04 at any of N = 50, 100, 200; or an
-      independent reimplementation from the paper's equations whose boundary moves
-      by more than one grid step (0.01).
+      Under contract item C-T2b, on complete cells only: any converged count
+      (k out of 20) that differs from the printed count in any cell of the
+      Table 2b grid, from a rerun of the pinned code and seeds (N = 50: 0, 2,
+      18, 20, 20 of 20; N = 100 and N = 200: 0, 0, 20, 20, 20 of 20, at gamma
+      1.01 to 1.05). The transition cells count: for example 6 of 20 at N = 50
+      and gamma 1.02, or 20 of 20 at N = 100 and gamma 1.02. Also a
+      counterexample, as the other half of the C-T2b pass condition: a median
+      t95 at gamma 1.05 that is inconsistent under rule A with the published
+      values 88, 98, 102 for N = 50, 100, 200. An independent reimplementation
+      from the paper's equations is judged on the same five gamma values: it is
+      a counterexample if the boundary moves by more than one grid step (0.01)
+      and that shift is visible on the grid (for example the transition moving
+      to 1.04 or 1.05). A result outside the grid is not a counterexample to
+      this claim. The v0.2.2 incomplete-trial rule is written for C-T10 and is
+      not imported here. The archived Table 2b traces are under contract v0.2
+      and have no timeout, host, or rerun fields. What an incomplete C-T2b cell
+      means is undefined pending a Lab contract decision; until then this
+      counterexample applies only to complete cells (all 20 seeds finish their
+      planned steps) and an incomplete C-T2b cell is no verdict.
     sub_claims:
       B1a: "Boundary sharpens with N (fuzzy at 50, step at 100 and 200). Same source."
       B1b: "Robust to alpha in [0.05, 0.20] at decay 0.03 (Table 2c, 10 seeds). gamma* rises with decay: 1.10 at decay 0.10."
@@ -273,6 +377,9 @@ claims:
       - "README calls the draft v18 while Appendix B cites tag v15. Record which commit the reproduction used."
       - "Black's bibliography misattributes 'Complex Mimetic Systems' to 'Gardin, A.' (it is Hans Weigand, Contagion 15/16, 2008, pp. 63-87), cites Paes as 'L. Paes', and cites Sack in Contagion 28 (not found; the version opened is Springer CSSSA 2020 proceedings). Do not copy locators from it."
       - "Issue #16 step 3 (independent labeled-extension reruns under the contract, and formal counterexamples where they exist) is not this PR. Load-bearing evidence cited on this claim is Black's own opened tables, still reported-by-source."
+      - "Lab evidence on main, not an official verdict: Table 2b traces are archived at eval/traces/v0.2/table2b (PR #33, merge 78c3c39, archived under contract v0.2 as is) and Table 2 traces at eval/traces/v0.2/table2 (PR #28, merge 6266b1e). There is no C-T2b judge, so no C-T2b verdict. The C-T2 PASS is pending the Lab decision on v0.2.1 and is not official (eval/contract.md, Current results). Status stays reported-by-source."
+      - "B1b (Table 2c robustness to alpha and decay) has no contract item. It is Black's report only, not scored by the lab."
+      - "The v0.2.2 incomplete-trial rule is written for C-T10, not for C-T2b. What an incomplete C-T2b cell means is undefined pending a Lab contract decision. This claim does not import the C-T10 rule."
     formalization_delta: >
       See G4. The boundary is a property of this operator family; Black's own
       Appendix G shows the softmax variant's convergence band vanishes at N >= 150.
@@ -281,6 +388,14 @@ claims:
       own opened ablations (Table 3, Appendix D) and on the Table 2b grid.
       Topology, the 0.95-for-10-steps threshold, and the 800-step horizon are
       modeling conveniences. A pass upgrades this claim only, never G4.
+      Contract items: C-T2b (this grid) and C-T2 (the N = 50, 8 run, 600 step
+      table, gamma > 1.01 rows); property P-conv. C-composite, as defined in
+      the contract, covers eleven sizes: C-T11 at N = 5, 10, ..., 40 and C-T2b
+      at N = 50, 100, 200. It scores B1 only on N = 50, 100, 200 (the C-T2b
+      half). A C-composite failure at N = 5 to 40 is not a counterexample to
+      B1; those sizes belong to sub-claim B1c, which uses a different
+      gamma-star definition. C-T2b alone says nothing about N = 5 to 40 or
+      N = 500.
     status: reported-by-source
 
   - id: B2
@@ -323,7 +438,10 @@ claims:
       grid and horizon; it is not a theorem about linear averaging. G3 is
       assumed, not tested, in these runs as in all Black object-rivalry
       results. A pass upgrades this claim only, never G4.
+      Contract item: C-T2, the gamma <= 1.00 rows (N = 50, 8 runs, 600 steps).
+      C-T2 does not score Tables 1 and 1b, which this claim also cites.
     review_flags:
+      - "Lab evidence on main, not an official verdict: Table 2 traces are archived at eval/traces/v0.2/table2 (PR #28, merge 6266b1e, archived under contract v0.2 as is). The C-T2 PASS is pending the Lab decision on v0.2.1 and is not official (eval/contract.md, Current results). Status stays reported-by-source."
       - "Issue #16 step 3 (independent labeled-extension reruns, formal counterexamples) is not this PR."
     status: reported-by-source
 
@@ -332,6 +450,7 @@ claims:
     priority: P1
     milestone: M1-black-phase-boundary
     kind: model
+    stands_in_for: G4
     statement: >
       Raw pull = h^gamma (no renormalization) does not converge and collapses total
       mass to about 9.1 (gamma = 2); a fixed-scale map C h^gamma has no stable
@@ -364,7 +483,10 @@ claims:
       basis in Girard. G3 is assumed, not tested. This claim is Black's own
       ablation of that addition, reported-by-source. A pass upgrades this
       claim only, never a G claim.
+      Contract item: none. No contract item scores B3 (the contract's claim
+      table has no row for it).
     review_flags:
+      - "No contract item scores B3, and no lab trace for Table 3 or Appendix D is archived on main. It is Black's own reported ablation, context for B1, and is not on the milestone 1 needs list."
       - "Issue #16 step 3 (independent labeled-extension reruns, formal counterexamples) is not this PR."
     status: reported-by-source
 
@@ -380,7 +502,14 @@ claims:
       N in {5, 10, ..., 40} and gamma in {1.05, 1.5, 2.0}, the fraction of trials
       that end in genuine self-exhaustion (classify_exhaustion with min_silence =
       500, fewer than half the agents expelled, at least one expulsion) matches
-      Table 10 cell by cell: near zero at N = 5, mixed at N = 10, rising between N = 15 and 25 to 80 to 95% in most cells. The pass test is a cell-by-cell match, not this gloss.
+      Table 10 cell by cell. The printed cells are listed under C-T10 in
+      eval/contract.md. Scored under contract v0.2.2: only complete trials count
+      (timed_out false and steps_completed equal to n_steps_planned). A labeled
+      rerun is allowed only for a seed whose first official run is incomplete,
+      and at most one such rerun per seed; the Table 10 judge marks a rerun of
+      a complete trial invalid. A cell with any incomplete seed after that
+      allowance has no verdict (INCOMPLETE). The pass test is a cell-by-cell
+      match over cells whose 20 seeds are all complete.
     source:
       - "Black, draft v18 (Feb 2026), s3.11.2 Table 10, paper/paper_draft_18_github.md in github.com/maxwell-black/mimetic-desire-simulation (HEAD 89e7bbb)."
       - "Script: exp_small_n_viability.py; predicate: small_n_utils.classify_exhaustion."
@@ -416,8 +545,16 @@ claims:
         origin: modeling-convenience
         role: setup
     counterexample: >
-      A rerun of the pinned code and seeds giving any Table 10 cell a different
-      count out of 20.
+      Under contract v0.2.2, item C-T10: in a cell where all 20 seeds are
+      complete (timed_out false, steps_completed equal to n_steps_planned), a
+      viable count k out of 20 that differs from the published Table 10
+      percent. A labeled rerun is allowed only for a seed whose first official
+      run is incomplete, and at most one such rerun per seed; the Table 10
+      judge marks a rerun of a complete trial invalid. An INCOMPLETE cell
+      gives no verdict and is not a counterexample. Neither k out of 19 nor
+      counting an incomplete seed as non-viable is allowed, and a timeout is
+      never a cell outcome. C-T10 cannot PASS while any cell is INCOMPLETE;
+      that is a no-verdict outcome, not a refutation of B4.
     formalization_delta: >
       See G6. Black calls the predicate "generative founding murder". It measures
       self-exhaustion of the expulsion cycle only: no sacred, no myth, no ritual,
@@ -426,8 +563,15 @@ claims:
       cells; RA cells use a different source and also do not test G3.
       Conservation and convexity are present as in B1
       and are not isolated here. A pass upgrades this claim only, never G6.
-      Contract item: C-T10, P-gen, D7.
+      Contract item: C-T10, P-gen, D7, scored under contract v0.2.2 (Incomplete
+      trials rule: complete means timed_out false and steps_completed equal to
+      n_steps_planned; a labeled rerun is allowed only for a seed whose first
+      official run is incomplete, and at most one such rerun per seed; the
+      Table 10 judge marks a rerun of a complete trial invalid; INCOMPLETE is
+      no verdict). A C-T10 pass is a result on Table 10 self-exhaustion at
+      gamma 1.05, 1.5, and 2.0, above the boundary; it does not test B1.
     review_flags:
+      - "No Table 10 traces are archived on main at this version and no C-T10 verdict exists."
       - "Issue #16 step 3 (independent labeled-extension reruns, formal counterexamples) is not this PR."
     status: reported-by-source
 
@@ -453,8 +597,8 @@ claims:
       Formally none if the proof checks. A definitional failure is possible: Def 4
       ('cannot be partitioned into non-empty disjoint mutual mediator sets') is
       satisfied both by a whole weak component and by its mediation cycle alone.
-      The theorem holds under either reading, so formalize via weak components and
-      note the ambiguity.
+      Theorem 1 holds under either reading, so formalize via weak components and
+      note the ambiguity. This is not true of the minimum partition form (see S3).
     why_first: >
       Smallest dependency surface: a functional graph, an equivalence closure, and
       induction on the closure. The proof is two lines once the relation is set up,
@@ -482,12 +626,24 @@ claims:
     priority: P1
     milestone: M2-sack-lean
     kind: theorem
+    stands_in_for: G1
     statement: >
       If no node desires itself (obj i != i for every i), then in equilibrium
       every node of a minimum mutual mediator set desires a node outside that set.
     source: ["Sack 2021, Appendix, Theorem 2."]
     assumptions: As S1, plus no object self-links (no node desires itself).
-    counterexample: Formal only.
+    counterexample: >
+      Formal: a network in equilibrium with no self-desire and a minimum mutual
+      mediator set (as isMinimumMutualMediatorSet) containing a node that desires
+      a node inside the set. The theorem is proved, so a counterexample would
+      show a flaw in the Lean statement or in the reading of Definition 4 (see
+      S3), not a failure of the proof.
+    formalization_delta: >
+      A theorem about Sack's graph model, not about Girard. Same drops as S1:
+      rivalry, intensity, distance, plural models, scapegoat, time. Equilibrium
+      is a fixed point, not an attractor. The set is a minimum mutual mediator
+      set in the indecomposable sense of S3; the weak-component wording is not
+      claimed here.
     lean:
       file: "lean/SackTheorem/MimeticNetwork.lean, PR #2 merge d67b670"
       theorems: ["non_identity_of_desire: this statement, on minimum mutual mediator sets (Sack's form)."]
@@ -499,6 +655,7 @@ claims:
     priority: P1
     milestone: M2-sack-lean
     kind: theorem
+    stands_in_for: G1
     statement: Without self-links, an equilibrium (obj) exists for a given med if and only if the mediation graph has at least two weak components.
     source: ["Sack 2021, Appendix, Theorem 3."]
     assumptions:
@@ -538,9 +695,21 @@ claims:
       disjoint mediation-closed sets. That is the definition of
       isMinimumMutualMediatorSet, and it appears in the conclusion (the
       parts of the covering partition are minimum in that sense). It is not
-      an extra hypothesis, and it is not a third reading of Sack. Second
-      Brain records two readings of Sack's Definition 4: the whole weak
-      component, or just its mediation cycle. Under the whole-weak-component
+      an extra hypothesis. It is also not a third reading of Sack in the sense
+      that matters: in a functional graph (every node has one mediator) each
+      weak component has exactly one cycle, and every nonempty mediation-closed
+      subset of a component contains that cycle. So a nonempty mediation-closed
+      set is indecomposable exactly when it lies inside one weak component,
+      anything from the cycle up to the whole component. Indecomposable sets
+      therefore include sets that are neither a whole weak component nor a
+      cycle: with med f = e, med e = a, med a = b, med b = a, the set {e, a, b}
+      is indecomposable, and the cycle is {a, b} and the weak component is
+      {f, e, a, b}. Only the blocks of a covering partition are forced to be
+      whole weak components. The word minimum is a misnomer for
+      isMinimumMutualMediatorSet. Second Brain records two readings of Sack's
+      Definition 4: the whole weak component, or just its mediation cycle.
+      Second Brain's line that the theorems hold under both readings refers to
+      Theorem 1 and the weak-component iff, not to the minimum partition form. Under the whole-weak-component
       reading the result also holds, by a short argument that is not
       formalized: every block of the output covering partition is a whole
       weak component. Under the cycle-only reading the partition statement
@@ -561,10 +730,10 @@ claims:
         - "existence_equilibrium_no_narcissism_only_if (proved, PR #9): Sack's wording. If no node desires itself and the network is in equilibrium, the nodes split into at least two nonempty, disjoint mutual mediator sets. Needs a nonempty node set."
         - "existence_equilibrium_no_narcissism_only_if_minimum (proved, PR #35 merge be3cadf): without self-desire, an equilibrium implies a partition into at least two pairwise disjoint minimum mutual mediator sets, where minimum is isMinimumMutualMediatorSet (indecomposable). Indecomposability is the definition used in the conclusion, not an extra hypothesis. Uses exists_minimum_mms_partition. This form is not required for this claim's weak-component statement."
       check: "lean/SackTheorem/AxiomAudit.lean pins the axioms; CI fails on sorryAx. The 'if' theorems, the partition lemmas (including exists_minimum_mms_partition), the MMS only-if, and the only-if-minimum all pin propext, Classical.choice, and Quot.sound. unique_narcissist_of_weakly_connected pins no axioms."
-      note: "Both directions of this claim's iff on weak components are proved. The minimum partition only-if is also proved, with minimum as isMinimumMutualMediatorSet (indecomposable). This is a theorem about Sack's graph model, not about Girard. Until PR #37 lands, lean/README.md on main still says the theorems hold under either reading of minimum; that README sentence is stale relative to this claim."
+      note: "Both directions of this claim's iff on weak components are proved. The minimum partition only-if is also proved, with minimum as isMinimumMutualMediatorSet (indecomposable). This is a theorem about Sack's graph model, not about Girard. Current evidence on main: lean/README.md line 21 (PR #37, merge fd0a35c) takes minimum to mean indecomposable and carries the cycle-only counterexample. That line states the cycle-only reading and the smallest or minimal reading together, while this claim lists them as two readings with two counterexamples."
     status: proved-in-lean
     review_flags:
-      - "Indecomposable means a nonempty mediation-closed set that cannot be partitioned into two nonempty disjoint mediation-closed sets. That is the definition of isMinimumMutualMediatorSet, and it appears in the conclusion of existence_equilibrium_no_narcissism_only_if_minimum; it is not an extra hypothesis, and it is not a third reading of Sack. Second Brain records two readings of Sack's Definition 4: the whole weak component, or just its mediation cycle. Under the whole-weak-component reading the result also holds by a short argument that is not formalized (every block of the output covering partition is a whole weak component). Under the cycle-only reading it is false: med a = b, med b = b, med c = d, med d = d, and the cycles {b} and {d} do not cover a and c. Under the smallest or minimal reading (no proper nonempty mediation-closed subset) it is also false: a node on a tail lies in no such set (review example: N = {a,b,c,d,e}, med a = b, med b = a, med e = a, med c = d, med d = c). Evidence: lean/SackTheorem/MimeticNetwork.lean theorems exists_minimum_mms_partition and existence_equilibrium_no_narcissism_only_if_minimum; lean/SackTheorem/AxiomAudit.lean; PR #35 merge be3cadf. The status row in lean/README.md is cited for the proved theorem; until PR #37 merges, that README still says the theorems hold under either reading."
+      - "Indecomposable means a nonempty mediation-closed set that cannot be partitioned into two nonempty disjoint mediation-closed sets. That is the definition of isMinimumMutualMediatorSet, and it appears in the conclusion of existence_equilibrium_no_narcissism_only_if_minimum; it is not an extra hypothesis, and it is not a third reading of Sack (see the exact statement in formalization_delta). Second Brain records two readings of Sack's Definition 4: the whole weak component, or just its mediation cycle. Under the whole-weak-component reading the result also holds by a short argument that is not formalized (every block of the output covering partition is a whole weak component). Under the cycle-only reading it is false: med a = b, med b = b, med c = d, med d = d, and the cycles {b} and {d} do not cover a and c. Under the smallest or minimal reading (no proper nonempty mediation-closed subset) it is also false: a node on a tail lies in no such set (review example: N = {a,b,c,d,e}, med a = b, med b = a, med e = a, med c = d, med d = c). Evidence: lean/SackTheorem/MimeticNetwork.lean theorems exists_minimum_mms_partition and existence_equilibrium_no_narcissism_only_if_minimum; lean/SackTheorem/AxiomAudit.lean; PR #35 merge be3cadf. The status row and line 21 of lean/README.md (PR #37, merge fd0a35c) are cited for the proved theorem and the indecomposable reading. In a functional graph a nonempty mediation-closed set is indecomposable exactly when it lies inside one weak component (anything from the cycle up to the whole component), so indecomposable sets are not only whole weak components or cycles: with med f = e, med e = a, med a = b, med b = a, the set {e, a, b} is one. Second Brain's 'holds under both readings' refers to Theorem 1 and the weak-component iff, not to the minimum partition form."
       - "convergence_of_desire (S1) proves that, at an assumed equilibrium, every node of a minimum mutual mediator set desires the same object. That is not the definition of equilibrium (obj n = obj (med n)), and it is not convergence over time. Evidence: lean/SackTheorem/MimeticNetwork.lean; S1 formalization_delta; lean/README.md ('Equilibrium is a fixed point, not an attractor'); PR #35 description. S1's status is unchanged."
 
   - id: S4
@@ -572,8 +741,26 @@ claims:
     priority: P1
     milestone: M2-sack-lean
     kind: theorem
+    stands_in_for: G1
     statement: In equilibrium, the number of distinct objects is at most the number of weak components of the mediation graph.
     source: ["Sack 2021, Appendix, Theorem 5."]
+    assumptions:
+      - "As S1: exactly one out mediation link and one out object link per node (Def 1), static equilibrium, nothing about dynamics."
+      - "Finite node set (Fintype N in the Lean statement of number_of_objects_bound)."
+      - "Any further hypotheses of Sack's Theorem 5 are not restated on this map: not yet checked against the appendix."
+    counterexample: >
+      Formal: a finite network in equilibrium whose number of distinct objects
+      exceeds its number of weak components, or a proof that the weak-component
+      lemma (every weak component is a minimum mutual mediator set) fails. The
+      Lean theorem number_of_objects_bound already covers the bound for any
+      covering of the nodes by minimum mutual mediator sets, so a counterexample
+      to the weak-component form would have to break that lemma.
+    formalization_delta: >
+      A theorem about Sack's graph model, not about Girard. Same drops as S1:
+      rivalry, intensity, distance, plural models, scapegoat, time. Objects are
+      nodes. Equilibrium is a fixed point, not an attractor. The weak-component
+      form is not proved; the proved form is the bound by the parts of a cover
+      by minimum mutual mediator sets (indecomposable, as in S3).
     lean:
       file: "lean/SackTheorem/MimeticNetwork.lean, PR #2 merge d67b670"
       theorems: ["number_of_objects_bound (proved): at most the number of parts in any cover of the nodes by minimum mutual mediator sets."]
@@ -585,9 +772,20 @@ claims:
     priority: P2
     milestone: later
     kind: model
+    stands_in_for: G1
     statement: Under Sack's update rule, networks reach equilibrium; in the triadic case only narcissistic equilibria exist (note 10).
     source: ["Sack 2021, body and notes 5, 6, 10."]
+    assumptions:
+      - "Sack's update rule is not restated on this map. It is defined in Sack's body and notes: not yet checked here."
+      - "Equilibrium here is Sack's fixed point (S3). The Lean theorems S1 to S4 say nothing about dynamics."
     counterexample: Sack's own 3-agent cycle (notes 5-6) already shows non-convergence for some starts.
+    formalization_delta: >
+      Reported by source only, not reproduced and not in Lean. Dynamics are what
+      the Lean theorems exclude (S3: equilibrium is a fixed point, not an
+      attractor). Drops what S1 drops: rivalry, intensity, distance, plural
+      models, scapegoat. As written the statement is broader than Sack's own
+      3-agent cycle supports (see counterexample); it records Sack's claim with
+      its stated limit, and has not been narrowed against the text.
     status: reported-by-source
 
   - id: O1
@@ -595,9 +793,13 @@ claims:
     priority: P2
     milestone: later
     kind: model
+    stands_in_for: G4
     statement: In Paes's coevolving-network ABM, removing the accusation rules lets tension saturate and kills most agents; with them tension stays low and cost falls on a few. Closure decides whether expulsion occurs; skepticism decides when.
     source: ["Paes, 'An agent-based model of scapegoating', CoMSES 1.0.1 (pub. 2025-08-28, modified 2026-11-08); description mentions a 1.1.0 package for a JASSS submission. github.com/carlospaes120/scapegoat returned 404 on 2026-11-11."]
+    counterexample: A run of the CoMSES 1.0.1 package under its stated parameters in which removing the accusation rules does not let tension saturate, or in which, with them, tension does not stay low. Not run by the lab.
     formalization_delta: Victim selection and the 10% marking threshold are programmed, so this tests consequences of scapegoating, not its emergence.
+    review_flags:
+      - "The stands_in_for link to G4 is provisional: G4's formalization_delta already carries a Paes-2025 key. The tension and cost findings may also read against G6. The lab has not fixed which G claim O1 reads against. Wes's Second Brain has no mapping for O1. A pass never upgrades a G claim."
     status: reported-by-source
 
   - id: O2
@@ -605,9 +807,13 @@ claims:
     priority: P2
     milestone: later
     kind: model
+    stands_in_for: G1
     statement: In metamimetic games, agents carry bounded chains of imitation rules that are themselves modifiable; equilibrium is a 'counterfactually stable state' and dynamics are not in general reducible to replicator dynamics.
     source: ["Chavalarias, 'Metamimetic Games', JASSS 9(2) 5, 2006 (arXiv nlin/0508006), s4.1-4.3."]
+    counterexample: Context only. This reports what the source proposes. It fails only if the cited sections (s4.1 to 4.3) do not say this, which is a textual check, or if the paper's own argument that the dynamics are not in general reducible to replicator dynamics is shown wrong. Not checked by the lab.
     formalization_delta: General imitation framework; no objects of desire, rivalry, or scapegoat in the sections opened.
+    review_flags:
+      - "The stands_in_for link to G1 is provisional (imitation of imitation rules is the nearest G claim). The lab has not fixed it. Wes's Second Brain has no mapping for O2. A pass never upgrades G1."
     status: reported-by-source
 
   - id: O3
@@ -615,10 +821,13 @@ claims:
     priority: P2
     milestone: later
     kind: theorem
+    stands_in_for: G1
     statement: Under psi' = -C L[G_eps(psi)] psi with G_eps linking agents whose traits differ by at most eps, the network eventually freezes into a union of complete graphs.
     source: ["Rodriguez Caballero, 'Homophilic networks evolving by mimesis', arXiv 2008.05894 (2020), Theorem 1."]
+    counterexample: "Formal: a trajectory of the stated system that does not freeze into a union of complete graphs, or a confirmed gap in the proof at eq. (10) (see review flag). Not checked by the lab."
     review_flags:
       - "Eq. (10) in the proof writes the decay from t_0 where Lemma 2 gives it from the interval start t_k. This looks like a gap. A later Lean target, not M2."
+      - "The stands_in_for link to G1 is provisional (homophilic imitation of a scalar trait is the nearest G claim). The lab has not fixed it. Wes's Second Brain has no mapping for O3. A pass never upgrades G1."
     formalization_delta: Mimesis becomes linear diffusion of one scalar trait. Drops objects, rivalry, mediators. Cites Girard only for motivation.
     status: reported-by-source
 
@@ -629,6 +838,7 @@ claims:
     kind: textual
     statement: Weigand proposes mimetic agents (memory of actor, action, recipient; network view of proximity, status, valuation) and a Culture Reproduction Cycle of crisis, sacrifice, reconciliation. No simulation results.
     source: ["Weigand, 'Complex Mimetic Systems', Contagion 15/16 (2008) 63-87; girard.nl/texts_online/w/Weigand_Hans_11.pdf, ss3-4."]
+    counterexample: Context only. This reports what the source proposes. It fails only if the cited sections do not say this, which is a textual check. No simulation results are claimed.
     status: reported-by-source
 
 
@@ -796,7 +1006,7 @@ claims:
       eval/models/minimal-model-v0.md). A pass never upgrades G4.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O9
@@ -824,7 +1034,7 @@ claims:
       never upgrades G4.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O10
@@ -852,7 +1062,7 @@ claims:
       ends on one individual. A pass never upgrades G4.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O11
@@ -882,7 +1092,7 @@ claims:
       no victim. A pass never upgrades G4.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O12
@@ -908,7 +1118,7 @@ claims:
       addition. A pass never upgrades G1 or G2.
     stands_in_for: G1
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O13
@@ -939,7 +1149,7 @@ claims:
       pass never upgrades G4 or G5.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O14
@@ -968,7 +1178,7 @@ claims:
       the empirical anchor for prediction P1 in eval/models/minimal-model-v0.md.
     stands_in_for: G5
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O15
@@ -994,7 +1204,7 @@ claims:
       not believe. No victim and no desire. A pass never upgrades a G claim.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O16
@@ -1023,7 +1233,7 @@ claims:
       A pass never upgrades G1 or G4.
     stands_in_for: G1
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O17
@@ -1048,7 +1258,7 @@ claims:
       never upgrades G4.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O18
@@ -1068,12 +1278,13 @@ claims:
       - "Event data with time and place; a Hawkes-type model distinguishes self-excitation from a varying background rate."
     counterexample: Event data in which clustering is fully explained by a varying background rate with no self-excitation.
     formalization_delta: >
-      Relative to G4's first clause: direct empirical support that hostility
-      transmits from exposure. Nothing on convergence onto one victim or on
-      peace afterward. A pass never upgrades G4.
+      Relative to G4's first clause (hostility transmitting by exposure): bears
+      on that clause but is a claim about violence event data, not about G4.
+      Nothing on convergence onto one victim or on peace afterward. A pass
+      never upgrades G4.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O19
@@ -1098,7 +1309,7 @@ claims:
       upgrades G4.
     stands_in_for: G4
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O20
@@ -1113,12 +1324,12 @@ claims:
       foundational in human development. It is the Girardian literature's own
       attempt at the empirical step.
     source:
-      - "Garrels (ed.), Mimesis and Science: Empirical Research on Imitation and the Mimetic Theory of Culture and Religion (Michigan State University Press, 2011). Not opened; from memory. The vault records Jonathan Bi mentioning infant imitation and mirror neurons as routes other Girardians use without resting on them (wiki/concepts/mimetic-desire)."
+      - "Garrels (ed.), Mimesis and Science: Empirical Research on Imitation and the Mimetic Theory of Culture and Religion (Michigan State University Press, 2011). Not opened; from memory. The vault records Jonathan Bi mentioning infant imitation and mirror neurons as routes other Girardians use without resting on them (Second Brain, 'Mimetic desire')."
     assumptions:
       - "Individual-level imitation findings bear on G1; they do not reach G4 to G6 without a population model."
     counterexample: Textual; the volume's chapters say less than the statement claims.
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: O21
@@ -1137,13 +1348,14 @@ claims:
       - "Participants were randomized to independent and social-influence worlds; download counts were the only social signal."
     counterexample: A replication in which the social-influence worlds show no more inequality or unpredictability than the independent world.
     formalization_delta: >
-      Relative to G1: experimental evidence at population scale that desire
-      is moved by others' visible desire. No model, no rivalry, no victim.
-      This is what an empirical test of a mimetic claim looks like, which
-      M6 should copy in form. A pass never upgrades G1.
+      Relative to G1: bears on G1 (desire moved by others' visible desire) but
+      is a claim about download choices in one artificial market, not about
+      G1. No model, no rivalry, no victim. This is what an empirical test of a
+      mimetic claim looks like, which M6 should copy in form. A pass never
+      upgrades G1.
     stands_in_for: G1
     review_flags:
-      - "Drafted from Claude's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
   - id: L1
@@ -1237,13 +1449,20 @@ claims:
       differ from a chosen rival still becomes increasingly similar to that rival
       over time (the double), rather than independent of it.
     source:
-      - "Wes, private journal 2026-10-07 (Second Brain). Paraphrase only, quote withheld pending Wes's OK."
+      - "Wes (hypothesis). Wording pending his confirmation."
       - "Related Girard: monstrous double, VS p. 161 (via Black); rivals become doubles, Things Hidden / I See Satan (IS p. 22 via Fleming)."
     assumptions: [Similarity is measured on the dimensions the agent attends to in opposing the rival.]
-    counterexample: A negative-imitation model where the agent's state decorrelates from the rival's.
+    counterexample: >
+      A negative-imitation model in which the chosen measure of similarity
+      between the agent's state and the rival's does not increase over time. The
+      measure must be named before any run: under distance or correlation, an
+      agent that inverts its rival is not converging, yet under mutual
+      information it stays fully dependent on the rival. A result that
+      decorrelates the states does not by itself count if the measure is mutual
+      information.
     status: stated
     review_flags:
-      - "Needs Wes's wording and confirmation that this belongs on the program. The note is Wes wondering about a specific person, not yet a general claim. Verbatim quote withheld from the public map pending Wes's OK."
+      - "Needs Wes's wording and confirmation that this belongs on the program."
 
 changelog:
   - "2026-11-11 v0.1: first map. Vault had no prior scheme. Black and Sack sources opened; Girard locators mostly secondhand."
@@ -1255,5 +1474,8 @@ changelog:
   - "2026-11-12 v0.2.3: O5, O6, O7 added for issue #14 readings of G4. O5 (majority period at most 2, on binary labels) is reported-by-source from the opened Goles-Ruz 2015 restatement of Goles-Olivos 1980; the statement is restricted to binary labels because the opened sources are binary or threshold, and the 1983 Poljak and Sůra PDF (the usual multi-opinion citation) was not opened. The 1980 and 1983 PDFs were not opened, so locators stay at article page ranges and no unread theorem numbers are used. O6 (majority can stay split) is stated, with three configurations checked by direct inspection, including a vertex-target example; the vertex-target example uses the majority rule on vertex-valued labels, stated in O6's assumptions, not as the O5 binary rule. O7 (voter-model unanimity) is reported-by-source from opened Aldous-Fill section 14.3 and Cooper et al. arXiv 1204.4106v3, with the schedule named; Donnelly-Welsh is recorded by bibliographic title and page range only. G4 formalization_delta gains Majority-O5-O6 and Voter-O7 keys. G4 status is unchanged. A pass never upgrades G4."
   - "2026-11-12 v0.2.4: Issue #16 assumption audit for Black claims. Every B claim (B1, B2, B3, B4) now classifies its assumptions as from Girard, Black's addition, or a modeling convenience, and has a depends_on list. G3's Black formalization_delta is tightened to the opened Appendix C.4 rule (rho * (1-alpha) * SharedDesire, rho = 0.2) and says plainly that G3 is never tested in any Black result (assumed as an input in object-rivalry runs; not used, and still not tested, in status-rivalry runs). The 'fixed 0.2 increment' wording was less precise than C.4. Load-bearing evidence cited here is Black's own opened Table 3 and Appendix D, still reported-by-source; independent labeled-extension reruns and formal counterexamples (issue #16 step 3) are not this PR. The scheme gains a depends_on field. O5, O6, and O7 are unchanged. G4 and G6 status are unchanged. A pass never upgrades a G. Paes (O1) and G5 are deferred, as the issue marks them lower priority."
   - "2026-11-12 v0.2.4 review: B4's G3 depends_on is scoped to the AC cells (RA does not rest on G3). B2's horizon is named horizon-600, matching Tables 1, 1b, and 2. B3's below-1 hostility note is classified as a model property, not a modeling convenience. The scheme defines load-bearing (removing it is reported to change the conclusion, with evidence) versus setup, and allows an optional note to scope an entry. B4's min-silence-500 is setup: it is constitutive of the scored predicate, not isolated by an ablation. A review flag on G3 records the open scarcity question (exogenous rivalrous objects versus 'does not depend on prior scarcity'); that question is not settled here. B2's formalization_delta now says 'all Black object-rivalry results,' matching the scoped G3 entry."
-  - "2026-11-12 v0.2.5: roadmap v0 (ROADMAP.md) and the minimal model spec v0 (eval/models/minimal-model-v0.md). New milestones M3-literature-map and M4-minimal-model, and the L prefix for the lab's own model claims. O8 to O21 are literature claims drafted from Claude's memory, every one locator-incomplete with a review flag saying so, none opened by a person; they map the threshold, cascade, complex contagion, conformist and prestige transmission, side-taking, coalitionary execution, preference falsification, market contagion, violence contagion, firestorm, Garrels, and MusicLab literatures onto G1, G4, and G5 with deltas. L1 (stated; T1 and T2 checked exhaustively to n = 7, not proved) and L2 (stated conjecture with pre-registered pass marks). O6's formalization_delta corrected: the unanimity test under no-self-targeting is the single-victim state, not ordinary agreement; the named examples are unchanged. G claims and their statuses are unchanged. A pass never upgrades a G claim."
+  - "2026-11-12 v0.2.5: roadmap v0 (ROADMAP.md) and the minimal model spec v0 (eval/models/minimal-model-v0.md). New milestones M3-literature-map and M4-minimal-model, and the L prefix for the lab's own model claims. O8 to O21 are literature claims drafted from an assistant's memory, every one locator-incomplete with a review flag saying so, none opened by a person; they map the threshold, cascade, complex contagion, conformist and prestige transmission, side-taking, coalitionary execution, preference falsification, market contagion, violence contagion, firestorm, Garrels, and MusicLab literatures onto G1, G4, and G5 with deltas. L1 (stated; T1 and T2 checked exhaustively to n = 7, not proved) and L2 (stated conjecture with pre-registered pass marks). O6's formalization_delta corrected: the unanimity test under no-self-targeting is the single-victim state, not ordinary agreement; the named examples are unchanged. G claims and their statuses are unchanged. A pass never upgrades a G claim."
   - "2026-12-06 v0.2.6: S3 updated to match PR #35 merge be3cadf. existence_equilibrium_no_narcissism_only_if_minimum is proved with minimum as isMinimumMutualMediatorSet (indecomposable), which is the definition used in the conclusion, not an extra hypothesis and not a third reading of Sack. Second Brain has two readings of Definition 4: under the whole-weak-component reading the result also holds by a short unformalized argument; under the cycle-only and smallest or minimal readings the partition statement is false. The claim statement remains the weak-component iff, already proved. formalization_delta and review_flags record that, and record that convergence_of_desire (S1) proves that every node of a minimum mutual mediator set desires the same object at an assumed equilibrium, not the definition of equilibrium and not convergence over time; S1 status is unchanged. O5 status moves from reported-by-source to proved-in-lean on period_at_most_2 (PR #34 merge 4fec3ca, lean/SackTheorem/MajorityImitation.lean and MajorityImitationAxiomAudit.lean), covering SimpleGraph only (no self-loops); whether Goles-Olivos 1980 restricts the diagonal is unchecked, and the unopened 1980 PDF is kept as a separate source-locator note. Enumeration in eval/enumeration/REPORT.md (PR #30 merge 01e5455) is recorded as a finite check, not as the status basis, and is not a contract v0.2.2 artifact. No result is marked passed under contract v0.2.2. G claims and their statuses are unchanged. related to issue 14, issue 15, and issue 16, which stay open. O6 source note updated only to record that the Lean confirmations named there have landed; O6 status is unchanged. O5 milestone stays later: the scheme allows only M1 to M4 or later, and O5 is not on those milestone need lists; its proved state is the status field."
+  - "2026-12-06 v0.2.7: the Lead's review of v0.2.6 at main 50d0a54. Blockers: B1 is scoped to the Table 2b grid (N in 50, 100, 200 and gamma 1.01 to 1.05) with the contract item C-T2b pass condition as its counterexample, so the transition cells count; the milestone 1 entry gains done_when (item 2 is B1, with no official verdict path until a C-T2b judge exists and the Lab decides contract v0.2.1; C-T10 scores B4 and does not test the boundary) and B3, which no contract item scores, moves from needs to next; B4 names contract v0.2.2 and counts complete trials only, so an INCOMPLETE cell is no verdict and not a counterexample, with at most one labeled rerun per seed, and its Table 10 gloss is dropped in favor of the contract cell list. Should-fix items: S3 loses the stale notes about PR #37 (merged, fd0a35c), scopes the vault's 'holds under both' line to Theorem 1 and the weak-component iff, and states exactly why indecomposable is not a third reading, with the {e, a, b} example; G6 gains misrecognition, the sacred, and ritual as assumptions and a counterexample that then required misrecognition, the sacred, and ritual together (revised in the v0.2.7 review entry: the sacred and ritual are products, and the CBC recurrence clause is conditional); W1 is reduced to a neutral statement of the claim with no journal content or date; O18 and O21 no longer read as support for a G claim; B1, B2, and B3 cite their contract items and the archived Table 2 and Table 2b traces (evidence, not an official verdict); S2, S3, S4, S5, B3, and O1 to O3 gain stands_in_for, S2, S4, and S5 gain formalization_delta, S4 gains assumptions and a counterexample, and O1 to O4 gain one-line falsifiers or are marked context only (the O1 to O3 links are provisional and flagged). Nits taken: S1 says Theorem 1, G1 and G2 cite the vault, W1 names the similarity measure, and the memory attributions on O8 to O21 use rule 5's wording. Not taken here: SF-7, SF-8, SF-9, N-8 (outside claims.yaml or scheme changes). No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
+  - "2026-12-06 v0.2.7 review: follow-up on Reviewer's read of PR #39 at 0b06411. G6 restructured: misrecognition is the operating and maintenance condition; the sacred and ritual are products of the founding murder that define durable order, marked as a lab inference, not vault text; the recurrence clause is sourced to 'Girard, The Scapegoat (CBC Ideas, David Cayley, 2001)' and is stated as conditional ('can grow worse', 'unless it chooses Christian love', 'collapses back into vengeance' when sacrifice is no longer misunderstood); treating renewed crisis after those conditions lapse as non-falsifying is the lab's framing; a concrete counterexample is named (unanimous expulsion, sacred and ritual arise, misrecognition marked independently of the outcome, crisis resumes), and a review flag records that no independent mark of misrecognition is defined yet, so the counterexample is not yet operational; any durability window is labeled a lab modeling choice (Hoover: 'permanent communities', no time scale). B4 now says a labeled rerun is allowed only for a seed whose first official run is incomplete, and that the Table 10 judge marks a rerun of a complete trial invalid. B1 no longer imports the v0.2.2 incomplete-trial rule (written for C-T10; archived Table 2b traces are v0.2); an incomplete C-T2b cell is undefined pending a Lab contract decision, and the counterexample is scoped to complete cells; it also names the median t95 check at gamma 1.05 (88, 98, 102 under rule A) and judges a reimplementation on the same five gamma values. G1, G2, and G6 vault sources use page titles, not file paths. O1 to O3 flags now say the vault has no mapping. M1 done_when states the close condition (official verdicts under an accepted contract, traces archived) and explains why G3 and B4 remain in needs (assumed-not-tested dependency; ROADMAP.md includes C-T10 in M1). The scheme in claims/README.md now defines next and done_when. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
+  - "2026-12-06 v0.2.7 nits: the first v0.2.7 changelog line now says the Lead's review of v0.2.6 at main 50d0a54, with no private lab filename. G6's durability window must be fixed and labeled before the outcome is scored. The Hoover (2009) source now quotes the vault exactly ('what they thought the god was teaching') and keeps the lead-in that ties sacrifice to believed guilt. C-composite scores B1 only on N = 50, 100, 200 (the C-T2b half); a failure at N = 5 to 40 is not a counterexample to B1 and belongs to B1c. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."

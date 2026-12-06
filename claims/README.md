@@ -1,6 +1,6 @@
 # Claim map: scheme and rules
 
-Status: draft v0.2.6, 2026-12-06. Working file for the lab. Edit claims in `claims.yaml`; this file only defines the scheme.
+Status: draft v0.2.7, 2026-12-06. Working file for the lab. Edit claims in `claims.yaml`; this file only defines the scheme.
 
 ## Epistemic limit
 
@@ -16,7 +16,7 @@ When this scheme was written (vault checked 2026-11-11, commit 62e9777), the Sec
 |---|---|
 | `id` | Stable ID. Prefix: `G` Girard text, `B` Black model, `S` Sack model, `O` other literature, `L` the lab's own model (`eval/models/`), `W` Wes. Never reuse an ID. |
 | `priority` | `P0` needed by a first milestone, `P1` supports a milestone, `P2` later. |
-| `milestone` | `M1-black-phase-boundary`, `M2-sack-lean`, `M3-literature-map`, `M4-minimal-model`, or `later`. Definitions of done are in `ROADMAP.md`. |
+| `milestone` | `M1-black-phase-boundary`, `M2-sack-lean`, `M3-literature-map`, `M4-minimal-model`, or `later`. Definitions of done are in `ROADMAP.md` and, when present, in the `done_when` field of the milestone block at the top of `claims.yaml`. |
 | `kind` | `textual` (claim about what a text says), `empirical` (about the world), `model` (about a stated model), `theorem` (provable in a stated formal system). |
 | `statement` | Wording precise enough to pass or fail. |
 | `source` | Work, edition, page or section. Mark `locator: incomplete` when not checked against the primary text. |
@@ -25,6 +25,20 @@ When this scheme was written (vault checked 2026-11-11, commit 62e9777), the Sec
 | `counterexample` | What observation, run, or proof would make it fail. |
 | `formalization_delta` | For each existing model: what it drops, adds, or weakens relative to the source claim. |
 | `status` | `stated`, `locator-incomplete`, `reported-by-source`, `reproduced`, `failed-reproduction`, `proved-in-lean`, `refuted`. |
+
+
+## Milestone block
+
+The `milestones` map at the top of `claims.yaml` may carry these fields for each named milestone:
+
+| Field | Meaning |
+|---|---|
+| `target` | The claim the milestone is organized around. |
+| `needs` | Claims that must be in a finished state, or must remain as documented dependencies, for the milestone to close. A G claim in `needs` is never upgraded by a model result (rule 2). |
+| `next` | Related claims that are not required to close the milestone. |
+| `done_when` | The condition that closes the milestone, including any official verdict path that is still missing. |
+
+`done_when` on this map may be more specific than the matching ROADMAP.md row. If they diverge, this field records it, and the ROADMAP row is aligned in a separate change.
 
 ## Rules
 
