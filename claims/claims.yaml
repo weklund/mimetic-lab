@@ -466,11 +466,14 @@ claims:
       it. Sack's own 3-agent run cycles with period 14 and never reaches
       equilibrium (notes 5-6). The abstract's 'tendency for all agents to converge
       on a single, universal object' is a simulation observation, not Theorem 1.
+      convergence_of_desire proves that, at an assumed equilibrium, every node of
+      a minimum mutual mediator set desires the same object. That is not a
+      restatement of the definition of equilibrium (obj n = obj (med n)).
     lean:
       file: "lean/SackTheorem/MimeticNetwork.lean, PR #2 merge d67b670"
       theorems:
         - "convergence_on_weak_component: this statement, on weak components (equivalence closure of i ~ med i). No axioms."
-        - "convergence_of_desire: Sack's form, on minimum mutual mediator sets."
+        - "convergence_of_desire: Sack's form. At an assumed equilibrium, every node of a minimum mutual mediator set desires the same object. This is not the definition of equilibrium (obj n = obj (med n))."
       check: "lean/SackTheorem/AxiomAudit.lean pins both theorems' axioms; CI fails on sorryAx."
     status: proved-in-lean
 
@@ -503,34 +506,52 @@ claims:
       - "Nodes are finite (Fintype N). obj and med are total functions N -> N."
       - "Equilibrium is a fixed point (obj n = obj (med n) for every node). There are no dynamics, and this theorem does not say any process reaches equilibrium."
       - "The only-if direction of the minimum partition form additionally assumes no narcissism: obj n != n for every node."
-      - "In existence_equilibrium_no_narcissism_only_if_minimum, 'minimum' means indecomposable: a nonempty mediation-closed set that cannot be partitioned into two nonempty disjoint mediation-closed sets. That is the reading of isMinimumMutualMediatorSet used in the proof (lean/SackTheorem/MimeticNetwork.lean). Other readings of minimum MMS are not proved."
+      - "Indecomposable is not an extra hypothesis of existence_equilibrium_no_narcissism_only_if_minimum. It is how isMinimumMutualMediatorSet is defined, and it appears in the conclusion. See formalization_delta and review_flags."
     counterexample: >
-      Formal: a nonempty network with no self-desire, in equilibrium, whose
-      nodes do not partition into at least two weak components, or for which
-      no equilibrium without self-desire exists despite two or more weak
-      components. A counterexample under a reading of minimum MMS other than
-      the indecomposable reading would not refute the proved only-if-minimum
-      theorem, because that reading is not proved.
+      Formal, for the weak-component iff: a nonempty network with no
+      self-desire, in equilibrium, whose nodes do not partition into at
+      least two weak components, or for which no equilibrium without
+      self-desire exists despite two or more weak components. For the
+      minimum partition form under the cycle-only reading of Sack's
+      Definition 4, the statement is false: med a = b, med b = b, med c = d,
+      med d = d, the cycles {b} and {d} do not cover a and c. Under the
+      smallest or minimal reading (no proper nonempty mediation-closed
+      subset) it is also false: a node on a tail lies in no such set, for
+      example N = {a,b,c,d,e} with med a = b, med b = a, med e = a,
+      med c = d, med d = c. Those counterexamples do not refute the proved
+      theorem, which uses isMinimumMutualMediatorSet (indecomposable).
     formalization_delta: >
       This is a theorem about Sack's graph model, not about Girard. It drops
       rivalry, intensity, distance, plural models, scapegoat, and time.
       Equilibrium is a fixed point, not an attractor. The first-milestone
       theorem convergence_of_desire (S1; lean/SackTheorem/MimeticNetwork.lean,
-      already proved) establishes agreement at an assumed equilibrium: each
-      mediator and its follower desire the same object. It does not establish
-      convergence over time, dynamics that reach equilibrium, a scapegoat, or
-      rivalry. The same no-dynamics limit applies here. The only-if direction
-      of the minimum partition theorem
-      (existence_equilibrium_no_narcissism_only_if_minimum, proved in PR #35
+      already proved) shows that, at an assumed equilibrium, every node of a
+      minimum mutual mediator set desires the same object. That is not the
+      definition of equilibrium (obj n = obj (med n)), and it is not
+      convergence over time, dynamics that reach equilibrium, a scapegoat,
+      or rivalry. The same no-dynamics limit applies here. In
+      existence_equilibrium_no_narcissism_only_if_minimum (proved in PR #35
       merge be3cadf, lean/SackTheorem/MimeticNetwork.lean, with the partition
       lemma exists_minimum_mms_partition and the axiom pin in
-      lean/SackTheorem/AxiomAudit.lean) is proved only under the
-      indecomposable reading of minimum MMS used by isMinimumMutualMediatorSet.
-      Other readings are not proved. The proof refines mediation-closed parts
-      by induction on cardinality into indecomposable pieces; it does not
-      prove the lemma that every weak component is a minimum mutual mediator
-      set. The claim statement itself remains the weak-component iff, both
-      directions of which were already proved (PR #9 and PR #11).
+      lean/SackTheorem/AxiomAudit.lean), 'indecomposable' means a nonempty
+      mediation-closed set that cannot be partitioned into two nonempty
+      disjoint mediation-closed sets. That is the definition of
+      isMinimumMutualMediatorSet, and it appears in the conclusion (the
+      parts of the covering partition are minimum in that sense). It is not
+      an extra hypothesis, and it is not a third reading of Sack. Second
+      Brain records two readings of Sack's Definition 4: the whole weak
+      component, or just its mediation cycle. Under the whole-weak-component
+      reading the result also holds, by a short argument that is not
+      formalized: every block of the output covering partition is a whole
+      weak component. Under the cycle-only reading the partition statement
+      is false (cycles need not cover nodes on tails; see counterexample).
+      Under the smallest or minimal reading it is also false (a node on a
+      tail lies in no minimal closed set; see counterexample). The proof
+      refines mediation-closed parts by induction on cardinality into
+      indecomposable pieces; it does not prove the lemma that every weak
+      component is a minimum mutual mediator set. The claim statement itself
+      remains the weak-component iff, both directions of which were already
+      proved (PR #9 and PR #11).
     lean:
       file: "lean/SackTheorem/MimeticNetwork.lean; only-if-minimum: PR #35 merge be3cadf; weak-component iff: PR #11 merge 30b330e and PR #9"
       theorems:
@@ -538,13 +559,13 @@ claims:
         - "unique_narcissist_of_weakly_connected (proved, the lab's reading): a weakly connected network in equilibrium has exactly one self-desiring node, which every node desires. The contrapositive, with a nonempty node set, is the claim statement's 'only if'."
         - "existence_equilibrium_no_narcissism_if (proved, PR #11): Sack's construction. Given a partition into at least two nonempty, disjoint, med-closed sets, constructs an object assignment with equilibrium and no self-desire."
         - "existence_equilibrium_no_narcissism_only_if (proved, PR #9): Sack's wording. If no node desires itself and the network is in equilibrium, the nodes split into at least two nonempty, disjoint mutual mediator sets. Needs a nonempty node set."
-        - "existence_equilibrium_no_narcissism_only_if_minimum (proved, PR #35 merge be3cadf): without self-desire, an equilibrium implies a partition into at least two pairwise disjoint minimum mutual mediator sets, only under the indecomposable reading of minimum MMS (isMinimumMutualMediatorSet in lean/SackTheorem/MimeticNetwork.lean). Other readings are not proved. Uses exists_minimum_mms_partition. This form is not required for this claim's weak-component statement."
+        - "existence_equilibrium_no_narcissism_only_if_minimum (proved, PR #35 merge be3cadf): without self-desire, an equilibrium implies a partition into at least two pairwise disjoint minimum mutual mediator sets, where minimum is isMinimumMutualMediatorSet (indecomposable). Indecomposability is the definition used in the conclusion, not an extra hypothesis. Uses exists_minimum_mms_partition. This form is not required for this claim's weak-component statement."
       check: "lean/SackTheorem/AxiomAudit.lean pins the axioms; CI fails on sorryAx. The 'if' theorems, the partition lemmas (including exists_minimum_mms_partition), the MMS only-if, and the only-if-minimum all pin propext, Classical.choice, and Quot.sound. unique_narcissist_of_weakly_connected pins no axioms."
-      note: "Both directions of this claim's iff on weak components are proved. The minimum partition only-if is now also proved, under the indecomposable reading only. This is a theorem about Sack's graph model, not about Girard."
+      note: "Both directions of this claim's iff on weak components are proved. The minimum partition only-if is also proved, with minimum as isMinimumMutualMediatorSet (indecomposable). This is a theorem about Sack's graph model, not about Girard. Until PR #37 lands, lean/README.md on main still says the theorems hold under either reading of minimum; that README sentence is stale relative to this claim."
     status: proved-in-lean
     review_flags:
-      - "The only-if direction of the minimum partition theorem is proved only under the indecomposable reading of minimum MMS (a nonempty mediation-closed set that cannot be partitioned into two nonempty disjoint mediation-closed sets). Other readings are not proved. Evidence: lean/SackTheorem/MimeticNetwork.lean theorems exists_minimum_mms_partition and existence_equilibrium_no_narcissism_only_if_minimum; lean/SackTheorem/AxiomAudit.lean; PR #35 merge be3cadf; lean/README.md status row for Theorem 3 with minimum MMS parts."
-      - "convergence_of_desire (S1) shows agreement at an assumed equilibrium, not convergence over time. It does not cover dynamics reaching equilibrium. Evidence: lean/SackTheorem/MimeticNetwork.lean; S1 formalization_delta; lean/README.md ('Equilibrium is a fixed point, not an attractor'); PR #35 description. S1's status is unchanged."
+      - "Indecomposable means a nonempty mediation-closed set that cannot be partitioned into two nonempty disjoint mediation-closed sets. That is the definition of isMinimumMutualMediatorSet, and it appears in the conclusion of existence_equilibrium_no_narcissism_only_if_minimum; it is not an extra hypothesis, and it is not a third reading of Sack. Second Brain records two readings of Sack's Definition 4: the whole weak component, or just its mediation cycle. Under the whole-weak-component reading the result also holds by a short argument that is not formalized (every block of the output covering partition is a whole weak component). Under the cycle-only reading it is false: med a = b, med b = b, med c = d, med d = d, and the cycles {b} and {d} do not cover a and c. Under the smallest or minimal reading (no proper nonempty mediation-closed subset) it is also false: a node on a tail lies in no such set (review example: N = {a,b,c,d,e}, med a = b, med b = a, med e = a, med c = d, med d = c). Evidence: lean/SackTheorem/MimeticNetwork.lean theorems exists_minimum_mms_partition and existence_equilibrium_no_narcissism_only_if_minimum; lean/SackTheorem/AxiomAudit.lean; PR #35 merge be3cadf. The status row in lean/README.md is cited for the proved theorem; until PR #37 merges, that README still says the theorems hold under either reading."
+      - "convergence_of_desire (S1) proves that, at an assumed equilibrium, every node of a minimum mutual mediator set desires the same object. That is not the definition of equilibrium (obj n = obj (med n)), and it is not convergence over time. Evidence: lean/SackTheorem/MimeticNetwork.lean; S1 formalization_delta; lean/README.md ('Equilibrium is a fixed point, not an attractor'); PR #35 description. S1's status is unchanged."
 
   - id: S4
     title: Objects of desire bounded by components (Sack Theorem 5)
@@ -631,6 +652,8 @@ claims:
       - "Labels are binary: each vertex holds a value in {0,1} or in {+1,-1}."
       - "Synchronous deterministic update; each agent takes a strict majority of neighbors and keeps its own on a tie."
       - "The graph is finite, undirected, and fixed (no growth or rewiring)."
+      - "The Lean proof (period_at_most_2) covers finite simple graphs only (Mathlib SimpleGraph: undirected, no self-loops, no multi-edges)."
+      - "Whether Goles-Olivos 1980 restricts the diagonal is unchecked."
       - "A different tie-breaking rule, a plurality rule, or a multi-valued label set is a different model; period at most 2 is not claimed for those from the opened sources."
     formalization_delta: >
       Relative to G4: discrete binary labels, not continuous hostility.
@@ -644,8 +667,8 @@ claims:
       in lean/SackTheorem/MajorityImitation.lean (finite simple graphs,
       labels in Fin 2, synchronous strict majority of neighbors, keep
       own on a tie), not that the unopened 1980 Goles-Olivos PDF has
-      been checked or that its exact statement matches. A pass upgrades
-      O5 only, never G4.
+      been checked or that its exact statement matches. A proof or result
+      upgrades O5 only, never G4.
     lean:
       file: "lean/SackTheorem/MajorityImitation.lean, PR #34 merge 4fec3ca; formalization in PR #32 merge a2abd18; docstring note in PR #35 merge be3cadf"
       theorems:
@@ -656,10 +679,10 @@ claims:
     stands_in_for: G4
     status: proved-in-lean
     review_flags:
-      - "The 1980 Goles-Olivos PDF was not opened; the period-2 statement used here is the 2015 Goles-Ruz restatement, plus the bibliographic record of the 1980 article. Do not add a 1980 theorem number until that PDF is read. Whether the 1980 statement restricts the diagonal is unchecked."
+      - "The 1980 Goles-Olivos PDF was not opened; the period-2 statement used here is the 2015 Goles-Ruz restatement, plus the bibliographic record of the 1980 article, with the locator at the article page range only. Do not add a 1980 theorem number until that PDF is read. This source-locator note is separate from the Lean claim."
       - "The 1983 Poljak and Sůra PDF and abstract were not opened. Do not cite that paper for a plurality or tie rule."
       - "The opened sources for the period-2 statement (Goles-Ruz 2015 pp. 156-157, Moran 1995 abstract) are binary or threshold. The multi-valued case is not taken from an opened source; Poljak and Sůra, the usual citation for that case, was not opened. Vertex-target examples belong on O6, which is stated from direct inspection."
-      - "Status is proved-in-lean on the lab's binary majority model (period_at_most_2 in lean/SackTheorem/MajorityImitation.lean, PR #34 merge 4fec3ca; axiom pin in lean/SackTheorem/MajorityImitationAxiomAudit.lean). The 1980 Goles-Olivos PDF remains unopened; the Lean proof does not replace a primary-text check of that paper. Enumeration in eval/enumeration/REPORT.md (PR #30 merge 01e5455) supports the same bound on a finite ensemble only. This is not a Black contract v0.2.2 result; nothing here is marked passed under that contract. A pass upgrades O5 only, never G4."
+      - "Status is proved-in-lean on the lab's binary majority model (period_at_most_2 in lean/SackTheorem/MajorityImitation.lean, PR #34 merge 4fec3ca; axiom pin in lean/SackTheorem/MajorityImitationAxiomAudit.lean). The proof covers SimpleGraph only (no self-loops). Enumeration in eval/enumeration/REPORT.md (PR #30 merge 01e5455) supports the same bound on a finite ensemble only. This is not a Black contract v0.2.2 result; nothing here is marked passed under that contract. A proof or result upgrades O5 only, never G4."
     counterexample: >
       A trajectory under this exact binary rule (strict majority, keep own
       on a tie) with period greater than 2.
@@ -1233,4 +1256,4 @@ changelog:
   - "2026-11-12 v0.2.4: Issue #16 assumption audit for Black claims. Every B claim (B1, B2, B3, B4) now classifies its assumptions as from Girard, Black's addition, or a modeling convenience, and has a depends_on list. G3's Black formalization_delta is tightened to the opened Appendix C.4 rule (rho * (1-alpha) * SharedDesire, rho = 0.2) and says plainly that G3 is never tested in any Black result (assumed as an input in object-rivalry runs; not used, and still not tested, in status-rivalry runs). The 'fixed 0.2 increment' wording was less precise than C.4. Load-bearing evidence cited here is Black's own opened Table 3 and Appendix D, still reported-by-source; independent labeled-extension reruns and formal counterexamples (issue #16 step 3) are not this PR. The scheme gains a depends_on field. O5, O6, and O7 are unchanged. G4 and G6 status are unchanged. A pass never upgrades a G. Paes (O1) and G5 are deferred, as the issue marks them lower priority."
   - "2026-11-12 v0.2.4 review: B4's G3 depends_on is scoped to the AC cells (RA does not rest on G3). B2's horizon is named horizon-600, matching Tables 1, 1b, and 2. B3's below-1 hostility note is classified as a model property, not a modeling convenience. The scheme defines load-bearing (removing it is reported to change the conclusion, with evidence) versus setup, and allows an optional note to scope an entry. B4's min-silence-500 is setup: it is constitutive of the scored predicate, not isolated by an ablation. A review flag on G3 records the open scarcity question (exogenous rivalrous objects versus 'does not depend on prior scarcity'); that question is not settled here. B2's formalization_delta now says 'all Black object-rivalry results,' matching the scoped G3 entry."
   - "2026-11-12 v0.2.5: roadmap v0 (ROADMAP.md) and the minimal model spec v0 (eval/models/minimal-model-v0.md). New milestones M3-literature-map and M4-minimal-model, and the L prefix for the lab's own model claims. O8 to O21 are literature claims drafted from Claude's memory, every one locator-incomplete with a review flag saying so, none opened by a person; they map the threshold, cascade, complex contagion, conformist and prestige transmission, side-taking, coalitionary execution, preference falsification, market contagion, violence contagion, firestorm, Garrels, and MusicLab literatures onto G1, G4, and G5 with deltas. L1 (stated; T1 and T2 checked exhaustively to n = 7, not proved) and L2 (stated conjecture with pre-registered pass marks). O6's formalization_delta corrected: the unanimity test under no-self-targeting is the single-victim state, not ordinary agreement; the named examples are unchanged. G claims and their statuses are unchanged. A pass never upgrades a G claim."
-  - "2026-12-06 v0.2.6: S3 updated to match PR #35 merge be3cadf. The only-if direction of the minimum partition theorem (existence_equilibrium_no_narcissism_only_if_minimum) is proved only under the indecomposable reading of minimum MMS; other readings are not proved. The claim statement remains the weak-component iff, already proved. formalization_delta and review_flags record that gap, and record that convergence_of_desire (S1) shows agreement at an assumed equilibrium, not convergence over time; S1 status is unchanged. O5 status moves from reported-by-source to proved-in-lean on period_at_most_2 (PR #34 merge 4fec3ca, lean/SackTheorem/MajorityImitation.lean and MajorityImitationAxiomAudit.lean). Enumeration in eval/enumeration/REPORT.md (PR #30 merge 01e5455) is recorded as a finite check, not as the status basis, and is not a contract v0.2.2 artifact. No result is marked passed under contract v0.2.2. G claims and their statuses are unchanged. A C-T10 PASS would upgrade B4 only, never G6. A pass on an O claim never upgrades G4. A pass upgrades only that B, S, or O claim, never a G claim. related to issue 14, issue 15, and issue 16, which stay open. O6 source note updated only to record that the Lean confirmations named there have landed; O6 status is unchanged."
+  - "2026-12-06 v0.2.6: S3 updated to match PR #35 merge be3cadf. existence_equilibrium_no_narcissism_only_if_minimum is proved with minimum as isMinimumMutualMediatorSet (indecomposable), which is the definition used in the conclusion, not an extra hypothesis and not a third reading of Sack. Second Brain has two readings of Definition 4: under the whole-weak-component reading the result also holds by a short unformalized argument; under the cycle-only and smallest or minimal readings the partition statement is false. The claim statement remains the weak-component iff, already proved. formalization_delta and review_flags record that, and record that convergence_of_desire (S1) proves that every node of a minimum mutual mediator set desires the same object at an assumed equilibrium, not the definition of equilibrium and not convergence over time; S1 status is unchanged. O5 status moves from reported-by-source to proved-in-lean on period_at_most_2 (PR #34 merge 4fec3ca, lean/SackTheorem/MajorityImitation.lean and MajorityImitationAxiomAudit.lean), covering SimpleGraph only (no self-loops); whether Goles-Olivos 1980 restricts the diagonal is unchecked, and the unopened 1980 PDF is kept as a separate source-locator note. Enumeration in eval/enumeration/REPORT.md (PR #30 merge 01e5455) is recorded as a finite check, not as the status basis, and is not a contract v0.2.2 artifact. No result is marked passed under contract v0.2.2. G claims and their statuses are unchanged. related to issue 14, issue 15, and issue 16, which stay open. O6 source note updated only to record that the Lean confirmations named there have landed; O6 status is unchanged. O5 milestone stays later: the scheme allows only M1 to M4 or later, and O5 is not on those milestone need lists; its proved state is the status field."
