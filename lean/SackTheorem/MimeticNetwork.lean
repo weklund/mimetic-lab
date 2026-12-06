@@ -44,9 +44,22 @@ scarcity, rivalry, crisis, or scapegoat, and nothing here claims otherwise.
    run cycles and never does (notes 5 and 6).
 5. A minimum mutual mediator set (MMS) is a nonempty set, closed under mediation,
    that cannot be partitioned into two nonempty disjoint closed sets (Sack's
-   Definition 4). "Minimum" means indecomposable, not smallest: a whole weak
-   component and its mediation cycle alone both qualify. The theorems hold under
-   either reading.
+   Definition 4). Lean takes "minimum" to mean indecomposable. Sack's two
+   recorded readings are the whole weak component and the mediation cycle alone.
+   The only-if-minimum partition theorem
+   (`existence_equilibrium_no_narcissism_only_if_minimum`, and the lemma
+   `exists_minimum_mms_partition`) is false under the smallest or minimal
+   reading (the mediation cycle alone): a node off every mediation cycle belongs
+   to no smallest closed set. If med is a -> b, b -> b, c -> d, d -> d, the
+   smallest closed sets are {b} and {d}, which miss a and c. Informally the
+   same theorem also holds under the weak-component reading, since each part of
+   the covering partition must be a whole weak component (a part containing an
+   off-cycle node contains its mediation path, hence the cycle). That
+   comparison is not proved in Lean; the lemma that every weak component is a
+   minimum MMS is unproved. `convergence_of_desire` (Theorem 1),
+   `non_identity_of_desire` (Theorem 2), and `number_of_objects_bound`
+   (Theorem 5) take a minimum MMS as a hypothesis and still hold under either
+   reading.
 6. Unproved statements are `proof_wanted`, not theorems with a placeholder proof, so
    nothing can use them. `SackTheorem/AxiomAudit.lean` pins the axioms of every proved
    theorem, and CI rejects placeholder proofs outright.
