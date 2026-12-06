@@ -45,8 +45,10 @@ scarcity, rivalry, crisis, or scapegoat, and nothing here claims otherwise.
 5. A minimum mutual mediator set (MMS) is a nonempty set, closed under mediation,
    that cannot be partitioned into two nonempty disjoint closed sets (Sack's
    Definition 4). "Minimum" means indecomposable, not smallest: a whole weak
-   component and its mediation cycle alone both qualify. The theorems hold under
-   either reading.
+   component and its mediation cycle alone both qualify. The only-if-minimum
+   partition theorem (`existence_equilibrium_no_narcissism_only_if_minimum`, and
+   the lemma `exists_minimum_mms_partition`) holds only under this
+   indecomposable reading.
 6. Unproved statements are `proof_wanted`, not theorems with a placeholder proof, so
    nothing can use them. `SackTheorem/AxiomAudit.lean` pins the axioms of every proved
    theorem, and CI rejects placeholder proofs outright.

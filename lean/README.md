@@ -18,7 +18,7 @@ These are claims S1 to S4 in [`claims/claims.yaml`](../claims/claims.yaml). A pr
 1. **Mimetic network** (Sack Def. 1): every node has exactly one outgoing object link and one outgoing mediation link (functions `obj, med : N → N`). Objects are nodes; persons and things are not distinguished.
 2. **Equilibrium** (Def. 2): every node desires what its mediator desires, `obj n = obj (med n)`.
 3. **Mutual mediator set, MMS** (Def. 3): a set closed under `med`.
-4. **Minimum MMS** (Def. 4): a nonempty MMS that cannot be partitioned into two nonempty disjoint MMSs. "Minimum" means indecomposable, not smallest: a whole weak component and its mediation cycle alone both qualify. Every theorem below holds under either reading.
+4. **Minimum MMS** (Def. 4): a nonempty MMS that cannot be partitioned into two nonempty disjoint MMSs. "Minimum" means indecomposable, not smallest: a whole weak component and its mediation cycle alone both qualify. The only-if-minimum partition theorem (`existence_equilibrium_no_narcissism_only_if_minimum`, and the lemma `exists_minimum_mms_partition`) holds only under this indecomposable reading.
 
 A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desire itself (`obj n = n`, narcissism). Theorems that exclude self-desire say so.
 
@@ -64,7 +64,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 
 ## Files
 
-- `SackTheorem/MimeticNetwork.lean`: definitions, proofs, and `proof_wanted` statements
+- `SackTheorem/MimeticNetwork.lean`: definitions and proofs
 - `SackTheorem/AxiomAudit.lean`: axiom pins for every proved theorem
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
