@@ -554,7 +554,7 @@ claims:
       - "Modeling convenience: min_silence = 500, as the script ran (contract known mismatch 1). The s3.11.2 prose's 2000+ is reported as D7-paper and never scored."
       - "Modeling convenience: finite horizon of 5000 steps."
       - "Modeling convenience: N in {5, 10, ..., 40}, 20 seeds, and the classify_exhaustion predicate (fewer than half the agents expelled, at least one expulsion, min_silence as above)."
-      - "Modeling convenience: update order, all agents at once. In the pinned Black code (girard_2x2_v3.py at 89e7bbb), step_desire (line 310) and step_aggression_spread (line 368) compute every living agent's new values from the start-of-sub-step values and commit them together after the loop, and step (line 487) runs the phases in a fixed order. step_aggression_source (line 335) adds to aggression from desires only, so agent order does not matter within it, and step_expulsion (line 433), where expulsion is on, removes the single agent with the largest received aggression. run_unanimity_triggered in small_n_utils.py (line 99), which calls the same phase methods with an adaptive expulsion trigger. This claim is not extended to sequential, asynchronous, or random-order update; no run under such an order is on the map."
+      - "Modeling convenience: update order, all agents at once. In the pinned Black code (girard_2x2_v3.py at 89e7bbb), step_desire (line 310) and step_aggression_spread (line 368) compute every living agent's new values from the start-of-sub-step values and commit them together after the loop, and step (line 487) runs the phases in a fixed order. step_aggression_source (line 335) adds to aggression from desires only, so agent order does not matter within it. The B4 runs use run_unanimity_triggered in small_n_utils.py (line 99). That runner sets expulsion_threshold=None (line 130), so step_expulsion (line 433) returns at once and does not expel; expulsion is the runner's adaptive unanimity trigger, which marks the modal target not alive and zeros its aggression. This claim is not extended to sequential, asynchronous, or random-order update; no run under such an order is on the map."
     depends_on:
       - claim: G3
         origin: girard
@@ -829,7 +829,7 @@ claims:
       its stated limit, and has not been narrowed against the text.
     status: reported-by-source
     review_flags:
-      - "v0.2.8 update-order scope: schedule class (d), unclear. Sack's update rule and its schedule are not recorded on this map. Check against the paper before any formalization or simulation; do not read this claim as scoped to any order. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. Sack's update rule and its schedule are not recorded on this map. Check against the paper before any formalization or simulation; do not read this claim as scoped to any order. Not scoped; status unchanged."
 
   - id: O1
     title: Paes accusation rules reduce tension at low cost
@@ -843,7 +843,7 @@ claims:
     formalization_delta: Victim selection and the 10% marking threshold are programmed, so this tests consequences of scapegoating, not its emergence.
     review_flags:
       - "The stands_in_for link to G4 is provisional: G4's formalization_delta already carries a Paes-2025 key. The tension and cost findings may also read against G6. The lab has not fixed which G claim O1 reads against. Wes's Second Brain has no mapping for O1. A pass never upgrades a G claim."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The scheduling of Paes's agent-based model (the order in which agents act) was not read for this map. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The scheduling of Paes's agent-based model (the order in which agents act) was not read for this map. Not scoped; status unchanged."
     status: reported-by-source
 
   - id: O2
@@ -858,7 +858,7 @@ claims:
     formalization_delta: General imitation framework; no objects of desire, rivalry, or scapegoat in the sections opened.
     review_flags:
       - "The stands_in_for link to G1 is provisional (imitation of imitation rules is the nearest G claim). The lab has not fixed it. Wes's Second Brain has no mapping for O2. A pass never upgrades G1."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The update schedule of Chavalarias's metamimetic games is not recorded on this map; the equilibrium concept named is a stability notion, but the dynamics that reach it were not read for schedule. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of Chavalarias's metamimetic games is not recorded on this map; the equilibrium concept named is a stability notion, but the dynamics that reach it were not read for schedule. Not scoped; status unchanged."
     status: reported-by-source
 
   - id: O3
@@ -873,7 +873,11 @@ claims:
     review_flags:
       - "Eq. (10) in the proof writes the decay from t_0 where Lemma 2 gives it from the interval start t_k. This looks like a gap. A later Lean target, not M2."
       - "The stands_in_for link to G1 is provisional (homophilic imitation of a scalar trait is the nearest G claim). The lab has not fixed it. Wes's Second Brain has no mapping for O3. A pass never upgrades G1."
-    formalization_delta: Mimesis becomes linear diffusion of one scalar trait. Drops objects, rivalry, mediators. Cites Girard only for motivation. Update order. all traits evolve simultaneously in continuous time; other update schedules are not covered.
+    formalization_delta: >
+      Mimesis becomes linear diffusion of one scalar trait. Drops objects,
+      rivalry, mediators. Cites Girard only for motivation. Update order:
+      all traits evolve simultaneously in continuous time; other update
+      schedules are not covered.
     status: reported-by-source
     assumptions:
       - "Update order: continuous-time simultaneous evolution of all traits under the stated equation. Sequential, asynchronous, or random-order updating of traits is a different dynamical system and is not covered by Theorem 1 as stated here."
@@ -990,7 +994,7 @@ claims:
     status: stated
     review_flags:
       - "v0.2.5: the delta's unanimity test was ordinary agreement, which no-self-targeting makes impossible; corrected to the single-victim state. With the PR #30 implementation of this rule on every connected graph from networkx graph_atlas_g: 8,679 of 21,504 no-self starts at n = 5 reach a single-victim fixed point, and 3,076 of 3,360 single-victim states at n = 6 are fixed points (T1 in eval/models/minimal-model-v0.md gives the exact condition). The named examples are unchanged."
-      - "v0.2.8 update-order scope: schedule class (b), order independent for the existence of split fixed points, with the Lean statement over the synchronous step. Of the two counts in the v0.2.5 flag, 8,679 of 21,504 (n = 5) counts synchronous trajectory outcomes, appears in eval/enumeration/REPORT.md (vertex-valued table, Single-Victim column), and is not claimed for other update orders. 3,076 of 3,360 (n = 6) counts fixed points, which T1 makes order independent, but it does not appear in eval/enumeration/REPORT.md and was not re-derived for this change. Status unchanged."
+      - "v0.2.8 update-order scope: schedule class (b), order independent for the existence of split fixed points, with the Lean statement over the synchronous step. The archived counts in eval/enumeration/REPORT.md (vertex-valued table, Single-Victim column) are synchronous trajectory outcomes: 8,679 of 21,504 no-self starts at n = 5, and 510,239 of 1,750,000 no-self starts at n = 6. They are not claimed for other update orders. The v0.2.5 flag also cites 3,076 of 3,360 single-victim states at n = 6 as themselves fixed points, a different quantity. That count does not appear in eval/enumeration/REPORT.md and was not re-derived, so it is not cited as a result. Status unchanged."
     counterexample: >
       A proof that one of the named configurations is not a fixed point
       under the rule stated for it, or a theorem that every trajectory
@@ -1066,7 +1070,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The update schedule of the threshold model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the threshold model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O9
@@ -1095,7 +1099,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The update schedule of the cascade model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the cascade model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O10
@@ -1124,7 +1128,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The update schedule of the contagion simulations is not recorded here and the source was not opened for it. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the contagion simulations is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O11
@@ -1155,7 +1159,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The update schedule behind the conformist-transmission models is not recorded here and the sources were not opened for it. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule behind the conformist-transmission models is not recorded here and the sources were not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O12
@@ -1268,7 +1272,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The update schedule of the threshold cascade is not recorded here and the source was not opened for it. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the threshold cascade is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O16
@@ -1298,7 +1302,7 @@ claims:
     stands_in_for: G1
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The update schedule of the imitation and price dynamics is not recorded here and the source was not opened for it. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the imitation and price dynamics is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O17
@@ -1324,7 +1328,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
-      - "v0.2.8 update-order scope: schedule class (d), unclear. The update schedule of the herding model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the herding model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O18
@@ -1444,7 +1448,7 @@ claims:
       These are fixed-point statements and hold under any update order; see
       assumptions.
     source:
-      - "T1 and T2 checked exhaustively on every connected graph with at most 7 vertices (networkx graph_atlas_g) with PR #30's majority_vertex_step and no self-targeting, 2026-11-12: T1 on 39,692 single-victim states, T2 on 1,612,125 derangement starts. Not proved. Measured consequence with the same code: from derangement starts, strict majority reaches a single-victim fixed point in 9 of 54 starts at n = 4, 44 of 924 at n = 5, and 265 of 29,680 at n = 6."
+      - "T1 and T2 checked exhaustively on every connected graph with at most 7 vertices (networkx graph_atlas_g) with PR #30's majority_vertex_step and no self-targeting, 2026-11-12: T1 on 39,692 single-victim states, T2 on 1,612,125 derangement starts. Not proved. Measured consequence with the same code under synchronous update (all agents update at once): from derangement starts, strict majority reaches a single-victim fixed point in 9 of 54 starts at n = 4, 44 of 924 at n = 5, and 265 of 29,680 at n = 6. These three counts are synchronous-update trajectory counts; they are not claimed for other update orders."
     assumptions:
       - "Single-victim state: some v such that every other agent targets v; v's own target is free."
       - "Synchronous update (all agents update at once from the start-of-step state) is the model's stated schedule; a rule that would select the agent itself keeps the current target."
@@ -1562,3 +1566,4 @@ changelog:
   - "2026-12-06 v0.2.7 review: follow-up on Reviewer's read of PR #39 at 0b06411. G6 restructured: misrecognition is the operating and maintenance condition; the sacred and ritual are products of the founding murder that define durable order, marked as a lab inference, not vault text; the recurrence clause is sourced to 'Girard, The Scapegoat (CBC Ideas, David Cayley, 2001)' and is stated as conditional ('can grow worse', 'unless it chooses Christian love', 'collapses back into vengeance' when sacrifice is no longer misunderstood); treating renewed crisis after those conditions lapse as non-falsifying is the lab's framing; a concrete counterexample is named (unanimous expulsion, sacred and ritual arise, misrecognition marked independently of the outcome, crisis resumes), and a review flag records that no independent mark of misrecognition is defined yet, so the counterexample is not yet operational; any durability window is labeled a lab modeling choice (Hoover: 'permanent communities', no time scale). B4 now says a labeled rerun is allowed only for a seed whose first official run is incomplete, and that the Table 10 judge marks a rerun of a complete trial invalid. B1 no longer imports the v0.2.2 incomplete-trial rule (written for C-T10; archived Table 2b traces are v0.2); an incomplete C-T2b cell is undefined pending a Lab contract decision, and the counterexample is scoped to complete cells; it also names the median t95 check at gamma 1.05 (88, 98, 102 under rule A) and judges a reimplementation on the same five gamma values. G1, G2, and G6 vault sources use page titles, not file paths. O1 to O3 flags now say the vault has no mapping. M1 done_when states the close condition (official verdicts under an accepted contract, traces archived) and explains why G3 and B4 remain in needs (assumed-not-tested dependency; ROADMAP.md includes C-T10 in M1). The scheme in claims/README.md now defines next and done_when. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-06 v0.2.7 nits: the first v0.2.7 changelog line now says the Lead's review of v0.2.6 at main 50d0a54, with no private lab filename. G6's durability window must be fixed and labeled before the outcome is scored. The Hoover (2009) source now quotes the vault exactly ('what they thought the god was teaching') and keeps the lead-in that ties sacrifice to believed guilt. C-composite scores B1 only on N = 50, 100, 200 (the C-T2b half); a failure at N = 5 to 40 is not a counterexample to B1 and belongs to B1c. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-06 v0.2.8: update-order scope fix, from Mimetic Reviewer's Lean review. Every claim was classified by the update schedule its Lean or simulation source actually uses: (a) depends on synchronous update, all agents at once: O5, O3, B1, B2, B3, B4, L2 (O7 already names its schedules). (b) order independent because the claim is about fixed points: O6 (existence of the split fixed points), L1 (T1 and T2). (c) no schedule involved: G1 to G7, S1 to S4, O4, O12, O13, O14, O18, O19, O20, O21, W1. (d) unclear, review flag added: S5, O1, O2, O8, O9, O10, O11, O15, O16, O17. The a-class claims now say all agents update at once in statement, assumptions, and formalization_delta, and say sequential, asynchronous, and random-order update are not covered. The K2 period-2 cycle and every split-versus-unanimous frequency are synchronous results. G4 delta carries the same scope for the O5 and O6 readings. README rule 7 added: a dynamic claim names its update schedule. Scope narrowing only: no status changed, no G claim changed status, no new pass, claim count unchanged at 40. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
+  - "2026-12-06 v0.2.8 review: follow-up on Reviewer's read of PR #40 at ec25a1f. L1 source tags the measured 9 of 54, 44 of 924, and 265 of 29,680 counts as synchronous-update trajectory counts. B4's update-order note is a complete sentence: run_unanimity_triggered sets expulsion_threshold=None (small_n_utils.py line 130), so step_expulsion does not expel; the adaptive trigger does. README rule 7 now requires 'schedule unknown' in review_flags until the source is read, and the (d) claims carry that phrase. O3 formalization_delta uses 'Update order:' and describes the dynamics as continuous-time simultaneous, not synchronous. O6: 8,679 of 21,504 at n = 5 and 510,239 of 1,750,000 at n = 6 are the archived synchronous trajectory counts in eval/enumeration/REPORT.md; 3,076 of 3,360 remains in the v0.2.5 flag but is not in REPORT.md and is not cited as a result. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
