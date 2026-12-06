@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.7 (2026-12-06). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.8 (2026-12-06). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -173,9 +173,10 @@ claims:
         emergent from mimesis alone.
       Majority-O5-O6: >
         Discrete targets and deterministic majority of neighbors, with no objects
-        or rivalry stage and no multiplying attraction. A period of at most 2 does
-        not imply unanimous targeting of one individual; split fixed points exist
-        (O6). This reading never upgrades G4.
+        or rivalry stage and no multiplying attraction. A period of at most 2
+        (all-at-once update only) does not imply unanimous targeting of one
+        individual; split fixed points exist (O6), and being a fixed point does
+        not depend on update order. This reading never upgrades G4.
       Voter-O7: >
         Discrete opinions and linear random copying. Almost-sure unanimity depends
         on the update schedule and is not claimed for synchronous update on
@@ -308,6 +309,8 @@ claims:
       and N = 200: 0, 0, 20, 20, 20 at gamma 1.01 to 1.05. So the transition lies
       inside [1.02, 1.03], fuzzy at N = 50 (10% at 1.02, 90% at 1.03) and a step
       at N = 100 and 200 (0% at 1.02, 100% at 1.03).
+      Update order: all agents update at once (Black's double-buffered step);
+      sequential, asynchronous, and random-order update are not covered.
     source:
       - "Black, draft v18 (Feb 2026), s3.2 Table 2b, paper/paper_draft_18_github.md in github.com/maxwell-black/mimetic-desire-simulation (HEAD 89e7bbb, 2026-04-01)."
       - "Raw: phase_boundary_large_N_results.txt; script: reproduce_table_2b.py."
@@ -322,6 +325,7 @@ claims:
       - "Modeling convenience: convergence defined as modal-target agreement >= 0.95 for 10 consecutive steps. Black s2.3 calls 0.95 somewhat arbitrary and reports that 0.90 and 0.98 do not meaningfully shift the Section 3.2 boundary. That robustness report was not independently rerun here."
       - "Modeling convenience: finite horizon of 800 steps (censoring near the boundary)."
       - "Modeling convenience: alpha = 0.15 and decay 0.03, as in the Table 2b runs. Sub-claim B1b reports robustness to alpha in [0.05, 0.20] at decay 0.03, and that gamma* rises with decay."
+      - "Modeling convenience: update order, all agents at once. In the pinned Black code (girard_2x2_v3.py at 89e7bbb), step_desire (line 310) and step_aggression_spread (line 368) compute every living agent's new values from the start-of-sub-step values and commit them together after the loop, and step (line 487) runs the phases in a fixed order. step_aggression_source (line 335) adds to aggression from desires only, so agent order does not matter within it, and step_expulsion (line 433), where expulsion is on, removes the single agent with the largest received aggression. This claim is not extended to sequential, asynchronous, or random-order update; no run under such an order is on the map."
     depends_on:
       - claim: G3
         origin: girard
@@ -347,6 +351,10 @@ claims:
       - assumption: horizon-800
         origin: modeling-convenience
         role: setup
+      - assumption: synchronous-update
+        origin: modeling-convenience
+        role: setup
+        evidence: "Read in girard_2x2_v3.py at 89e7bbb (step_desire, step_aggression_spread double-buffered). Not ablated: no sequential-update run of Black's model is on the map, so it is not load-bearing in the scheme's sense."
     counterexample: >
       Under contract item C-T2b, on complete cells only: any converged count
       (k out of 20) that differs from the printed count in any cell of the
@@ -380,6 +388,7 @@ claims:
       - "Lab evidence on main, not an official verdict: Table 2b traces are archived at eval/traces/v0.2/table2b (PR #33, merge 78c3c39, archived under contract v0.2 as is) and Table 2 traces at eval/traces/v0.2/table2 (PR #28, merge 6266b1e). There is no C-T2b judge, so no C-T2b verdict. The C-T2 PASS is pending the Lab decision on v0.2.1 and is not official (eval/contract.md, Current results). Status stays reported-by-source."
       - "B1b (Table 2c robustness to alpha and decay) has no contract item. It is Black's report only, not scored by the lab."
       - "The v0.2.2 incomplete-trial rule is written for C-T10, not for C-T2b. What an incomplete C-T2b cell means is undefined pending a Lab contract decision. This claim does not import the C-T10 rule."
+      - "v0.2.8 update-order scope: schedule class (a), depends on Black's synchronous step as written. Status unchanged."
     formalization_delta: >
       See G4. The boundary is a property of this operator family; Black's own
       Appendix G shows the softmax variant's convergence band vanishes at N >= 150.
@@ -396,6 +405,8 @@ claims:
       B1; those sizes belong to sub-claim B1c, which uses a different
       gamma-star definition. C-T2b alone says nothing about N = 5 to 40 or
       N = 500.
+      Update order: all agents update at once; a sequential or random-order
+      variant of Black's model is a different model and is not covered.
     status: reported-by-source
 
   - id: B2
@@ -407,6 +418,8 @@ claims:
     statement: >
       With gamma = 1 (LM), no run in any tested parameterization reaches the
       convergence criterion (Table 2: peak modal 0.240; s4.6).
+      Update order: all agents update at once (Black's double-buffered step);
+      sequential, asynchronous, and random-order update are not covered.
     source: ["Black v18 s3.1 Tables 1 and 1b, s3.2 Table 2, s4.6 'Circularity'."]
     assumptions:
       - "From Girard (locator incomplete): G3, as on B1. The model still assumes G3. Removing the G3 increment would not, by itself, produce a counterexample to this negative result (no hostility still fails the convergence criterion)."
@@ -414,6 +427,7 @@ claims:
       - "Black's addition, automatic at gamma = 1: per-agent throughput conservation is not a distinctive ingredient here, because at gamma = 1 the attention weights are already proportional to perceived hostility and no redistribution occurs (s2.2)."
       - "Black's addition, as setup: the same G3 encoding as B1 (rho = 0.2, five rivalrous objects, Appendix C.4)."
       - "Modeling convenience: the same Watts-Strogatz topology, convergence threshold, and finite horizon as the tested LM grid (Tables 1, 1b, and 2). The claim is not a theorem about linear averaging off that grid."
+      - "Modeling convenience: update order, all agents at once. In the pinned Black code (girard_2x2_v3.py at 89e7bbb), step_desire (line 310) and step_aggression_spread (line 368) compute every living agent's new values from the start-of-sub-step values and commit them together after the loop, and step (line 487) runs the phases in a fixed order. step_aggression_source (line 335) adds to aggression from desires only, so agent order does not matter within it, and step_expulsion (line 433), where expulsion is on, removes the single agent with the largest received aggression. This claim is not extended to sequential, asynchronous, or random-order update; no run under such an order is on the map."
     depends_on:
       - claim: G3
         origin: girard
@@ -432,6 +446,10 @@ claims:
         origin: modeling-convenience
         role: setup
         evidence: "Tables 1, 1b, and 2 ran 600 steps."
+      - assumption: synchronous-update
+        origin: modeling-convenience
+        role: setup
+        evidence: "Read in girard_2x2_v3.py at 89e7bbb (step_desire, step_aggression_spread double-buffered). Not ablated: no sequential-update run of Black's model is on the map, so it is not load-bearing in the scheme's sense."
     counterexample: One LM run meeting the criterion under the paper's parameters.
     formalization_delta: >
       This is the claim Black says is not built in. It holds only for the tested
@@ -440,9 +458,12 @@ claims:
       results. A pass upgrades this claim only, never G4.
       Contract item: C-T2, the gamma <= 1.00 rows (N = 50, 8 runs, 600 steps).
       C-T2 does not score Tables 1 and 1b, which this claim also cites.
+      Update order: all agents update at once; a sequential or random-order
+      variant of Black's model is a different model and is not covered.
     review_flags:
       - "Lab evidence on main, not an official verdict: Table 2 traces are archived at eval/traces/v0.2/table2 (PR #28, merge 6266b1e, archived under contract v0.2 as is). The C-T2 PASS is pending the Lab decision on v0.2.1 and is not official (eval/contract.md, Current results). Status stays reported-by-source."
       - "Issue #16 step 3 (independent labeled-extension reruns, formal counterexamples) is not this PR."
+      - "v0.2.8 update-order scope: schedule class (a), depends on Black's synchronous step as written. Status unchanged."
     status: reported-by-source
 
   - id: B3
@@ -455,6 +476,8 @@ claims:
       Raw pull = h^gamma (no renormalization) does not converge and collapses total
       mass to about 9.1 (gamma = 2); a fixed-scale map C h^gamma has no stable
       convergence regime (explodes above C_crit = 0.86 C_cal).
+      Update order: all agents update at once (Black's double-buffered step);
+      sequential, asynchronous, and random-order update are not covered.
     source: ["Black v18 s3.3 Table 3; Appendix D."]
     assumptions:
       - "From Girard (locator incomplete): G3, as on B1. The ablation still uses the object-rivalry source. The model assumes G3; this result never tests it."
@@ -463,6 +486,7 @@ claims:
       - "Black's addition, as setup: the same G3 encoding as B1."
       - "Model property (Black's explanation, s3.3): hostility signals are mostly below 1 after prestige-weighted averaging, so for gamma > 1 a raw power transform shrinks them. This is an observed property of the model state, not a modeling choice."
       - "Modeling convenience: N = 50, no expulsion, 600 steps, 8 runs, default topology and alpha (Table 3, Appendix D)."
+      - "Modeling convenience: update order, all agents at once. In the pinned Black code (girard_2x2_v3.py at 89e7bbb), step_desire (line 310) and step_aggression_spread (line 368) compute every living agent's new values from the start-of-sub-step values and commit them together after the loop, and step (line 487) runs the phases in a fixed order. step_aggression_source (line 335) adds to aggression from desires only, so agent order does not matter within it, and step_expulsion (line 433), where expulsion is on, removes the single agent with the largest received aggression. This claim is not extended to sequential, asynchronous, or random-order update; no run under such an order is on the map."
     depends_on:
       - claim: G3
         origin: girard
@@ -477,6 +501,10 @@ claims:
       - assumption: horizon-600
         origin: modeling-convenience
         role: setup
+      - assumption: synchronous-update
+        origin: modeling-convenience
+        role: setup
+        evidence: "Read in girard_2x2_v3.py at 89e7bbb (step_desire, step_aggression_spread double-buffered). Not ablated: no sequential-update run of Black's model is on the map, so it is not load-bearing in the scheme's sense."
     counterexample: A non-conserving convex operator that converges stably in the same model.
     formalization_delta: >
       Adds an assumption (per-agent conservation) that has no stated textual
@@ -485,9 +513,12 @@ claims:
       claim only, never a G claim.
       Contract item: none. No contract item scores B3 (the contract's claim
       table has no row for it).
+      Update order: all agents update at once; a sequential or random-order
+      variant of Black's model is a different model and is not covered.
     review_flags:
       - "No contract item scores B3, and no lab trace for Table 3 or Appendix D is archived on main. It is Black's own reported ablation, context for B1, and is not on the milestone 1 needs list."
       - "Issue #16 step 3 (independent labeled-extension reruns, formal counterexamples) is not this PR."
+      - "v0.2.8 update-order scope: schedule class (a), depends on Black's synchronous step as written. Status unchanged."
     status: reported-by-source
 
   - id: B4
@@ -510,6 +541,8 @@ claims:
       a complete trial invalid. A cell with any incomplete seed after that
       allowance has no verdict (INCOMPLETE). The pass test is a cell-by-cell
       match over cells whose 20 seeds are all complete.
+      Update order: all agents update at once (Black's double-buffered step);
+      sequential, asynchronous, and random-order update are not covered.
     source:
       - "Black, draft v18 (Feb 2026), s3.11.2 Table 10, paper/paper_draft_18_github.md in github.com/maxwell-black/mimetic-desire-simulation (HEAD 89e7bbb)."
       - "Script: exp_small_n_viability.py; predicate: small_n_utils.classify_exhaustion."
@@ -521,6 +554,7 @@ claims:
       - "Modeling convenience: min_silence = 500, as the script ran (contract known mismatch 1). The s3.11.2 prose's 2000+ is reported as D7-paper and never scored."
       - "Modeling convenience: finite horizon of 5000 steps."
       - "Modeling convenience: N in {5, 10, ..., 40}, 20 seeds, and the classify_exhaustion predicate (fewer than half the agents expelled, at least one expulsion, min_silence as above)."
+      - "Modeling convenience: update order, all agents at once. In the pinned Black code (girard_2x2_v3.py at 89e7bbb), step_desire (line 310) and step_aggression_spread (line 368) compute every living agent's new values from the start-of-sub-step values and commit them together after the loop, and step (line 487) runs the phases in a fixed order. step_aggression_source (line 335) adds to aggression from desires only, so agent order does not matter within it. The B4 runs use run_unanimity_triggered in small_n_utils.py (line 99). That runner sets expulsion_threshold=None (line 130), so step_expulsion (line 433) returns at once and does not expel; expulsion is the runner's adaptive unanimity trigger, which marks the modal target not alive and zeros its aggression. This claim is not extended to sequential, asynchronous, or random-order update; no run under such an order is on the map."
     depends_on:
       - claim: G3
         origin: girard
@@ -544,6 +578,10 @@ claims:
       - assumption: horizon-5000
         origin: modeling-convenience
         role: setup
+      - assumption: synchronous-update
+        origin: modeling-convenience
+        role: setup
+        evidence: "Read in girard_2x2_v3.py at 89e7bbb (step_desire, step_aggression_spread double-buffered). Not ablated: no sequential-update run of Black's model is on the map, so it is not load-bearing in the scheme's sense."
     counterexample: >
       Under contract v0.2.2, item C-T10: in a cell where all 20 seeds are
       complete (timed_out false, steps_completed equal to n_steps_planned), a
@@ -570,9 +608,12 @@ claims:
       Table 10 judge marks a rerun of a complete trial invalid; INCOMPLETE is
       no verdict). A C-T10 pass is a result on Table 10 self-exhaustion at
       gamma 1.05, 1.5, and 2.0, above the boundary; it does not test B1.
+      Update order: all agents update at once; a sequential or random-order
+      variant of Black's model is a different model and is not covered.
     review_flags:
       - "No Table 10 traces are archived on main at this version and no C-T10 verdict exists."
       - "Issue #16 step 3 (independent labeled-extension reruns, formal counterexamples) is not this PR."
+      - "v0.2.8 update-order scope: schedule class (a), depends on Black's synchronous step as written. Status unchanged."
     status: reported-by-source
 
   - id: S1
@@ -787,6 +828,8 @@ claims:
       3-agent cycle supports (see counterexample); it records Sack's claim with
       its stated limit, and has not been narrowed against the text.
     status: reported-by-source
+    review_flags:
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. Sack's update rule and its schedule are not recorded on this map. Check against the paper before any formalization or simulation; do not read this claim as scoped to any order. Not scoped; status unchanged."
 
   - id: O1
     title: Paes accusation rules reduce tension at low cost
@@ -800,6 +843,7 @@ claims:
     formalization_delta: Victim selection and the 10% marking threshold are programmed, so this tests consequences of scapegoating, not its emergence.
     review_flags:
       - "The stands_in_for link to G4 is provisional: G4's formalization_delta already carries a Paes-2025 key. The tension and cost findings may also read against G6. The lab has not fixed which G claim O1 reads against. Wes's Second Brain has no mapping for O1. A pass never upgrades a G claim."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The scheduling of Paes's agent-based model (the order in which agents act) was not read for this map. Not scoped; status unchanged."
     status: reported-by-source
 
   - id: O2
@@ -814,6 +858,7 @@ claims:
     formalization_delta: General imitation framework; no objects of desire, rivalry, or scapegoat in the sections opened.
     review_flags:
       - "The stands_in_for link to G1 is provisional (imitation of imitation rules is the nearest G claim). The lab has not fixed it. Wes's Second Brain has no mapping for O2. A pass never upgrades G1."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of Chavalarias's metamimetic games is not recorded on this map; the equilibrium concept named is a stability notion, but the dynamics that reach it were not read for schedule. Not scoped; status unchanged."
     status: reported-by-source
 
   - id: O3
@@ -822,14 +867,20 @@ claims:
     milestone: later
     kind: theorem
     stands_in_for: G1
-    statement: Under psi' = -C L[G_eps(psi)] psi with G_eps linking agents whose traits differ by at most eps, the network eventually freezes into a union of complete graphs.
+    statement: Under psi' = -C L[G_eps(psi)] psi with G_eps linking agents whose traits differ by at most eps, the network eventually freezes into a union of complete graphs. The dynamics are the stated differential equation, in which every agent's trait moves at once in continuous time.
     source: ["Rodriguez Caballero, 'Homophilic networks evolving by mimesis', arXiv 2008.05894 (2020), Theorem 1."]
     counterexample: "Formal: a trajectory of the stated system that does not freeze into a union of complete graphs, or a confirmed gap in the proof at eq. (10) (see review flag). Not checked by the lab."
     review_flags:
       - "Eq. (10) in the proof writes the decay from t_0 where Lemma 2 gives it from the interval start t_k. This looks like a gap. A later Lean target, not M2."
       - "The stands_in_for link to G1 is provisional (homophilic imitation of a scalar trait is the nearest G claim). The lab has not fixed it. Wes's Second Brain has no mapping for O3. A pass never upgrades G1."
-    formalization_delta: Mimesis becomes linear diffusion of one scalar trait. Drops objects, rivalry, mediators. Cites Girard only for motivation.
+    formalization_delta: >
+      Mimesis becomes linear diffusion of one scalar trait. Drops objects,
+      rivalry, mediators. Cites Girard only for motivation. Update order:
+      all traits evolve simultaneously in continuous time; other update
+      schedules are not covered.
     status: reported-by-source
+    assumptions:
+      - "Update order: continuous-time simultaneous evolution of all traits under the stated equation. Sequential, asynchronous, or random-order updating of traits is a different dynamical system and is not covered by Theorem 1 as stated here."
 
   - id: O4
     title: Complex Mimetic Systems framework (Weigand)
@@ -849,7 +900,8 @@ claims:
     kind: theorem
     statement: >
       On a finite undirected graph with binary labels (each vertex holds a
-      value in {0,1} or in {+1,-1}), under synchronous update in which each
+      value in {0,1} or in {+1,-1}), under synchronous update (all agents
+      update at once from the same start-of-step state) in which each
       agent adopts the bit held by a strict majority of its neighbors and
       keeps its own on a tie, every trajectory eventually reaches a fixed
       point or a cycle of length 2.
@@ -860,11 +912,12 @@ claims:
       - "Related primary, record only: Poljak and Sůra, 'On periodical behaviour in societies with symmetric influences,' Combinatorica 3(1) (1983) 119-121, DOI 10.1007/BF02579347. Bibliographic record opened (Crossref). Full PDF and abstract not opened. No theorem statement or tie rule is taken from this paper."
     assumptions:
       - "Labels are binary: each vertex holds a value in {0,1} or in {+1,-1}."
-      - "Synchronous deterministic update; each agent takes a strict majority of neighbors and keeps its own on a tie."
+      - "Synchronous deterministic update: all agents update at once, each reading the same start-of-step state; each takes a strict majority of neighbors and keeps its own on a tie."
       - "The graph is finite, undirected, and fixed (no growth or rewiring)."
       - "The Lean proof (period_at_most_2) covers finite simple graphs only (Mathlib SimpleGraph: undirected, no self-loops, no multi-edges)."
       - "Whether Goles-Olivos 1980 restricts the diagonal is unchecked."
       - "A different tie-breaking rule, a plurality rule, or a multi-valued label set is a different model; period at most 2 is not claimed for those from the opened sources."
+      - "Update order: sequential (one agent at a time), asynchronous, and random-order update are not covered by the period bound or by the K2 example. The K2 period-2 cycle (k2_state01_period_exactly_two: (0,1) goes to (1,0) and back) is a synchronous phenomenon. By hand: updating one vertex at a time on K2 from (0,1) reaches (1,1) or (0,0) after one flip, and both are fixed points. No sequential-update result is on this map; a Lean statement for another order would be a new claim, not this one."
     formalization_delta: >
       Relative to G4: discrete binary labels, not continuous hostility.
       Deterministic synchronous update, not a recruitment process whose
@@ -877,7 +930,10 @@ claims:
       in lean/SackTheorem/MajorityImitation.lean (finite simple graphs,
       labels in Fin 2, synchronous strict majority of neighbors, keep
       own on a tie), not that the unopened 1980 Goles-Olivos PDF has
-      been checked or that its exact statement matches. A proof or result
+      been checked or that its exact statement matches. Update order: the
+      theorem is about all-at-once update. Sequential or random-order
+      update is a different dynamical system (the K2 cycle does not occur
+      under one-at-a-time update) and is not covered. A proof or result
       upgrades O5 only, never G4.
     lean:
       file: "lean/SackTheorem/MajorityImitation.lean, PR #34 merge 4fec3ca; formalization in PR #32 merge a2abd18; docstring note in PR #35 merge be3cadf"
@@ -893,6 +949,7 @@ claims:
       - "The 1983 Poljak and Sůra PDF and abstract were not opened. Do not cite that paper for a plurality or tie rule."
       - "The opened sources for the period-2 statement (Goles-Ruz 2015 pp. 156-157, Moran 1995 abstract) are binary or threshold. The multi-valued case is not taken from an opened source; Poljak and Sůra, the usual citation for that case, was not opened. Vertex-target examples belong on O6, which is stated from direct inspection."
       - "Status is proved-in-lean on the lab's binary majority model (period_at_most_2 in lean/SackTheorem/MajorityImitation.lean, PR #34 merge 4fec3ca; axiom pin in lean/SackTheorem/MajorityImitationAxiomAudit.lean). The proof covers SimpleGraph only (no self-loops). Enumeration in eval/enumeration/REPORT.md (PR #30 merge 01e5455) supports the same bound on a finite ensemble only. This is not a Black contract v0.2.2 result; nothing here is marked passed under that contract. A proof or result upgrades O5 only, never G4."
+      - "v0.2.8 update-order scope: schedule class (a), depends on synchronous update. The Lean step in lean/SackTheorem/MajorityImitation.lean is synchronous (its header assumption list says so) and period_at_most_2 and k2_state01_period_exactly_two are statements about iterates of that step. Scoped from Mimetic Reviewer's Lean review; the box runs reported there are not archived in this repo and are not cited. Status unchanged."
     counterexample: >
       A trajectory under this exact binary rule (strict majority, keep own
       on a tie) with period greater than 2.
@@ -903,8 +960,9 @@ claims:
     milestone: later
     kind: model
     statement: >
-      Under synchronous strict majority of neighbors, keep own on a tie,
-      unanimity is not inevitable. Two binary configurations that are split
+      Under strict majority of neighbors, keep own on a tie, unanimity is
+      not inevitable, whatever the update order (the examples below are fixed
+      points, which do not depend on update order; see assumptions). Two binary configurations that are split
       fixed points under the O5 rule, checked by direct inspection: (1) the
       4-vertex path with labels (0,0,1,1); (2) two triangles {0,1,2} and
       {3,4,5} joined by the edge 2-3, with labels (0,0,0,1,1,1). The same
@@ -917,6 +975,7 @@ claims:
     assumptions:
       - "For the two binary examples: the O5 rule (binary labels, synchronous strict majority of neighbors, keep own on a tie)."
       - "For the vertex-target example: the same majority rule on vertex-valued labels, with no self-targeting. Each agent adopts the target held by a strict majority of its neighbors and keeps its own on a tie. This multi-label rule is stated from the model's definition, not taken from an opened source."
+      - "Update order: the three examples are fixed points, meaning no agent's rule output differs from its current label. Such a state is at rest under all-at-once update and under every one-at-a-time or random-order update alike, because an update changes an agent only when its rule output differs from its label. The Lean proofs (splitStatePath4_is_fixed, splitStateTwoTriangles_is_fixed) are stated for the synchronous step in lean/SackTheorem/MajorityImitation.lean; the equivalence to rest under other orders follows from the definition and is not formalized in Lean. Trajectory and frequency statements about this rule (for example, which starts end in a single-victim fixed point) are not order independent and are claimed only for synchronous update."
     formalization_delta: >
       Relative to G4: same drops as O5 (discrete targets, deterministic
       majority, no objects or rivalry, no multiplying attraction). This
@@ -926,12 +985,16 @@ claims:
       is not the test. The test is the single-victim state: some v such that
       every agent other than v targets v, with v's own target free. The
       two-triangle vertex-target example fails that test as well (each
-      faction targets a member of the other). A Lean proof of these examples
+      faction targets a member of the other). The claim is only that these
+      split fixed points exist. Frequency or trajectory claims about majority
+      dynamics (what share of starts end split or unanimous) are not part of
+      it and depend on the update order. A Lean proof of these examples
       upgrades only this claim, never G4.
     stands_in_for: G4
     status: stated
     review_flags:
       - "v0.2.5: the delta's unanimity test was ordinary agreement, which no-self-targeting makes impossible; corrected to the single-victim state. With the PR #30 implementation of this rule on every connected graph from networkx graph_atlas_g: 8,679 of 21,504 no-self starts at n = 5 reach a single-victim fixed point, and 3,076 of 3,360 single-victim states at n = 6 are fixed points (T1 in eval/models/minimal-model-v0.md gives the exact condition). The named examples are unchanged."
+      - "v0.2.8 update-order scope: schedule class (b), order independent for the existence of split fixed points, with the Lean statement over the synchronous step. The archived counts in eval/enumeration/REPORT.md (vertex-valued table, Single-Victim column) are synchronous trajectory outcomes: 8,679 of 21,504 no-self starts at n = 5, and 510,239 of 1,750,000 no-self starts at n = 6. They are not claimed for other update orders. The v0.2.5 flag also cites 3,076 of 3,360 single-victim states at n = 6 as themselves fixed points, a different quantity. That count does not appear in eval/enumeration/REPORT.md and was not re-derived, so it is not cited as a result. Status unchanged."
     counterexample: >
       A proof that one of the named configurations is not a fixed point
       under the rule stated for it, or a theorem that every trajectory
@@ -1007,6 +1070,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the threshold model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O9
@@ -1035,6 +1099,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the cascade model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O10
@@ -1063,6 +1128,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the contagion simulations is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O11
@@ -1093,6 +1159,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule behind the conformist-transmission models is not recorded here and the sources were not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O12
@@ -1205,6 +1272,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the threshold cascade is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O16
@@ -1234,6 +1302,7 @@ claims:
     stands_in_for: G1
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the imitation and price dynamics is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O17
@@ -1259,6 +1328,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "v0.2.8 update-order scope: schedule class (d), unclear, schedule unknown. The update schedule of the herding model is not recorded here and the source was not opened for it. Not scoped; status unchanged."
     status: locator-incomplete
 
   - id: O18
@@ -1375,11 +1445,14 @@ claims:
       majority, a single-victim state is a fixed point if and only if no
       agent other than the victim's own target has the victim as its only
       neighbor (T1).
+      These are fixed-point statements and hold under any update order; see
+      assumptions.
     source:
-      - "T1 and T2 checked exhaustively on every connected graph with at most 7 vertices (networkx graph_atlas_g) with PR #30's majority_vertex_step and no self-targeting, 2026-11-12: T1 on 39,692 single-victim states, T2 on 1,612,125 derangement starts. Not proved. Measured consequence with the same code: from derangement starts, strict majority reaches a single-victim fixed point in 9 of 54 starts at n = 4, 44 of 924 at n = 5, and 265 of 29,680 at n = 6."
+      - "T1 and T2 checked exhaustively on every connected graph with at most 7 vertices (networkx graph_atlas_g) with PR #30's majority_vertex_step and no self-targeting, 2026-11-12: T1 on 39,692 single-victim states, T2 on 1,612,125 derangement starts. Not proved. Measured consequence with the same code under synchronous update (all agents update at once): from derangement starts, strict majority reaches a single-victim fixed point in 9 of 54 starts at n = 4, 44 of 924 at n = 5, and 265 of 29,680 at n = 6. These three counts are synchronous-update trajectory counts; they are not claimed for other update orders."
     assumptions:
       - "Single-victim state: some v such that every other agent targets v; v's own target is free."
-      - "Synchronous update; a rule that would select the agent itself keeps the current target."
+      - "Synchronous update (all agents update at once from the start-of-step state) is the model's stated schedule; a rule that would select the agent itself keeps the current target."
+      - "Update order: conclusions (a) and (b) are fixed-point statements. A state is a fixed point exactly when no agent's rule output differs from its current target, which is the same condition under all-at-once and under any one-at-a-time update, so T1 and T2 do not depend on update order. The first-step clause in (a) lists the agents whose rule output differs from their target at the start state; under one-at-a-time update the same agents are the only ones whose update can change anything at that state, but nothing is claimed about what follows. Trajectory claims are not part of L1."
     counterexample: A derangement on a graph with minimum degree 2 that is not a fixed point of strict majority, or a single-victim state whose fixedness violates the T1 condition, on any finite graph.
     formalization_delta: >
       Relative to G4: targets only; no objects, no mediator, no decay, no
@@ -1388,9 +1461,13 @@ claims:
       crisis Girard describes except at the periphery. Something else must
       break the symmetry, and in the full model that is the mediator (stage
       4a). A proof upgrades L1 only, never G4.
+      Update order does not enter: fixed-point status is the same under
+      all-at-once and one-at-a-time update. A Lean statement over the synchronous
+      step would need a short separate lemma for that equivalence.
     stands_in_for: G4
     review_flags:
       - "Lean target for issue #15. T2 is a symmetry argument and should be short; T1 is a case split on degree."
+      - "v0.2.8 update-order scope: schedule class (b), order independent because T1 and T2 are about fixed points. The T1 and T2 exhaustive check in the source field ran PR #30's synchronous majority_vertex_step, which checks fixed-point status. Status unchanged."
     status: stated
 
   - id: L2
@@ -1406,11 +1483,14 @@ claims:
       Watts-Strogatz graphs with Black's k and p, and in fewer than one tenth
       of runs when either lambda is set to 0 or gamma is set to 1, at
       parameter settings to be fixed before the run.
+      The thresholds are claimed for synchronous update (all agents update at
+      once) only.
     source:
       - "Conjecture from T2 (L1): count-based rules cannot break the symmetry of a derangement, so a mediator term is the candidate symmetry breaker, and B2 reports that linear transmission (gamma = 1) never converges in Black's model. No run yet."
     assumptions:
-      - "Stages 1 to 3 on (hostility is not seeded); decay delta above 0; SELF off; synchronous schedule."
+      - "Stages 1 to 3 on (hostility is not seeded); decay delta above 0; SELF off; synchronous schedule (all agents update at once)."
       - "The thresholds one half and one tenth are the pre-registered pass marks, chosen before any run."
+      - "Update order: the one-half and one-tenth thresholds are claimed only for synchronous update. The minimal model's SCHED switch (random sequential update, eval/models/minimal-model-v0.md) is not covered; a run under it would be a separate claim, with its own pre-registered marks."
     counterexample: Runs in which single-victim states are common with lambda = 0, or with gamma = 1, or rare with both on, at the fixed settings.
     formalization_delta: >
       Relative to G4: G1's mediator (copy your model's antagonism) seeds the
@@ -1419,6 +1499,8 @@ claims:
       so G3 is an output here, not an input as in Black. Discrete targets, not
       continuous hostility; Black's adaptive unanimity threshold is used so E1
       can dock. A pass upgrades L2 only, never G1, G3, or G4.
+      Update order: synchronous only, as the model's default; frequencies of
+      single-victim states can differ under sequential update.
     stands_in_for: G4
     depends_on:
       - claim: G1
@@ -1435,6 +1517,10 @@ claims:
       - assumption: discrete-targets
         origin: modeling-convenience
         role: setup
+      - assumption: synchronous-schedule
+        origin: modeling-convenience
+        role: setup
+        evidence: "The model default (eval/models/minimal-model-v0.md). Not ablated; the SCHED switch is not part of this claim."
     review_flags:
       - "Status stays stated until E2 runs. Settings for lambda, gamma, alpha, eta, delta, tau, M, and seeds are recorded on this claim before the first run."
     status: stated
@@ -1479,3 +1565,5 @@ changelog:
   - "2026-12-06 v0.2.7: the Lead's review of v0.2.6 at main 50d0a54. Blockers: B1 is scoped to the Table 2b grid (N in 50, 100, 200 and gamma 1.01 to 1.05) with the contract item C-T2b pass condition as its counterexample, so the transition cells count; the milestone 1 entry gains done_when (item 2 is B1, with no official verdict path until a C-T2b judge exists and the Lab decides contract v0.2.1; C-T10 scores B4 and does not test the boundary) and B3, which no contract item scores, moves from needs to next; B4 names contract v0.2.2 and counts complete trials only, so an INCOMPLETE cell is no verdict and not a counterexample, with at most one labeled rerun per seed, and its Table 10 gloss is dropped in favor of the contract cell list. Should-fix items: S3 loses the stale notes about PR #37 (merged, fd0a35c), scopes the vault's 'holds under both' line to Theorem 1 and the weak-component iff, and states exactly why indecomposable is not a third reading, with the {e, a, b} example; G6 gains misrecognition, the sacred, and ritual as assumptions and a counterexample that then required misrecognition, the sacred, and ritual together (revised in the v0.2.7 review entry: the sacred and ritual are products, and the CBC recurrence clause is conditional); W1 is reduced to a neutral statement of the claim with no journal content or date; O18 and O21 no longer read as support for a G claim; B1, B2, and B3 cite their contract items and the archived Table 2 and Table 2b traces (evidence, not an official verdict); S2, S3, S4, S5, B3, and O1 to O3 gain stands_in_for, S2, S4, and S5 gain formalization_delta, S4 gains assumptions and a counterexample, and O1 to O4 gain one-line falsifiers or are marked context only (the O1 to O3 links are provisional and flagged). Nits taken: S1 says Theorem 1, G1 and G2 cite the vault, W1 names the similarity measure, and the memory attributions on O8 to O21 use rule 5's wording. Not taken here: SF-7, SF-8, SF-9, N-8 (outside claims.yaml or scheme changes). No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-06 v0.2.7 review: follow-up on Reviewer's read of PR #39 at 0b06411. G6 restructured: misrecognition is the operating and maintenance condition; the sacred and ritual are products of the founding murder that define durable order, marked as a lab inference, not vault text; the recurrence clause is sourced to 'Girard, The Scapegoat (CBC Ideas, David Cayley, 2001)' and is stated as conditional ('can grow worse', 'unless it chooses Christian love', 'collapses back into vengeance' when sacrifice is no longer misunderstood); treating renewed crisis after those conditions lapse as non-falsifying is the lab's framing; a concrete counterexample is named (unanimous expulsion, sacred and ritual arise, misrecognition marked independently of the outcome, crisis resumes), and a review flag records that no independent mark of misrecognition is defined yet, so the counterexample is not yet operational; any durability window is labeled a lab modeling choice (Hoover: 'permanent communities', no time scale). B4 now says a labeled rerun is allowed only for a seed whose first official run is incomplete, and that the Table 10 judge marks a rerun of a complete trial invalid. B1 no longer imports the v0.2.2 incomplete-trial rule (written for C-T10; archived Table 2b traces are v0.2); an incomplete C-T2b cell is undefined pending a Lab contract decision, and the counterexample is scoped to complete cells; it also names the median t95 check at gamma 1.05 (88, 98, 102 under rule A) and judges a reimplementation on the same five gamma values. G1, G2, and G6 vault sources use page titles, not file paths. O1 to O3 flags now say the vault has no mapping. M1 done_when states the close condition (official verdicts under an accepted contract, traces archived) and explains why G3 and B4 remain in needs (assumed-not-tested dependency; ROADMAP.md includes C-T10 in M1). The scheme in claims/README.md now defines next and done_when. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-06 v0.2.7 nits: the first v0.2.7 changelog line now says the Lead's review of v0.2.6 at main 50d0a54, with no private lab filename. G6's durability window must be fixed and labeled before the outcome is scored. The Hoover (2009) source now quotes the vault exactly ('what they thought the god was teaching') and keeps the lead-in that ties sacrifice to believed guilt. C-composite scores B1 only on N = 50, 100, 200 (the C-T2b half); a failure at N = 5 to 40 is not a counterexample to B1 and belongs to B1c. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
+  - "2026-12-06 v0.2.8: update-order scope fix, from Mimetic Reviewer's Lean review. Every claim was classified by the update schedule its Lean or simulation source actually uses: (a) depends on synchronous update, all agents at once: O5, O3, B1, B2, B3, B4, L2 (O7 already names its schedules). (b) order independent because the claim is about fixed points: O6 (existence of the split fixed points), L1 (T1 and T2). (c) no schedule involved: G1 to G7, S1 to S4, O4, O12, O13, O14, O18, O19, O20, O21, W1. (d) unclear, review flag added: S5, O1, O2, O8, O9, O10, O11, O15, O16, O17. The a-class claims now say all agents update at once in statement, assumptions, and formalization_delta, and say sequential, asynchronous, and random-order update are not covered. The K2 period-2 cycle and every split-versus-unanimous frequency are synchronous results. G4 delta carries the same scope for the O5 and O6 readings. README rule 7 added: a dynamic claim names its update schedule. Scope narrowing only: no status changed, no G claim changed status, no new pass, claim count unchanged at 40. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
+  - "2026-12-06 v0.2.8 review: follow-up on Reviewer's read of PR #40 at ec25a1f. L1 source tags the measured 9 of 54, 44 of 924, and 265 of 29,680 counts as synchronous-update trajectory counts. B4's update-order note is a complete sentence: run_unanimity_triggered sets expulsion_threshold=None (small_n_utils.py line 130), so step_expulsion does not expel; the adaptive trigger does. README rule 7 now requires 'schedule unknown' in review_flags until the source is read, and the (d) claims carry that phrase. O3 formalization_delta uses 'Update order:' and describes the dynamics as continuous-time simultaneous, not synchronous. O6: 8,679 of 21,504 at n = 5 and 510,239 of 1,750,000 at n = 6 are the archived synchronous trajectory counts in eval/enumeration/REPORT.md; 3,076 of 3,360 remains in the v0.2.5 flag but is not in REPORT.md and is not cited as a result. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."

@@ -1,6 +1,6 @@
 # Claim map: scheme and rules
 
-Status: draft v0.2.7, 2026-12-06. Working file for the lab. Edit claims in `claims.yaml`; this file only defines the scheme.
+Status: draft v0.2.8, 2026-12-06. Working file for the lab. Edit claims in `claims.yaml`; this file only defines the scheme.
 
 ## Epistemic limit
 
@@ -48,3 +48,4 @@ The `milestones` map at the top of `claims.yaml` may carry these fields for each
 4. Change log entries go at the bottom of `claims.yaml`.
 5. A claim drafted from an assistant's memory is `locator-incomplete`, with a `review_flags` entry saying so, until a person opens the source. Its statement may plan work; it is not evidence.
 6. An `L` claim states its pass marks before the run, in `assumptions` or `review_flags`, and records the result whatever it is.
+7. A claim about a dynamic model names its update schedule in `assumptions`: all agents at once (synchronous), one at a time or random order, continuous-time simultaneous, or none (a static or fixed-point statement). A result under one schedule is not claimed for another, and a fixed-point statement says so only when it is shown not to depend on the schedule. Until the source is read, a claim records 'schedule unknown' in `review_flags`.
