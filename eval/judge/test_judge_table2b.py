@@ -280,6 +280,33 @@ class RuleA(unittest.TestCase):
         # reproduce_table_2b.py prints f"{np.median(converged):.0f}": 98.5 prints 98, 102.5 prints 102.
         self.assertEqual((J.median_text([98, 99]), J.median_text([102, 103]), J.median_text([])), ("98", "102", "--"))
 
+
+    def test_half_unit_pass_is_recorded_in_notes(self):
+        # 98.5 vs published 98: PASS only through rule A's half-unit clause.
+        seeds = (42, 1042)
+        spec = J.Table2bSpec(ns=(100,), gammas=(1.05,), seeds=seeds, n_steps=STEPS, k_by_n={100: 12},
+                             pub={(100, 1.05): (2, 98)})
+        out = {s: dict(status="complete", trial_id=None, t95=t, rerun_used=False)
+               for s, t in zip(seeds, (98, 99))}
+        cell = J.score_cell(100, 1.05, out, spec)
+        self.assertEqual(cell["verdict"], "PASS")
+        notes = J.rule_a_half_unit_notes([cell], spec)
+        self.assertEqual(len(notes), 1)
+        self.assertEqual(notes[0]["kind"], "rule_a_half_unit")
+        self.assertEqual((notes[0]["N"], notes[0]["reproduced_median"], notes[0]["published_median"]), (100, 98.5, 98))
+        self.assertIn("only because rule A", notes[0]["detail"])
+        self.assertIn("v0.2.1, 2026-11-11", notes[0]["detail"])
+        self.assertIn("PR #42", notes[0]["detail"])
+        # An exact match is not a half-unit note.
+        exact = J.score_cell(50, 1.05,
+                             {s: dict(status="complete", trial_id=None, t95=t, rerun_used=False)
+                              for s, t in zip(seeds, (88, 88))},
+                             J.Table2bSpec(ns=(50,), gammas=(1.05,), seeds=seeds, n_steps=STEPS,
+                                           k_by_n={50: 6}, pub={(50, 1.05): (2, 88)}))
+        self.assertEqual(exact["verdict"], "PASS")
+        self.assertEqual(J.rule_a_half_unit_notes([exact], spec), [])
+
+
     def test_published_median_cannot_be_missing_for_a_converged_cell(self):
         self.assertEqual(self.verdict_for([], 98), "FAIL")
 
@@ -364,6 +391,9 @@ class Published(unittest.TestCase):
             rec = J.load_json_strict(fh.read())
         self.assertEqual(rec["judge"], "judge_table2b.py")
         self.assertEqual(len(rec["cells"]), 15)
+        notes = rec.get("notes") or []
+        self.assertEqual({(n["N"], n["reproduced_median"], n["published_median"]) for n in notes},
+                         {(100, 98.5, 98), (200, 102.5, 102)})
         self.assertEqual(len(rec["trial_file_sha256"]), 300)
         self.assertEqual(rec["verdict"], "FAIL" if rec["counts"]["FAIL"] else
                          "INCOMPLETE" if rec["counts"]["INCOMPLETE"] else "PASS")

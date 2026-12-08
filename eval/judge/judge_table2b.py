@@ -324,6 +324,44 @@ def score_cell(n_agents, gamma, outcomes, spec, structural=False):
     return cell
 
 
+
+def rule_a_half_unit_notes(cells, spec):
+    """Report when a published median PASSes only because rule A accepts an exact half unit.
+
+    An exact half unit is the only place rule A loosens a single rounding rule: the reproduced
+    median sits halfway between two neighboring printed integers, so it matches both of them.
+    Black's script prints f"{np.median(converged):.0f}" at the pinned SHA, which is half-even,
+    so 98.5 prints as 98 and 102.5 prints as 102. The judge accepts those medians for the
+    printed 98 and 102 only through rule A's half-unit clause, not because they are an exact
+    match under that one rounding rule.
+    """
+    notes = []
+    for c in cells:
+        pub = c.get("published_med_t95")
+        med = c.get("median_t95_np")
+        if c.get("verdict") != "PASS" or pub is None or med is None:
+            continue
+        if abs(med - pub) == 0.5 and c.get("median_t95_consistent_with_paper") is True:
+            notes.append(dict(
+                kind="rule_a_half_unit",
+                N=c["N"], gamma=c["gamma"],
+                reproduced_median=med,
+                published_median=pub,
+                script_text=c.get("median_t95_script_text"),
+                detail=(
+                    f"N={c['N']} gamma={c['gamma']}: the reproduced median is {med}, an exact half unit "
+                    f"from the published {pub}. It PASSes only because rule A accepts both neighboring "
+                    f"printed integers at an exact half unit, not because {med} is an exact match to {pub} "
+                    f"under any single rounding rule. Black's script prints "
+                    f"f\"{{np.median(converged):.0f}}\" at the pinned SHA (half-even), so {med} prints as "
+                    f"{c.get('median_t95_script_text')}. Rule A was written after the C-T2 run "
+                    f"(v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, "
+                    f"after C-T2b results were seen."
+                ),
+            ))
+    return notes
+
+
 def overall_verdict(cell_verdicts, ensemble_fatal):
     """FAIL beats INCOMPLETE, always. PASS only when every cell PASSes and nothing is wrong."""
     if ensemble_fatal or "FAIL" in cell_verdicts:
@@ -479,6 +517,7 @@ def judge(trace_dir, spec=TABLE2B):
                    "counts. It is not a claim about Girard."),
         verdict_basis=("Cell: PASS, FAIL or INCOMPLETE vs the published count (and the gamma 1.05 median under rule A). "
                        "Overall: FAIL beats INCOMPLETE; PASS only if all cells PASS."),
+        notes=rule_a_half_unit_notes(cells, spec),
         cells=cells, issues=issues, trial_file_sha256=sha256)
 
 
@@ -492,6 +531,8 @@ def print_summary(result):
     print(f"verdict={result['verdict']} provisional={result.get('provisional')}")
     if "fatal_error" in result:
         print("fatal:", result["fatal_error"])
+    for n in result.get("notes") or []:
+        print("NOTE", n.get("kind"), n.get("detail"))
     for i in result.get("issues", [])[:20]:
         print(f"ISSUE {i['code']} {i['where'] or '-'}: {i['detail']}")
     for c in result.get("cells", []):

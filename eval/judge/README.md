@@ -27,13 +27,14 @@ The result file is strict JSON (no NaN or Infinity). Fields other tools may rely
 
 | Field | Meaning |
 |---|---|
-| `verdict` | `"PASS"` or `"FAIL"` |
+| `verdict` | `"PASS"`, `"FAIL"`, or `"INCOMPLETE"` (C-T2b and C-T10; C-T2 is PASS or FAIL) |
 | `provisional` | List of reasons the verdict cannot be official yet (for example, no saved script stdout). Empty when every comparison ran. |
 | `checks` | `a_k_matches_published_all_cells`, `b_continuous_consistent_with_paper_all_cells`, `c_t95_recomputed_matches_recorded_series`, `d_med_t95_consistent_with_paper_all_cells`, `e_matches_script_output_all_cells` (`null` when no stdout was saved), `no_issues`, and the maximum recompute discrepancies |
 | `legacy_checks_v0_2` | The v0.2 literal checks, kept for the record. Not part of the verdict. |
 | `cells` | One object per published row: `gamma`, `k`, `published_k`, `cell_pass`, `checks`, medians under each rounding rule, computed and published values, `expected_script_row`, `script_row_diff`, Clopper-Pearson interval (report only), and per-trial values |
 | `issues` | List of `{code, where, t, detail}`. `code` is stable and listed below; `where` is the trial id or null; `t` is the step or null; `detail` is human-readable and may change wording. |
 | `paper_vs_script_notes` | Reported paper-versus-script differences (known mismatch 3) |
+| `notes` | C-T2b: when a published median PASSes only because rule A accepts an exact half unit |
 | `trial_file_sha256` | SHA-256 of every trial file read |
 | `fatal_error` | Present only when the judge could not run |
 
@@ -85,6 +86,9 @@ Exit status 0 is PASS, 1 is FAIL, 2 is INCOMPLETE. The spec is multi-N: 15 cells
 - Cell verdict: INCOMPLETE if any seed is incomplete after the allowed rerun (no count, no verdict); FAIL if the cell is complete and its converged count (or its gamma 1.05 median, under rule A) misses the published value, or the cell has a structural problem; else PASS.
 - Overall verdict: FAIL if any cell is FAIL or the ensemble has a structural issue. An INCOMPLETE cell never hides a FAIL. Otherwise INCOMPLETE if any cell is INCOMPLETE. PASS only if all 15 cells PASS.
 - `SHA256SUMS` must cover and match `manifest.json`, `script_stdout.txt` and every trial file (`archive.hash`). The saved stdout is compared row by row for cells with no incomplete seed or rerun. A missing `SHA256SUMS` or `script_stdout.txt` is listed in `provisional`.
+
+
+The official run in `table2b-result.json` is PASS on all 15 cells. The 2026-11-12 "C-T2b PASS" had no script in this repo and is not official. The N=100 and N=200 medians at gamma 1.05 are 98.5 and 102.5. They PASS only because rule A accepts both neighboring printed integers at an exact half unit, not because 98.5 is an exact match to the printed 98, or 102.5 to 102, under any single rounding rule. Black's script prints `f"{np.median(converged):.0f}"` at the pinned SHA, which is half-even, so 98.5 prints as 98 and 102.5 prints as 102. The judge accepts 98.5 for printed 98, and 102.5 for printed 102, only through rule A's half-unit clause. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen. The judge emits this in the result's `notes` field. The gamma 1.05 median is a required part of the C-T2b pass condition, not a judgment call.
 
 Issue codes it adds to the table above: `ensemble.trial_files` (manifest.trial_ids differs from the files), `archive.hash` (SHA256SUMS does not match or cover the files), `v022.rerun_invalid` (a rerun of a complete trial, with no original, or naming the wrong original). A second labeled rerun fails as `trial.metadata`, because a rerun's id is fixed. `v022.incomplete` and `v022.determinism` do not make the result FAIL by themselves; every other code does.
 
