@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.8 (2026-12-06). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.9 (2026-12-07). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -15,9 +15,9 @@ milestones:
       milestone item 2, the Table 2b phase boundary. Item 2 is done when a
       C-T2b judge exists, it returns an official PASS or FAIL on archived
       complete traces, and the Lab has accepted the contract version it
-      scores under, including the pending v0.2.1 rule A decision that also
-      covers C-T2. C-T2 (gamma > 1.01 rows) is also a B1 item and shares
-      that official path. C-composite scores B1 only on N = 50, 100, 200
+      scores under. The v0.2.1 rule A package, which also covers C-T2, was
+      merged in PR #42 (c4e82da). C-T2 (gamma > 1.01 rows) is also a B1
+      item and shares that official path. C-composite scores B1 only on N = 50, 100, 200
       (its C-T2b half); its C-T11 half at N = 5 to 40 is B1c, not B1. B2 is the linear-transmission
       control, scored by the C-T2 rows at gamma <= 1.00, and is done under
       the same official C-T2 path. G4 is the textual claim B1 and B2 stand
@@ -28,14 +28,18 @@ milestones:
       M1 done-when includes C-T10 (Table 10 self-exhaustion) as part of
       whether Black's code produces Black's tables; B4 is that table, not a
       test of the boundary. A C-T10 PASS upgrades B4 only, never G6, and
-      does not close item 2. Open path: C-T2b has no judge (eval/judge has
-      judge_table2.py and judge_table10.py only). C-T2's PASS is pending the
-      Lab decision on contract v0.2.1 and is not official. The Table 2 and
-      Table 2b traces archived under eval/traces/v0.2 are evidence, not
-      official verdicts. B3 (Table 3, Appendix D) and B1b (Table 2c) have no
+      does not close item 2. Open path: the official C-T2b judge is merged
+      (PR #43, merge 9cb8064, judged head 8918ff2), and its output
+      eval/judge/table2b-result.json records verdict PASS, 15 PASS, 0 FAIL,
+      0 INCOMPLETE, nothing provisional. Whether that output is an official
+      verdict under eval/contract.md Official verdict condition (3) waits on
+      Wes's answer about the PR #42 review. eval/contract.md Current results
+      still says C-T2b has no official verdict yet and lists C-T2's PASS as
+      pending the v0.2.1 Lab decision, not official.
+      The Table 2 and Table 2b traces archived under eval/traces/v0.2 are
+      evidence, not official verdicts. B3 (Table 3, Appendix D) and B1b (Table 2c) have no
       contract item and stay in next or as sub-claim context. ROADMAP.md's
-      M1 row currently names C-T2 and C-T10 and does not name C-T2b; that
-      alignment is a separate change.
+      M1 row now names C-T2, C-T2b and C-T10.
   M2-sack-lean:
     target: S1
     needs: [G1, S1]
@@ -369,12 +373,21 @@ claims:
       a counterexample if the boundary moves by more than one grid step (0.01)
       and that shift is visible on the grid (for example the transition moving
       to 1.04 or 1.05). A result outside the grid is not a counterexample to
-      this claim. The v0.2.2 incomplete-trial rule is written for C-T10 and is
-      not imported here. The archived Table 2b traces are under contract v0.2
-      and have no timeout, host, or rerun fields. What an incomplete C-T2b cell
-      means is undefined pending a Lab contract decision; until then this
-      counterexample applies only to complete cells (all 20 seeds finish their
-      planned steps) and an incomplete C-T2b cell is no verdict.
+      this claim. Incomplete C-T2b cells follow the rule in eval/contract.md,
+      section C-T2b (reproduce Table 2b), added by PR #42 (merge c4e82da): a
+      C-T2b trial is complete only if timed_out is false and steps_completed
+      equals n_steps_planned (800), with at most one labeled rerun per seed;
+      a cell with any incomplete seed after the labeled rerun has no verdict
+      (INCOMPLETE), with no k/19 and no counting of an incomplete seed as not
+      converged; B1 cannot get an official PASS while any of the 15 cells is
+      INCOMPLETE; a complete cell whose converged count misses its published
+      count is FAIL, and so is a complete cell at gamma 1.05 whose median t95
+      is inconsistent under rule A with its published value (88, 98, 102 for
+      N = 50, 100, 200); an INCOMPLETE cell elsewhere does not hide a FAIL;
+      a seed that completes all 800 steps without converging is a normal
+      outcome. The archived Table 2b traces are under contract v0.2, and
+      eval/contract.md Current results records that all 300 of them are
+      complete, so this rule changes no archived cell.
     sub_claims:
       B1a: "Boundary sharpens with N (fuzzy at 50, step at 100 and 200). Same source."
       B1b: "Robust to alpha in [0.05, 0.20] at decay 0.03 (Table 2c, 10 seeds). gamma* rises with decay: 1.10 at decay 0.10."
@@ -385,9 +398,9 @@ claims:
       - "README calls the draft v18 while Appendix B cites tag v15. Record which commit the reproduction used."
       - "Black's bibliography misattributes 'Complex Mimetic Systems' to 'Gardin, A.' (it is Hans Weigand, Contagion 15/16, 2008, pp. 63-87), cites Paes as 'L. Paes', and cites Sack in Contagion 28 (not found; the version opened is Springer CSSSA 2020 proceedings). Do not copy locators from it."
       - "Issue #16 step 3 (independent labeled-extension reruns under the contract, and formal counterexamples where they exist) is not this PR. Load-bearing evidence cited on this claim is Black's own opened tables, still reported-by-source."
-      - "Lab evidence on main, not an official verdict: Table 2b traces are archived at eval/traces/v0.2/table2b (PR #33, merge 78c3c39, archived under contract v0.2 as is) and Table 2 traces at eval/traces/v0.2/table2 (PR #28, merge 6266b1e). There is no C-T2b judge, so no C-T2b verdict. The C-T2 PASS is pending the Lab decision on v0.2.1 and is not official (eval/contract.md, Current results). Status stays reported-by-source."
+      - "Lab evidence on main, not an official verdict: Table 2b traces are archived at eval/traces/v0.2/table2b (PR #33, merge 78c3c39, archived under contract v0.2 as is) and Table 2 traces at eval/traces/v0.2/table2 (PR #28, merge 6266b1e). The official C-T2b judge is merged (PR #43, merge 9cb8064; judged head 8918ff2). Its output eval/judge/table2b-result.json records verdict PASS, counts PASS 15, FAIL 0, INCOMPLETE 0, provisional empty, no issues, 300 trials, pinned source SHA 89e7bbb, contract string 'eval contract v0.2.2 with the 2026-12-07 B1 decisions, C-T2b'. eval/judge/README.md calls it the official run. eval/contract.md Current results still says C-T2b has no official verdict yet, and lists C-T2 as PASS pending the v0.2.1 Lab decision, not yet official. The judge's notes record that the N = 100 and N = 200 medians at gamma 1.05 are 98.5 and 102.5, exact half units that match the printed 98 and 102 under round-half-even (what Black's script prints) and pass under rule A's half-unit acceptance, and would not match under round-half-up. B1 status stays reported-by-source, pending Wes's answer on whether the PR #42 amendment is in force."
       - "B1b (Table 2c robustness to alpha and decay) has no contract item. It is Black's report only, not scored by the lab."
-      - "The v0.2.2 incomplete-trial rule is written for C-T10, not for C-T2b. What an incomplete C-T2b cell means is undefined pending a Lab contract decision. This claim does not import the C-T10 rule."
+      - "v0.2.9: the undefined-incomplete-cell wording is replaced by the C-T2b rule in eval/contract.md (section C-T2b and changelog item 2026-12-07 (b), PR #42 merge c4e82da). See the counterexample. The contract's own status paragraph and its 2026-12-07 changelog item still say proposed, in effect only when merged with a Lab decision. PR #42 merged, and a review on it begins Lab decision: merge. The contract defines a Lab decision as a review or commit by Wes whose text begins Lab decision:, and notes that review bots posting from Wes's account are not the Lab. This claim cites the rule text and does not decide whether that review meets the definition. The official C-T2b judge has since merged (PR #43, merge 9cb8064, judged head 8918ff2) and records PASS on all 15 cells. B1 status stays reported-by-source, pending Wes's answer on whether the PR #42 amendment is in force. eval/contract.md Official verdict requires that any rule changed after results were seen has a Lab decision recorded there, and the contract still labels the 2026-12-07 amendment proposed. Rule 2: even an official C-T2b PASS would upgrade B1 only, never G4. Nothing is marked passed under contract v0.2.2 on this map."
       - "v0.2.8 update-order scope: schedule class (a), depends on Black's synchronous step as written. Status unchanged."
     formalization_delta: >
       See G4. The boundary is a property of this operator family; Black's own
@@ -554,7 +567,7 @@ claims:
       - "Modeling convenience: min_silence = 500, as the script ran (contract known mismatch 1). The s3.11.2 prose's 2000+ is reported as D7-paper and never scored."
       - "Modeling convenience: finite horizon of 5000 steps."
       - "Modeling convenience: N in {5, 10, ..., 40}, 20 seeds, and the classify_exhaustion predicate (fewer than half the agents expelled, at least one expulsion, min_silence as above)."
-      - "Modeling convenience: update order, all agents at once. In the pinned Black code (girard_2x2_v3.py at 89e7bbb), step_desire (line 310) and step_aggression_spread (line 368) compute every living agent's new values from the start-of-sub-step values and commit them together after the loop, and step (line 487) runs the phases in a fixed order. step_aggression_source (line 335) adds to aggression from desires only, so agent order does not matter within it. The B4 runs use run_unanimity_triggered in small_n_utils.py (line 99). That runner sets expulsion_threshold=None (line 130), so step_expulsion (line 433) returns at once and does not expel; expulsion is the runner's adaptive unanimity trigger, which marks the modal target not alive and zeros its aggression. This claim is not extended to sequential, asynchronous, or random-order update; no run under such an order is on the map."
+      - "Modeling convenience: update order, all agents at once. In the pinned Black code (girard_2x2_v3.py at 89e7bbb), step_desire (line 310) and step_aggression_spread (line 368) compute every living agent's new values from the start-of-sub-step values and commit them together after the loop, and step (line 487) runs the phases in a fixed order. step_aggression_source (line 335) adds to aggression from desires only, so agent order does not matter within it. The B4 runs use run_unanimity_triggered in small_n_utils.py (line 99). That runner sets expulsion_threshold=None (line 130), so step_expulsion (line 433) returns at once and does not expel; expulsion is the runner's adaptive unanimity trigger, which marks the modal target not alive and zeros aggression to and from it (it sets every living agent's aggression toward the target to 0 and the target's own outgoing aggression row to 0). This claim is not extended to sequential, asynchronous, or random-order update; no run under such an order is on the map."
     depends_on:
       - claim: G3
         origin: girard
@@ -869,6 +882,8 @@ claims:
     stands_in_for: G1
     statement: Under psi' = -C L[G_eps(psi)] psi with G_eps linking agents whose traits differ by at most eps, the network eventually freezes into a union of complete graphs. The dynamics are the stated differential equation, in which every agent's trait moves at once in continuous time.
     source: ["Rodriguez Caballero, 'Homophilic networks evolving by mimesis', arXiv 2008.05894 (2020), Theorem 1."]
+    assumptions:
+      - "Update order: continuous-time simultaneous evolution of all traits under the stated equation. Sequential, asynchronous, or random-order updating of traits is a different dynamical system and is not covered by Theorem 1 as stated here."
     counterexample: "Formal: a trajectory of the stated system that does not freeze into a union of complete graphs, or a confirmed gap in the proof at eq. (10) (see review flag). Not checked by the lab."
     review_flags:
       - "Eq. (10) in the proof writes the decay from t_0 where Lemma 2 gives it from the interval start t_k. This looks like a gap. A later Lean target, not M2."
@@ -879,8 +894,6 @@ claims:
       all traits evolve simultaneously in continuous time; other update
       schedules are not covered.
     status: reported-by-source
-    assumptions:
-      - "Update order: continuous-time simultaneous evolution of all traits under the stated equation. Sequential, asynchronous, or random-order updating of traits is a different dynamical system and is not covered by Theorem 1 as stated here."
 
   - id: O4
     title: Complex Mimetic Systems framework (Weigand)
@@ -917,7 +930,7 @@ claims:
       - "The Lean proof (period_at_most_2) covers finite simple graphs only (Mathlib SimpleGraph: undirected, no self-loops, no multi-edges)."
       - "Whether Goles-Olivos 1980 restricts the diagonal is unchecked."
       - "A different tie-breaking rule, a plurality rule, or a multi-valued label set is a different model; period at most 2 is not claimed for those from the opened sources."
-      - "Update order: sequential (one agent at a time), asynchronous, and random-order update are not covered by the period bound or by the K2 example. The K2 period-2 cycle (k2_state01_period_exactly_two: (0,1) goes to (1,0) and back) is a synchronous phenomenon. By hand: updating one vertex at a time on K2 from (0,1) reaches (1,1) or (0,0) after one flip, and both are fixed points. No sequential-update result is on this map; a Lean statement for another order would be a new claim, not this one."
+      - "Update order: sequential (one agent at a time), asynchronous, and random-order update are not covered by the period bound or by the K2 example. The K2 period-2 cycle (k2_state01_period_exactly_two: (0,1) goes to (1,0) and back) is a synchronous phenomenon. By hand: updating one vertex at a time on K2 from (0,1) reaches (1,1) or (0,0) after one flip, and both are fixed points. The sequential (one node at a time) results are a separate claim, O22."
     formalization_delta: >
       Relative to G4: discrete binary labels, not continuous hostility.
       Deterministic synchronous update, not a recruitment process whose
@@ -934,7 +947,8 @@ claims:
       theorem is about all-at-once update. Sequential or random-order
       update is a different dynamical system (the K2 cycle does not occur
       under one-at-a-time update) and is not covered. A proof or result
-      upgrades O5 only, never G4.
+      upgrades O5 only, never G4. The sequential results (PR #41 merge
+      93483a0) are recorded as O22, not here.
     lean:
       file: "lean/SackTheorem/MajorityImitation.lean, PR #34 merge 4fec3ca; formalization in PR #32 merge a2abd18; docstring note in PR #35 merge be3cadf"
       theorems:
@@ -1428,6 +1442,60 @@ claims:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
     status: locator-incomplete
 
+  - id: O22
+    title: Sequential majority imitation is eventually constant, and a fair schedule ends at a synchronous fixed point
+    priority: P2
+    milestone: later
+    kind: theorem
+    statement: >
+      On a finite simple graph with binary labels (Fin 2), where each node
+      adopts the bit held by a strict majority of its neighbors and keeps its
+      own label on a tie, under sequential update (one node per step, chosen
+      by a schedule sigma from the natural numbers to the nodes): (a) for
+      every schedule, the run is eventually constant; (b) for every schedule,
+      at most as many steps change the state as the graph has edges; (c) if
+      the schedule is fair (every node is chosen at infinitely many times),
+      the eventual state is a fixed point of the synchronous majority step.
+      Part (c) needs fairness: (a) alone does not say that the eventual state
+      of an unfair schedule is a synchronous fixed point.
+    source:
+      - "Lab Lean formalization: lean/SackTheorem/MajorityImitation.lean, sequential block, PR #41 merge 93483a0. Axiom pins in lean/SackTheorem/MajorityImitationAxiomAudit.lean: seqRun_eventually_constant, seqRun_fair_fixedPoint, and seqRun_changes_le_card_edges each depend only on propext, Classical.choice, and Quot.sound. lake build of the library and the audit succeeded on main 3c0be40."
+      - "Literature context only, from the Lean file header: the sequential Lyapunov argument of Goles-Chacc, Fogelman-Soulie and Pellegrin (1985). Not opened by the lab; no page number is cited."
+    assumptions:
+      - "The graph is finite and simple (Mathlib SimpleGraph: undirected, no self-loops, no multi-edges) and fixed."
+      - "Labels are binary: Fin 2."
+      - "The rule is strict majority of neighbors; on a tie (including a node with no neighbors) the node keeps its own label."
+      - "Update order: sequential, one node per step, by a schedule sigma: one-at-a-time. Part (a) and part (b) allow any schedule, including one that repeats nodes, skips nodes, or is unfair. Part (c) also requires the schedule to be fair (isFairSchedule)."
+      - "The bound in (b) counts steps that change the state, not the time until the run is constant; an unfair schedule can leave the state unchanged for arbitrarily long stretches."
+    counterexample: >
+      A sequential schedule on a finite simple graph under this rule whose
+      run never becomes constant, or has more changing steps than edges; or
+      a fair sequential schedule whose eventual state is not a fixed point
+      of the synchronous step.
+    formalization_delta: >
+      Relative to G4: the same drops as O5 (discrete binary labels,
+      deterministic majority, no objects or rivalry stage, no multiplying
+      attraction, no scapegoat mechanism). Schedule: one node at a time.
+      O5's period bound and the K2 2-cycle (k2_state01_period_exactly_two)
+      are synchronous only; under one-at-a-time update the run is eventually
+      constant. The synchronous fixed point in (c) is isFixedPoint, defined
+      vertex by vertex as for all v, step G s v = s v. Second Brain has not
+      mapped either update schedule to Girard, so this claim does not rank
+      the schedules by fidelity to Girard. This is a property of this majority
+      model only. A proof upgrades O22 only, never G4 or any G claim.
+    lean:
+      file: "lean/SackTheorem/MajorityImitation.lean, sequential block, PR #41 merge 93483a0"
+      theorems:
+        - "seqRun_eventually_constant (proved, PR #41 merge 93483a0): for every schedule sigma, there is T such that seqRun G s0 sigma t = seqRun G s0 sigma T for all t at least T. Schedule: sequential, one node per step, arbitrary schedule."
+        - "seqRun_changes_le_card_edges (proved, PR #41 merge 93483a0): there is a finite set of times t with seqRun at t+1 different from seqRun at t exactly on that set, and its cardinality is at most G.edgeFinset.card. Schedule: sequential, arbitrary schedule."
+        - "seqRun_fair_fixedPoint (proved, PR #41 merge 93483a0): if isFairSchedule sigma, there is a state s with isFixedPoint G s such that the run equals s from some T on. Schedule: sequential and fair."
+      check: "lean/SackTheorem/MajorityImitationAxiomAudit.lean pins the three theorems to [propext, Classical.choice, Quot.sound]; lake build of the audit succeeded on main 3c0be40."
+    stands_in_for: G4
+    review_flags:
+      - "Separate claim rather than a clause on O5: O5 is the synchronous period bound, its own v0.2.8 assumption says a Lean statement for another order would be a new claim, and lean/README.md and PR #41 say the sequential theorems are not claim O5."
+      - "v0.2.9: status records the Lean proof of this sequential claim only. It is not a contract result and says nothing about G4. Whether the Lead wants O22 is a merge decision."
+    status: proved-in-lean
+
   - id: L1
     title: Under strict majority, no count-based rule can start the snowball from an undifferentiated crisis
     priority: P0
@@ -1567,3 +1635,5 @@ changelog:
   - "2026-12-06 v0.2.7 nits: the first v0.2.7 changelog line now says the Lead's review of v0.2.6 at main 50d0a54, with no private lab filename. G6's durability window must be fixed and labeled before the outcome is scored. The Hoover (2009) source now quotes the vault exactly ('what they thought the god was teaching') and keeps the lead-in that ties sacrifice to believed guilt. C-composite scores B1 only on N = 50, 100, 200 (the C-T2b half); a failure at N = 5 to 40 is not a counterexample to B1 and belongs to B1c. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-06 v0.2.8: update-order scope fix, from Mimetic Reviewer's Lean review. Every claim was classified by the update schedule its Lean or simulation source actually uses: (a) depends on synchronous update, all agents at once: O5, O3, B1, B2, B3, B4, L2 (O7 already names its schedules). (b) order independent because the claim is about fixed points: O6 (existence of the split fixed points), L1 (T1 and T2). (c) no schedule involved: G1 to G7, S1 to S4, O4, O12, O13, O14, O18, O19, O20, O21, W1. (d) unclear, review flag added: S5, O1, O2, O8, O9, O10, O11, O15, O16, O17. The a-class claims now say all agents update at once in statement, assumptions, and formalization_delta, and say sequential, asynchronous, and random-order update are not covered. The K2 period-2 cycle and every split-versus-unanimous frequency are synchronous results. G4 delta carries the same scope for the O5 and O6 readings. README rule 7 added: a dynamic claim names its update schedule. Scope narrowing only: no status changed, no G claim changed status, no new pass, claim count unchanged at 40. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-06 v0.2.8 review: follow-up on Reviewer's read of PR #40 at ec25a1f. L1 source tags the measured 9 of 54, 44 of 924, and 265 of 29,680 counts as synchronous-update trajectory counts. B4's update-order note is a complete sentence: run_unanimity_triggered sets expulsion_threshold=None (small_n_utils.py line 130), so step_expulsion does not expel; the adaptive trigger does. README rule 7 now requires 'schedule unknown' in review_flags until the source is read, and the (d) claims carry that phrase. O3 formalization_delta uses 'Update order:' and describes the dynamics as continuous-time simultaneous, not synchronous. O6: 8,679 of 21,504 at n = 5 and 510,239 of 1,750,000 at n = 6 are the archived synchronous trajectory counts in eval/enumeration/REPORT.md; 3,076 of 3,360 remains in the v0.2.5 flag but is not in REPORT.md and is not cited as a result. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
+  - "2026-12-07 v0.2.9: B1 points to the C-T2b incomplete-cell rule in eval/contract.md (section C-T2b, PR #42 merge c4e82da): an incomplete cell is INCOMPLETE with no verdict; B1 cannot get an official PASS while any of the 15 cells is INCOMPLETE; a complete cell that misses its published count, or a complete gamma 1.05 cell whose median t95 is inconsistent under rule A, is FAIL, and INCOMPLETE elsewhere does not hide it. B1 status stays reported-by-source; the official C-T2b judge is in open PR #43. The M1 milestone block in this file no longer says the v0.2.1 decision is pending or that C-T2b has no judge anywhere, and no longer says the ROADMAP M1 row omits C-T2b. New claim O22: sequential majority imitation (PR #41 merge 93483a0), one node at a time: every schedule is eventually constant, at most as many steps change the state as the graph has edges, and a fair schedule ends at a synchronous fixed point. O22 is proved-in-lean for that sequential claim only. O5 points to O22 and keeps the K2 2-cycle as synchronous only. Leftovers from PR #40: the first v0.2.8 changelog line lists O3 under class (a) depends on synchronous update, but O3 is continuous-time simultaneous, not synchronous; B4 now says the adaptive trigger zeros aggression to and from the expelled agent; O3 assumptions moved to sit after source, before counterexample, as in the other O claims that have assumptions. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
+  - "2026-12-07 v0.2.9 update: main merged into this branch (main 9cb8064, PR #43 official C-T2b judge). The pending-PR-#43 wording in B1 and the M1 milestone block, and in the ROADMAP M1 row, now records the merged judge output eval/judge/table2b-result.json (judged head 8918ff2): verdict PASS, 15 PASS, 0 FAIL, 0 INCOMPLETE, nothing provisional. eval/judge/README.md calls it the official run; eval/contract.md Current results still says C-T2b has no official verdict yet. Whether the output is an official verdict under the contract's Official verdict condition (3), and whether the PR #42 amendment is in force, waits on Wes's answer. B1 status stays reported-by-source. O22 kept as its own claim, with O5 linking to it. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
