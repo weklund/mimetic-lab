@@ -39,7 +39,7 @@ from judge_table2 import (PINNED_SHA, SERIES_1D, SERIES_NESTED, _display_path, _
                           check_series, clopper_pearson, consistent_with_printed, load_json_strict,
                           read_bytes, time_to_95, write_result_atomic)
 
-JUDGE_VERSION = "0.1.0"
+JUDGE_VERSION = "0.1.1"
 CONTRACT = "eval contract v0.2.2 with the 2026-12-07 B1 decisions, C-T2b"
 ACCEPTED_TRACE_VERSIONS = ("0.2", "0.2.1", "0.2.2")
 
@@ -331,9 +331,9 @@ def rule_a_half_unit_notes(cells, spec):
     An exact half unit is the only place rule A loosens a single rounding rule: the reproduced
     median sits halfway between two neighboring printed integers, so it matches both of them.
     Black's script prints f"{np.median(converged):.0f}" at the pinned SHA, which is half-even,
-    so 98.5 prints as 98 and 102.5 prints as 102. The judge accepts those medians for the
-    printed 98 and 102 only through rule A's half-unit clause, not because they are an exact
-    match under that one rounding rule.
+    so 98.5 prints as 98 and 102.5 prints as 102, as in the paper's Table 2b. The judge also
+    accepts those medians for the printed 98 and 102 through rule A's half-unit clause. Known
+    mismatch 3 shows the same half-even behavior for Table 2 only.
     """
     notes = []
     for c in cells:
@@ -350,9 +350,10 @@ def rule_a_half_unit_notes(cells, spec):
                 script_text=c.get("median_t95_script_text"),
                 detail=(
                     f"N={c['N']} gamma={c['gamma']}: {med} is an exact half unit from {pub}. "
-                    f"It matches {pub} under round-half-even, which is what Black's script prints "
-                    f"(f\"{{np.median(converged):.0f}}\" at the pinned SHA) and what the paper's integers "
-                    f"follow (known mismatch 3), and it passes under rule A's half-unit acceptance. "
+                    f"It matches {pub} under round-half-even, which is what Black's Table 2b script "
+                    f"prints (f\"{{np.median(converged):.0f}}\" at the pinned SHA), and the paper's Table 2b "
+                    f"integer {pub} agrees with that. The same holds for Table 2 (known mismatch 3). "
+                    f"It also passes under rule A's half-unit acceptance. "
                     f"It would not match under round-half-up. Rule A was written after the C-T2 run "
                     f"(v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, "
                     f"after C-T2b results were seen."

@@ -11,6 +11,9 @@ exception produces a FAIL result. The result is written atomically.
 Usage:
     python3 judge_table10.py [TRACE_DIR] [OUT_JSON]
 
+Overall verdict precedence: FAIL, then INCOMPLETE, then PASS. FAIL beats INCOMPLETE,
+and PASS only when every cell passes and there are no issues.
+
 Exit status is 0 on PASS and 1 on FAIL or INCOMPLETE.
 """
 import hashlib
@@ -27,7 +30,7 @@ from judge_common import (
     check_events_prefix, check_viability_evidence, load_series
 )
 
-JUDGE_VERSION = "0.2.2"
+JUDGE_VERSION = "0.2.2.1"
 CONTRACT = "eval contract v0.2.2, C-T10"
 ACCEPTED_TRACE_VERSIONS = ("0.2", "0.2.1", "0.2.2")
 
@@ -654,6 +657,8 @@ def judge(trace_dir):
     elif all_pass and not all_issues:
         verdict = "PASS"
     else:
+        # Fail closed. PASS is only the branch above: every cell passes and there are no
+        # issues. Anything that reaches here is not that, so it is FAIL.
         verdict = "FAIL"
     
     return {
