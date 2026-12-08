@@ -23,7 +23,7 @@
    "reproduced_median": 98.5,
    "published_median": 98,
    "script_text": "98",
-   "detail": "N=100 gamma=1.05: the reproduced median is 98.5, an exact half unit from the published 98. It PASSes only because rule A accepts both neighboring printed integers at an exact half unit, not because 98.5 is an exact match to 98 under any single rounding rule. Black's script prints f\"{np.median(converged):.0f}\" at the pinned SHA (half-even), so 98.5 prints as 98. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen."
+   "detail": "N=100 gamma=1.05: 98.5 is an exact half unit from 98. It matches 98 under round-half-even, which is what Black's script prints (f\"{np.median(converged):.0f}\" at the pinned SHA) and what the paper's integers follow (known mismatch 3), and it passes under rule A's half-unit acceptance. It would not match under round-half-up. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen."
   },
   {
    "kind": "rule_a_half_unit",
@@ -32,7 +32,7 @@
    "reproduced_median": 102.5,
    "published_median": 102,
    "script_text": "102",
-   "detail": "N=200 gamma=1.05: the reproduced median is 102.5, an exact half unit from the published 102. It PASSes only because rule A accepts both neighboring printed integers at an exact half unit, not because 102.5 is an exact match to 102 under any single rounding rule. Black's script prints f\"{np.median(converged):.0f}\" at the pinned SHA (half-even), so 102.5 prints as 102. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen."
+   "detail": "N=200 gamma=1.05: 102.5 is an exact half unit from 102. It matches 102 under round-half-even, which is what Black's script prints (f\"{np.median(converged):.0f}\" at the pinned SHA) and what the paper's integers follow (known mismatch 3), and it passes under rule A's half-unit acceptance. It would not match under round-half-up. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen."
   }
  ],
  "cells": [

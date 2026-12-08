@@ -349,12 +349,11 @@ def rule_a_half_unit_notes(cells, spec):
                 published_median=pub,
                 script_text=c.get("median_t95_script_text"),
                 detail=(
-                    f"N={c['N']} gamma={c['gamma']}: the reproduced median is {med}, an exact half unit "
-                    f"from the published {pub}. It PASSes only because rule A accepts both neighboring "
-                    f"printed integers at an exact half unit, not because {med} is an exact match to {pub} "
-                    f"under any single rounding rule. Black's script prints "
-                    f"f\"{{np.median(converged):.0f}}\" at the pinned SHA (half-even), so {med} prints as "
-                    f"{c.get('median_t95_script_text')}. Rule A was written after the C-T2 run "
+                    f"N={c['N']} gamma={c['gamma']}: {med} is an exact half unit from {pub}. "
+                    f"It matches {pub} under round-half-even, which is what Black's script prints "
+                    f"(f\"{{np.median(converged):.0f}}\" at the pinned SHA) and what the paper's integers "
+                    f"follow (known mismatch 3), and it passes under rule A's half-unit acceptance. "
+                    f"It would not match under round-half-up. Rule A was written after the C-T2 run "
                     f"(v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, "
                     f"after C-T2b results were seen."
                 ),

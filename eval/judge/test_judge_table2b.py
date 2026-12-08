@@ -282,7 +282,7 @@ class RuleA(unittest.TestCase):
 
 
     def test_half_unit_pass_is_recorded_in_notes(self):
-        # 98.5 vs published 98: PASS only through rule A's half-unit clause.
+        # 98.5 vs published 98: exact half unit; matches under half-even, not under half-up.
         seeds = (42, 1042)
         spec = J.Table2bSpec(ns=(100,), gammas=(1.05,), seeds=seeds, n_steps=STEPS, k_by_n={100: 12},
                              pub={(100, 1.05): (2, 98)})
@@ -294,7 +294,9 @@ class RuleA(unittest.TestCase):
         self.assertEqual(len(notes), 1)
         self.assertEqual(notes[0]["kind"], "rule_a_half_unit")
         self.assertEqual((notes[0]["N"], notes[0]["reproduced_median"], notes[0]["published_median"]), (100, 98.5, 98))
-        self.assertIn("only because rule A", notes[0]["detail"])
+        self.assertIn("exact half unit from 98", notes[0]["detail"])
+        self.assertIn("round-half-even", notes[0]["detail"])
+        self.assertIn("would not match under round-half-up", notes[0]["detail"])
         self.assertIn("v0.2.1, 2026-11-11", notes[0]["detail"])
         self.assertIn("PR #42", notes[0]["detail"])
         # An exact match is not a half-unit note.

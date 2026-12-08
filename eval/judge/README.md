@@ -34,7 +34,7 @@ The result file is strict JSON (no NaN or Infinity). Fields other tools may rely
 | `cells` | One object per published row: `gamma`, `k`, `published_k`, `cell_pass`, `checks`, medians under each rounding rule, computed and published values, `expected_script_row`, `script_row_diff`, Clopper-Pearson interval (report only), and per-trial values |
 | `issues` | List of `{code, where, t, detail}`. `code` is stable and listed below; `where` is the trial id or null; `t` is the step or null; `detail` is human-readable and may change wording. |
 | `paper_vs_script_notes` | Reported paper-versus-script differences (known mismatch 3) |
-| `notes` | C-T2b: when a published median PASSes only because rule A accepts an exact half unit |
+| `notes` | C-T2b: when a published median sits at an exact half unit from the printed integer |
 | `trial_file_sha256` | SHA-256 of every trial file read |
 | `fatal_error` | Present only when the judge could not run |
 
@@ -88,7 +88,7 @@ Exit status 0 is PASS, 1 is FAIL, 2 is INCOMPLETE. The spec is multi-N: 15 cells
 - `SHA256SUMS` must cover and match `manifest.json`, `script_stdout.txt` and every trial file (`archive.hash`). The saved stdout is compared row by row for cells with no incomplete seed or rerun. A missing `SHA256SUMS` or `script_stdout.txt` is listed in `provisional`.
 
 
-The official run in `table2b-result.json` is PASS on all 15 cells. The 2026-11-12 "C-T2b PASS" had no script in this repo and is not official. The N=100 and N=200 medians at gamma 1.05 are 98.5 and 102.5. They PASS only because rule A accepts both neighboring printed integers at an exact half unit, not because 98.5 is an exact match to the printed 98, or 102.5 to 102, under any single rounding rule. Black's script prints `f"{np.median(converged):.0f}"` at the pinned SHA, which is half-even, so 98.5 prints as 98 and 102.5 prints as 102. The judge accepts 98.5 for printed 98, and 102.5 for printed 102, only through rule A's half-unit clause. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen. The judge emits this in the result's `notes` field. The gamma 1.05 median is a required part of the C-T2b pass condition, not a judgment call.
+The official run in `table2b-result.json` is PASS on all 15 cells. The 2026-11-12 "C-T2b PASS" had no script in this repo and is not official. The N=100 and N=200 medians at gamma 1.05 are 98.5 and 102.5. 98.5 is an exact half unit from 98. It matches 98 under round-half-even, which is what Black's script prints (`f"{np.median(converged):.0f}"` at the pinned SHA) and what the paper's integers follow (known mismatch 3), and it passes under rule A's half-unit acceptance. It would not match under round-half-up. The same is true of 102.5 and 102. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen. The judge emits this in the result's `notes` field. The gamma 1.05 median is a required part of the C-T2b pass condition, not a judgment call.
 
 Issue codes it adds to the table above: `ensemble.trial_files` (manifest.trial_ids differs from the files), `archive.hash` (SHA256SUMS does not match or cover the files), `v022.rerun_invalid` (a rerun of a complete trial, with no original, or naming the wrong original). A second labeled rerun fails as `trial.metadata`, because a rerun's id is fixed. `v022.incomplete` and `v022.determinism` do not make the result FAIL by themselves; every other code does.
 
