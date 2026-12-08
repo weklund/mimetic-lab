@@ -642,7 +642,12 @@ def judge(trace_dir):
     non_critical_codes = {"v022.incomplete", "v022.determinism"}
     has_critical_issues = any(i["code"] not in non_critical_codes for i in all_issues)
     
-    if has_critical_issues or not all_cells_present:
+    # A complete cell can miss its published count without raising an issue, so the
+    # cell verdicts decide the overall verdict: any FAIL cell makes the overall FAIL,
+    # even when another cell is INCOMPLETE. INCOMPLETE only when no cell fails.
+    any_cell_fail = any(c.verdict() == "FAIL" for c in cells.values())
+
+    if has_critical_issues or not all_cells_present or any_cell_fail:
         verdict = "FAIL"
     elif any_incomplete:
         verdict = "INCOMPLETE"

@@ -2093,5 +2093,118 @@ class Table10EventsPrefix(unittest.TestCase):
         self.assertIn("viability.expulsion_steps", mismatches)
 
 
+def _truncate_trial(tr, n=5):
+    """Make a fixture trial incomplete (timed_out and short series)."""
+    tr["timed_out"] = True
+    tr["steps_completed"] = n
+    for key in tr["series"]:
+        tr["series"][key] = tr["series"][key][:n]
+
+
+def _cell(result, key):
+    return next(c for c in result["cells"]
+                if (c["variant"], c["gamma"], c["N"]) == key)
+
+
+class Table10IncompleteDoesNotMaskFail(unittest.TestCase):
+    """Contract v0.2.2: an INCOMPLETE cell has no verdict, but it must not hide a
+    FAIL in another, complete cell, nor a missing/extra cell or seed."""
+
+    INCOMPLETE_CELL = ("AC", 1.05, 5)
+    MISMATCH_CELL = ("AC", 1.05, 10)   # published 75% = 15/20
+    INCOMPLETE_ID = "table10-g1.05-N5-vAC-s42"
+    FLIP_ID = "table10-g1.05-N10-vAC-s19042"  # non-generative in the fixture
+
+    def _with_incomplete(self):
+        manifest, trials = make_ensemble_full()
+        _truncate_trial(trials[self.INCOMPLETE_ID])
+        return manifest, trials
+
+    def _flip_mismatch_cell(self, trials):
+        self.assertFalse(trials[self.FLIP_ID]["viability"]["generative"])
+        trials[self.FLIP_ID] = make_trial("AC", 1.05, 10, 19042, generative=True)
+
+    @patch_n_steps(8)
+    def test_complete_cell_count_mismatch_alone_fails(self):
+        manifest, trials = make_ensemble_full()
+        self._flip_mismatch_cell(trials)
+        result, code = run_judge_on(manifest, trials)
+        self.assertEqual(_cell(result, self.MISMATCH_CELL)["verdict"], "FAIL")
+        self.assertEqual(result["verdict"], "FAIL")
+        self.assertEqual(code, 1)
+
+    @patch_n_steps(8)
+    def test_incomplete_cell_does_not_mask_complete_cell_count_mismatch(self):
+        manifest, trials = self._with_incomplete()
+        self._flip_mismatch_cell(trials)
+        result, code = run_judge_on(manifest, trials)
+
+        incomplete = _cell(result, self.INCOMPLETE_CELL)
+        self.assertEqual(incomplete["verdict"], "INCOMPLETE")
+        self.assertEqual(incomplete["n_incomplete"], 1)
+
+        mismatch = _cell(result, self.MISMATCH_CELL)
+        self.assertEqual(mismatch["n_complete"], 20)
+        self.assertEqual(mismatch["n_incomplete"], 0)
+        self.assertEqual(mismatch["computed_percent"], 80)
+        self.assertEqual(mismatch["published_percent"], 75)
+        self.assertEqual(mismatch["verdict"], "FAIL")
+
+        self.assertEqual(result["verdict"], "FAIL",
+                         "a complete cell that misses its published count must FAIL "
+                         "overall even when another cell is INCOMPLETE")
+        self.assertEqual(code, 1)
+
+    @patch_n_steps(8)
+    def test_incomplete_cell_alone_is_incomplete(self):
+        manifest, trials = self._with_incomplete()
+        result, _ = run_judge_on(manifest, trials)
+        self.assertEqual(_cell(result, self.INCOMPLETE_CELL)["verdict"], "INCOMPLETE")
+        self.assertEqual(result["verdict"], "INCOMPLETE")
+
+    @patch_n_steps(8)
+    def test_incomplete_cell_does_not_mask_missing_cell(self):
+        manifest, trials = self._with_incomplete()
+        for k in [k for k, tr in trials.items()
+                  if (tr["variant"], tr["gamma"], tr["N"]) == ("RA", 2.0, 40)]:
+            del trials[k]
+        manifest["trial_ids"] = sorted(trials)
+        result, _ = run_judge_on(manifest, trials)
+        self.assertEqual(result["verdict"], "FAIL")
+        self.assertFalse(result["checks"]["all_48_cells_present"])
+
+    @patch_n_steps(8)
+    def test_incomplete_cell_does_not_mask_missing_seed(self):
+        manifest, trials = self._with_incomplete()
+        del trials["table10-g1.50-N20-vRA-s42"]
+        manifest["trial_ids"] = sorted(trials)
+        result, _ = run_judge_on(manifest, trials)
+        self.assertEqual(result["verdict"], "FAIL")
+        self.assertTrue(any(i["code"] == "ensemble.cells" and "missing seeds" in i["detail"]
+                            for i in result["issues"]))
+
+    @patch_n_steps(8)
+    def test_incomplete_cell_does_not_mask_extra_unexpected_seed(self):
+        manifest, trials = self._with_incomplete()
+        extra = make_trial("RA", 1.5, 20, 7)
+        trials[extra["trial_id"]] = extra
+        manifest["trial_ids"] = sorted(trials)
+        result, _ = run_judge_on(manifest, trials)
+        self.assertEqual(result["verdict"], "FAIL")
+        self.assertTrue(any(i["code"] == "ensemble.cells" and "unexpected seeds" in i["detail"]
+                            for i in result["issues"]))
+
+    @patch_n_steps(8)
+    def test_incomplete_cell_does_not_mask_unpublished_cell(self):
+        manifest, trials = self._with_incomplete()
+        extra = make_trial("AC", 3.0, 5, 42)
+        trials[extra["trial_id"]] = extra
+        manifest["trial_ids"] = sorted(trials)
+        result, _ = run_judge_on(manifest, trials)
+        self.assertEqual(result["verdict"], "FAIL")
+        self.assertTrue(any(i["code"] == "ensemble.cells" and "not in published" in i["detail"]
+                            for i in result["issues"]))
+
+
 if __name__ == "__main__":
     unittest.main()
