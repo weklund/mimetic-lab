@@ -1,0 +1,2818 @@
+{
+ "judge": "judge_table2b.py",
+ "judge_version": "0.1.0",
+ "contract": "eval contract v0.2.2 with the 2026-12-07 B1 decisions, C-T2b",
+ "trace_dir": "eval/traces/v0.2/table2b",
+ "pinned_sha": "89e7bbb57db62e3c830a8ca672a0805080df3970",
+ "manifest_sha": "89e7bbb57db62e3c830a8ca672a0805080df3970",
+ "n_trials": 300,
+ "verdict": "PASS",
+ "provisional": [],
+ "counts": {
+  "PASS": 15,
+  "FAIL": 0,
+  "INCOMPLETE": 0
+ },
+ "statement": "A C-T2b PASS is a judgment that Black's model at the pinned SHA reproduces the published Table 2b counts. It is not a claim about Girard.",
+ "verdict_basis": "Cell: PASS, FAIL or INCOMPLETE vs the published count (and the gamma 1.05 median under rule A). Overall: FAIL beats INCOMPLETE; PASS only if all cells PASS.",
+ "notes": [
+  {
+   "kind": "rule_a_half_unit",
+   "N": 100,
+   "gamma": 1.05,
+   "reproduced_median": 98.5,
+   "published_median": 98,
+   "script_text": "98",
+   "detail": "N=100 gamma=1.05: 98.5 is an exact half unit from 98. It matches 98 under round-half-even, which is what Black's script prints (f\"{np.median(converged):.0f}\" at the pinned SHA) and what the paper's integers follow (known mismatch 3), and it passes under rule A's half-unit acceptance. It would not match under round-half-up. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen."
+  },
+  {
+   "kind": "rule_a_half_unit",
+   "N": 200,
+   "gamma": 1.05,
+   "reproduced_median": 102.5,
+   "published_median": 102,
+   "script_text": "102",
+   "detail": "N=200 gamma=1.05: 102.5 is an exact half unit from 102. It matches 102 under round-half-even, which is what Black's script prints (f\"{np.median(converged):.0f}\" at the pinned SHA) and what the paper's integers follow (known mismatch 3), and it passes under rule A's half-unit acceptance. It would not match under round-half-up. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen."
+  }
+ ],
+ "cells": [
+  {
+   "N": 50,
+   "gamma": 1.01,
+   "n": 20,
+   "published_k": 0,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 0,
+   "k_match": true,
+   "median_t95_np": null,
+   "median_t95_script_text": "--",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s42",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s1042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s2042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s3042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s4042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s5042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s6042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s7042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s8042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s9042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s10042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s11042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s12042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s13042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s14042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s15042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s16042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s17042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s18042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N50-vAC-s19042",
+     "t95": null,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 50,
+   "gamma": 1.02,
+   "n": 20,
+   "published_k": 2,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 2,
+   "k_match": true,
+   "median_t95_np": 352.5,
+   "median_t95_script_text": "352",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.012348527170294832,
+    0.3169827140190823
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s42",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s1042",
+     "t95": 421,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s2042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s3042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s4042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s5042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s6042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s7042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s8042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s9042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s10042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s11042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s12042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s13042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s14042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s15042",
+     "t95": 284,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s16042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s17042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s18042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N50-vAC-s19042",
+     "t95": null,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 50,
+   "gamma": 1.03,
+   "n": 20,
+   "published_k": 18,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 18,
+   "k_match": true,
+   "median_t95_np": 192.0,
+   "median_t95_script_text": "192",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.6830172859809176,
+    0.9876514728297052
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s42",
+     "t95": 177,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s1042",
+     "t95": 74,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s2042",
+     "t95": 342,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s3042",
+     "t95": 575,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s4042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s5042",
+     "t95": 305,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s6042",
+     "t95": 474,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s7042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s8042",
+     "t95": 213,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s9042",
+     "t95": 193,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s10042",
+     "t95": 80,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s11042",
+     "t95": 423,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s12042",
+     "t95": 137,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s13042",
+     "t95": 663,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s14042",
+     "t95": 164,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s15042",
+     "t95": 105,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s16042",
+     "t95": 191,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s17042",
+     "t95": 279,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s18042",
+     "t95": 166,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N50-vAC-s19042",
+     "t95": 159,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 50,
+   "gamma": 1.04,
+   "n": 20,
+   "published_k": 20,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 20,
+   "k_match": true,
+   "median_t95_np": 112.0,
+   "median_t95_script_text": "112",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.8315665290169145,
+    1.0
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s42",
+     "t95": 108,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s1042",
+     "t95": 59,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s2042",
+     "t95": 118,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s3042",
+     "t95": 253,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s4042",
+     "t95": 159,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s5042",
+     "t95": 159,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s6042",
+     "t95": 220,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s7042",
+     "t95": 155,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s8042",
+     "t95": 109,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s9042",
+     "t95": 115,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s10042",
+     "t95": 57,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s11042",
+     "t95": 230,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s12042",
+     "t95": 67,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s13042",
+     "t95": 178,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s14042",
+     "t95": 70,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s15042",
+     "t95": 71,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s16042",
+     "t95": 108,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s17042",
+     "t95": 169,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s18042",
+     "t95": 96,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N50-vAC-s19042",
+     "t95": 97,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 50,
+   "gamma": 1.05,
+   "n": 20,
+   "published_k": 20,
+   "published_med_t95": 88,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 20,
+   "k_match": true,
+   "median_t95_np": 88.0,
+   "median_t95_script_text": "88",
+   "median_t95_consistent_with_paper": true,
+   "clopper_pearson_95": [
+    0.8315665290169145,
+    1.0
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s42",
+     "t95": 87,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s1042",
+     "t95": 50,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s2042",
+     "t95": 89,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s3042",
+     "t95": 145,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s4042",
+     "t95": 116,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s5042",
+     "t95": 324,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s6042",
+     "t95": 223,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s7042",
+     "t95": 117,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s8042",
+     "t95": 80,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s9042",
+     "t95": 87,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s10042",
+     "t95": 45,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s11042",
+     "t95": 184,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s12042",
+     "t95": 55,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s13042",
+     "t95": 110,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s14042",
+     "t95": 58,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s15042",
+     "t95": 56,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s16042",
+     "t95": 93,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s17042",
+     "t95": 123,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s18042",
+     "t95": 81,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N50-vAC-s19042",
+     "t95": 75,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 100,
+   "gamma": 1.01,
+   "n": 20,
+   "published_k": 0,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 0,
+   "k_match": true,
+   "median_t95_np": null,
+   "median_t95_script_text": "--",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s42",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s1042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s2042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s3042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s4042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s5042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s6042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s7042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s8042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s9042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s10042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s11042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s12042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s13042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s14042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s15042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s16042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s17042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s18042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N100-vAC-s19042",
+     "t95": null,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 100,
+   "gamma": 1.02,
+   "n": 20,
+   "published_k": 0,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 0,
+   "k_match": true,
+   "median_t95_np": null,
+   "median_t95_script_text": "--",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s42",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s1042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s2042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s3042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s4042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s5042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s6042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s7042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s8042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s9042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s10042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s11042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s12042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s13042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s14042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s15042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s16042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s17042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s18042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N100-vAC-s19042",
+     "t95": null,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 100,
+   "gamma": 1.03,
+   "n": 20,
+   "published_k": 20,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 20,
+   "k_match": true,
+   "median_t95_np": 298.5,
+   "median_t95_script_text": "298",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.8315665290169145,
+    1.0
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s42",
+     "t95": 302,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s1042",
+     "t95": 452,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s2042",
+     "t95": 300,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s3042",
+     "t95": 533,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s4042",
+     "t95": 208,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s5042",
+     "t95": 346,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s6042",
+     "t95": 136,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s7042",
+     "t95": 336,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s8042",
+     "t95": 334,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s9042",
+     "t95": 297,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s10042",
+     "t95": 246,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s11042",
+     "t95": 303,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s12042",
+     "t95": 123,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s13042",
+     "t95": 158,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s14042",
+     "t95": 259,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s15042",
+     "t95": 319,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s16042",
+     "t95": 419,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s17042",
+     "t95": 210,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s18042",
+     "t95": 280,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N100-vAC-s19042",
+     "t95": 155,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 100,
+   "gamma": 1.04,
+   "n": 20,
+   "published_k": 20,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 20,
+   "k_match": true,
+   "median_t95_np": 140.5,
+   "median_t95_script_text": "140",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.8315665290169145,
+    1.0
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s42",
+     "t95": 148,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s1042",
+     "t95": 180,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s2042",
+     "t95": 90,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s3042",
+     "t95": 194,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s4042",
+     "t95": 125,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s5042",
+     "t95": 142,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s6042",
+     "t95": 89,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s7042",
+     "t95": 148,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s8042",
+     "t95": 177,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s9042",
+     "t95": 174,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s10042",
+     "t95": 142,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s11042",
+     "t95": 123,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s12042",
+     "t95": 84,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s13042",
+     "t95": 101,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s14042",
+     "t95": 131,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s15042",
+     "t95": 241,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s16042",
+     "t95": 160,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s17042",
+     "t95": 139,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s18042",
+     "t95": 133,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N100-vAC-s19042",
+     "t95": 91,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 100,
+   "gamma": 1.05,
+   "n": 20,
+   "published_k": 20,
+   "published_med_t95": 98,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 20,
+   "k_match": true,
+   "median_t95_np": 98.5,
+   "median_t95_script_text": "98",
+   "median_t95_consistent_with_paper": true,
+   "clopper_pearson_95": [
+    0.8315665290169145,
+    1.0
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s42",
+     "t95": 104,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s1042",
+     "t95": 175,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s2042",
+     "t95": 67,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s3042",
+     "t95": 122,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s4042",
+     "t95": 101,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s5042",
+     "t95": 97,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s6042",
+     "t95": 69,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s7042",
+     "t95": 108,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s8042",
+     "t95": 135,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s9042",
+     "t95": 122,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s10042",
+     "t95": 93,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s11042",
+     "t95": 83,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s12042",
+     "t95": 63,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s13042",
+     "t95": 80,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s14042",
+     "t95": 96,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s15042",
+     "t95": 99,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s16042",
+     "t95": 116,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s17042",
+     "t95": 154,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s18042",
+     "t95": 98,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N100-vAC-s19042",
+     "t95": 71,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 200,
+   "gamma": 1.01,
+   "n": 20,
+   "published_k": 0,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 0,
+   "k_match": true,
+   "median_t95_np": null,
+   "median_t95_script_text": "--",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s42",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s1042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s2042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s3042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s4042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s5042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s6042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s7042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s8042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s9042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s10042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s11042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s12042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s13042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s14042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s15042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s16042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s17042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s18042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.01-N200-vAC-s19042",
+     "t95": null,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 200,
+   "gamma": 1.02,
+   "n": 20,
+   "published_k": 0,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 0,
+   "k_match": true,
+   "median_t95_np": null,
+   "median_t95_script_text": "--",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.0,
+    0.1684334709830853
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s42",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s1042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s2042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s3042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s4042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s5042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s6042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s7042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s8042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s9042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s10042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s11042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s12042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s13042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s14042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s15042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s16042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s17042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s18042",
+     "t95": null,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.02-N200-vAC-s19042",
+     "t95": null,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 200,
+   "gamma": 1.03,
+   "n": 20,
+   "published_k": 20,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 20,
+   "k_match": true,
+   "median_t95_np": 271.0,
+   "median_t95_script_text": "271",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.8315665290169145,
+    1.0
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s42",
+     "t95": 267,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s1042",
+     "t95": 218,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s2042",
+     "t95": 207,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s3042",
+     "t95": 275,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s4042",
+     "t95": 158,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s5042",
+     "t95": 336,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s6042",
+     "t95": 312,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s7042",
+     "t95": 199,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s8042",
+     "t95": 220,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s9042",
+     "t95": 206,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s10042",
+     "t95": 291,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s11042",
+     "t95": 277,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s12042",
+     "t95": 340,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s13042",
+     "t95": 148,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s14042",
+     "t95": 351,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s15042",
+     "t95": 262,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s16042",
+     "t95": 481,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s17042",
+     "t95": 215,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s18042",
+     "t95": 335,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.03-N200-vAC-s19042",
+     "t95": 308,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 200,
+   "gamma": 1.04,
+   "n": 20,
+   "published_k": 20,
+   "published_med_t95": null,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 20,
+   "k_match": true,
+   "median_t95_np": 139.0,
+   "median_t95_script_text": "139",
+   "median_t95_consistent_with_paper": null,
+   "clopper_pearson_95": [
+    0.8315665290169145,
+    1.0
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s42",
+     "t95": 160,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s1042",
+     "t95": 120,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s2042",
+     "t95": 122,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s3042",
+     "t95": 172,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s4042",
+     "t95": 97,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s5042",
+     "t95": 150,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s6042",
+     "t95": 223,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s7042",
+     "t95": 106,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s8042",
+     "t95": 128,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s9042",
+     "t95": 109,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s10042",
+     "t95": 138,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s11042",
+     "t95": 140,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s12042",
+     "t95": 166,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s13042",
+     "t95": 94,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s14042",
+     "t95": 159,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s15042",
+     "t95": 135,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s16042",
+     "t95": 224,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s17042",
+     "t95": 126,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s18042",
+     "t95": 180,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.04-N200-vAC-s19042",
+     "t95": 154,
+     "rerun_used": false
+    }
+   ]
+  },
+  {
+   "N": 200,
+   "gamma": 1.05,
+   "n": 20,
+   "published_k": 20,
+   "published_med_t95": 102,
+   "n_complete": 20,
+   "incomplete_seeds": [],
+   "invalid_seeds": [],
+   "reruns_used": [],
+   "k": 20,
+   "k_match": true,
+   "median_t95_np": 102.5,
+   "median_t95_script_text": "102",
+   "median_t95_consistent_with_paper": true,
+   "clopper_pearson_95": [
+    0.8315665290169145,
+    1.0
+   ],
+   "script_row_diff": {},
+   "verdict": "PASS",
+   "verdict_reason": "converged count and median match the published values",
+   "per_seed": [
+    {
+     "seed": 42,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s42",
+     "t95": 127,
+     "rerun_used": false
+    },
+    {
+     "seed": 1042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s1042",
+     "t95": 90,
+     "rerun_used": false
+    },
+    {
+     "seed": 2042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s2042",
+     "t95": 92,
+     "rerun_used": false
+    },
+    {
+     "seed": 3042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s3042",
+     "t95": 163,
+     "rerun_used": false
+    },
+    {
+     "seed": 4042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s4042",
+     "t95": 77,
+     "rerun_used": false
+    },
+    {
+     "seed": 5042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s5042",
+     "t95": 105,
+     "rerun_used": false
+    },
+    {
+     "seed": 6042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s6042",
+     "t95": 161,
+     "rerun_used": false
+    },
+    {
+     "seed": 7042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s7042",
+     "t95": 78,
+     "rerun_used": false
+    },
+    {
+     "seed": 8042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s8042",
+     "t95": 94,
+     "rerun_used": false
+    },
+    {
+     "seed": 9042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s9042",
+     "t95": 78,
+     "rerun_used": false
+    },
+    {
+     "seed": 10042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s10042",
+     "t95": 100,
+     "rerun_used": false
+    },
+    {
+     "seed": 11042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s11042",
+     "t95": 94,
+     "rerun_used": false
+    },
+    {
+     "seed": 12042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s12042",
+     "t95": 119,
+     "rerun_used": false
+    },
+    {
+     "seed": 13042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s13042",
+     "t95": 76,
+     "rerun_used": false
+    },
+    {
+     "seed": 14042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s14042",
+     "t95": 110,
+     "rerun_used": false
+    },
+    {
+     "seed": 15042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s15042",
+     "t95": 93,
+     "rerun_used": false
+    },
+    {
+     "seed": 16042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s16042",
+     "t95": 150,
+     "rerun_used": false
+    },
+    {
+     "seed": 17042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s17042",
+     "t95": 112,
+     "rerun_used": false
+    },
+    {
+     "seed": 18042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s18042",
+     "t95": 245,
+     "rerun_used": false
+    },
+    {
+     "seed": 19042,
+     "status": "complete",
+     "trial_id": "table2b-g1.05-N200-vAC-s19042",
+     "t95": 129,
+     "rerun_used": false
+    }
+   ]
+  }
+ ],
+ "issues": [],
+ "trial_file_sha256": {
+  "table2b-g1.01-N100-vAC-s10042.json": "b168d2616c2406035b0b68d2301e96f0f8f01313be2035e6d09bb02a452767c3",
+  "table2b-g1.01-N100-vAC-s1042.json": "9da8cc9227049a6b729b89c6cfcba05d961a000ed1b3d60eb098baf067927a7f",
+  "table2b-g1.01-N100-vAC-s11042.json": "f58d9636cc092e83768023feb8134ace56f54021c5b16262c7cc78eab38a95af",
+  "table2b-g1.01-N100-vAC-s12042.json": "c7d2648c66ef6a53f0915f037014219905151e10f23188b321d58d42426e123d",
+  "table2b-g1.01-N100-vAC-s13042.json": "88dbb6cb30fe113380ba1533b9bdbb9c378ff67462ef9f1d5a6a1c5fabbd65fd",
+  "table2b-g1.01-N100-vAC-s14042.json": "e22ce0c2e2dbf6474039dc0a36b726b4b79691cee33d7b387d0533fb018d6214",
+  "table2b-g1.01-N100-vAC-s15042.json": "44c248301d87435959809f0e2231144eabdd74e61934ddac7fd3110c9a6e3761",
+  "table2b-g1.01-N100-vAC-s16042.json": "a4dab6c44dd7ff14d1ef5211aeb085b1030e49061b177339ab5b731079d25923",
+  "table2b-g1.01-N100-vAC-s17042.json": "4e985d133cb23bad9146a77864b4d473200a8ce4c97484eb0aba2b2dd1f16198",
+  "table2b-g1.01-N100-vAC-s18042.json": "73c4bd9e05456bb4afb14003e1bb15c1d43abc0aefad44258b8b3e7df4fe7298",
+  "table2b-g1.01-N100-vAC-s19042.json": "fb8a6c693cb607810fff1d5c78ed5149c82b02f1dad751c191e3e337d92f1502",
+  "table2b-g1.01-N100-vAC-s2042.json": "11d4b3d061c5efbdb28a156407f0d968a4fe92155992eead5d800ba51592756f",
+  "table2b-g1.01-N100-vAC-s3042.json": "a23e68eeb4a2752db522772271377a77a11feb06b6991255b55e312b86cd28ed",
+  "table2b-g1.01-N100-vAC-s4042.json": "f5e96653e8d0afee2efac5f7c15a953c8a27f8cf97b7a9a0b91028ddf1df2bec",
+  "table2b-g1.01-N100-vAC-s42.json": "13dc244a73d904e4bd3ef364415b405df6bd934a930437e8a6579992bd1b7d80",
+  "table2b-g1.01-N100-vAC-s5042.json": "d1f67faa703d0fb4037015abef04ef7a4e880d4c276addce12bded05703344ae",
+  "table2b-g1.01-N100-vAC-s6042.json": "87288c6145ebd08c377ae4babe301e40ba6bce86253a58288053a086c5957e6f",
+  "table2b-g1.01-N100-vAC-s7042.json": "95e07c1fdd170758e30fc1f6f8f3adcb097524bcf084d3d4d03a19e534d8c7a2",
+  "table2b-g1.01-N100-vAC-s8042.json": "3e35263594027ba6825ee3ef3cccffa8dae9057a819aeed10088e666842e1516",
+  "table2b-g1.01-N100-vAC-s9042.json": "3cc1ce9db23941ef3ca0ccab4355c2272c5dede747daee34e7bd2307a17eaab1",
+  "table2b-g1.01-N200-vAC-s10042.json": "b345432dd0c88bc2102ab04b2b72038184290cb1c85f8652551a48cf2426e8e2",
+  "table2b-g1.01-N200-vAC-s1042.json": "1747bdd1720e7270e993b512a2b49b00873dcb7eb87abe77f28367f6d3fdf046",
+  "table2b-g1.01-N200-vAC-s11042.json": "ce834887fce40163265b5ce890f48773e36acbe02ea37351a5a361b2641d2de5",
+  "table2b-g1.01-N200-vAC-s12042.json": "b0d59c8a64a032896139facdfef57a31205de2eed00757e238e53e7aada8cc8f",
+  "table2b-g1.01-N200-vAC-s13042.json": "0932d467eb3aa54b4eb846689a98ee6dc98f01af50a1db010046ea1208c58f23",
+  "table2b-g1.01-N200-vAC-s14042.json": "1334022bbc08b54590229389214e44c2e84e2b5251d9d96fee79fb2ddbcf3ef0",
+  "table2b-g1.01-N200-vAC-s15042.json": "773994b134e9310862174ed4ac7e049374eb2c8d44172c8fdea8b5768d89f27d",
+  "table2b-g1.01-N200-vAC-s16042.json": "e0fb41e627427fd8ac222d2f04c11e7ee9273826b87f2d15df167b4d1d611a97",
+  "table2b-g1.01-N200-vAC-s17042.json": "4f851238e57e11ec98d00c593160cdd8bb23b370aea6831898bcf379733b2738",
+  "table2b-g1.01-N200-vAC-s18042.json": "d6e4bc92d91e36152e664c5027a883c6562f93bb023815915de40ca059a3c637",
+  "table2b-g1.01-N200-vAC-s19042.json": "677bb4f2902ce63895ae21daf9166e2ff3e43e60ea18ee8e1f6ea8cb1a619f9e",
+  "table2b-g1.01-N200-vAC-s2042.json": "78e47e8cc650045f48b1b5b3d678d17d09d2a73e25982ebbb54d44df5814b171",
+  "table2b-g1.01-N200-vAC-s3042.json": "ec09f24977226208826b88973d16abf6b0df35b9a255ab8e34a2c7a35bfbad14",
+  "table2b-g1.01-N200-vAC-s4042.json": "db7498d6a38c71c24267c3900a155735ceb5a24844f1dc7b9a42569f72fc5e9d",
+  "table2b-g1.01-N200-vAC-s42.json": "325ffbbe5a54e0843b112b9b1a73270e76366c3a8b4b241ccaffbee933f079c0",
+  "table2b-g1.01-N200-vAC-s5042.json": "7a9859aa962735e01c8c2e929646a1a8b53d234b13fdcefd4bd092e0d3c4edc4",
+  "table2b-g1.01-N200-vAC-s6042.json": "0b91446dfa729e1ba68524ede6d263b1f2e2ffcc6c2c2f38458fccd14954a299",
+  "table2b-g1.01-N200-vAC-s7042.json": "bd2b4948035075a0c861b8e9bb546d525313b61104e03ffb38811098710b7b90",
+  "table2b-g1.01-N200-vAC-s8042.json": "37d8f77f26a8bc5c4a7475696a8cf0d3ce2ee47522aa2e37538858154ad48aab",
+  "table2b-g1.01-N200-vAC-s9042.json": "a70350b7aca8cf9e93faeaed2b95e6475f03465b3fd159030151674eed4227ea",
+  "table2b-g1.01-N50-vAC-s10042.json": "97b18d7850070c76ba6fa449358d4b9fb14708bee70e35799561d83555aa29e5",
+  "table2b-g1.01-N50-vAC-s1042.json": "df271610452ccf650e0bd9810ffada36f37a8054e6523573247a105cc484b1cc",
+  "table2b-g1.01-N50-vAC-s11042.json": "ca901ceee02baebe6e4dc1a29546d69726abcd84f1f7dfe6f8ecc8d8fce6256e",
+  "table2b-g1.01-N50-vAC-s12042.json": "eb8f5dba8dce47df4337d6c5c97e1f0411b426fc0eb73028ecad8bd6c5e2e757",
+  "table2b-g1.01-N50-vAC-s13042.json": "1bf6e4b0256e6bd6b6efb96d4ea96e1bebd9b40ae949d617b5e0de2a1d9b67b1",
+  "table2b-g1.01-N50-vAC-s14042.json": "b3a359734f5add159bc902c1b111bbeefb4d9ef245b70b77f345f005414c71d4",
+  "table2b-g1.01-N50-vAC-s15042.json": "f67b476df8dccb7dacef04c26685f91f3d86f2032c6058fb6ca242662091fbc7",
+  "table2b-g1.01-N50-vAC-s16042.json": "7b2bb1b5eaf017dfeb004a78f47f14c766d4ffe7d8ab023b795d1507dbff7606",
+  "table2b-g1.01-N50-vAC-s17042.json": "f61fe1f0b519b30a0e9cca67b54e080805bdf042997d651b5131ad4bdf9ad6f9",
+  "table2b-g1.01-N50-vAC-s18042.json": "43c9c4bb1b15d2a18f6b998429fbea4efa181e7828ff66499b067e7daa93c5ff",
+  "table2b-g1.01-N50-vAC-s19042.json": "1361fbe0443e24308f65b37f3e50a8881aaafc106934d70840430e98ca7b3991",
+  "table2b-g1.01-N50-vAC-s2042.json": "b14e79c31a2c62d3af6b9895dd1b6371e85aa5b6917f8277dac282559f9fad70",
+  "table2b-g1.01-N50-vAC-s3042.json": "eee082826f25b5568c268b65b6f63bdef18a85fb4a4e6f77c37d25c0265e2cd3",
+  "table2b-g1.01-N50-vAC-s4042.json": "502dc31bedd4cc9687724590cc52cf432bd464410a0cbd87a634587fa09379f7",
+  "table2b-g1.01-N50-vAC-s42.json": "73752e3bf754df9c348cd4a4d56357affdc0972bd5c1d4f3c0c40fa96ef6710f",
+  "table2b-g1.01-N50-vAC-s5042.json": "4e72f8e8ef713c334a29771f562f4f4b8885546f360206914a074d4269bd2f30",
+  "table2b-g1.01-N50-vAC-s6042.json": "947715009addb08dfb87ec10f70ffb7e3a0f3acdfb8cf413bd411688cb2de00b",
+  "table2b-g1.01-N50-vAC-s7042.json": "41e3c77521b2962ea58d26385b369d16fad3175f8231466e149a6fa72e5fec82",
+  "table2b-g1.01-N50-vAC-s8042.json": "fc7d84ad8f2c913f9ef32ee401003cbc6072ec0926cdd78a5092a126242cd836",
+  "table2b-g1.01-N50-vAC-s9042.json": "8615381c0e4d66e913590854dd89df7860d8c0289dc4c00fd853b7b63812bf07",
+  "table2b-g1.02-N100-vAC-s10042.json": "fc59f7ea54a10ddf5b7f6c49f7b176b5f794bfd7c75298535c8394ecb4436247",
+  "table2b-g1.02-N100-vAC-s1042.json": "028bb9146e41f130ef41da1777b316aa720d6b38c59dae60cb7cc075b4bcccfd",
+  "table2b-g1.02-N100-vAC-s11042.json": "8825ae3694562c28eccb82fca21ecea6502b4c26f93be8f82dfdfb73b0bf3853",
+  "table2b-g1.02-N100-vAC-s12042.json": "ed1b4977b589730201989907f712597daba8201a9140dd41e1d71d6bab5e1a4c",
+  "table2b-g1.02-N100-vAC-s13042.json": "3d3e230ea7a50015265bacdfb2e00e33ed017c139fb2c9954846ee639005637d",
+  "table2b-g1.02-N100-vAC-s14042.json": "94be935dba8727143d166d235b2be5e582f8b279deff6fa8bf2526a9b6c78b32",
+  "table2b-g1.02-N100-vAC-s15042.json": "7b26311f8220051c2cfc84b690cb0fb5cd6073c74aa8423a051f03ceea2383c3",
+  "table2b-g1.02-N100-vAC-s16042.json": "bce2e27997f1a4a3f406a2893d1c4f005f414a937aca7ae56db07eb486e2cb75",
+  "table2b-g1.02-N100-vAC-s17042.json": "17d0432fab55cf80f0f65125f6649d32566f76c07e9fa0721d691dbd30f1128f",
+  "table2b-g1.02-N100-vAC-s18042.json": "c221d3c342573b04091f2c15d7101830300c47adf85c480580f6742473b1d23f",
+  "table2b-g1.02-N100-vAC-s19042.json": "5f7c494d932df67bf9122db9c1ee2c58c437d54ab45e00fb7834761cc13afba2",
+  "table2b-g1.02-N100-vAC-s2042.json": "46de2e20c1a01573ed586c06b35f06f28dc69f1d2cff47c40ad480a95d318191",
+  "table2b-g1.02-N100-vAC-s3042.json": "a242141a4a2e26be2d5004362b9ec56097547a97ad934e59fd5f01e64a99d997",
+  "table2b-g1.02-N100-vAC-s4042.json": "814a72eb9f6b74f8f4dba2534b40f8529db2395b69b58e5f4ff1d4318e1023f5",
+  "table2b-g1.02-N100-vAC-s42.json": "d00b121e81502a49ea2aa9d4cea9919524453faa51ebb253d0d247881c475254",
+  "table2b-g1.02-N100-vAC-s5042.json": "67b8d67e7a0112c96628b1425b770c2e7d4a2e59ef4387ce2de4dd97884e14ea",
+  "table2b-g1.02-N100-vAC-s6042.json": "c996d679390fd3c52f49ea835c516a6ea718660ceaecccd6685449f898be63b8",
+  "table2b-g1.02-N100-vAC-s7042.json": "8bf3f6823b586e86a07a5fbd5883563f665d9e821388000f3cc841a7ef80e0f1",
+  "table2b-g1.02-N100-vAC-s8042.json": "1eacb09570d3cadeabb012cdf561bec46d639620872d4886e38ea5d6653e47b8",
+  "table2b-g1.02-N100-vAC-s9042.json": "d6a3ec4e68cf7a668f8a5669f4283a095be6202173c5fbab156d753deb8aa9ad",
+  "table2b-g1.02-N200-vAC-s10042.json": "7a1ebc275433c51ac6e6f37b51c0354047a78b31f6d385c35868137b967af4a0",
+  "table2b-g1.02-N200-vAC-s1042.json": "2d44cf5d56d6d2ec61a079cb630db5975851126d4475427e6f41cd67373a7fc9",
+  "table2b-g1.02-N200-vAC-s11042.json": "1210f0c8d78d3e120f14159c336b08942e464625f9906e49c2725ac4de0a65a4",
+  "table2b-g1.02-N200-vAC-s12042.json": "251a75d94e50bcbe98a59aa3022a4a93dc06dcf0dc139d6eec3f2b7fc49dbc34",
+  "table2b-g1.02-N200-vAC-s13042.json": "a53784c1cc67cc3768d87e91a8d88e4155c2d76cd01fc5a7e2ad972175dcdebb",
+  "table2b-g1.02-N200-vAC-s14042.json": "42b3430d4b09415e2115dbf81fc98d9c2bf0ba6c90cb986cfebe6e15d2df7043",
+  "table2b-g1.02-N200-vAC-s15042.json": "732b9f135d41a1d65e0c44246f9347943b19e7936c4c8eb92ca8f959c3721b1d",
+  "table2b-g1.02-N200-vAC-s16042.json": "32d4f49e5d38f3c912b6a99f50ceac9e9b76f292835f746e9500cf0d648a0e83",
+  "table2b-g1.02-N200-vAC-s17042.json": "215c6e51db516e9b78058e85620e365dddecd1b9194b791a2bd8d71a09cec8d5",
+  "table2b-g1.02-N200-vAC-s18042.json": "8f09b80b89b49bcaec130481a5d135395d6bf7d556f13707c4e9c90100a59858",
+  "table2b-g1.02-N200-vAC-s19042.json": "45d0c5793c17e58139be19bc28e0f59f1e230979c2f954e5167696b4595c5b0e",
+  "table2b-g1.02-N200-vAC-s2042.json": "dcb28b71359e67ab67b84c689e9f4abfc4d8fd678ab56e71579e5a4537b47a94",
+  "table2b-g1.02-N200-vAC-s3042.json": "282db0d5175c67927e20a2e8fd4aaa92d6045560ce0ef97fafe477a45a76f83b",
+  "table2b-g1.02-N200-vAC-s4042.json": "7aa5b3935f4361ac9ffe25c83b3b22b4d54f433e3a546c64694c3410fbbf1ed8",
+  "table2b-g1.02-N200-vAC-s42.json": "c618888559057acbf14c9a6a1fa2d0cb7f5a8d18603214f2fa8f5b883d798735",
+  "table2b-g1.02-N200-vAC-s5042.json": "29392dd3be099f62a43884addc81e18bbbd3eac145ecb0693f11a9bc95491add",
+  "table2b-g1.02-N200-vAC-s6042.json": "9144354af1775ba7839be0c9680d645aa4f469153bd351da4189bf82f04d7d80",
+  "table2b-g1.02-N200-vAC-s7042.json": "77d3744c9d3871e5580f085126f70df25cb08672efce852f9359d9c49d766c64",
+  "table2b-g1.02-N200-vAC-s8042.json": "7c423bd50be99d36f1bfc76e932a092067c23b143e19437b159e32bea0cae6e7",
+  "table2b-g1.02-N200-vAC-s9042.json": "06f20cc7449866024dcc7ed622913d0522f6df594d404e09a2ca8d71e48fbc27",
+  "table2b-g1.02-N50-vAC-s10042.json": "41b8f9d30c3088d97ca942a1af6a9bd7f2801ee272a23f63f8313ef6ebca7882",
+  "table2b-g1.02-N50-vAC-s1042.json": "1aed8ad9bb5ae6387ca2097d351d54a9bb6957abd912c0b70b816659ed57a3b7",
+  "table2b-g1.02-N50-vAC-s11042.json": "7cbd8914dda2ffc86c7320c03a6a752e13ded7cb7744cc5710e40178b9dfb4b7",
+  "table2b-g1.02-N50-vAC-s12042.json": "bfaeddbdb3a22f8257d5505b67ba2bb3d54808dfaf4bb3be6b2f0593ccfadf24",
+  "table2b-g1.02-N50-vAC-s13042.json": "78dff8742c0bdb1c7965c5f3ac66888b9dd1abe6fd23d5841ea8c2d4a7ae9e6a",
+  "table2b-g1.02-N50-vAC-s14042.json": "57297563d709f3f58f3d77f641990ea6ff0dbe07f4382778dc9a4b2d9996b84b",
+  "table2b-g1.02-N50-vAC-s15042.json": "80246721badcb4684c3ba4fd9d497016ce9e924aaafd779701eafd74ca49b441",
+  "table2b-g1.02-N50-vAC-s16042.json": "7ceeb57ae514ada1a5616c92ce4d9bb2138433ba6ad257fb04f414c53d1d62bb",
+  "table2b-g1.02-N50-vAC-s17042.json": "1973302ccc411d45597eee2f75027c1a7730ee8776fc4373e03c9c1de460a860",
+  "table2b-g1.02-N50-vAC-s18042.json": "2113ea232ec610cd0363643072ca66ebcd49cb2a4e7aafa3452aa944fd72f7cb",
+  "table2b-g1.02-N50-vAC-s19042.json": "c47cec9c1317a6849daff19c6242e14bb2d40870ce39b1ccb92fac3026e1a0fc",
+  "table2b-g1.02-N50-vAC-s2042.json": "99fb70a027499431fbf3f6f23da8d6744d8a75535f57483e04a4c4dbbc5a56af",
+  "table2b-g1.02-N50-vAC-s3042.json": "c85b35cb98c21023d8242e8031eddb92ea97bbffd2eb67909c6173a348569de4",
+  "table2b-g1.02-N50-vAC-s4042.json": "0f6e383fb25767f8292fa18a33c6fcf6eabd65e2aebf9cd8ce234e4fde017fb5",
+  "table2b-g1.02-N50-vAC-s42.json": "782d4aadd4e8f9ccbcbb1863f510772e1cdeacac8f469255898ba51d0353bf65",
+  "table2b-g1.02-N50-vAC-s5042.json": "0acfdd7615dd859c4208a1686c5ed090cd079402e14db8b7fb2c4adad6f48175",
+  "table2b-g1.02-N50-vAC-s6042.json": "2e4b8f276923b17cc8296e9c802277adb486b03ba98d87041f4350477f8a6463",
+  "table2b-g1.02-N50-vAC-s7042.json": "cfb8f712ee55ae7864003c7314de75f688550c2f18670f86d670875d9729c1ce",
+  "table2b-g1.02-N50-vAC-s8042.json": "e2be947ae8fdf58603d20880c963415165634fec19465ce29e0ff3840a15390c",
+  "table2b-g1.02-N50-vAC-s9042.json": "083fbe81da209df6822ac373db4910bf0d2fd73ffbf50b9641f70095e2d2ea98",
+  "table2b-g1.03-N100-vAC-s10042.json": "9ea2b61c0bf9ad551902c4a356b3168d6cea659dc56bf78383d9921d9edc12b1",
+  "table2b-g1.03-N100-vAC-s1042.json": "1b7386bfe8b270436eed1743512351cce0cc5bcf4c038b550ecaddb4403e1106",
+  "table2b-g1.03-N100-vAC-s11042.json": "abf2a57b4d6b74d21c36fd17152f760d8bf78e20b3b81f034f7db0c03aeacdcf",
+  "table2b-g1.03-N100-vAC-s12042.json": "cca1064d7d2b4e2706e883d61314f417314173aa1b3a99f0e0cdeb36064946b7",
+  "table2b-g1.03-N100-vAC-s13042.json": "4820baf8c0978a52c82678c9e2006fe62e48c048201e0ebf9baddc6562fac4d5",
+  "table2b-g1.03-N100-vAC-s14042.json": "f9af2295dfda84317540a706790b5811560001c4b36d005d66f841e0bf0a8bd8",
+  "table2b-g1.03-N100-vAC-s15042.json": "8cff927b3a1cfbea6cc58316aea6a536cc62b6a5aa0add4a7ace73acd2839597",
+  "table2b-g1.03-N100-vAC-s16042.json": "cbdd470101a0bc978606c843c1c4fc3a3def8444ccc0cdee72bcf4648ef0dcc1",
+  "table2b-g1.03-N100-vAC-s17042.json": "5d5d9eadb739ad47a21af5a9131485fa9a448f901c7788eb65cec4e2bc871bc1",
+  "table2b-g1.03-N100-vAC-s18042.json": "55b625ac131cf0273639f107a36227efe8007cf1aa1b698ef0ef15ccf72328f6",
+  "table2b-g1.03-N100-vAC-s19042.json": "d2050f1a7a8adf2f45a8d8d9001db7b1ecafedafe22d3c13047c4c7f178d76d8",
+  "table2b-g1.03-N100-vAC-s2042.json": "e855ca1982a9a243c4a605653635463590187dc66422574e611013476a1391ea",
+  "table2b-g1.03-N100-vAC-s3042.json": "d37af5dd82c7196ea18184bb67c7e86ba9c1e610f7a5789238d56a7b5e2db907",
+  "table2b-g1.03-N100-vAC-s4042.json": "55378405639de61d24c27414259efa3aa404a7af2f76f04d52bb5e490aac8cbd",
+  "table2b-g1.03-N100-vAC-s42.json": "69f6034ecef67c3330bc4d78621666e8d219f0e3522314dab336d4c8d553fa48",
+  "table2b-g1.03-N100-vAC-s5042.json": "3ad03bdc4c8e211680ec57c9f16cd78bc172e1c5501df10a72dddaf71871ef2a",
+  "table2b-g1.03-N100-vAC-s6042.json": "c53394b8f4b1990b55ae8e456bd6b1e8d20c6ed63939a4dacf397546286a0de8",
+  "table2b-g1.03-N100-vAC-s7042.json": "c9494be20e8940062472edfbcf70d8bfe851ed5979c8a0e8f5309673047db879",
+  "table2b-g1.03-N100-vAC-s8042.json": "d95bb3efe10dbe2dc3c98d75b7d2dce5389643de88d4de7174cb6d66baa52077",
+  "table2b-g1.03-N100-vAC-s9042.json": "28156e154e8db2879840740b60b7376a08d9c76f03bf854b9452ab7b5edda17b",
+  "table2b-g1.03-N200-vAC-s10042.json": "9d29d524be1306cd55b573aeb652cbb07d61d4f6efe04aef2a7ed8baf89a3c40",
+  "table2b-g1.03-N200-vAC-s1042.json": "09c9b25c5dc782270d2ca9e49cc91c3f102a3ff5ea2e24155c4a2e3f7b7ac4f5",
+  "table2b-g1.03-N200-vAC-s11042.json": "05c69bf5072fc774070d764d913413de7864e9b9c08ab270b845946b2d41ef1f",
+  "table2b-g1.03-N200-vAC-s12042.json": "43f3098b2685a4e98c97b537b8a5f591a4e9178507a9701b71d69b25096c5f25",
+  "table2b-g1.03-N200-vAC-s13042.json": "44f90aba61eeacb78b1d2c74ded807af369a14119eba810c4a282a19d8d47941",
+  "table2b-g1.03-N200-vAC-s14042.json": "f9e61212a939ba761c3ef1f63fdb0df955670de9f3011c20d1f1677f2d73925e",
+  "table2b-g1.03-N200-vAC-s15042.json": "d2418efd37bb521d1124d789428ab8352d679bdbda515022e3019cb8a2bd4468",
+  "table2b-g1.03-N200-vAC-s16042.json": "bb2dfb8d3bab66cc217a3abf6c2fd083bce380260e02ca8b05f987b1c1cfd83b",
+  "table2b-g1.03-N200-vAC-s17042.json": "96da28fe048b3c7600e27b93915d76302b2abad954e6151a67a154fbc16b74ad",
+  "table2b-g1.03-N200-vAC-s18042.json": "d6c9e4ceafdc99b962b8aa9ca708417068322449edd86394d1018371a1488976",
+  "table2b-g1.03-N200-vAC-s19042.json": "f319acb3f867298768fbda5f8e5db25c3e7af38f32a390f4567a43658953db30",
+  "table2b-g1.03-N200-vAC-s2042.json": "e6c65ee924425b54ae7fb25299e0a88e66bad8dc360b93400cf2de88ede93913",
+  "table2b-g1.03-N200-vAC-s3042.json": "c19724171bde0a3a7883daf22f9b5f53d2f4fc38426413750cee81f39057f5b7",
+  "table2b-g1.03-N200-vAC-s4042.json": "859b676a99d2b83970dfe2785dfe3a79daae7c72706c16849dad63633c42dff0",
+  "table2b-g1.03-N200-vAC-s42.json": "9227cb8b29b22d51cbb602a7f6f9db0fe00fb6d8e4edba38e30cfbd9504865ba",
+  "table2b-g1.03-N200-vAC-s5042.json": "ce3148882d26bba7cadb3c23fe51f0f30dd2af11c1ddc9b0bf697772b338860a",
+  "table2b-g1.03-N200-vAC-s6042.json": "87fb42ed872d3c9a1c6cdcb37a33ffb71d717ed114aa636db4f510a9d9ae2d67",
+  "table2b-g1.03-N200-vAC-s7042.json": "1c48676b66c2b530d38a373dc3bccdcc866f848b3968a4b65cb62819082db318",
+  "table2b-g1.03-N200-vAC-s8042.json": "ba6cf450f80402c471237d62b6b3d13aca7c44117fb000cf5539e6d6c816259c",
+  "table2b-g1.03-N200-vAC-s9042.json": "abbacb1dbdd41b12f8171adbab41469739dcd7671136809c0e9d55ec6c8d495c",
+  "table2b-g1.03-N50-vAC-s10042.json": "f1e66b4cb47c28dfac142ca90a5e3495a03655937c207084ed6f14d22ee7ef62",
+  "table2b-g1.03-N50-vAC-s1042.json": "dbca03328ed59d8caeaed87e2f644dca9aee3abf0ec941983953f7337be5a2ba",
+  "table2b-g1.03-N50-vAC-s11042.json": "edc3537790693ff1ad8d53a82575c97328cae13fb7afc1ec05a9a7e1f9508b01",
+  "table2b-g1.03-N50-vAC-s12042.json": "23a95147907b2e52e94a130d62dd909f8885f71aee89827d4a3fb25d6861bef7",
+  "table2b-g1.03-N50-vAC-s13042.json": "43ffb2ff4efa8b0f70ec1d414abc714f1c5444144812fbe8b15e610a5d849bf8",
+  "table2b-g1.03-N50-vAC-s14042.json": "8a57eb947439945fd1f9b66b9f944305eba2db37edd54655a6c4e220bfb75c79",
+  "table2b-g1.03-N50-vAC-s15042.json": "edb78e6f12f532391e92ac8ec44240d986ef04c9614c7d1579ca9e43172567d4",
+  "table2b-g1.03-N50-vAC-s16042.json": "3c045902afd0d6b23a287716f70e9d4847dba4b18328db77e5df4c69f902244c",
+  "table2b-g1.03-N50-vAC-s17042.json": "0361d9ffb71dedf69f82990acf934ee570d08ef4fa53585f0e0ee924dbc256d2",
+  "table2b-g1.03-N50-vAC-s18042.json": "1b6b3ef9ed969fb0ff95e288d4539f336015f774c10426ca5202d5092b62a1af",
+  "table2b-g1.03-N50-vAC-s19042.json": "5ddfdac7d7a0befb3fafeb5c1ca4afc99087f783a09c1999fa8d4dfe96165ea0",
+  "table2b-g1.03-N50-vAC-s2042.json": "05abd0ae66528f611ea73efc3b648049a4c3d5c92d0e3dcb81ad93968a0b0b78",
+  "table2b-g1.03-N50-vAC-s3042.json": "397d3dac3bc33983758a309155fa2f436e7e0e7aa752658f71febfd8a7e50cf8",
+  "table2b-g1.03-N50-vAC-s4042.json": "d3d94ca9f7cfcd778819540c9da7737a16b67c580c380e13fe599d40534fd943",
+  "table2b-g1.03-N50-vAC-s42.json": "8bf23031983acc708f2f3580753c99a8bb0c93ce3f3972623b7bd166f2933c77",
+  "table2b-g1.03-N50-vAC-s5042.json": "b5f52cf175f9eda192d5db66679bb08d15bca4e4c93f984255723596763d61e9",
+  "table2b-g1.03-N50-vAC-s6042.json": "1c675b3440c63aa5c16c44c5d38c916c104d77bb38184c18f32533c0e5ffefa4",
+  "table2b-g1.03-N50-vAC-s7042.json": "bf7da4ffe57a565de301410b14aaaf4e781733c9b958fd0756a40088905073c2",
+  "table2b-g1.03-N50-vAC-s8042.json": "6b0656b7a9e767a699dcd562c007c17a366f354c3fa3442d9cf247789aacc488",
+  "table2b-g1.03-N50-vAC-s9042.json": "d1c9baa6e0aa65715c179e9774f2fdff296f9c031addd5aae8a7edce2467c457",
+  "table2b-g1.04-N100-vAC-s10042.json": "d29f94aedc74796a1c82062012fa046631acee63aa30da7c45c060be8b076646",
+  "table2b-g1.04-N100-vAC-s1042.json": "4a7f3b93e35f9c20df8b56872cc86c483aa1ef46b40e1b75bc5b7c41a03e2021",
+  "table2b-g1.04-N100-vAC-s11042.json": "5a45a0f98e50a93fe81132d121bd2e5f8717a717395635cbdec490411b097eb6",
+  "table2b-g1.04-N100-vAC-s12042.json": "cdcb40044d7687b620feb943e38d52c3b25932acc3f99de9fae4b534bcd57380",
+  "table2b-g1.04-N100-vAC-s13042.json": "0d5a6cd15d442cf2a45b4c7646d7a0ccd7721ebe3a4919a910fd54db7c6926a1",
+  "table2b-g1.04-N100-vAC-s14042.json": "f0a72084601ced570bd014ecebc76e35f804de991146ba98bb0999de3c456124",
+  "table2b-g1.04-N100-vAC-s15042.json": "dd0db623ae74fb9126cedc8d2ef9f59651985fbb54bfa317d0fde7d5aa3b59ed",
+  "table2b-g1.04-N100-vAC-s16042.json": "63f3ea84030672db7025c9e8166de7ffc791b4e2f90666d605ff0ffa185a6d23",
+  "table2b-g1.04-N100-vAC-s17042.json": "c616fd4af9b9e0f21e938124f6e0091421a07367eb8dbec64d3833348cf8c9e4",
+  "table2b-g1.04-N100-vAC-s18042.json": "20d48f459f6a14b3234052ffea6f098f0baf75f1eaa0f3acfc3abc0e6a941828",
+  "table2b-g1.04-N100-vAC-s19042.json": "08182e958884a86227fab1acee780ebf1a0c07a4de7e3c21c04cff73d086b13e",
+  "table2b-g1.04-N100-vAC-s2042.json": "469b805f8cac0aeec971294a2e1b2b913e0ae932f92239b6f65b2d561b3300c7",
+  "table2b-g1.04-N100-vAC-s3042.json": "a963339140ad5545bf9def85348303e8ac71fe0554fb2522541bbcaee961d901",
+  "table2b-g1.04-N100-vAC-s4042.json": "38a88bb914fcbc04f5b0d4a2d8c419b63d7da93ad97801566687602325da9018",
+  "table2b-g1.04-N100-vAC-s42.json": "723099d7e31f5661bc204e0dbae5397f9ed1813ee8e149003137f614678c3125",
+  "table2b-g1.04-N100-vAC-s5042.json": "f96d68b98d95dbcfae42d87b306c0a0f2a8afd1cde9571450090366a692d2142",
+  "table2b-g1.04-N100-vAC-s6042.json": "956cdf85df5b6b4ac47616c73653cb9d3732feca4710dee33be50552cbbc6c78",
+  "table2b-g1.04-N100-vAC-s7042.json": "62a493676f0ac52359047a2da4fe5a7750f1b57bffa7e848eada1c4036cc08a6",
+  "table2b-g1.04-N100-vAC-s8042.json": "167fbcbc6f1d665247a5e1e63e4dcc317f8f1e794c1e404c2d89c894f6facecb",
+  "table2b-g1.04-N100-vAC-s9042.json": "06b1cbb77b58201f46ec366f4da421bddf5e073699440b9f6de88793d6011303",
+  "table2b-g1.04-N200-vAC-s10042.json": "18b51897607b2f411c61f67fa14c71c5a7bc5759f6584089f20b3831242ebc70",
+  "table2b-g1.04-N200-vAC-s1042.json": "491167f2ab9d0915fa9242d693227264027e960e8289bc4ab76ec63adf19444b",
+  "table2b-g1.04-N200-vAC-s11042.json": "f80c390e20a25164d8166bb098dff0c6ec2c6d2bf9812d42a44e37f9d7a2b600",
+  "table2b-g1.04-N200-vAC-s12042.json": "9fd5df92c4aa61b663667caf5c4933fb47824e7749b8b8b5cb102bd4b05ca835",
+  "table2b-g1.04-N200-vAC-s13042.json": "6097337a8c1120673e5a6e6ec95442d992d8c55ea3cb377b8036106eaa737209",
+  "table2b-g1.04-N200-vAC-s14042.json": "3d1eb1a48939156730ca13715f701fc6ae2e98cbd96737a378ce3a9086e5ad66",
+  "table2b-g1.04-N200-vAC-s15042.json": "25a680fd828d9c519376fa7d25ffff3b24aa262a615a500cb252cda766d3e9d5",
+  "table2b-g1.04-N200-vAC-s16042.json": "22a63070911d10706d16da645aaa0645a7b079d3670140cf9ed368f9e540c99c",
+  "table2b-g1.04-N200-vAC-s17042.json": "0d4bb82a53a849a04056b0d172ab742719d001f159de04392d256351bdca9e50",
+  "table2b-g1.04-N200-vAC-s18042.json": "1b4625ccbe95c7a5300e788ffa45e7ddb17292e8b945c80f5b52c80a9628f725",
+  "table2b-g1.04-N200-vAC-s19042.json": "c0f3723e4dc2dc64f4b9eda72e603b83c2edd6a4826b3c1b6cefffee99416e05",
+  "table2b-g1.04-N200-vAC-s2042.json": "baa55e0772a7a65c32ad325ad9ea889df81ef8fdc0df5395f8fb2c2a3c2c56b7",
+  "table2b-g1.04-N200-vAC-s3042.json": "95ee011252d83802c0f150c6f7960ef462562028568be8cfdc3fc3121ac9cf52",
+  "table2b-g1.04-N200-vAC-s4042.json": "b757000d9667c48eb5ec12bd3adecf7ec3aace5935377638cf26409a0c9d179e",
+  "table2b-g1.04-N200-vAC-s42.json": "a001bb92351ed152b4ce6e0e93035172a22e4feb12b7daaa1afe4f95bdfa2c9b",
+  "table2b-g1.04-N200-vAC-s5042.json": "bc47dd25ddb7ef2bd71a397dfc9cf9b623acb6d031263b8dab86c36ca58a0bb8",
+  "table2b-g1.04-N200-vAC-s6042.json": "ae0c1b12dfc74bffdf1645d70512396c3d38572fbf27b6e3e0a6116320c4a234",
+  "table2b-g1.04-N200-vAC-s7042.json": "bf0130dd046cc131fb88aeeb0e67fd63b6812310371f70d4101ac00b3a42f1dc",
+  "table2b-g1.04-N200-vAC-s8042.json": "779ee37842b53c54d5281efec7a6fb1e83ecceb3ec959989a2413327a39096d2",
+  "table2b-g1.04-N200-vAC-s9042.json": "e1b2f7d463646dfd6336e75437ee9b86b5a732b80df14c5310a45230152a036f",
+  "table2b-g1.04-N50-vAC-s10042.json": "aa8ade1d093f09bc67ab177f178605dd82f34acbb346c0c2e764f99f50ffd8c6",
+  "table2b-g1.04-N50-vAC-s1042.json": "4e3fb95bb5b0965efd6e1d0f87f715adb16e956860b28bac7411f3d3827c1d8e",
+  "table2b-g1.04-N50-vAC-s11042.json": "b7c2cc67653e1363d9e365af1178f5536849a2251513b1fc87314ec3197e2534",
+  "table2b-g1.04-N50-vAC-s12042.json": "0d7a9a1d3e6f9518723925b151dd2f539bb9e329d81dc2b1fb9386ed6cf7cee8",
+  "table2b-g1.04-N50-vAC-s13042.json": "6f862313f1e537404b22b46dd4f2a307ce89e95ac1d07361f7e846db3e49746e",
+  "table2b-g1.04-N50-vAC-s14042.json": "aa8af61c9da8305b1c1ff66251f153c9f90dd7dae50a40816b7aa8d265a230af",
+  "table2b-g1.04-N50-vAC-s15042.json": "07b93a4f0747831650caac9319d5ae1da458bc4fb3f0ca92ca165ae21b033e57",
+  "table2b-g1.04-N50-vAC-s16042.json": "165f1d8c80d4de749dbdbe2a6ddf06246ca9e5db1582968d9b14d73df4ec3b7b",
+  "table2b-g1.04-N50-vAC-s17042.json": "55b0cff4c8e76f610ae560a97de83fee49da8cf4a4d968ee2c848f73f14ee934",
+  "table2b-g1.04-N50-vAC-s18042.json": "b0e3b4a829592a10967936da060e881dc06d6226d45e640fb680f6ed1aed80f2",
+  "table2b-g1.04-N50-vAC-s19042.json": "f5bfc5f631964d512f070560e83a076f599aa1dae6a09c2a8f38ebb6784c1ac7",
+  "table2b-g1.04-N50-vAC-s2042.json": "cf46a558c61f6b2e383b17794d2697fb0700e862941901307d3cdfeb20885207",
+  "table2b-g1.04-N50-vAC-s3042.json": "b0093713597a021d71baff5a6787b716fbfc20fbbaa9c8816dd41dbfe7c30981",
+  "table2b-g1.04-N50-vAC-s4042.json": "f70695e382905f8cdb82a9b8d3940bd2d31cde3e314a81a8ce57317eaf499b7f",
+  "table2b-g1.04-N50-vAC-s42.json": "a847fbd33b49928778c1f3091e283ed22bd4de05d87bc5bd762a7210f963c394",
+  "table2b-g1.04-N50-vAC-s5042.json": "c51a7ecdf28b5129e44ba5872b7a89355053f63de539a90012f8c901f1d0d983",
+  "table2b-g1.04-N50-vAC-s6042.json": "637cdc8dfcf43abfe73f36a384ccbd806fd0f8804e0fc23774fe872aeae0d008",
+  "table2b-g1.04-N50-vAC-s7042.json": "e0dd33b2845150c50c64e3de8b2c54d5598c75e054ac2d3e56528cf6fdf760c4",
+  "table2b-g1.04-N50-vAC-s8042.json": "1295e1bf3ba8afcbb0e3bde1809d8de0e513e37770d1c21a56a1e658f7646f31",
+  "table2b-g1.04-N50-vAC-s9042.json": "fb89cf87f41ba9766d2ac7b0b25ecc641595d4b125703599ab8c58c35f470ed5",
+  "table2b-g1.05-N100-vAC-s10042.json": "7ce8ecbb344af287d379e24693a17adbe7be59d7e200705c4f99bc0e6c1830e8",
+  "table2b-g1.05-N100-vAC-s1042.json": "4624d65cb02fd10a7e814d228c6db01fdf967b08736c5056221ac55272ad315a",
+  "table2b-g1.05-N100-vAC-s11042.json": "2c1980d7ef197758dd5830c8b90b1eb37dae5e411e14c37f0a37695328a3d1ee",
+  "table2b-g1.05-N100-vAC-s12042.json": "a729493d7273a6e16b44d73df4ffe67167b109ac2d8ab66c3aa2c05f4857ce4f",
+  "table2b-g1.05-N100-vAC-s13042.json": "0de5ab1f6812972baaadc74bee01b75e8b42834cec3a2f69c8042f233edd3fb4",
+  "table2b-g1.05-N100-vAC-s14042.json": "398774fa46d7f8ef811e75763992134c2c608af10a7940d3583436c628073b0c",
+  "table2b-g1.05-N100-vAC-s15042.json": "492ae057d80c88693c08061384d93b8bfbff26db287fed4c458ebec213a10ba7",
+  "table2b-g1.05-N100-vAC-s16042.json": "9589a044482c28a755ea85f80eb03d2f1dd085667fb9cb4b9204e31a57d58ed1",
+  "table2b-g1.05-N100-vAC-s17042.json": "6db24e7e7c62c513bcbf271bf045b7fc04b152d22bcfccf5aab60db416a5dbee",
+  "table2b-g1.05-N100-vAC-s18042.json": "e4cacd756f5b5b58cebf4ad84330ef6760448ff71294579239f4bc23111846a0",
+  "table2b-g1.05-N100-vAC-s19042.json": "3807b89dd3ba89f54a992ec35fc9ef4df0630cfdf4cafd4603ab896666e6d292",
+  "table2b-g1.05-N100-vAC-s2042.json": "7ae344e2294e06b4b1556dec6153be9871823126ba06618b85dca86b1f483a70",
+  "table2b-g1.05-N100-vAC-s3042.json": "f11e6275a7685003846d2d3fa204f6c94ff008f7fd9f52fe23d2dbbced1cf149",
+  "table2b-g1.05-N100-vAC-s4042.json": "e345b5ebef208aa01386c628e64e80d285f859d5e14d2b2ac96291299963ee5d",
+  "table2b-g1.05-N100-vAC-s42.json": "080f4a27844dcd25919ef9b1a122c7fa7d1988a83f75288c1be87d7ed6ca02f7",
+  "table2b-g1.05-N100-vAC-s5042.json": "90ec2f31b2d7f36ec39dc1c1fb9175dca8b500936b7b4c9c307a0be82173d412",
+  "table2b-g1.05-N100-vAC-s6042.json": "3e4429b2c6c868e2a8b24e1a71be2fbb543e12e51c9985d3c13219776cc3495a",
+  "table2b-g1.05-N100-vAC-s7042.json": "5efdf12610e028a8a4fac121cd4655620196e7acf7e4924b352eb8dc68b0ff3b",
+  "table2b-g1.05-N100-vAC-s8042.json": "05c9e1d731e70a0fa14ba9412a9afd21461ee4f127e22c55b676c39d8d801b4e",
+  "table2b-g1.05-N100-vAC-s9042.json": "2e01be07a946fd7e212afee61e7d4658c3f5f1aeeeb86c7c2b4c60c8aa3bb349",
+  "table2b-g1.05-N200-vAC-s10042.json": "fdb75410a1c6935fd90aea4de1e3ff470bc5587f28cf18859f6ef120a4dcb963",
+  "table2b-g1.05-N200-vAC-s1042.json": "38b73a4a30c50b22f145437d9b457833f023c55280715fc14b55f4948b3b0ba9",
+  "table2b-g1.05-N200-vAC-s11042.json": "760709cf0431e14826980a862bd1d7115bde550e09d8207ea49ab4710856b2cd",
+  "table2b-g1.05-N200-vAC-s12042.json": "a1f26c2ce99d9800291fd91b05f695e8dde56d8f7380a787903dcc3131b57aef",
+  "table2b-g1.05-N200-vAC-s13042.json": "418ce5b98392e17c9c538e8ece3aad17684c0b67d5c35259443f1c34307b6ff8",
+  "table2b-g1.05-N200-vAC-s14042.json": "5b2d57d2f50355ee43661cec13ffba8a2a642f00faa76d62d2f9115aa615d224",
+  "table2b-g1.05-N200-vAC-s15042.json": "5b85fb07c47c0db2d41833087c93634d7ede494f277e38b981f7f41644eb6a6f",
+  "table2b-g1.05-N200-vAC-s16042.json": "a057108c8f6a7ee3820a0d87ebd13ce9a245add69115bb2cf0a0bb36fd2e896d",
+  "table2b-g1.05-N200-vAC-s17042.json": "21aa4b8f0d62d412d828b9f3159c11440947b46a988a1d7078ba8e3ac7d970fe",
+  "table2b-g1.05-N200-vAC-s18042.json": "3dc04a89baf5f83faf522b448c6c9945dc223728780b81b25df034bd68f7d97e",
+  "table2b-g1.05-N200-vAC-s19042.json": "9569a4a55addc2c7475e170890de6ff4bc4dce262a6653411b369f9f701bb96b",
+  "table2b-g1.05-N200-vAC-s2042.json": "eb3a08f97221fcab24b47d8dd03d3049d140e027c43b2d5e0056b5e188967fd9",
+  "table2b-g1.05-N200-vAC-s3042.json": "db0caff6b40b97282086253199febbdca113328df3deb6225e0bdabf3c624980",
+  "table2b-g1.05-N200-vAC-s4042.json": "96ecf7d38cf94a833235fa0401099d1c64840cbeef2df822a74fc45730bcf13c",
+  "table2b-g1.05-N200-vAC-s42.json": "95c1948634a71ea2ace3f6ca3600d2d998a3eff536845058e2118ef3d473b239",
+  "table2b-g1.05-N200-vAC-s5042.json": "6c02c8fd66086ec27b0e82f788cb3735809f49099adcb2c8bac7bea48a25244f",
+  "table2b-g1.05-N200-vAC-s6042.json": "e5e43b73e0374051a71391216eab00fe080345119cafb8f89286a3cb8cc77019",
+  "table2b-g1.05-N200-vAC-s7042.json": "399d5285f727f679232f039b4672a95d21345e5b8ccfb12b14e23ee16d7e12db",
+  "table2b-g1.05-N200-vAC-s8042.json": "cb398e6b9636d04b5fddbcc600ac61e9cbb801251266b9f339211ab9f0e94bec",
+  "table2b-g1.05-N200-vAC-s9042.json": "f286ed307f019709ccb9c02d5320b084ede413670f7ef5d2cd2dd22c8ae61294",
+  "table2b-g1.05-N50-vAC-s10042.json": "deea17a15549e16da230a0aa92b85daa7e41927600e4177334cf7e9db089c2ea",
+  "table2b-g1.05-N50-vAC-s1042.json": "8d97ca5a0bd45d3f1b48cd2cffc135580307ff7b5442f29ff4a043018b773189",
+  "table2b-g1.05-N50-vAC-s11042.json": "302f4ca23b5a32e135025eb23c5376d5f0eb654a3a016c18c30ab420591e1f64",
+  "table2b-g1.05-N50-vAC-s12042.json": "650904faf355101a0b016f3500fe311d50a01c4d225547b0966012443fbf797f",
+  "table2b-g1.05-N50-vAC-s13042.json": "64c42b47e1d7f5fb7da2b4ecb04365ce5095820a527e149b696997d89245af31",
+  "table2b-g1.05-N50-vAC-s14042.json": "14001a4b574b7f8268e0db9a45a15b796a169a49e723297fec8f7889a1bc269d",
+  "table2b-g1.05-N50-vAC-s15042.json": "c6e18a8c6493230f11d20edf5d0caf9b9b620592a2f9b3c72c2fbc3e16c4c3c4",
+  "table2b-g1.05-N50-vAC-s16042.json": "42ec7ee7eccc5d76a85764999388d155627ea6b020ef232393a049e42ad719cc",
+  "table2b-g1.05-N50-vAC-s17042.json": "9c9f264bbba9d8000c91cb575d70db9f08ba8f4f33eea908024151c4c71c3059",
+  "table2b-g1.05-N50-vAC-s18042.json": "9b404ed3349ac8eacaf51383268f8abba21a6e5dfeda23843c72ecd90a75f2e4",
+  "table2b-g1.05-N50-vAC-s19042.json": "3bf7e01fd48c73df8e6520b49e9fc279f3df526ff786cccc79a18b268de51306",
+  "table2b-g1.05-N50-vAC-s2042.json": "f9dff0ccf7c3751820dafc9c8c8bfa87c27e59aa100215f1a41c892163120c86",
+  "table2b-g1.05-N50-vAC-s3042.json": "43364c98c0e83c5bdedb6f8895b326584bcfaf06d2e48a4e3ce28269d7d25a14",
+  "table2b-g1.05-N50-vAC-s4042.json": "b798de46fb7ff8b3621828462c84eeb940ff52528901b80dda75ca7eab63f53c",
+  "table2b-g1.05-N50-vAC-s42.json": "150b2fd3c7807fc972748ea2ca729a5c605c8cd029a3cea78ea731967d38e5dc",
+  "table2b-g1.05-N50-vAC-s5042.json": "dddfeb94155df6dda0fc5161ee6c67756d5408d28350e14e26115a8c9c2c6b4b",
+  "table2b-g1.05-N50-vAC-s6042.json": "39e317f77ac496b693dd459e67b31404e9510f389bb6b7961a835f09ce853377",
+  "table2b-g1.05-N50-vAC-s7042.json": "78e54ed37ac425625d097dd1f057f1ae1e080ec4cafde0e9ae4f0c7de788ff06",
+  "table2b-g1.05-N50-vAC-s8042.json": "0cbfc90c55996038f7d6bc8567cbd64f2190542b645ba9b1fe438004050eba4e",
+  "table2b-g1.05-N50-vAC-s9042.json": "26f4a50198f63d4d2a602d680adbb09b58eedc40f1e6b5eb0c7b25c3690c6cc8"
+ }
+}

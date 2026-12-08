@@ -6,6 +6,8 @@ Official scorers for the evaluation contract ([`../contract.md`](../contract.md)
 |---|---|
 | `judge_table2.py` | Official C-T2 judge (Table 2), contract v0.2.1 |
 | `table2-result.json`, `table2-report.md` | The recorded C-T2 run (judge v0.2, traces on the shared box; see the report) |
+| `judge_table2b.py` | Official C-T2b judge (Table 2b, 15 cells), see below |
+| `table2b-result.json` | The official judge run on `eval/traces/v0.2/table2b` |
 | `rescore_from_result.py` | Not a judge. Re-applies the v0.2.1 cell rules to per-trial values recorded in a result file |
 | `check_trace_hashes.py` | Confirms archived trial files are byte-identical to the ones a recorded run scored |
 | `black_reference.py` | Test helper: loads Black's official metric code from a checkout at the pinned SHA |
@@ -25,13 +27,14 @@ The result file is strict JSON (no NaN or Infinity). Fields other tools may rely
 
 | Field | Meaning |
 |---|---|
-| `verdict` | `"PASS"` or `"FAIL"` |
+| `verdict` | `"PASS"`, `"FAIL"`, or `"INCOMPLETE"` (C-T2b and C-T10; C-T2 is PASS or FAIL) |
 | `provisional` | List of reasons the verdict cannot be official yet (for example, no saved script stdout). Empty when every comparison ran. |
 | `checks` | `a_k_matches_published_all_cells`, `b_continuous_consistent_with_paper_all_cells`, `c_t95_recomputed_matches_recorded_series`, `d_med_t95_consistent_with_paper_all_cells`, `e_matches_script_output_all_cells` (`null` when no stdout was saved), `no_issues`, and the maximum recompute discrepancies |
 | `legacy_checks_v0_2` | The v0.2 literal checks, kept for the record. Not part of the verdict. |
 | `cells` | One object per published row: `gamma`, `k`, `published_k`, `cell_pass`, `checks`, medians under each rounding rule, computed and published values, `expected_script_row`, `script_row_diff`, Clopper-Pearson interval (report only), and per-trial values |
 | `issues` | List of `{code, where, t, detail}`. `code` is stable and listed below; `where` is the trial id or null; `t` is the step or null; `detail` is human-readable and may change wording. |
 | `paper_vs_script_notes` | Reported paper-versus-script differences (known mismatch 3) |
+| `notes` | C-T2b: when a published median sits at an exact half unit from the printed integer |
 | `trial_file_sha256` | SHA-256 of every trial file read |
 | `fatal_error` | Present only when the judge could not run |
 
@@ -71,6 +74,24 @@ A PASS requires every cell to pass and `issues` to be empty.
 | `v022.determinism` | v0.2.2 determinism check | Incomplete trial's per-step arrays do not match the completed rerun's prefix |
 | `viability.evidence` | C-T10, D7 | A `viability` field disagrees with what the trial's own series and `expulsion_events` give: the official Use 2 trigger replayed on `modal_agreement`, the living set after each expulsion, `n_expulsions`, `n_alive`, `pct_consumed`, or official `classify_exhaustion` (`min_silence=500`). The cell counts a seed as viable only from this recomputation. |
 
+## C-T2b (Table 2b)
+
+```bash
+python3 eval/judge/judge_table2b.py eval/traces/v0.2/table2b eval/judge/table2b-result.json
+```
+
+Exit status 0 is PASS, 1 is FAIL, 2 is INCOMPLETE. The spec is multi-N: 15 cells (N = 50, 100, 200 by gamma 1.01 to 1.05), 20 seeds each, 800 steps. Published counts and the three gamma 1.05 medians are in `PUB` in the judge, with their source cited there. Trial ids are `table2b-g{gamma:.2f}-N{N}-vAC-s{seed}`; a labeled rerun is `<trial_id>-rerun` with `rerun_of` set to the original (the `export_v02.py` convention), which requires contract_version 0.2.2.
+
+- A trial is complete iff `timed_out` is false and `steps_completed == n_steps_planned`. A seed that completes without converging is a normal outcome. At most one labeled rerun per seed, only for an incomplete original, and the original's arrays must be a prefix of the rerun's.
+- Cell verdict: INCOMPLETE if any seed is incomplete after the allowed rerun (no count, no verdict); FAIL if the cell is complete and its converged count (or its gamma 1.05 median, under rule A) misses the published value, or the cell has a structural problem; else PASS.
+- Overall verdict: FAIL if any cell is FAIL or the ensemble has a structural issue. An INCOMPLETE cell never hides a FAIL. Otherwise INCOMPLETE if any cell is INCOMPLETE. PASS only if all 15 cells PASS.
+- `SHA256SUMS` must cover and match `manifest.json`, `script_stdout.txt` and every trial file (`archive.hash`). The saved stdout is compared row by row for cells with no incomplete seed or rerun. A missing `SHA256SUMS` or `script_stdout.txt` is listed in `provisional`.
+
+
+The official run in `table2b-result.json` is PASS on all 15 cells. The 2026-11-12 "C-T2b PASS" had no script in this repo and is not official. The N=100 and N=200 medians at gamma 1.05 are 98.5 and 102.5. 98.5 is an exact half unit from 98. It matches 98 under round-half-even, which is what Black's script prints (`f"{np.median(converged):.0f}"` at the pinned SHA) and what the paper's integers follow (known mismatch 3), and it passes under rule A's half-unit acceptance. It would not match under round-half-up. The same is true of 102.5 and 102. Rule A was written after the C-T2 run (v0.2.1, 2026-11-11), before C-T2b was scored, and is formally adopted in PR #42, after C-T2b results were seen. The judge emits this in the result's `notes` field. The gamma 1.05 median is a required part of the C-T2b pass condition, not a judgment call.
+
+Issue codes it adds to the table above: `ensemble.trial_files` (manifest.trial_ids differs from the files), `archive.hash` (SHA256SUMS does not match or cover the files), `v022.rerun_invalid` (a rerun of a complete trial, with no original, or naming the wrong original). A second labeled rerun fails as `trial.metadata`, because a rerun's id is fixed. `v022.incomplete` and `v022.determinism` do not make the result FAIL by themselves; every other code does.
+
 ## Tests
 
 ```bash
@@ -78,6 +99,7 @@ python3 -m unittest discover -s eval/judge -p 'test_*.py'
 ```
 
 - `test_judge.py` builds a small ensemble that meets the contract and shows the judge PASSes it, then corrupts one thing at a time and shows each corruption FAILs with the issue code above. It also re-scores the recorded C-T2 per-trial values (all 13 cells pass under v0.2.1) and checks the schema's toy example. Tests assert on verdicts, `checks`, and issue codes, never on message wording.
+- `test_judge_table2b.py` builds a small multi-N ensemble and shows the C-T2b judge PASSes it, FAILs on a complete miss even with an INCOMPLETE cell elsewhere, returns INCOMPLETE for timeouts and short runs, accepts one labeled rerun and rejects a second, counts a non-converged complete seed normally, and applies rule A at an exact half unit. It also re-runs the judge on the archived traces when Git LFS has materialized them, and checks they reproduce `table2b-result.json`.
 - `test_against_official.py` runs the judge's `time_to_95`, agreement, and gini, and its stdout parser, against Black's own code at the pinned SHA on thousands of generated inputs, and checks that the schema's toy example is exactly what the official `record_metrics` writes. Nothing from Black's repository is copied here: point `BLACK_REPO` at a checkout of `maxwell-black/mimetic-desire-simulation` at `89e7bbb57db62e3c830a8ca672a0805080df3970`. The loader checks both files' SHA-256 before use. Without a checkout these tests skip; CI sets `REQUIRE_OFFICIAL=1` so they cannot skip there.
 
 When you add a check to the judge, add its issue code here, a corruption test that triggers it, and make sure the valid-ensemble test still passes.
