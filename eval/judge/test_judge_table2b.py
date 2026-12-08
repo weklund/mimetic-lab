@@ -296,6 +296,8 @@ class RuleA(unittest.TestCase):
         self.assertEqual((notes[0]["N"], notes[0]["reproduced_median"], notes[0]["published_median"]), (100, 98.5, 98))
         self.assertIn("exact half unit from 98", notes[0]["detail"])
         self.assertIn("round-half-even", notes[0]["detail"])
+        self.assertIn("Table 2b script", notes[0]["detail"])
+        self.assertIn("The same holds for Table 2 (known mismatch 3)", notes[0]["detail"])
         self.assertIn("would not match under round-half-up", notes[0]["detail"])
         self.assertIn("v0.2.1, 2026-11-11", notes[0]["detail"])
         self.assertIn("PR #42", notes[0]["detail"])
