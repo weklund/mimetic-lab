@@ -487,7 +487,7 @@ def write_json(path: Path, payload: dict) -> None:
     tmp = safe.with_suffix(safe.suffix + ".tmp")
     assert_safe_output_path(tmp)
     with open(tmp, "w", encoding="utf-8") as fh:
-        json.dump(payload, fh, indent=2, sort_keys=False)
+        json.dump(payload, fh, indent=None, separators=(",", ":"), sort_keys=False)
         fh.write("\n")
     os.replace(tmp, safe)
 
