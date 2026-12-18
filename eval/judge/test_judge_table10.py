@@ -8,6 +8,7 @@ import copy
 import hashlib
 import io
 import json
+from pathlib import Path
 import os
 import tempfile
 import unittest
@@ -2204,6 +2205,135 @@ class Table10IncompleteDoesNotMaskFail(unittest.TestCase):
         self.assertEqual(result["verdict"], "FAIL")
         self.assertTrue(any(i["code"] == "ensemble.cells" and "not in published" in i["detail"]
                             for i in result["issues"]))
+
+
+class Table10ReleaseArchive(unittest.TestCase):
+    """--archive-hashes records the GitHub Release asset and binds it to the scored files."""
+
+    URL = "https://github.com/weklund/mimetic-lab/releases/download/traces-table10-v0.2.2/table10-v0.2.2-traces.tar.gz"
+    SHA = "07a9e56bb6dcb5d40254e1815a205e265f2ae61c7a74cbc0c11b66b239e2a8da"
+
+    def _sha(self, path):
+        return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+    def _setup(self, d):
+        manifest, trials = make_ensemble_full()
+        traces = os.path.join(d, "local", "table10")
+        os.makedirs(os.path.join(traces, "trials"))
+        write_text(os.path.join(traces, "manifest.json"), json.dumps(manifest))
+        for stem, trial in trials.items():
+            write_text(os.path.join(traces, "trials", stem + ".json"), json.dumps(trial))
+        meta_dir = os.path.join(d, "meta")
+        os.makedirs(meta_dir)
+        hashes = {
+            "ensemble_id": "table10",
+            "manifest_sha256": self._sha(os.path.join(traces, "manifest.json")),
+            "release_tag": "traces-table10-v0.2.2",
+            "release_url": "https://github.com/weklund/mimetic-lab/releases/tag/traces-table10-v0.2.2",
+            "release_asset_name": "table10-v0.2.2-traces.tar.gz",
+            "release_asset_url": self.URL,
+            "release_asset_size_bytes": 1450993031,
+            "release_asset_sha256": self.SHA,
+        }
+        return traces, meta_dir, hashes
+
+    def _write_meta(self, traces, meta_dir, hashes):
+        write_text(os.path.join(meta_dir, "HASHES.json"), json.dumps(hashes))
+        lines = [f"{self._sha(os.path.join(meta_dir, 'HASHES.json'))}  HASHES.json",
+                 f"{self._sha(os.path.join(traces, 'manifest.json'))}  manifest.json"]
+        tdir = os.path.join(traces, "trials")
+        for name in sorted(os.listdir(tdir)):
+            lines.append(f"{self._sha(os.path.join(tdir, name))}  trials/{name}")
+        write_text(os.path.join(meta_dir, "SHA256SUMS"), "\n".join(lines) + "\n")
+
+    def _run(self, traces, out, extra):
+        with contextlib.redirect_stdout(io.StringIO()):
+            code = J10.main([traces, out] + extra)
+        return J10.load_json_strict(J10.read_bytes(out)), code
+
+    @patch_n_steps(8)
+    def test_archive_recorded_and_bound(self):
+        with tempfile.TemporaryDirectory() as d:
+            traces, meta_dir, hashes = self._setup(d)
+            self._write_meta(traces, meta_dir, hashes)
+            plain, code0 = self._run(traces, os.path.join(d, "plain.json"), [])
+            result, code = self._run(traces, os.path.join(d, "result.json"),
+                                     ["--archive-hashes", os.path.join(meta_dir, "HASHES.json")])
+            self.assertEqual(code0, 0)
+            self.assertNotIn("archive", plain)
+            self.assertEqual(result["verdict"], "PASS", result.get("issues"))
+            self.assertEqual(code, 0)
+            self.assertEqual(result["archive"]["release_asset_url"], self.URL)
+            self.assertEqual(result["archive"]["release_asset_sha256"], self.SHA)
+            self.assertEqual(result["archive"]["n_trial_files_checked"], len(plain["trial_file_sha256"]))
+            self.assertEqual(result["trace_dir"], J10._display_path(meta_dir))
+            self.assertEqual(result["trial_file_sha256"], plain["trial_file_sha256"])
+            self.assertEqual(result["cells"], plain["cells"])
+
+    @patch_n_steps(8)
+    def test_trial_not_in_archive_fails(self):
+        with tempfile.TemporaryDirectory() as d:
+            traces, meta_dir, hashes = self._setup(d)
+            self._write_meta(traces, meta_dir, hashes)
+            victim = sorted(os.listdir(os.path.join(traces, "trials")))[0]
+            path = os.path.join(traces, "trials", victim)
+            trial = json.loads(Path(path).read_text())
+            trial["host"] = "changed-after-archive"
+            write_text(path, json.dumps(trial))
+            result, code = self._run(traces, os.path.join(d, "result.json"),
+                                     ["--archive-hashes", os.path.join(meta_dir, "HASHES.json")])
+            self.assertEqual(result["verdict"], "FAIL")
+            self.assertEqual(code, 1)
+            self.assertTrue(any(i["code"] == "archive.hash" for i in result["issues"]))
+
+    @patch_n_steps(8)
+    def test_manifest_not_in_archive_fails(self):
+        with tempfile.TemporaryDirectory() as d:
+            traces, meta_dir, hashes = self._setup(d)
+            hashes["manifest_sha256"] = "0" * 64
+            self._write_meta(traces, meta_dir, hashes)
+            result, _ = self._run(traces, os.path.join(d, "result.json"),
+                                  ["--archive-hashes", os.path.join(meta_dir, "HASHES.json")])
+            self.assertEqual(result["verdict"], "FAIL")
+            self.assertTrue(any(i["code"] == "archive.hash" for i in result["issues"]))
+
+    @patch_n_steps(8)
+    def test_missing_release_fields_fail(self):
+        with tempfile.TemporaryDirectory() as d:
+            traces, meta_dir, hashes = self._setup(d)
+            del hashes["release_asset_sha256"]
+            self._write_meta(traces, meta_dir, hashes)
+            result, _ = self._run(traces, os.path.join(d, "result.json"),
+                                  ["--archive-hashes=" + os.path.join(meta_dir, "HASHES.json")])
+            self.assertEqual(result["verdict"], "FAIL")
+            self.assertTrue(any(i["code"] == "archive.hash" for i in result["issues"]))
+
+    @patch_n_steps(8)
+    def test_edited_hashes_json_fails(self):
+        with tempfile.TemporaryDirectory() as d:
+            traces, meta_dir, hashes = self._setup(d)
+            self._write_meta(traces, meta_dir, hashes)
+            hashes["release_asset_sha256"] = "f" * 64
+            write_text(os.path.join(meta_dir, "HASHES.json"), json.dumps(hashes))
+            result, _ = self._run(traces, os.path.join(d, "result.json"),
+                                  ["--archive-hashes", os.path.join(meta_dir, "HASHES.json")])
+            self.assertEqual(result["verdict"], "FAIL")
+            self.assertTrue(any(i["code"] == "archive.hash" for i in result["issues"]))
+
+    @patch_n_steps(8)
+    def test_missing_hashes_file_fails(self):
+        with tempfile.TemporaryDirectory() as d:
+            traces, meta_dir, hashes = self._setup(d)
+            result, code = self._run(traces, os.path.join(d, "result.json"),
+                                     ["--archive-hashes", os.path.join(meta_dir, "nope.json")])
+            self.assertEqual(result["verdict"], "FAIL")
+            self.assertEqual(code, 1)
+            self.assertTrue(any(i["code"] == "archive.hash" for i in result["issues"]))
+
+    def test_bad_arguments_exit_2(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(J10.main(["--archive-hashes"]), 2)
+            self.assertEqual(J10.main(["--bogus"]), 2)
 
 
 if __name__ == "__main__":

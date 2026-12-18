@@ -9,7 +9,13 @@ Fails closed: a missing file, a malformed trace, a non-finite number, or any
 exception produces a FAIL result. The result is written atomically.
 
 Usage:
-    python3 judge_table10.py [TRACE_DIR] [OUT_JSON]
+    python3 judge_table10.py [TRACE_DIR] [OUT_JSON] [--archive-hashes HASHES_JSON]
+
+--archive-hashes names the committed HASHES.json of a GitHub Release archive (contract,
+Archive). The judge then records the release asset URL and SHA-256 in the result's
+"archive" field, after checking that HASHES.json and the SHA256SUMS beside it match the
+manifest and every trial file it scored. A mismatch is a FAIL (archive.hash). The
+recorded trace_dir is then the ensemble path inside the archive, not the local path.
 
 Overall verdict precedence: FAIL, then INCOMPLETE, then PASS. FAIL beats INCOMPLETE,
 and PASS only when every cell passes and there are no issues.
@@ -30,7 +36,7 @@ from judge_common import (
     check_events_prefix, check_viability_evidence, load_series
 )
 
-JUDGE_VERSION = "0.2.2.1"
+JUDGE_VERSION = "0.2.2.2"
 CONTRACT = "eval contract v0.2.2, C-T10"
 ACCEPTED_TRACE_VERSIONS = ("0.2", "0.2.1", "0.2.2")
 
@@ -87,6 +93,7 @@ ISSUE_CODES = {
     "v022.multiple_reruns": "More than one labeled rerun for the same seed.",
     "v022.determinism": "Incomplete trial's arrays do not match completed rerun's prefix.",
     "v022.rerun_invalid": "A rerun does not target an incomplete trial or violates rerun rules.",
+    "archive.hash": "The release archive metadata (HASHES.json, SHA256SUMS) is missing, malformed, or does not match the files scored.",
 }
 
 MAX_ISSUES_PER_TRIAL = 20
@@ -715,6 +722,98 @@ def failure_result(trace_dir, reason):
     }
 
 
+ARCHIVE_FIELDS = ("release_tag", "release_url", "release_asset_name", "release_asset_url",
+                  "release_asset_size_bytes", "release_asset_sha256")
+
+
+def _sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for block in iter(lambda: fh.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def archive_provenance(hashes_path, trace_dir, result):
+    """Bind a scored result to a GitHub Release archive.
+
+    Returns (archive, problems). archive is None when the metadata cannot be read.
+    problems lists mismatches between the archive metadata and the files scored.
+    """
+    problems = []
+    try:
+        meta = load_json_strict(read_bytes(hashes_path))
+    except Exception as exc:
+        return None, [f"Cannot read archive HASHES.json {hashes_path}: {exc}"]
+    if not isinstance(meta, dict):
+        return None, ["Archive HASHES.json is not a JSON object"]
+    archive = {k: meta.get(k) for k in ARCHIVE_FIELDS}
+    archive["hashes_json"] = _display_path(hashes_path)
+    archive["hashes_json_sha256"] = _sha256_file(hashes_path)
+    missing = [k for k in ARCHIVE_FIELDS if meta.get(k) in (None, "")]
+    if missing:
+        problems.append(f"Archive HASHES.json lacks release fields: {missing}")
+    sha = meta.get("release_asset_sha256")
+    if sha is not None and not (isinstance(sha, str) and len(sha) == 64
+                                and all(c in "0123456789abcdef" for c in sha)):
+        problems.append(f"release_asset_sha256 is not a lowercase SHA-256 hex digest: {sha!r}")
+    if meta.get("ensemble_id") != "table10":
+        problems.append(f"Archive HASHES.json ensemble_id={meta.get('ensemble_id')!r}, expected 'table10'")
+
+    manifest_path = os.path.join(trace_dir, "manifest.json")
+    if os.path.isfile(manifest_path):
+        got = _sha256_file(manifest_path)
+        archive["manifest_sha256"] = got
+        if meta.get("manifest_sha256") != got:
+            problems.append("manifest.json differs from manifest_sha256 in the archive HASHES.json")
+    else:
+        problems.append("manifest.json not found in the scored trace directory")
+
+    sums_path = os.path.join(os.path.dirname(os.path.abspath(hashes_path)), "SHA256SUMS")
+    if not os.path.isfile(sums_path):
+        problems.append("SHA256SUMS not found beside the archive HASHES.json")
+        return archive, problems
+    archive["sha256sums_sha256"] = _sha256_file(sums_path)
+    listed = {}
+    with open(sums_path, encoding="utf-8") as fh:
+        for line in fh:
+            line = line.rstrip("\n")
+            if not line:
+                continue
+            parts = line.split("  ", 1)
+            if len(parts) != 2:
+                problems.append(f"SHA256SUMS line is malformed: {line[:80]!r}")
+                continue
+            listed[parts[1]] = parts[0]
+    if listed.get("HASHES.json") != archive["hashes_json_sha256"]:
+        problems.append("HASHES.json differs from its SHA256SUMS entry")
+    if os.path.isfile(manifest_path) and listed.get("manifest.json") != archive.get("manifest_sha256"):
+        problems.append("manifest.json differs from its SHA256SUMS entry")
+    scored = result.get("trial_file_sha256") or {}
+    bad = [name for name, digest in sorted(scored.items()) if listed.get("trials/" + name) != digest]
+    archive["n_trial_files_checked"] = len(scored)
+    if bad:
+        problems.append(f"{len(bad)} scored trial file(s) missing from or different in SHA256SUMS: {bad[:5]}")
+    if not scored:
+        problems.append("The result records no scored trial files")
+    return archive, problems
+
+
+def apply_archive(result, hashes_path, trace_dir):
+    """Add the archive field, or turn the result into a FAIL on any mismatch."""
+    archive, problems = archive_provenance(hashes_path, trace_dir, result)
+    if archive is not None:
+        result["archive"] = archive
+        inside = os.path.dirname(os.path.abspath(hashes_path))
+        result["trace_dir"] = _display_path(inside)
+    if problems:
+        result.setdefault("issues", [])
+        result["issues"] = list(result["issues"]) + [issue("archive.hash", p) for p in problems]
+        result["verdict"] = "FAIL"
+        if isinstance(result.get("checks"), dict):
+            result["checks"]["no_issues"] = False
+    return result
+
 def write_result_atomic(path, result):
     """Write strict JSON via temp file and rename."""
     text = json.dumps(result, indent=1, allow_nan=False)
@@ -752,15 +851,49 @@ def print_summary(result):
         print(f"  {v_str}: {status}, {viable}, {pub} -> {cell['verdict']}")
 
 
+def parse_args(argv):
+    """Return (trace_dir, out, archive_hashes). Raises ValueError on bad arguments."""
+    positional, archive_hashes = [], None
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a == "--archive-hashes":
+            if i + 1 >= len(argv):
+                raise ValueError("--archive-hashes needs a path")
+            archive_hashes = argv[i + 1]
+            i += 2
+            continue
+        if a.startswith("--archive-hashes="):
+            archive_hashes = a.split("=", 1)[1]
+        elif a.startswith("--"):
+            raise ValueError(f"unknown option {a}")
+        else:
+            positional.append(a)
+        i += 1
+    if len(positional) > 2:
+        raise ValueError("too many positional arguments")
+    trace_dir = positional[0] if positional else _DEFAULT_TRACES
+    out = positional[1] if len(positional) > 1 else _DEFAULT_OUT
+    return trace_dir, out, archive_hashes
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    trace_dir = argv[0] if argv else _DEFAULT_TRACES
-    out = argv[1] if len(argv) > 1 else _DEFAULT_OUT
-    
+    try:
+        trace_dir, out, archive_hashes = parse_args(list(argv))
+    except ValueError as exc:
+        print(f"usage error: {exc}\n{__doc__}")
+        return 2
+
     try:
         result = judge(trace_dir)
     except Exception as exc:
         result = failure_result(trace_dir, f"{type(exc).__name__}: {exc}")
+    if archive_hashes is not None:
+        try:
+            result = apply_archive(result, archive_hashes, trace_dir)
+        except Exception as exc:
+            result = failure_result(trace_dir, f"archive check failed: {type(exc).__name__}: {exc}")
     
     try:
         write_result_atomic(out, result)
