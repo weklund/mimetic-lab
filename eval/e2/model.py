@@ -88,11 +88,14 @@ def weighted(weights, u):
     raise ValueError("expected positive weights and 0 <= draw < 1")
 
 
-def rivalry(world, state, rank, rules, draws):
+def rivalry(world, state, rank, rules, draws, *, require_shared=False):
     proposals = [set() for _ in state.targets]
     for i, obj in enumerate(state.desires):
         holder = world.holders[obj]
         if i == holder or (rules.tau is not None and abs(rank[i] - rank[holder]) > rules.tau):
+            continue
+        # E2b gates both proposals on the same old-state desire match.
+        if require_shared and state.desires[holder] != obj:
             continue
         if draws[i][3] < rules.eta:
             proposals[i].add(holder)
@@ -111,7 +114,7 @@ def h3(i, neighbors, old, choice, gamma, draw):
     return weighted({t: c ** gamma for t, c in counts.items()}, draw)
 
 
-def advance(world, old, rules, draws):
+def advance(world, old, rules, draws, *, require_shared=False):
     """Nine draws per person per round, including skipped stages."""
     models = old.models.copy()
     desires = old.desires.copy()
@@ -124,7 +127,7 @@ def advance(world, old, rules, draws):
                 models[i] = weighted(weights, draws[i][1])
             if draws[i][2] < rules.alpha:
                 desires[i] = old.desires[old.models[i]]
-        choices = rivalry(world, old, rank, rules, draws)
+        choices = rivalry(world, old, rank, rules, draws, require_shared=require_shared)
 
     targets = []
     for i, adj in enumerate(world.neighbors):
