@@ -90,13 +90,17 @@ class Mechanics(unittest.TestCase):
         self.assertEqual(advance(self.g, s, Rules(mediation=0), self.draws).targets[1], 0)
 
     def test_inline_series(self):
-        trial = dict(n=5, targets=[[NONE]*5, [NONE, 0, NONE, 1, NONE]])
+        trial = dict(n=5, targets=[[NONE]*5, [NONE, 0, NONE, 1, NONE],
+                                   [NONE, 0, NONE, NONE, NONE], [1, 0, 0, 0, 0]])
         data, err = load_series({"series": series(trial)}, None)
         self.assertIsNone(err)
-        self.assertEqual(data["eligible_ids"], [[], [1, 3]])
-        self.assertEqual(data["top_targets"], [[], [0, 1]])
-        self.assertEqual(data["modal_agreement"], [0, .5])
-        self.assertEqual(data["modal_target_id"], [None, 0])
+        self.assertEqual(data["eligible_ids"], [[], [1, 3], [1], list(range(5))])
+        self.assertEqual(data["top_targets"], [[], [0, 1], [0], [1, 0, 0, 0, 0]])
+        self.assertEqual(data["modal_target_id"], [None, 0, 0, 0])
+        # A lone voter and four votes with a dissenting victim separate the denominators.
+        self.assertEqual(data["modal_agreement"], [0, .5, 1, .8])
+        self.assertEqual(data["top_target_share"], [0, .5, 1, .8])
+        self.assertEqual(data["e2_nonvictim_share"], [0, .25, .25, 1])
 
 
 class Evidence(unittest.TestCase):

@@ -38,6 +38,7 @@ def series(trial):
         row = dict(t=t, alive_ids=list(range(n)), n_alive=n, system_tension=total,
                    eligible_ids=active, eligible_count=total, top_targets=[state[i] for i in active],
                    received_aggression=counts, modal_agreement=share, top_target_share=share,
+                   e2_nonvictim_share=peak / (n - 1),
                    modal_target_id=counts.index(peak) if total else None,
                    aggression_gini=gini/(n*total) if total else 0,
                    aggression_entropy=-sum(x/total*log2(x/total) for x in counts if x),
