@@ -21,7 +21,8 @@ def keys():
 
 
 def start(n, seed, arm):
-    if type(n) is not int or type(seed) is not int or n not in SIZES or seed not in SEEDS or arm not in ARMS:
+    if (type(n) is not int or type(seed) is not int
+            or n not in SIZES or seed not in SEEDS or arm not in ARMS):
         raise ValueError("outside the E2c grid")
     world, initial, rng = initialize(n, seed, False)
     inputs = dict(n=n, seed=seed, arm=arm, rules=asdict(ARMS[arm]),

@@ -2150,6 +2150,7 @@ claims:
       All four size by exponent comparisons must also pass the sign test.
     source:
       - "Registration eval/models/e2c-design.md. The exploratory follow-up in eval/models/e2b.md motivated this test."
+      - "Preregistration d26e0b4. Report eval/models/e2c.md. Simulation and scoring in eval/e2c/model.py and eval/e2c/score.py. Evidence eval/e2c/trials.jsonl.gz, eval/e2c/outcomes.csv and eval/e2c/results.json."
     assumptions:
       - "Synchronous H3 at N = 20 and 40. Matched seeds 2000 through 2199, ordinary possession and shared-desire rules, gamma 1 and 2. All other inputs are in the design."
       - "No deletion. First exact hit by round 600, then 100 rounds of ordinary follow-up. A hit requires every non-victim to target one person."
@@ -2174,7 +2175,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered before running. Include ties in rate differences. No pooling or replacement seeds. A claim passes only if all of its comparisons pass."
-    status: stated
+      - "Four of four passed. The paired early forecast improved by 21.00 to 55.22 percentage points across 67 to 200 eligible pairs per comparison. Conditional on both hits."
+    status: reproduced
 
   - id: L16
     title: Disabling decay after selection preserves continuous unanimity
@@ -2188,6 +2190,7 @@ claims:
       pass the paired sign test.
     source:
       - "Registration eval/models/e2c-design.md. The exploratory follow-up in eval/models/e2b.md motivated this test."
+      - "Preregistration d26e0b4. Report eval/models/e2c.md. Simulation and scoring in eval/e2c/model.py and eval/e2c/score.py. Evidence eval/e2c/trials.jsonl.gz, eval/e2c/outcomes.csv and eval/e2c/results.json."
     assumptions:
       - "Synchronous H3 at N = 20 and 40. Matched seeds 2000 through 2199, ordinary possession and shared-desire rules, gamma 1 and 2. All other inputs are in the design."
       - "No deletion. First exact hit by round 600, then 100 rounds of ordinary follow-up. A hit requires every non-victim to target one person."
@@ -2212,7 +2215,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Preregistered before running. Include ties in rate differences. No pooling or replacement seeds. A claim passes only if all of its comparisons pass."
-    status: stated
+      - "Six of eight passed. Both linear possession comparisons missed the 20 point requirement. Of 1,403 hits, 48 survived five rounds with decay and 485 without. No ordinary hit survived 20 uninterrupted rounds."
+    status: refuted
 
   - id: L17
     title: Squared copying reduces replacement of the unanimous target
@@ -2226,6 +2230,7 @@ claims:
       comparisons must also pass the sign test.
     source:
       - "Registration eval/models/e2c-design.md. The exploratory follow-up in eval/models/e2b.md motivated this test."
+      - "Preregistration d26e0b4. Report eval/models/e2c.md. Simulation and scoring in eval/e2c/model.py and eval/e2c/score.py. Evidence eval/e2c/trials.jsonl.gz, eval/e2c/outcomes.csv and eval/e2c/results.json."
     assumptions:
       - "Synchronous H3 at N = 20 and 40. Matched seeds 2000 through 2199, ordinary possession and shared-desire rules, gamma 1 and 2. All other inputs are in the design."
       - "No deletion. First exact hit by round 600, then 100 rounds of ordinary follow-up. A hit requires every non-victim to target one person."
@@ -2250,7 +2255,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Preregistered before running. Include ties in rate differences. No pooling or replacement seeds. A claim passes only if all of its comparisons pass."
-    status: stated
+      - "Two of four passed. At N = 20 reductions were 18.97 and 18.27 percentage points. At N = 40 the reductions were only 3.61 and 1.56 points. A return to the same target is distinct from continuous unanimity."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -2311,3 +2317,4 @@ changelog:
   - "2026-12-25 v0.2.15 records 1,600 E2b trials on fresh seeds. L13 reproduced and L14 refuted at the registered settings. L2, all G claims and the contract are unchanged."
   - "2026-12-25 PR #55 review clarifies the L13 and L14 limits. The exploratory E2b identity audit counts 231 early mismatches and 219 later changes among 700 first hits. No verdict changes."
   - "2026-12-25 v0.2.16 registers E2c and the L15 to L17 decisions before any new trials. Existing claims are unchanged."
+  - "2026-12-25 v0.2.16 records the E2c replay of 1,600 ordinary histories and 1,403 post-hit branches. L15 reproduced, L16 and L17 refuted on this grid. No earlier claim or contract verdict changes."

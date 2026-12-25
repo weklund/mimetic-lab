@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [E2b, The Speed of the Snowball](eval/models/e2b.md)** Squared copying reduced mean waiting time by 72% to 90% across four comparisons, including the shared-desire control (L13). In none of the four did it produce the [registered increase](eval/models/e2b-design.md) in accelerating trajectories (L14). [Replay all 1,600 trials](eval/models/e2b.md#reproduction).
+**Next milestone · [E2c, The Search for a Victim](eval/models/e2c.md)** Shared desire improved early prediction of the first unanimous target (L15). None of 1,403 hits survived twenty further rounds without a break, yet 1,151 returned to the original person. The tests of decay and replacement (L16 and L17) failed the [registered criteria](eval/models/e2c-design.md) in two comparisons each. [Replay the histories and branches](eval/models/e2c.md#reproduction).
+
+[E2b, The Speed of the Snowball](eval/models/e2b.md). Squared copying reduced mean waiting time by 72% to 90% across four comparisons, including the shared-desire control (L13). In none of the four did it produce the [registered increase](eval/models/e2b-design.md) in accelerating trajectories (L14). [Replay all 1,600 trials](eval/models/e2b.md#reproduction).
 
 [E2, endogenous hostility and nonlinear amplification](eval/models/e2.md). L2 failed six of nine [registered checks](eval/models/e2-design.md). Across the three scored sizes, the full model, the model without mediated hostility and the model with linear copying each reached exact unanimity in 60/60 runs. With 20 people, the median wait rose from 11 to 184 rounds when copying became linear. [Replay all 720 trials](eval/models/e2.md#reproduction).
 
@@ -32,7 +34,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 [M4a, side-taking](eval/models/side-taking.md). Can we tell whether agreement came from independent judgments or from watching others? [Lean proofs](lean/SackTheorem/SideTaking.lean) and [enumeration tests](eval/enumeration/test_side_taking.py) cover fixed points, cascades, a paired visibility experiment and the immediate effect of expulsion (L1, L3-L5).
 
-The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b keeps the whole group for 600 rounds. Whether peace lasts afterward remains open.
+The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. Whether peace lasts afterward remains open.
 
 ## License
 
