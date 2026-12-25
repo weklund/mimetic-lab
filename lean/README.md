@@ -1,13 +1,15 @@
-# Sack's Mimetic Theory: Formal Verification in Lean 4
+# Mimetic Lab proofs in Lean 4
 
-This directory formalizes the appendix theorems of Graham Alexander Sack's paper:
+This directory covers Sack’s network model, binary majority imitation and [person-valued side-taking](#side-taking-under-strict-majority). Each proof applies to its own model and assumptions. The [claim map](../claims/claims.yaml) records the scope of each result. No proof upgrades a Girard (G) claim.
+
+## Sack’s network model
+
+Claims S1 to S4 concern the appendix theorems of Graham Alexander Sack’s paper.
 
 > Sack, G.A. (2021). Geometries of Desire: Simulating Rene Girard's Mimetic Theory.
 > In: Yang, Z., von Briesen, E. (eds) Proceedings of the 2020 Conference of The
 > Computational Social Science Society of the Americas. Springer Proceedings in
 > Complexity. Springer, Cham. https://doi.org/10.1007/978-3-030-83418-0_13
-
-These are claims S1 to S4 in [`claims/claims.yaml`](../claims/claims.yaml). A proof here upgrades only the S claim it proves, never a Girard (G) claim.
 
 ## Epistemic limitations
 
@@ -47,11 +49,24 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 `lake build` succeeds even with a `sorry` in a proof; the first CI run of this formalization passed with four. So "proved" is checked mechanically, not asserted here:
 
 - Unproved statements are `proof_wanted` (from Batteries), which nothing can use in a proof.
-- [`SackTheorem/AxiomAudit.lean`](SackTheorem/AxiomAudit.lean) pins, with `#guard_msgs`, the exact axioms each proved theorem depends on. Any `sorryAx`, or any new axiom, fails the build. Add a line there for every new theorem.
+- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean) and [side-taking](SackTheorem/SideTakingAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
 - The library builds with `warningAsError = true` (`lakefile.toml`), so "declaration uses `sorry`", or any other warning, fails the build at the source line.
 - CI also rejects any `sorry` or `admit` in the Lean sources.
 
 The files use Lean's module system (`module`, `public import`, `@[expose] public section`), as Mathlib does. That is what lets the build be warning-free.
+
+## Side-taking under strict majority
+
+[M4a](../eval/models/side-taking.md) uses a separate finite graph with explicit neighbor lists. Each person targets another person. The synchronous rule counts all neighbors and keeps the old target when the winner is oneself. The results below live in `MimeticLab.SideTaking`.
+
+| Claim | Main declarations | Scope |
+|---|---|---|
+| L1 | `single_fixed_iff`, `derangement_change_iff`, `derangement_fixed`, `fixed_iff_local` | T1 and T2 for H1. The schedule equivalence concerns fixed points. |
+| L3 | `block_prevents`, `cascade_iff`, `reaches_by`, `pulse_cascade_iff`, `Example.competing_majorities` | No block suffices under `Quiet`. The four-person example shows why the restriction matters. |
+| L4 | `snapshot_equivalent`, `Example.paired`, `Example.visibility_contrast` | A direct response can match a single snapshot. The paired intervention fixes the response instead. |
+| L5 | `single_clears`, `residual_le`, `star_lower_bound`, `control_lower_bound`, `deletion_advantage` | One removal from a static snapshot, with optional targets. |
+
+The root module imports the proofs and their axiom audit. Each theorem has a guarded axiom list. The Python checks exercise the repository implementation separately. There is no formal Python-to-Lean equivalence claim.
 
 ## Building
 
@@ -71,6 +86,8 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/AxiomAudit.lean`: axiom pins for every proved theorem in `MimeticNetwork.lean`
 - `SackTheorem/MajorityImitation.lean`: binary majority imitation, synchronous period dividing 2 and sequential fixed points
 - `SackTheorem/MajorityImitationAxiomAudit.lean`: axiom pins for every proved theorem in `MajorityImitation.lean`
+- `SackTheorem/SideTaking.lean` implements the person-valued H1 proofs, examples and deletion bounds
+- `SackTheorem/SideTakingAxiomAudit.lean` pins the dependencies of every theorem in that module
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
 ## License
