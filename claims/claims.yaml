@@ -1750,7 +1750,9 @@ claims:
     formalization_delta: >
       Relative to G4, targets and a single threshold intervention are inputs.
       Which blocks they can overcome is an output. The degree bound concerns
-      this intervention alone. It says nothing about prestige or intent.
+      this intervention alone. A pivotal agent copies an existing local
+      leader. The result says nothing about who first accused v, prestige
+      or intent.
     stands_in_for: G4
     review_flags:
       - "The block equivalence concerns a fixed candidate v. It holds in particular after a pulse on a derangement with minimum degree two."
@@ -1780,7 +1782,11 @@ claims:
     counterexample: No start with exactly one positive pivot, or a positive pivot below degree four.
     formalization_delta: >
       A finite paired intervention for G4. Counts describe labeled starts on
-      graph representatives. No population frequencies or empirical claims.
+      graph representatives. Unanimity at v means every other agent targets
+      v. A different target can be observed, but the model cannot identify
+      belief in guilt, the victim's assent or a minority defending v.
+      A loss or change of victim compares two runs. Neither records a
+      killing or ritual substitution. No population frequencies or empirical claims.
     stands_in_for: G4
     review_flags:
       - "Pass on 142 graph representatives and 1,772,007 legal starts. Exactly 207,434 graph-starts have one positive pivot. None of degree below four. All applicable T1 and T2 checks passed."
@@ -1834,3 +1840,4 @@ changelog:
   - "2026-12-07 v0.2.9 update: main merged into this branch (main 9cb8064, PR #43 official C-T2b judge). The pending-PR-#43 wording in B1 and the M1 milestone block, and in the ROADMAP M1 row, now records the merged judge output eval/judge/table2b-result.json (judged head 8918ff2): verdict PASS, 15 PASS, 0 FAIL, 0 INCOMPLETE, nothing provisional. eval/judge/README.md calls it the official run; eval/contract.md Current results still says C-T2b has no official verdict yet. Whether the output is an official verdict under the contract's Official verdict condition (3), and whether the PR #42 amendment is in force, waits on Wes's answer. B1 status stays reported-by-source. O22 kept as its own claim, with O5 linking to it. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-25 v0.2.10: M4a-side-taking targets L4. Scope L1 to H1 and record the T1 and T2 proofs. Add L3 (cascade), L4 (snapshot and visibility), L5 (immediate removal) and their axiom audit. Separate alliance and status in O13 pending human review. L2 stays stated. No G claim or contract verdict changes."
   - "2026-12-25 v0.2.11: M4b-tipping-point follows M4a (PR #50). L6 proves the tipping criterion under explicit vote restrictions and a sharp degree boundary. L7 records the paired E0 sweep through six vertices. No contract verdict, G claim or L2 status changes."
+  - "2026-12-25 v0.2.11 review of PR #51 clarifies the limits of L6 pivotality and L7 unanimity. No results or statuses change."

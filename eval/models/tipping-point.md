@@ -4,6 +4,8 @@ One change to a voting threshold turned a lasting split into unanimity in **516,
 
 These are exact counts under the [E0 design](e0-design.md), with one representative per connected graph and all labeled starting assignments. They describe the model. They do not estimate how frequently people behave this way.
 
+Unanimity at v means everyone except v targets v. A different target is observable, but the choices cannot tell us who believes the charge, whether v accepts it, or who speaks in v’s defense. A loss compares two runs from the same start. It records no failed expulsion. A change of victim likewise compares outcomes across runs and says nothing about ritual substitution.
+
 ## Who is pivotal?
 
 In atlas graph **G135**, person 1 sees four neighbors and person 2 sees all five others. Each row compares the same starting choices with and without lowering only person 1's threshold. A digit in position i is the initial target of person i, counting from zero.
@@ -16,7 +18,7 @@ In atlas graph **G135**, person 1 sees four neighbors and person 2 sees all five
 
 In the first row, person 1 is the **only** positive pivot. Person 1 sees two votes for 3, one for 1 and one for 0. With a strict majority, two of four cannot carry the vote. Under the intervention, 3 is the unique leader and person 1 switches. Person 0 now sees both neighbors targeting 3 and joins. The only blocking group was {0, 1}. Lowering person 2's threshold leaves this group intact.
 
-Across all 15,625 starts on G135, person 1 creates 3,810 gains, compared with 3,408 for the more connected person 2. In the entire census, agents below their graph's maximum degree account for 123,327 gains. The centers of the two stars G29 and G77 have no gains and 324 and 4,680 losses respectively. Connectivity alone cannot identify a pivot.
+Across all 15,625 starts on G135, person 1 creates 3,810 gains, compared with 3,408 for the more connected person 2. In the entire census, agents below their graph's maximum degree account for 123,327 gains. The centers of the two stars G29 and G77 have no gains and 324 and 4,680 losses respectively. Connectivity alone cannot identify a pivot. The person who switches already sees others targeting the same person. The comparison cannot tell us who made the first accusation or why.
 
 | Size | Agent degree | Graph maximum | Placements across starts | Gains | Losses | Different victim |
 |---|---|---|---:|---:|---:|---:|
