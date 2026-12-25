@@ -13,7 +13,7 @@ Digit i is person i’s target, counting from zero. Person 0 already names 1. In
 
 ## What the intervention means
 
-[Regensburger’s discussion of Girard’s first stone](https://www.uibk.ac.at/iup/buch_pdfs/politik-des-evangeliums/10.15203-99106-107-6.pdf#page=103) asks who can act first without a precedent to imitate. The passage is on printed p. 101 (PDF page 103, notes 26–27). The references to Girard are via Regensburger. Our distinction between an accusation and an act of violence is a modeling choice. A first act of violence could occur after many accusations. The event studied here is the first **target choice** for a previously unnamed person.
+[Regensburger’s discussion of Girard’s first stone](https://www.uibk.ac.at/iup/buch_pdfs/politik-des-evangeliums/10.15203-99106-107-6.pdf#page=103) asks who can act first without a precedent to imitate. The passage is on printed p. 101 (PDF page 103, notes 26 to 27). The references to Girard are via Regensburger. Our distinction between an accusation and an act of violence is a modeling choice. A first act of violence could occur after many accusations. The event studied here is the first **target choice** for a previously unnamed person.
 
 Use [E0](e0-design.md) on a fixed finite simple undirected graph. Each person must target someone else. All update simultaneously. H1 copies a strict local majority. The M4b variant lets one designated person follow a unique positive plurality. Both count every label before applying the self veto. A tie, insufficient support or a winning self label leaves the old target in place.
 
@@ -27,7 +27,7 @@ Here we change one **choice** once, before the first update. Everyone, including
 
 Unanimity at v means every person except v targets v. A withdrawal redirects a vote and says nothing about the victim’s assent, a belief in guilt or an active defense of the accused. Initiation is supplied externally. We do not infer who volunteers, why, or whether anyone escalates to violence.
 
-In the Gospel discussion in David Cayley’s *The Scapegoat* (CBC Ideas, 2001), Girard describes a minority that challenges the judgment later and risks becoming a target itself. L9 instead asks about a one-person change of target before or at unanimity. There is no mechanism for a crowd to retaliate against dissenters. The legal-domain corollaries `legal_initiation` and `legal_repair` make the actor and target restrictions explicit while retaining the more general lemmas.
+In the Gospel discussion in David Cayley’s *The Scapegoat* (CBC Ideas, 2001), Girard describes a minority that challenges the judgment after the Resurrection and risks becoming a target itself. L9 instead asks about a one-person change of target before or at unanimity. There is no mechanism for a crowd to retaliate against dissenters. The legal-domain corollaries `legal_initiation` and `legal_repair` make the actor and target restrictions explicit while retaining the more general lemmas.
 
 ## L8 · The limit of a single seed
 
@@ -81,7 +81,7 @@ The [Lean development](../../lean/SackTheorem/FirstStone.lean) uses the existing
 | Rejoining and exact one-step recovery | `rejoins`, `rival_iff`, `repair_iff`, `repair_four` |
 | Permanent loss and sharpness | `triangle_loss`, `Witness.three_is_sharp` |
 
-The [Python tests](../enumeration/test_first_stone.py) check connected atlas representatives. They exercise propagation on all legal starts of sizes 3–5, the Quiet withdrawal criterion on sizes 3–4, and all legal withdrawals from unanimity at minimum degree at least three through size six. They also replay the examples above. These are independent finite checks of the implementation. The proofs do not certify the Python code.
+The [Python tests](../enumeration/test_first_stone.py) check connected atlas representatives. They exercise propagation on all legal starts of sizes 3 to 5, the Quiet withdrawal criterion on sizes 3 to 4, and all legal withdrawals from unanimity at minimum degree at least three through size six. They also replay the examples above. These are independent finite checks of the implementation. The proofs do not certify the Python code.
 
 ```sh
 python -m unittest eval.enumeration.test_first_stone -v

@@ -20,7 +20,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [M5b, does dissent survive update order?](eval/models/update-order.md)** The same withdrawal on a five-person tree can restore the original victim, select someone else or leave a permanent split. [Lean proofs](lean/SackTheorem/UpdateOrder.lean) and a [census](eval/enumeration/update-order-results.json) cover sequential convergence, victim selection and order independence (L10–L12).
+**Next milestone · [M5b, does dissent survive update order?](eval/models/update-order.md)** The same withdrawal on a five-person tree can restore the original victim, select someone else or leave a permanent split. [Lean proofs](lean/SackTheorem/UpdateOrder.lean) and a [census](eval/enumeration/update-order-results.json) cover sequential convergence, victim selection and order independence (L10 to L12).
 
 [M5, The First Stone](eval/models/first-stone.md). When nobody names a target, copying alone cannot introduce it. How far can one new accusation travel? Can a single withdrawal break unanimity even if the dissenter rejoins immediately? The [Lean proofs](lean/SackTheorem/FirstStone.lean) give the propagation bound and the exact condition for one-round recovery (L8 and L9).
 

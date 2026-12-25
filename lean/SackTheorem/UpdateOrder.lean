@@ -7,7 +7,7 @@ public import Mathlib.Data.Finset.Image
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 
 /-!
-M5b, L10–L12. Sequential H1 on the original finite graph, with
+M5b, L10 to L12. Sequential H1 on the original finite graph, with
 person-valued targets and the self veto. One activation per time step.
 The bound counts changed votes, not elapsed turns.
 -/

@@ -11,7 +11,7 @@ Hold the graph, initial choices, withdrawal and H1 rule fixed. Only the update s
 
 ## Census unit
 
-Use one representative of each connected simple undirected graph in the NetworkX atlas with 3–6 vertices. Two vertices cannot supply a legal third target. For each v, assign every other person to v and vary v's target over all legal choices. Keep only H1 fixed points. For every d other than v, redirect d once to each r other than d and v. Count each (graph, v, original target of v, d, r) once, even when two edits yield the same vector. The edited vector is time zero.
+Use one representative of each connected simple undirected graph in the NetworkX atlas with 3 to 6 vertices. Two vertices cannot supply a legal third target. For each v, assign every other person to v and vary v's target over all legal choices. Keep only H1 fixed points. For every d other than v, redirect d once to each r other than d and v. Count each (graph, v, original target of v, d, r) once, even when two edits yield the same vector. The edited vector is time zero.
 
 1. Synchronous H1 updates all actors from the same state. Follow the orbit to a fixed point or first repetition.
 2. For every permutation of the vertices, visit each actor in order, immediately incorporating changes. Repeat that same permutation until fixed. Count order outcomes and also collect the distinct outcomes per edit.

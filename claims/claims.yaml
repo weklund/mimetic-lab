@@ -1897,7 +1897,8 @@ claims:
       For G4, dissent means redirecting an observable target. Belief,
       defense of v, the victim's assent and reconciliation are unobserved.
       In the Gospel discussion in David Cayley's The Scapegoat (CBC Ideas,
-      2001), Girard describes a later minority that risks becoming a target.
+      2001), Girard describes a minority that speaks up after the
+      Resurrection and risks becoming a target.
       This intervention occurs before or at unanimity and includes no
       retaliation against the dissenter. It concerns unanimity at v.
     stands_in_for: G4
@@ -1930,7 +1931,10 @@ claims:
         role: setup
     counterexample: A run with more changes than initial disagreeing edges or a fair run stabilizing outside the fixed points.
     formalization_delta: >
-      For G4, termination is compatible with a lasting split. Scheduling and the imitation rule are inputs.
+      A lasting split runs counter to the inevitability of unanimity in G4.
+      H1 supplies a local majority rule and a schedule. It omits G4's
+      multiplying attraction. The split shows what these rules alone
+      fail to guarantee, leaving the textual claim open.
     stands_in_for: G4
     review_flags:
       - "discord_drop and change_bound count effective changes. settles works for any schedule. fair_fixed requires fairness."
@@ -1961,7 +1965,9 @@ claims:
         role: setup
     counterexample: A proof that the victim is invariant under all fair schedules from each such start.
     formalization_delta: >
-      For G4, order is varied externally. The effect says nothing about who chooses the timing or endorses an accusation.
+      The lab varies order externally. Dependence on timing establishes
+      neither arbitrary victim selection in G4 nor a claim that Girard
+      prescribed an update order. Belief in guilt is unobserved.
     stands_in_for: G4
     review_flags:
       - "Clique.two_victims proves the known pilot. Fork.three_outcomes also gives a split on G30, identified after the census."
@@ -2055,3 +2061,4 @@ changelog:
   - "2026-12-25 v0.2.12 verification moves L8 and L9 to proved-in-lean with guarded witnesses. The tests check finite cases independently. The schedule and G4 status are unchanged."
   - "2026-12-25 v0.2.13 adds the M5b schedule audit and L10 to L12 criteria before verification. Clique and wheel pilots already known."
   - "2026-12-25 v0.2.13 records audited L10 to L12, the M5b schedule census and the PR #52 review clarifications for L8 and L9. No G claim, L2 status or contract verdict changes."
+  - "2026-12-25 PR #53 review clarifies the limits of L10 and L11 for G4 and the timing of the minority in L9. No status changes."

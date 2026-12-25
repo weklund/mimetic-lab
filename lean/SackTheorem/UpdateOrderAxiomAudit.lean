@@ -3,7 +3,7 @@ module
 public import SackTheorem.UpdateOrder
 meta import SackTheorem.UpdateOrder
 
-/- Guard all L10–L12 results, including the executable decision test. -/
+/- Guard all L10 to L12 results, including the executable decision test. -/
 
 @[expose] public section
 

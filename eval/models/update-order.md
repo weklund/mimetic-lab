@@ -20,7 +20,7 @@ The [proofs](../../lean/SackTheorem/UpdateOrder.lean) use the existing `SideTaki
 
 ### L10 · Convergence
 
-Count the edges whose endpoints name different people. If a vote changes, the actor gains more agreeing neighbors than they lose. No other edges change. `discord_drop` counts both directions and divides by two. `change_bound` bounds the number of actual changes in **every prefix** by the initial disagreement count. Time spent on idle votes is unrestricted.
+Count the edges whose endpoints name different people. If a vote changes, the actor gains more agreeing neighbors than they lose. No other edges change. `discord_drop` counts both directions and divides by two. `change_bound` bounds the number of actual changes in **every prefix** by the initial disagreement count. A single change can remove just one disagreeing edge. The directed sum counts that edge twice. Time spent on idle votes is unrestricted.
 
 Every sequential run eventually stops changing (`settles`). Under fairness the final state must be an H1 fixed point (`fair_fixed`). A schedule that ignores an eligible actor can stop changing before reaching a fixed point. A fixed point may still be split.
 
@@ -39,6 +39,12 @@ Every sequential run eventually stops changing (`settles`). Under fairness the f
 Idle turns can be deleted. Conversely, every finite path to a fixed point can be continued by a fair cycle. This is why the test handles even nonperiodic schedules. It tests a named victim, allowing different final choices by that victim. Searching every branch can be expensive. The Python version caches reachable terminal states.
 
 There is also a static test. When no rival of v starts with a strict majority in any neighborhood (`Quiet`), `quiet_order_iff` says that **each** fair order reaches permanent unanimity at v exactly when the [M4a blocking group](side-taking.md#cascade-criterion) is absent. The same group test works for simultaneous H1 under Quiet. The unrestricted search does not assume Quiet.
+
+## What this means for G4
+
+The split on G30 persists forever. Starting from the withdrawal, the path `10010` → `10011` → `10001` never reaches unanimity. Strict local majority alone therefore falls short of the inevitability described in [G4](../../claims/claims.yaml). H1 omits the multiplying attraction in that claim. The lab supplies the schedule. Sensitivity to timing cannot establish that Girard attributed victim selection to update order or regarded the victim as arbitrary.
+
+Quiet does not guarantee unanimity. On a triangle at `120` every actor sees a tie. The state is Quiet at 0 and the group stays split under every order.
 
 ## Census
 
