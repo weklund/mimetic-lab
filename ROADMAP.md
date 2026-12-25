@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.1, 2026-12-25. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.2, 2026-12-25. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,22 +24,23 @@ What the lab can establish, claim by claim:
 
 ## Milestones
 
-**Next milestone · [M4a-side-taking](eval/models/side-taking.md)**
+**Next milestone · [M4b-tipping-point](eval/models/tipping-point.md)**
 
-Can an observer tell whether people made the same judgment independently or copied a visible accusation? Hold the evidence and private choices fixed, then vary who sees whose choices. Measure switches among initial holdouts before expulsion. Record renewed hostility separately from the immediate effect of deleting accusations.
+Whose change of threshold can turn a split into a single-victim outcome? Match on graph and initial choices, lower one threshold, and compare the eventual attractors. Keep losses and changes of victim visible alongside gains.
 
 | ID | Question | Done when | Stop rule | Progress and remaining work |
 |---|---|---|---|---|
 | M1-black-phase-boundary | Does Black's code produce Black's tables? | C-T2, C-T2b and C-T10 verdicts issued under an accepted contract, traces archived. | After the verdicts, no judge or contract work unless a bug changes a verdict. | C-T2 traces archived (PR #28). Contract amendment PR #42 merged (c4e82da): v0.2.1 with rule A, the C-T2b incomplete-cell rule, and Mimetic Proofs as owner of the official C-T2b judge; the contract text still labels the amendment proposed, in effect only when merged with a Lab decision. eval/contract.md Current results: C-T2 PASS pending the v0.2.1 Lab decision, not yet official; C-T2b no official verdict yet. C-T2b traces archived (all 300 trials complete per Current results). Official C-T2b judge merged (PR #43, merge 9cb8064, judged head 8918ff2): eval/judge/table2b-result.json records PASS, 15 PASS, 0 FAIL, 0 INCOMPLETE, nothing provisional. Whether that is an official verdict under the contract's Official verdict condition (3) waits on Wes's answer about the PR #42 review; contract Current results still says C-T2b has no official verdict yet. C-T10 judges merged (PR #29); Table 10 judge fix merged (PR #44, 3c0be40); traces not archived. |
 | M2-sack-lean | Do Sack's appendix theorems hold? | Done: S1 to S3 proved, S4 stated. | Stop now. S4's lemma and the minimum set form of Theorem 3 are optional. | Done. |
 | M3-literature-map | What has already been formalized or tested under other names? | Every claim O8 to O21 opened by a person, moved off `locator-incomplete`, with its delta to a G claim confirmed or corrected. | No wholesale reproductions. Dock one figure only when M4 needs it. | Drafted from Claude's memory (claim map v0.2.5). None opened. |
-| M4a-side-taking | Can visibility distinguish shared judgment from a majority cascade? | Review audited L1 and L3-L5, reproduce the paired cycles, hidden-vote control and competing-majority counterexample, and specify the separate follow-up measure for E3. | Stop at the model comparison. Reserve behavioral evidence for M6. | Next. Proofs and finite checks in review. [Milestone](https://github.com/weklund/mimetic-lab/milestone/1) |
-| M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. The full E0 sweep, E1 docking and E2 test of L2 remain open. |
-| M5-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes, O8 to O21 and L2 remain to review. L1 and L3-L5 list their assumptions. |
+| M4a-side-taking | Can visibility distinguish shared judgment from a majority cascade? | Review audited L1 and L3-L5, reproduce the paired cycles, hidden-vote control and competing-majority counterexample, and specify the separate follow-up measure for E3. | Stop at the model comparison. Reserve behavioral evidence for M6. | Proofs and finite checks merged in [PR #50](https://github.com/weklund/mimetic-lab/pull/50). [Milestone](https://github.com/weklund/mimetic-lab/milestone/1) |
+| M4b-tipping-point | Which individuals are pivotal under a one-person threshold change? | Audit the L6 tipping criterion and sharp degree bound. Reproduce L7 on every connected atlas graph through six vertices and publish the agent counts. | End at deterministic E0. No human or stochastic claims. | Next. [Results and replays](eval/models/tipping-point.md) in review for [milestone #2](https://github.com/weklund/mimetic-lab/milestone/2). |
+| M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. Full implementation, E1 docking and the E2 test of L2 remain open. |
+| M5-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes, O8 to O21 and L2 remain to review. L1 and L3-L7 list their assumptions. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4a is the first, deterministic part of M4. M1 and M3 can continue in parallel. The full M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 runs alongside M4, M6 follows E2, and M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. The full M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 runs alongside M4, M6 follows E2, and M7 comes last.
 
 ## Process
 
@@ -62,5 +63,6 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-25 v0.2 makes M4b next after PR #50 and records the E0 scope for L6 and L7.
 - 2026-12-25 v0.1 adds M4a as the next milestone and records the scope of L1 and L3-L5. Existing contract decisions and the M6 limit of one empirical test stand.
 - 2026-11-12 v0: proposed, with claim map v0.2.5 (O8 to O21, L1, L2, O6 delta corrected) and the minimal model spec v0.

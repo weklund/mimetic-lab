@@ -1,6 +1,6 @@
 # Minimal model v0: Girard's cycle as emergent behaviour
 
-Proposed spec, updated 2026-12-25. M4-minimal-model covers L1 and L2. [M4a](side-taking.md) isolates the deterministic H1 step and a single removal for L1 and L3-L5. The full stochastic model remains open. The headings follow the ODD protocol (Overview, Design concepts, Details) so the description can be checked against the code later.
+Proposed spec, updated 2026-12-25. M4-minimal-model covers L1 and L2. [M4a](side-taking.md) isolates the deterministic H1 step and a single removal for L1 and L3-L5. [M4b](tipping-point.md) covers E0 and L6-L7. The full stochastic model remains open. The headings follow the ODD protocol (Overview, Design concepts, Details) so the description can be checked against the code later.
 
 Epistemic line: this is the lab's own model. A result here upgrades an L claim only, never a G claim. It is a statement about which stated rules are sufficient for which outcomes, not about people.
 
@@ -92,7 +92,7 @@ Two starts.
 
 ## 7. Experiments
 
-E0. Stage 4b alone, exhaustive. All connected graphs with `N <= 6` (112 at `N = 6`, from the graph atlas), all derangement starts and all no self starts, rules H1 and H2 (H2 with every placement of at most one agent whose threshold is `1 / k_i`, so one neighbour suffices). Report the attractor class counts per rule, per `N`, per start type. Check T1 on H1 single-victim states and T2 on H1 and qualifying H2 derangements. The full E0 sweep remains separate from [M4a’s smaller regression suite](side-taking.md).
+E0. Stage 4b alone, exhaustive. [Design](e0-design.md) and [results](tipping-point.md). For each connected atlas representative through six vertices, enumerate all no-self assignments and report the derangement subset separately. H2 uses fixed thresholds here. The no-low control requires a strict majority at every vertex. Then select each agent in turn to need only one vote, retaining the unique plurality test. One vote alone cannot break a tie. Report all attractor classes and paired outcomes. Check T1 on every H1 single-victim state and T2 on every derangement under both rules.
 
 E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` grid, Watts Strogatz graph with Black's `k` and `p`, `N = 50`, 600 steps, no expulsion. Expect the qualitative phase boundary (converged count rises across `gamma` about 1.02 to 1.05). This is a docking check with a tolerance to be set before the run, not a contract claim. If it fails, the discrete target representation is the first suspect; a v1 with continuous hostility would then be a different model with its own claims.
 
@@ -125,7 +125,7 @@ T2. Under H1 from a derangement, the only agents that change at the first step a
 Proof sketch: in a derangement each agent is targeted by exactly one agent, so the targets of any agent's neighbours are pairwise distinct. A strict majority among `k` distinct values exists only when `k = 1`.
 The proof of `plurality_derangement_iff` extends T2 to rules that require a unique positive plurality over **all** labels to change, veto self, and follow a permissible sole neighbour's vote. H2 as specified here meets these conditions on fully assigned starts. If the self label is excluded before the tie test, the triangle `(1,2,0)` at threshold 1/2 moves to `(2,0,1)`. Counting first keeps the tie. L2 tests one possible source of symmetry breaking, the mediator in stage 4a. M4a supplies an external response for a different experiment.
 
-On graphs of minimum degree two, changing thresholds alone cannot start H2 from a derangement with this tie rule. A distinct question is which direct responses can start a cascade. [L3](side-taking.md#cascade-criterion) answers that question under H1.
+On graphs of minimum degree two, changing thresholds alone cannot start H2 from a derangement with this tie rule. A distinct question is which direct responses can start a cascade. [L3](side-taking.md#cascade-criterion) answers that question under H1. [L6](tipping-point.md#what-lean-proves) characterizes when lowering one person's threshold overcomes all blocking groups under additional vote conditions.
 
 ## 10. Data sketch for M6
 
@@ -139,9 +139,10 @@ One dataset, one prediction, one result recorded whatever it is. A second test n
 
 ## 11. Implementation notes
 
-Python and numpy, no other runtime dependency beyond networkx for the atlas. Deterministic seeds recorded in every output. E0 and the T1, T2 checks are unit tests that fail if a theorem fails on `N <= 6`. Results are written as JSON with the per step series named as in `eval/trial-schema.md`, so `eval/judge/judge_common.load_series` can read them. No judge scores them.
+E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests regenerate the complete JSON counts and agent table through six vertices and check T1 and T2. The replay command in [M4b](tipping-point.md#reproduce) reconstructs per-step JSON series for any case, readable by `eval/judge/judge_common.load_series`. No judge scores them. Stochastic experiments also use NumPy and record their seeds.
 
 ## Change log
 
+- 2026-12-25 documents deterministic thresholds and links the M4b results for E0.
 - 2026-12-25 clarifies the H2 veto, records the scope of T1 and T2 and links the M4a experiment and removal control.
 - 2026-11-12 v0: first draft, from the PR #30 fidelity review and the T1, T2 checks.
