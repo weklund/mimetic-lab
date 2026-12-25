@@ -1607,6 +1607,11 @@ claims:
       The model assumes a route from competition to hostility. With no
       targets at initialization, only rivalry can introduce the first one.
       Initial desires alone can create conflicts over scarce objects.
+      G3 motivates conflict over scarce goods. The holder need neither
+      desire the object nor be the desirer's model. Prestige difference is
+      a proxy for social distance. Alpha copies an object and lambda copies
+      a person as a hostility target. No rule strengthens desire in response
+      to being imitated or represents desire for the model's being.
       H3 samples discrete targets from neighbor counts and a provisional
       vote. It still copies neighbors with lambda zero or gamma one. Neither
       the mediated vote nor nonlinear amplification was necessary for high
@@ -1625,6 +1630,7 @@ claims:
         evidence: "eval/e2/cells.csv. Linear copying (gamma one) reached exact unanimity in 60/60 scored runs. Nonlinear amplification affected timing."
       - assumption: rivalry-from-conflicting-desire
         origin: modeling-convenience
+        note: "The origin tag covers the exact possession rule. Scarcity is compatible with Girard (Hoover interview), but 16/60 scored no-copy runs had no shared desire for a holder's object and still hit."
         role: load-bearing
         evidence: "eval/e2/cells.csv. With eta zero, 0/60 scored runs produced hostility. With desire copying off, 60/60 did. This dependence concerns the first target from an empty start."
       - assumption: adaptive-unanimity-threshold
@@ -2084,3 +2090,4 @@ changelog:
   - "2026-12-25 PR #53 review clarifies the limits of L10 and L11 for G4 and the timing of the minority in L9. No status changes."
   - "2026-12-25 v0.2.14 registers the E2 grid and L2 scoring rule before any trial, following M5b. No status changes."
   - "2026-12-25 v0.2.14 records the E2 result. L2 refuted at the registered settings in cdfff03. Six of nine conditions failed. No G claim or contract verdict changes."
+  - "2026-12-25 PR #54 review separates possession from shared desire, records the mediation limits and distinguishes abstention from targeting somebody else. No status changes."

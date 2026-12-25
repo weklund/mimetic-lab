@@ -115,16 +115,41 @@ def diagnostics(base=ROOT):
     return rows
 
 
+def participation(base=ROOT):
+    """Describe archived triggers without changing the registered outcomes."""
+    verify(base)
+    for trial in read_archive(base):
+        v = trial["trigger_victim"]
+        row = trial["targets"][-1]
+        result = dict(n=trial["n"], arm=trial["arm"], seed=trial["seed"],
+                      victim=v, hit=trial["hit_round"] is not None,
+                      abstainers=None, other_targets=None, victim_target=None)
+        if v is not None:
+            others = [x for i, x in enumerate(row) if i != v]
+            result.update(abstainers=others.count(NONE),
+                          other_targets=sum(x not in (v, NONE) for x in others),
+                          victim_target=row[v])
+        if trial["arm"] == "no_desire_copy":
+            d = trial["initial"]["desires"]
+            result["shared_with_holder"] = any(
+                d[h] == obj and d.count(obj) > 1
+                for obj, h in enumerate(trial["holders"]))
+        yield result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--write", action="store_true", help="regenerate all registered trials")
     group.add_argument("--replay", action="store_true", help="also rerun and compare every trial")
     group.add_argument("--diagnostics", action="store_true", help="exploratory timing by pair")
+    group.add_argument("--participation", action="store_true", help="audit votes at each trigger")
     group.add_argument("--case", nargs=3, metavar=("N", "ARM", "SEED"))
     opts = parser.parse_args()
     if opts.diagnostics:
         print(json.dumps(diagnostics(), indent=2))
+    elif opts.participation:
+        print(json.dumps(list(participation()), indent=2))
     elif opts.case:
         n, arm, seed = opts.case
         trial = run(int(n), int(seed), arm)

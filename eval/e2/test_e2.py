@@ -2,7 +2,7 @@
 
 import unittest
 
-from eval.e2.__main__ import diagnostics, read_archive, series, verify
+from eval.e2.__main__ import diagnostics, participation, read_archive, series, verify
 from eval.e2.model import (
     NONE, SIZES, Rules, State, World, advance, h3,
     initialize, prestige, rivalry, trigger,
@@ -121,6 +121,23 @@ class Evidence(unittest.TestCase):
                              row["both_hit"])
             if row["n"] == 20 and row["arm"] == "linear":
                 self.assertEqual(row["full_faster"], 20)
+
+    def test_participation(self):
+        rows = list(participation())
+        self.assertEqual(len(rows), 720)
+        for r in rows:
+            if r["victim"] is None:
+                self.assertFalse(r["hit"])
+                self.assertIsNone(r["abstainers"])
+                self.assertIsNone(r["other_targets"])
+            else:
+                self.assertEqual(r["abstainers"] + r["other_targets"], int(not r["hit"]))
+                self.assertNotEqual(r["victim_target"], r["victim"])
+        full = [r for r in rows if r["n"] == 40 and r["arm"] == "full"]
+        self.assertEqual([sum(r[k] for r in full)
+                          for k in ("hit", "abstainers", "other_targets")], [5, 5, 10])
+        no_copy = [r for r in rows if r["n"] < 40 and r["arm"] == "no_desire_copy"]
+        self.assertEqual(sum(not r["shared_with_holder"] and r["hit"] for r in no_copy), 16)
 
     def test_reject_corruption(self):
         trials = read_archive()
