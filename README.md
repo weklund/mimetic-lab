@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-[`minimal-model-v0.md`](eval/models/minimal-model-v0.md) specifies the smallest model with all four stages of Girard's cycle, each with an ablation switch, and the experiments, predictions, and formal targets for it. Claims L1 and L2. Not yet implemented.
+**Next milestone · [M4a, side-taking](eval/models/side-taking.md).** Can we tell whether agreement came from independent judgments or from watching others? [Lean proofs](lean/SackTheorem/SideTaking.lean) and [enumeration tests](eval/enumeration/test_side_taking.py) cover fixed points, cascades, a paired visibility experiment and the immediate effect of expulsion (L1, L3-L5).
+
+The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. Its stochastic emergence claim L2 and the durability of peace remain open.
 
 ## License
 

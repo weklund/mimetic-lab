@@ -1,6 +1,6 @@
 # Minimal model v0: Girard's cycle as emergent behaviour
 
-Status: proposed spec, 2026-11-12. Milestone M4-minimal-model (ROADMAP.md). Claims L1 and L2 in `claims/claims.yaml`. Nothing is implemented yet. The headings follow the ODD protocol (Overview, Design concepts, Details) so the description can be checked against the code later.
+Proposed spec, updated 2026-12-25. M4-minimal-model covers L1 and L2. [M4a](side-taking.md) isolates the deterministic H1 step and a single removal for L1 and L3-L5. The full stochastic model remains open. The headings follow the ODD protocol (Overview, Design concepts, Details) so the description can be checked against the code later.
 
 Epistemic line: this is the lab's own model. A result here upgrades an L claim only, never a G claim. It is a statement about which stated rules are sufficient for which outcomes, not about people.
 
@@ -35,7 +35,7 @@ State per agent:
 
 Derived: prestige `p_i` = number of alive agents whose `model` is `i`, plus 1 if `holds_i` is an object. Prestige is deference, as in O12; it is not stored.
 
-Scales: `N` from 4 to 40 for stochastic runs (Black's Table 10 range), all connected graphs with `N <= 6` for exhaustive runs of stage 3 alone. One step is one synchronous update of every stage in order.
+Scales: `N` from 4 to 40 for stochastic runs (Black's Table 10 range), all connected graphs with `N <= 6` for exhaustive runs of stage 4b alone. One step is one synchronous update of every stage in order.
 
 ## 3. Process overview and scheduling
 
@@ -46,13 +46,13 @@ Each step reads the state at the start of the step and writes at the end (synchr
 3. Rivalry (G2, G3). If `desire_i = o`, some `j != i` holds `o`, and `j` is near, then with probability `eta` set `target_i := j`, and with the same probability `target_j := i` (the model becomes the obstacle; the rivals become doubles). Near means `|p_i - p_j| <= tau`. Switch TAU_INF makes every model near, which removes G2.
 4. Hostility transmission (G4). Two sub steps, both with switches:
    1. Mediated (4a): with probability `lambda`, `target_i := target_{model_i}` when the model has a target other than `i`. Imitate the model's antagonism.
-   2. Conformist (4b): let `n_t(i)` be the number of alive neighbours of `i` whose target is `t`, for `t != i`, and `k_i` the number of alive neighbours. One of:
+   2. Conformist (4b): let `n_t(i)` be the number of alive neighbours of `i` whose target is `t`, and `k_i` the number of alive neighbours. H1 and H2 count all target labels, including `i`, then apply the self veto. In these two rules abstaining neighbours count in the denominator, and zero degree or no votes leaves the old target in place. H3 retains its original candidate restriction `t != i`.
       1. H1, strict majority (the O5 and O6 rule): adopt `t` if `n_t > k_i / 2`; otherwise keep.
-      2. H2, heterogeneous threshold (O8, O9): adopt the unique plurality target `t` if `n_t / k_i >= theta_i`; on a tie, keep. `theta_i` drawn once from `Uniform(theta_min, theta_max)`; `theta_i > 1/2` for all `i` reduces H2 to H1.
+      2. H2, heterogeneous threshold (O8, O9): adopt the unique plurality target `t` if `n_t / k_i >= theta_i`; on a tie, keep. Draw `theta_i` once from `Uniform(theta_min, theta_max)`. A threshold above 1/2 requires a strict majority and can require more. Two votes out of three satisfy H1 and fail H2 at 0.9.
       3. H3, conformist or salience (O11; Black's exponent): choose `t` with probability proportional to `c_t^gamma`, where `c_t = n_t`, plus 1 when `t` is the current target. `gamma = 1` is linear copying (Black's B2 says linear transmission never converges in his model); `gamma > 1` amplifies the leader.
    A rule that would select `i` itself keeps the current target (switch SELF, below).
 5. Decay. With probability `delta`, `target_i := none`. Hostility fades unless it is renewed. Without decay there is no peace to measure.
-6. Expulsion (G4 to G5). Let `share(v)` be the fraction of alive agents other than `v` whose target is `v`. If `share(v) >= u(n_alive)` for some `v`, and at least `cooldown` steps have passed since the last expulsion, set `alive_v := 0` and clear every target that pointed at `v`. `u` is Black's adaptive threshold (all but at most one holdout, capped at 0.95) so that E1 can dock. Targets at agents other than `v` are not cleared: peace, if it comes, must come from stage 5 and from the victim's absence.
+6. Expulsion (G4 to G5). Let `share(v)` be the fraction of alive agents other than `v` whose target is `v`. If `share(v) >= u(n_alive)` for some `v`, and at least `cooldown` steps have passed since the last expulsion, set `alive_v := 0` and clear every target that pointed at `v`. `u` is Black's adaptive threshold (all but at most one holdout, capped at 0.95) so that E1 can dock. Targets among survivors remain. Record the immediate count change due to deletion separately from subsequent behavior (L5).
 7. Recognition (stage R, switch, default off). An agent with `recog_i = 1` skips stage 4: it holds only first hand hostility from stage 3. `recog` spreads like desire: with probability `alpha`, `recog_i := recog_{model_i}`. This is the lab's reading of "sacrifice works only while it is misunderstood" (Girard to Cayley, 2001) and of Chavalarias's agents that imitate rules (O2).
 
 Switch SELF: by default no agent ever targets itself, and the victim keeps its own target to the end. The alternative, SELF = on, lets stage 4 select `i` itself when the rule says so, so the victim can join the accusation. The two conventions carry Girardian content: in the Cayley interviews Girard reads Job's friends as delegates of the mob persuading him to accept that he should be the scapegoat, and says the mechanism wants unanimity "like the Moscow trials of 1937". Both conventions are run; neither is "the" model.
@@ -66,7 +66,7 @@ Switch SELF: by default no agent ever targets itself, and the victim keeps its o
 | G3 rivalry produces hostility | stage 3 | Rule assumed. Whether hostility arises at all is emergent, because it needs desires to converge on capacity 1 objects. Unlike Black, no hostility is seeded. | SEED: skip stages 1 to 3 and seed targets at random (Black mode). |
 | G4 snowball to one | stages 4 and 6 | Must emerge. Never assumed. | `lambda = 0`; H1 vs H2 vs H3; `gamma`. |
 | G5 who the victim is | measured at stage 6 | Must emerge. Never chosen. | None. |
-| G6 peace after expulsion | stages 5 and 6 | Must emerge: no reset of hostility after an expulsion. | RESET: clear all targets after an expulsion (Paes mode), for comparison only. |
+| G6 peace after expulsion | stages 5 and 6 | Measure recurrence separately from the automatic removal of incident accusations (L5). | RESET: clear all targets after an expulsion (Paes mode), for comparison only. |
 | Misrecognition | stage 7 | Switch. | R on or off, initial `recog` fraction. |
 
 Stochasticity: stages 1, 2, 3, 4a, 4b (H3 only), and 5 are stochastic; seeds are fixed and recorded. Stage 4b with H1 or H2 is deterministic, which is what makes E0 exhaustive.
@@ -78,7 +78,7 @@ Observation: every per step series the contract's trial schema names (`alive_ids
 Two starts.
 
 1. Undifferentiated (the crisis Girard describes, each against each). Equal prestige: `model_i` uniform over neighbours, `holds` assigned to `M < N` agents at random (scarcity), `desire_i` uniform over objects, no targets, `recog = 0`.
-2. Stage 3 alone, exhaustive (E0): `target` is a derangement (every agent targets a distinct other agent), or any assignment with no self target; no objects, no models.
+2. Stage 4b alone, exhaustive (E0): `target` is a derangement (every agent targets a distinct other agent), or any assignment with no self target; no objects, no models.
 
 ## 6. Outcome measures
 
@@ -92,13 +92,13 @@ Two starts.
 
 ## 7. Experiments
 
-E0. Stage 4b alone, exhaustive. All connected graphs with `N <= 6` (112 at `N = 6`, from the graph atlas), all derangement starts and all no self starts, rules H1 and H2 (H2 with every placement of at most one agent whose threshold is `1 / k_i`, so one neighbour suffices). Report the attractor class counts per rule, per `N`, per start type. Settles L1. Must assert T1 and T2 on every case as a test.
+E0. Stage 4b alone, exhaustive. All connected graphs with `N <= 6` (112 at `N = 6`, from the graph atlas), all derangement starts and all no self starts, rules H1 and H2 (H2 with every placement of at most one agent whose threshold is `1 / k_i`, so one neighbour suffices). Report the attractor class counts per rule, per `N`, per start type. Check T1 on H1 single-victim states and T2 on H1 and qualifying H2 derangements. The full E0 sweep remains separate from [M4a’s smaller regression suite](side-taking.md).
 
 E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` grid, Watts Strogatz graph with Black's `k` and `p`, `N = 50`, 600 steps, no expulsion. Expect the qualitative phase boundary (converged count rises across `gamma` about 1.02 to 1.05). This is a docking check with a tolerance to be set before the run, not a contract claim. If it fails, the discrete target representation is the first suspect; a v1 with continuous hostility would then be a different model with its own claims.
 
 E2. Emergence from the undifferentiated start. Full model, `N` in {5, 10, 20, 40}, 20 seeds each. Measure whether hostility arises (G3 emergent), whether and when a single victim state occurs, and victim features. Ablations: `lambda = 0` (no mediated hostility), `gamma = 1` (no amplification), `beta = 0` (no prestige), TAU_INF, SEED. Settles L2.
 
-E3. Aftermath. Continue E2 past the first expulsion. Peace length against the random removal control; recurrence; fraction consumed against `N`.
+E3. Aftermath. Continue E2 past the first expulsion. Compare recurrence time against random removal at the same step and track fraction consumed against `N`. Record pre-removal and immediate residual counts, then count newly hostile survivor pairs and renewed rivalries separately over a window fixed before the run. See [the deletion control](side-taking.md#expulsion-control).
 
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
@@ -106,7 +106,7 @@ E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settin
 
 Each is a measurement with rival expectations written down before the run. None is a claim about people until M6 tests it on data.
 
-P1. Victim identity. Girard (G5): not explained by guilt; victims tend to carry signs of marginality. Boehm and Wrangham (O14): the dominant upstart, highest prestige or aggression. DeScioli and Kurzban (O13): the party judged wrong by a shared rule, as against the party with weaker alliances. In the model: correlation of victimhood with prestige rank, degree, and allies, under each rule.
+P1. Victim identity. Girard (G5): not explained by guilt; victims tend to carry signs of marginality. Boehm and Wrangham (O14): the dominant upstart, highest prestige or aggression. DeScioli and Kurzban (O13): the party judged wrong by a shared rule, as against the party with weaker alliances. Prestige rank, degree and allies alone cannot identify act-based agreement. [M4a](side-taking.md#paired-visibility-test) specifies an intervention with a common report, private judgments and controlled visibility before sanction.
 
 P2. Peace. Hostile dyads after an expulsion fall below the random removal control for longer than decay alone explains (G6), or they do not.
 
@@ -116,16 +116,16 @@ P4. Shape of convergence. Threshold and conformist rules (H2, H3 with `gamma > 1
 
 ## 9. Formal targets
 
-Both were checked exhaustively on every connected graph with up to 7 vertices on 2026-11-12 (T1 on 39,692 single victim states, T2 on 1,612,125 derangement starts), with PR #30's implementation of the O6 rule. Neither is proved. Issue #15 is the place for the Lean work.
+Both were checked exhaustively on every connected graph with up to 7 vertices on 2026-11-12 (T1 on 39,692 single victim states, T2 on 1,612,125 derangement starts), with PR #30's implementation of the O6 rule. Both are now proved for H1 in [SideTaking.lean](../../lean/SackTheorem/SideTaking.lean). The lemma `fixed_iff_local` relates synchronous fixed points to rest under each single-agent update. It says nothing about subsequent sequential trajectories.
 
 T1. Under H1 with no self targeting and keep own on a tie, a single victim state (every `u != v` targets `v`; `v` targets `w`) is a fixed point if and only if no agent other than `w` has `v` as its only neighbour.
 Proof sketch: an agent `u != v` with `k` alive neighbours sees `k - 1` votes for `v` and at most one vote for `w` (from `v`, when `v` is a neighbour). If `v` is not a neighbour, all votes are for `v`. If `v` is a neighbour and `k >= 3`, `v` has a strict majority. If `k = 2`, it is a tie and `u` keeps `v`. If `k = 1` and the neighbour is `v`, `u` adopts `w`, unless `w = u`, which self targeting forbids, so `u` keeps `v`. The victim `v` sees only votes for itself, which it cannot adopt, so it keeps `w`.
 
 T2. Under H1 from a derangement, the only agents that change at the first step are leaves whose neighbour's target is not themselves, and they adopt that target. Corollary: on a graph with minimum degree 2, every derangement is a fixed point.
 Proof sketch: in a derangement each agent is targeted by exactly one agent, so the targets of any agent's neighbours are pairwise distinct. A strict majority among `k` distinct values exists only when `k = 1`.
-T2 holds for every deterministic rule that depends only on the counts `n_t(i)` and keeps the current target on a tie, H2 included. So from the undifferentiated crisis no count based rule can begin the snowball except at the periphery. Something else must break the symmetry: an existing lead, a leaf, a random tie break, or a mediator. In this model the mediator is stage 4a, which is why L2 asks whether mediation and amplification are jointly load bearing.
+The proof of `plurality_derangement_iff` extends T2 to rules that require a unique positive plurality over **all** labels to change, veto self, and follow a permissible sole neighbour's vote. H2 as specified here meets these conditions on fully assigned starts. If the self label is excluded before the tie test, the triangle `(1,2,0)` at threshold 1/2 moves to `(2,0,1)`. Counting first keeps the tie. L2 tests one possible source of symmetry breaking, the mediator in stage 4a. M4a supplies an external response for a different experiment.
 
-Open question, not a target yet: under H2, what is the smallest set of low threshold agents that makes a single victim state reachable from every derangement on a given graph? Watts's vulnerable cluster (O9) is the likely shape of the answer.
+On graphs of minimum degree two, changing thresholds alone cannot start H2 from a derangement with this tie rule. A distinct question is which direct responses can start a cascade. [L3](side-taking.md#cascade-criterion) answers that question under H1.
 
 ## 10. Data sketch for M6
 
@@ -143,4 +143,5 @@ Python and numpy, no other runtime dependency beyond networkx for the atlas. Det
 
 ## Change log
 
+- 2026-12-25 clarifies the H2 veto, records the scope of T1 and T2 and links the M4a experiment and removal control.
 - 2026-11-12 v0: first draft, from the PR #30 fidelity review and the T1, T2 checks.

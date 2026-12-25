@@ -1,6 +1,6 @@
 # Opinion Dynamics Enumeration
 
-Exhaustive enumeration of small network opinion dynamics for O5, O6, O7.
+Small network opinion dynamics for O5, O6, O7 and the [M4a side-taking checks](../models/side-taking.md).
 
 Part of issue #14 item 2.
 
@@ -11,6 +11,7 @@ Part of issue #14 item 2.
 - `voter.py`: Voter model under different schedules
 - `generate_report.py`: Generate the enumeration report
 - `test_enumeration.py`: Tests verifying O5, O6, O7 properties
+- `test_side_taking.py` checks L1 and L3-L5 against vertex-valued H1 and a separate deletion calculation. Its tests run under the same discovery command.
 
 ## Running Tests
 

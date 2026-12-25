@@ -6,3 +6,5 @@ public import SackTheorem.MimeticNetwork
 public import SackTheorem.MajorityImitation
 public import SackTheorem.AxiomAudit
 public import SackTheorem.MajorityImitationAxiomAudit
+public import SackTheorem.SideTaking
+public import SackTheorem.SideTakingAxiomAudit

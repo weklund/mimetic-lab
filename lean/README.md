@@ -53,6 +53,19 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 
 The files use Lean's module system (`module`, `public import`, `@[expose] public section`), as Mathlib does. That is what lets the build be warning-free.
 
+## Side-taking under strict majority
+
+[M4a](../eval/models/side-taking.md) uses a separate finite graph with explicit neighbor lists. Each person targets another person. The synchronous rule counts all neighbors and keeps the old target when the winner is oneself. The results below live in `MimeticLab.SideTaking`.
+
+| Claim | Main declarations | Scope |
+|---|---|---|
+| L1 | `single_fixed_iff`, `derangement_change_iff`, `derangement_fixed`, `fixed_iff_local` | T1 and T2 for H1. The schedule equivalence concerns fixed points. |
+| L3 | `block_prevents`, `cascade_iff`, `reaches_by`, `pulse_cascade_iff`, `Example.competing_majorities` | No block suffices under `Quiet`. The four-person example shows why the restriction matters. |
+| L4 | `snapshot_equivalent`, `Example.paired`, `Example.visibility_contrast` | A direct response can match a single snapshot. The paired intervention fixes the response instead. |
+| L5 | `single_clears`, `residual_le`, `star_lower_bound`, `control_lower_bound`, `deletion_advantage` | One removal from a static snapshot, with optional targets. |
+
+The root module imports the proofs and their axiom audit. Each theorem has a guarded axiom list. The Python checks exercise the repository implementation separately. There is no formal Python-to-Lean equivalence claim.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
@@ -71,6 +84,8 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/AxiomAudit.lean`: axiom pins for every proved theorem in `MimeticNetwork.lean`
 - `SackTheorem/MajorityImitation.lean`: binary majority imitation, synchronous period dividing 2 and sequential fixed points
 - `SackTheorem/MajorityImitationAxiomAudit.lean`: axiom pins for every proved theorem in `MajorityImitation.lean`
+- `SackTheorem/SideTaking.lean` implements the person-valued H1 proofs, examples and deletion bounds
+- `SackTheorem/SideTakingAxiomAudit.lean` pins the dependencies of every theorem in that module
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
 ## License

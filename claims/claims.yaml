@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.9 (2026-12-07). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.10 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -47,6 +47,16 @@ milestones:
   M3-literature-map:
     target: O8
     needs: [O8, O9, O10, O11, O12, O13, O14, O15, O16, O17, O18, O19, O20, O21]
+  M4a-side-taking:
+    target: L4
+    needs: [L1, L3, L4, L5]
+    next: [O13, L2, G4, G6]
+    done_when: >
+      Review the audited H1 fixed-point, cascade, snapshot and deletion
+      theorems. Reproduce the paired visibility contrast and hidden-vote
+      control, check the rival-majority failure case and specify how to
+      measure renewed hostility separately from the immediate count drop.
+      See eval/models/side-taking.md. A test on people belongs to M6.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2]
@@ -1210,12 +1220,11 @@ claims:
     statement: >
       Moral condemnation functions to let bystanders coordinate on the same
       side of a dispute, so that the dispute does not split the group into a
-      costly fight. Side-taking by alliance (join the stronger party, or your
-      friends) produces escalating conflicts and despotism; side-taking by a
-      shared judgment of the act lets everyone converge against the party
-      judged wrong.
+      costly fight. Distinguish supporting a personal ally from joining
+      the more powerful side (bandwagon). A shared judgment of the act
+      can instead coordinate opposition to the party judged wrong.
     source:
-      - "DeScioli and Kurzban, 'A solution to the mysteries of morality', Psychological Bulletin 139(2) (2013) 477-496. Not opened; citation and page range from memory."
+      - "DeScioli and Kurzban, 'A solution to the mysteries of morality', Psychological Bulletin 139(2) (2013) 477-496, pp. 481-485. https://doi.org/10.1037/a0029065 (candidate locator pending human review)."
     assumptions:
       - "Bystanders bear a cost when they end on the losing side; a public rule about acts is available to all."
     counterexample: Evidence that bystanders' side choices track alliances rather than public judgments of the act, in settings where both are observable.
@@ -1225,12 +1234,13 @@ claims:
       victim: the party judged wrong under a shared rule, as against the
       party with the weaker alliance. In the vault's record of the Hoover
       interview (2009) Girard has neighbors joining the stronger side; that is
-      the alliance strategy this account says morality evolved to replace.
-      No objects, no borrowed desire. A rival to G5, not a reading of it. A
-      pass never upgrades G4 or G5.
+      closer to the bandwagon strategy. L4 isolates only direct agreement
+      from a shared signal. It does not test the full theory of strategic
+      coordination. A pass never upgrades G4 or G5.
     stands_in_for: G4
     review_flags:
       - "Drafted from an assistant's memory on 2026-11-12 (ROADMAP.md, M3). No source opened by a person. The locator and the statement must be checked against the primary text before this claim is used as evidence."
+      - "Schedule unknown pending human review. L4 uses a separate synchronous lab model."
     status: locator-incomplete
 
   - id: O14
@@ -1497,46 +1507,38 @@ claims:
     status: proved-in-lean
 
   - id: L1
-    title: Under strict majority, no count-based rule can start the snowball from an undifferentiated crisis
+    title: Fixed points of single-victim states and derangements under H1
     priority: P0
     milestone: M4-minimal-model
     kind: theorem
     statement: >
-      In the minimal model's conformist hostility stage alone
-      (eval/models/minimal-model-v0.md, stage 4b, experiment E0), with no
-      self-targeting and keep own target on a tie: (a) from any
-      each-against-each start (every agent targets a distinct other agent),
-      the only agents that change at the first step under any deterministic
-      rule that depends only on the counts of neighbors' targets are leaves
-      whose neighbor's target is not themselves, so on a graph with minimum
-      degree 2 every such start is a fixed point (T2); (b) under strict
-      majority, a single-victim state is a fixed point if and only if no
-      agent other than the victim's own target has the victim as its only
-      neighbor (T1).
-      These are fixed-point statements and hold under any update order; see
-      assumptions.
+      In stage 4b alone under strict majority, suppose every agent other
+      than v targets v and v targets w. The state is fixed iff every agent
+      whose only neighbor is v equals w (T1). If each agent targets a
+      distinct other agent, exactly the leaves whose neighbor does not
+      target them can change initially, adopting that neighbor's target.
+      In particular minimum degree two freezes every derangement (T2).
     source:
-      - "T1 and T2 checked exhaustively on every connected graph with at most 7 vertices (networkx graph_atlas_g) with PR #30's majority_vertex_step and no self-targeting, 2026-11-12: T1 on 39,692 single-victim states, T2 on 1,612,125 derangement starts. Not proved. Measured consequence with the same code under synchronous update (all agents update at once): from derangement starts, strict majority reaches a single-victim fixed point in 9 of 54 starts at n = 4, 44 of 924 at n = 5, and 265 of 29,680 at n = 6. These three counts are synchronous-update trajectory counts; they are not claimed for other update orders."
+      - "eval/models/minimal-model-v0.md, section 9. lean/SackTheorem/SideTaking.lean, single_fixed_iff, derangement_change_iff, leaf_step, derangement_fixed, fixed_iff_local."
+      - "T1 and T2 checked exhaustively on every connected graph with at most 7 vertices (networkx graph_atlas_g) with PR #30's majority_vertex_step and no self-targeting, 2026-11-12: T1 on 39,692 single-victim states, T2 on 1,612,125 derangement starts. Measured consequence with the same code under synchronous update (all agents update at once): from derangement starts, strict majority reaches a single-victim fixed point in 9 of 54 starts at n = 4, 44 of 924 at n = 5, and 265 of 29,680 at n = 6. These three counts are synchronous-update trajectory counts; they are not claimed for other update orders."
     assumptions:
-      - "Single-victim state: some v such that every other agent targets v; v's own target is free."
-      - "Synchronous update (all agents update at once from the start-of-step state) is the model's stated schedule; a rule that would select the agent itself keeps the current target."
-      - "Update order: conclusions (a) and (b) are fixed-point statements. A state is a fixed point exactly when no agent's rule output differs from its current target, which is the same condition under all-at-once and under any one-at-a-time update, so T1 and T2 do not depend on update order. The first-step clause in (a) lists the agents whose rule output differs from their target at the start state; under one-at-a-time update the same agents are the only ones whose update can change anything at that state, but nothing is claimed about what follows. Trajectory claims are not part of L1."
-    counterexample: A derangement on a graph with minimum degree 2 that is not a fixed point of strict majority, or a single-victim state whose fixedness violates the T1 condition, on any finite graph.
+      - "H1: finite simple undirected graph, one other target per agent. Count all neighbors, keep own target without a strict majority or when the winner is oneself."
+      - "Fixed points: synchronous equality is equivalent to rest under each individual update. The first-step clause concerns outputs on the starting state. No later sequential trajectory is claimed."
+      - "Pass requires both equivalences in Lean and the fixed-point schedule lemma, with all axiom guards passing."
+    depends_on:
+      - assumption: H1
+        origin: modeling-convenience
+        role: setup
+    counterexample: A fixed single-victim state with an unprotected leaf attached only to v, or a derangement violating the leaf criterion.
     formalization_delta: >
-      Relative to G4: targets only; no objects, no mediator, no decay, no
-      expulsion. The content is negative: under this reading of 'multiplies
-      with the number of those polarized' the snowball cannot begin from the
-      crisis Girard describes except at the periphery. Something else must
-      break the symmetry, and in the full model that is the mediator (stage
-      4a). A proof upgrades L1 only, never G4.
-      Update order does not enter: fixed-point status is the same under
-      all-at-once and one-at-a-time update. A Lean statement over the synchronous
-      step would need a short separate lemma for that equivalence.
+      G4 restricted to the conformist step. Targets are given. No objects,
+      mediator, decay or expulsion. The fixed points identify a barrier to
+      convergence without selecting which mechanism breaks it.
     stands_in_for: G4
     review_flags:
-      - "Lean target for issue #15. T2 is a symmetry argument and should be short; T1 is a case split on degree."
-      - "v0.2.8 update-order scope: schedule class (b), order independent because T1 and T2 are about fixed points. The T1 and T2 exhaustive check in the source field ran PR #30's synchronous majority_vertex_step, which checks fixed-point status. Status unchanged."
-    status: stated
+      - "Issue #15. plurality_derangement_iff extends T2 only under PluralityRule. Count-based alone was too broad. Excluding the self label before testing ties can change the result on a triangle."
+      - "lean/SackTheorem/SideTakingAxiomAudit.lean audits L1 and L3-L5. No G claim changes."
+    status: proved-in-lean
 
   - id: L2
     title: Mediated hostility and conformist amplification are jointly needed for all-against-one (conjecture)
@@ -1554,7 +1556,7 @@ claims:
       The thresholds are claimed for synchronous update (all agents update at
       once) only.
     source:
-      - "Conjecture from T2 (L1): count-based rules cannot break the symmetry of a derangement, so a mediator term is the candidate symmetry breaker, and B2 reports that linear transmission (gamma = 1) never converges in Black's model. No run yet."
+      - "Conjecture motivated by T2 (L1): H1 freezes a derangement at minimum degree two, so a mediator term is the candidate symmetry breaker, and B2 reports that linear transmission (gamma = 1) never converges in Black's model. No run yet."
     assumptions:
       - "Stages 1 to 3 on (hostility is not seeded); decay delta above 0; SELF off; synchronous schedule (all agents update at once)."
       - "The thresholds one half and one tenth are the pre-registered pass marks, chosen before any run."
@@ -1592,6 +1594,115 @@ claims:
     review_flags:
       - "Status stays stated until E2 runs. Settings for lambda, gamma, alpha, eta, delta, tau, M, and seeds are recorded on this claim before the first run."
     status: stated
+
+  - id: L3
+    title: When a direct response can start a majority cascade
+    priority: P0
+    milestone: M4a-side-taking
+    kind: theorem
+    statement: >
+      Fix an accused v in synchronous H1. A block is a nonempty subset of
+      initial holdouts other than v. Each member has at most half its
+      neighbors outside the subset and different from v. A block prevents
+      unanimity at v forever. If no other target has a strict local majority
+      anywhere initially (Quiet), unanimity at v occurs iff there is no block.
+      In that case it holds from round h onward, where h counts the initial
+      holdouts. Quiet follows if a derangement on a graph of minimum degree
+      two is followed by one direct switch to v by any subset excluding v.
+    source:
+      - "eval/models/side-taking.md, Cascade criterion"
+      - "lean/SackTheorem/SideTaking.lean, block_prevents, reaches_by, cascade_iff, pulse_quiet, pulse_cascade_iff, Example.competing_majorities"
+    assumptions:
+      - "H1: fixed finite simple undirected graph, one other target per agent, synchronous strict majority of all neighbors, keep on tie or self. No later signals, decay or removal."
+      - "Quiet: needed here for sufficiency. The blocking direction holds for all legal starts."
+      - "Pass requires the universal Lean statements and their axiom guards. Enumeration is a regression check."
+    depends_on:
+      - assumption: H1
+        origin: modeling-convenience
+        role: setup
+      - assumption: Quiet
+        origin: modeling-convenience
+        role: load-bearing
+        evidence: "Example.competing_majorities proves a legal K4 orbit with no block and no hit outside Quiet."
+    counterexample: A legal quiet start with no block and a holdout at round h, or any legal start where a member of an initial block switches to v.
+    formalization_delta: >
+      G4 restricted to the conformist step. The initial response is an
+      intervention. The result establishes neither its cause nor how often it
+      occurs. The threshold uses the original degree even next to v.
+    stands_in_for: G4
+    status: proved-in-lean
+
+  - id: L4
+    title: One snapshot can hide imitation while a paired visibility change reveals it
+    priority: P0
+    milestone: M4a-side-taking
+    kind: theorem
+    statement: >
+      After one direct response to v producing a Quiet state, for each
+      observation time there exists a direct response set that gives exactly
+      that H1 target vector from the original state in zero social rounds.
+      With the response set held fixed, two visibility cycles on six agents
+      instead give distinct H1 outcomes. From (1,0,3,0,5,0), cycle 0-1-2-3-4-5-0
+      reaches unanimity at 0 in one step. Cycle 0-1-3-2-4-5-0 stays split forever.
+    source:
+      - "eval/models/side-taking.md, Paired visibility test"
+      - "lean/SackTheorem/SideTaking.lean, snapshot_equivalent, Example.paired, Example.visibility_contrast"
+      - "eval/enumeration/test_side_taking.py, test_visibility_swap"
+    assumptions:
+      - "H1: synchronous stage 4b alone on a fixed finite simple undirected graph. One other target each. Keep on ties and self."
+      - "Quiet: immediately after the pulse, no rival to v has a strict local majority anywhere."
+      - "Free responders: the snapshot comparison permits a different unobserved responder set for each observation time. The paired comparison fixes private choices before changing visibility."
+      - "Pass requires the audited Lean equality and the explicit comparison of two visibility graphs. For the control, hidden votes leave the initial choices unchanged."
+    depends_on:
+      - assumption: H1
+        origin: modeling-convenience
+        role: setup
+      - assumption: Quiet
+        origin: modeling-convenience
+        role: setup
+      - assumption: Free responders
+        origin: modeling-convenience
+        role: assumed-not-tested
+        note: "For the snapshot only. No claim that witnesses actually respond this way."
+    counterexample: A legal quiet post-response snapshot unattainable by any direct response set, or a different outcome on either specified cycle.
+    formalization_delta: >
+      Relative to G4 the lab observes choices and varies visibility. The
+      direct-only comparison isolates one possibility suggested by O13.
+      Learning, strategic coordination and deference can also respond to
+      visibility. This does not distinguish them or establish a behavioral effect.
+    stands_in_for: G4
+    status: proved-in-lean
+
+  - id: L5
+    title: Concentrated accusations give removal an immediate arithmetic advantage
+    priority: P1
+    milestone: M4a-side-taking
+    kind: theorem
+    statement: >
+      In one pre-removal snapshot of n living agents, let h count people
+      other than v who do not accuse v, including abstainers. Removing v
+      leaves at most h directed accusations, zero at unanimity. Removing
+      any w different from v leaves at least n - 2 - h distinct surviving
+      people targeting v. Hence if 2h + 2 < n, removing v leaves strictly
+      fewer accusations than removing any different agent.
+    source:
+      - "eval/models/side-taking.md, Expulsion control"
+      - "lean/SackTheorem/SideTaking.lean, residual_le, single_clears, star_lower_bound, star_le, control_lower_bound, deletion_advantage"
+    assumptions:
+      - "Deletion: at most one outgoing accusation per person. Delete the departing agent and all incident accusations, retaining all others."
+      - "Static comparison on the identical pre-removal state. No subsequent update or schedule. Pass requires the audited bounds for every such state."
+    depends_on:
+      - assumption: Deletion
+        origin: modeling-convenience
+        role: setup
+    counterexample: A deletion with residual counts violating either bound on the same pre-removal state.
+    formalization_delta: >
+      Relative to G6 this isolates the immediate arithmetic of stage 6.
+      It leaves durable peace, renewed hostility, recognition and the
+      recurrence window untested. The directed counts are formalized.
+      The finite checks also count undirected hostile pairs.
+    stands_in_for: G6
+    status: proved-in-lean
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -1637,3 +1748,4 @@ changelog:
   - "2026-12-06 v0.2.8 review: follow-up on Reviewer's read of PR #40 at ec25a1f. L1 source tags the measured 9 of 54, 44 of 924, and 265 of 29,680 counts as synchronous-update trajectory counts. B4's update-order note is a complete sentence: run_unanimity_triggered sets expulsion_threshold=None (small_n_utils.py line 130), so step_expulsion does not expel; the adaptive trigger does. README rule 7 now requires 'schedule unknown' in review_flags until the source is read, and the (d) claims carry that phrase. O3 formalization_delta uses 'Update order:' and describes the dynamics as continuous-time simultaneous, not synchronous. O6: 8,679 of 21,504 at n = 5 and 510,239 of 1,750,000 at n = 6 are the archived synchronous trajectory counts in eval/enumeration/REPORT.md; 3,076 of 3,360 remains in the v0.2.5 flag but is not in REPORT.md and is not cited as a result. No claim status changed. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-07 v0.2.9: B1 points to the C-T2b incomplete-cell rule in eval/contract.md (section C-T2b, PR #42 merge c4e82da): an incomplete cell is INCOMPLETE with no verdict; B1 cannot get an official PASS while any of the 15 cells is INCOMPLETE; a complete cell that misses its published count, or a complete gamma 1.05 cell whose median t95 is inconsistent under rule A, is FAIL, and INCOMPLETE elsewhere does not hide it. B1 status stays reported-by-source; the official C-T2b judge is in open PR #43. The M1 milestone block in this file no longer says the v0.2.1 decision is pending or that C-T2b has no judge anywhere, and no longer says the ROADMAP M1 row omits C-T2b. New claim O22: sequential majority imitation (PR #41 merge 93483a0), one node at a time: every schedule is eventually constant, at most as many steps change the state as the graph has edges, and a fair schedule ends at a synchronous fixed point. O22 is proved-in-lean for that sequential claim only. O5 points to O22 and keeps the K2 2-cycle as synchronous only. Leftovers from PR #40: the first v0.2.8 changelog line lists O3 under class (a) depends on synchronous update, but O3 is continuous-time simultaneous, not synchronous; B4 now says the adaptive trigger zeros aggression to and from the expelled agent; O3 assumptions moved to sit after source, before counterexample, as in the other O claims that have assumptions. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-07 v0.2.9 update: main merged into this branch (main 9cb8064, PR #43 official C-T2b judge). The pending-PR-#43 wording in B1 and the M1 milestone block, and in the ROADMAP M1 row, now records the merged judge output eval/judge/table2b-result.json (judged head 8918ff2): verdict PASS, 15 PASS, 0 FAIL, 0 INCOMPLETE, nothing provisional. eval/judge/README.md calls it the official run; eval/contract.md Current results still says C-T2b has no official verdict yet. Whether the output is an official verdict under the contract's Official verdict condition (3), and whether the PR #42 amendment is in force, waits on Wes's answer. B1 status stays reported-by-source. O22 kept as its own claim, with O5 linking to it. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
+  - "2026-12-25 v0.2.10: M4a-side-taking targets L4. Scope L1 to H1 and record the T1 and T2 proofs. Add L3 (cascade), L4 (snapshot and visibility), L5 (immediate removal) and their axiom audit. Separate alliance and status in O13 pending human review. L2 stays stated. No G claim or contract verdict changes."
