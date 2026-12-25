@@ -361,6 +361,28 @@ theorem triangle_loss {s : V → V} {v d i r : V} (legal : Legal s) (one : Singl
   · exact rv (hd.symm.trans (all d dv))
   · exact rv (hi.symm.trans (all i iv))
 
+/-- The L8 experiment with a legal external choice. Keep the stronger
+algebraic lemmas above usable without redundant assumptions. -/
+theorem legal_initiation {s : V → V} {a v : V} (legal : Legal s) (av : a ≠ v)
+    (none : Absent s v) (q : Quiet g (redirect s a v) v) :
+    Legal (redirect s a v) ∧
+    ((∃ n, Single (run g (redirect s a v) n) v) ↔
+      ∀ i, i ≠ a → i ≠ v → g.nb i = [a]) ∧
+    ((∃ n, Single (run g (redirect s a v) n) v) →
+      ∀ n, Single (run g (redirect s a v) (n+1)) v) := by
+  have criterion := first_stone_iff g none q
+  exact ⟨redirect_legal legal av, criterion,
+    fun hit => first_stone_persists g q (criterion.mp hit)⟩
+
+/-- The L9 experiment includes the legality of both the original
+and redirected states and combines the degree-three and four results. -/
+theorem legal_repair {s : V → V} {d v r : V} (legal : Legal s) (one : Single s v)
+    (dv : d ≠ v) (dr : d ≠ r) (rv : r ≠ v) (deg : ∀ i, 3 ≤ (g.nb i).length) :
+    Legal (redirect s d r) ∧
+    (step g (redirect s d r) = s ↔ ¬ SharedRival g s d v r) ∧
+    ((∀ i, 4 ≤ (g.nb i).length) → step g (redirect s d r) = s) :=
+  ⟨redirect_legal legal dr, repair_iff g one dv rv deg, repair_four g one dv rv⟩
+
 namespace Witness
 
 def star : Graph (Fin 4) where

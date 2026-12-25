@@ -49,7 +49,7 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 `lake build` succeeds even with a `sorry` in a proof; the first CI run of this formalization passed with four. So "proved" is checked mechanically, not asserted here:
 
 - Unproved statements are `proof_wanted` (from Batteries), which nothing can use in a proof.
-- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean), [side-taking](SackTheorem/SideTakingAxiomAudit.lean), [tipping points](SackTheorem/TippingPointAxiomAudit.lean) and [the first stone](SackTheorem/FirstStoneAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
+- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean), [side-taking](SackTheorem/SideTakingAxiomAudit.lean), [tipping points](SackTheorem/TippingPointAxiomAudit.lean), [the first stone](SackTheorem/FirstStoneAxiomAudit.lean) and [update order](SackTheorem/UpdateOrderAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
 - The library builds with `warningAsError = true` (`lakefile.toml`), so "declaration uses `sorry`", or any other warning, fails the build at the source line.
 - CI also rejects any `sorry` or `admit` in the Lean sources.
 
@@ -83,6 +83,14 @@ The root module imports the proofs and their axiom audit. Each theorem has a gua
 - L8 uses `no_invention` and `first_stone` for H1 and the M4b lowered threshold. Under Quiet, `first_stone_iff` characterizes success in H1 and `first_stone_persists` gives the time bound.
 - L9 uses `withdrawal_iff` for a successful baseline and a Quiet edited state. From unanimity, `repair_iff` gives the exact one-step test at minimum degree three. `repair_four`, `triangle_loss` and `Witness.three_is_sharp` establish the guarantee, a sufficient obstruction for all rounds and the sharp example.
 
+## Sequential H1 with person-valued targets
+
+[M5b](../eval/models/update-order.md) keeps the M5 choices and changes one actor at a time. [UpdateOrder.lean](SackTheorem/UpdateOrder.lean) lives in `MimeticLab.SideTaking.UpdateOrder`.
+
+- L10 uses `discord_drop`, `change_bound`, `settles` and `fair_fixed`. The bound counts changed votes. A fair schedule eventually reaches an H1 fixed point.
+- L11 uses `Clique.two_victims` and `Fork.three_outcomes`. Both start from a one-time withdrawal. The five-person example includes a permanent split.
+- L12 uses `robust_iff` for a finite test over all fair schedules and `quiet_order_iff` for a static test under Quiet. The executable test takes the form `check g (names g v) s (discord g s)`.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
@@ -105,6 +113,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/SideTakingAxiomAudit.lean` pins the dependencies of every theorem in that module
 - `SackTheorem/TippingPoint.lean` and `SackTheorem/TippingPointAxiomAudit.lean` contain L6 and its axiom guards
 - `SackTheorem/FirstStone.lean` and `SackTheorem/FirstStoneAxiomAudit.lean` contain L8 and L9 and their axiom guards
+- `SackTheorem/UpdateOrder.lean` and `SackTheorem/UpdateOrderAxiomAudit.lean` contain L10 to L12, their axiom guards and executable checks
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
 ## License

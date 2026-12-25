@@ -1851,6 +1851,8 @@ claims:
       why, or whether anyone acts violently.
     stands_in_for: G4
     review_flags:
+      - "Terminology via Dietmar Regensburger, Civil Disobedience and Radical Nonviolence in the Light of Mimetic Theory, printed p. 101 (PDF page 103), notes 26 and 27. Secondary passage checked. The underlying Girard books were not independently checked. See eval/models/first-stone.md."
+      - "legal_initiation states the legal domain explicitly. The distinction between a first accusation and a first violent act is the lab's."
       - "no_invention and first_stone apply for all rounds, with no Quiet assumption. first_stone_iff and first_stone_persists cover Quiet H1. Witness.center_initiates realizes the positive case."
       - "A star with a rival majority can alternate instead. See test_center_and_competing_majority. A lowered threshold still requires a unique leader."
     status: proved-in-lean
@@ -1894,9 +1896,13 @@ claims:
     formalization_delta: >
       For G4, dissent means redirecting an observable target. Belief,
       defense of v, the victim's assent and reconciliation are unobserved.
-      The result concerns unanimity at v even if another outcome arises.
+      In the Gospel discussion in David Cayley's The Scapegoat (CBC Ideas,
+      2001), Girard describes a later minority that risks becoming a target.
+      This intervention occurs before or at unanimity and includes no
+      retaliation against the dissenter. It concerns unanimity at v.
     stands_in_for: G4
     review_flags:
+      - "legal_repair spells out initial legality and the restrictions on the new target. See L10 to L12 for the separate sequential schedule."
       - "withdrawal_iff uses a blocking group with only d originally targeting v. The unedited run must reach v. Only the edited start must be Quiet."
       - "rejoins, repair_iff and repair_four concern one round. The eligible common neighbor must differ from the rival. A five-vertex wheel recovers at round two in test_delayed_recovery. triangle_loss requires the neighbor and d to be adjacent, both of degree three and both adjacent to v, with v and d targeting the same rival."
       - "Witness.three_is_sharp pairs permanent loss and immediate repair on the same clique. The exact one-round test and triangle lemma strengthen the original pass criteria."
@@ -1912,7 +1918,8 @@ claims:
       there are initially disagreeing edges and is eventually constant.
       Under a fair schedule its limit is an H1 fixed point.
     source:
-      - "eval/models/update-order-design.md and lean/SackTheorem/UpdateOrder.lean"
+      - "eval/models/update-order-design.md, eval/models/update-order.md and lean/SackTheorem/UpdateOrder.lean"
+      - "lean/SackTheorem/UpdateOrderAxiomAudit.lean guards every theorem."
     assumptions:
       - "Sequential H1 updates one vertex at a time on a fixed finite simple undirected graph. Full non-self targets, strict majority, inertia and a self veto after counting."
       - "Any order for convergence. Fairness means every person updates infinitely often and is needed for the fixed point guarantee."
@@ -1925,7 +1932,9 @@ claims:
     formalization_delta: >
       For G4, termination is compatible with a lasting split. Scheduling and the imitation rule are inputs.
     stands_in_for: G4
-    status: stated
+    review_flags:
+      - "discord_drop and change_bound count effective changes. settles works for any schedule. fair_fixed requires fairness."
+    status: proved-in-lean
 
   - id: L11
     title: Can timing select a different victim?
@@ -1937,20 +1946,27 @@ claims:
       same legal one-person withdrawal from unanimity can stabilize
       with different victims.
     source:
-      - "eval/models/update-order-design.md and lean/SackTheorem/UpdateOrder.lean"
+      - "eval/models/update-order-design.md, eval/models/update-order.md and lean/SackTheorem/UpdateOrder.lean"
+      - "lean/SackTheorem/UpdateOrderAxiomAudit.lean guards every theorem."
     assumptions:
       - "Sequential H1 updates one vertex at a time on a fixed finite simple undirected graph. Full non-self targets, strict majority, inertia and a self veto after counting."
-      - "A single withdrawal at round zero from a fixed point, followed by ordinary updates."
+      - "Withdrawal. A single withdrawal at round zero from a fixed point, followed by ordinary updates."
       - "Pass criteria. A Lean witness must fix the graph, withdrawal and starting state and establish distinct permanent victims under fair orders."
     depends_on:
       - assumption: Sequential H1
+        origin: modeling-convenience
+        role: setup
+      - assumption: Withdrawal
         origin: modeling-convenience
         role: setup
     counterexample: A proof that the victim is invariant under all fair schedules from each such start.
     formalization_delta: >
       For G4, order is varied externally. The effect says nothing about who chooses the timing or endorses an accusation.
     stands_in_for: G4
-    status: stated
+    review_flags:
+      - "Clique.two_victims proves the known pilot. Fork.three_outcomes also gives a split on G30, identified after the census."
+      - "The common tail is fair. Counts for repeated permutations are separate Python results."
+    status: proved-in-lean
 
   - id: L12
     title: Is the final victim independent of order?
@@ -1963,20 +1979,30 @@ claims:
       over effective changes up to the initial disagreement bound
       have every other person targeting v. A split fails the test.
     source:
-      - "eval/models/update-order-design.md and lean/SackTheorem/UpdateOrder.lean"
+      - "eval/models/update-order-design.md, eval/models/update-order.md and lean/SackTheorem/UpdateOrder.lean"
+      - "lean/SackTheorem/UpdateOrderAxiomAudit.lean guards every theorem."
     assumptions:
       - "Sequential H1 updates one vertex at a time on a fixed finite simple undirected graph. Full non-self targets, strict majority, inertia and a self veto after counting."
-      - "Quantify over all fair schedules, including schedules with changing orders. A finite prefix may postpone any vertex."
+      - "Fairness. Quantify over all fair schedules, including schedules with changing orders. A finite prefix may postpone any vertex."
       - "Pass criteria. A Lean proof of both directions for a bounded test, plus the separately reported finite census, is required."
     depends_on:
       - assumption: Sequential H1
+        origin: modeling-convenience
+        role: setup
+      - claim: L10
+        origin: modeling-convenience
+        role: setup
+      - assumption: Fairness
         origin: modeling-convenience
         role: setup
     counterexample: An accepted start with a fair counterexample or a rejected start where every fair run ends at v.
     formalization_delta: >
       For G4, robustness concerns public targets at the limit. It does not require agreement on the victim's own target or measure belief, sanction or peace.
     stands_in_for: G4
-    status: stated
+    review_flags:
+      - "robust_iff proves the executable test for all fair schedules. quiet_order_iff recovers the static L3 blocking criterion under Quiet."
+      - "eval/enumeration/update-order-results.json records 66,454 withdrawals on 141 graphs and 44,847,912 repeated orders. 6,146 edits had multiple victim outcomes. No terminal vector was missed by repeating permutations in this domain. No general equivalence is claimed."
+    status: proved-in-lean
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -2028,3 +2054,4 @@ changelog:
   - "2026-12-25 v0.2.12 adds M5-first-stone after PR #51 and records L8 and L9 pass criteria before verification. No change to G claims, L2 or contract verdicts."
   - "2026-12-25 v0.2.12 verification moves L8 and L9 to proved-in-lean with guarded witnesses. The tests check finite cases independently. The schedule and G4 status are unchanged."
   - "2026-12-25 v0.2.13 adds the M5b schedule audit and L10 to L12 criteria before verification. Clique and wheel pilots already known."
+  - "2026-12-25 v0.2.13 records audited L10 to L12, the M5b schedule census and the PR #52 review clarifications for L8 and L9. No G claim, L2 status or contract verdict changes."
