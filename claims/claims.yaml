@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.13 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.14 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -86,6 +86,15 @@ milestones:
       matched withdrawal census through six vertices for synchronous,
       repeated permutations and arbitrary fair schedules. Keep the
       remaining model assumption audit open.
+  E2-endogenous-hostility:
+    target: L2
+    needs: [L2]
+    next: [G3, G4, G5, G6]
+    done_when: >
+      Freeze settings, outcomes and seeds before the run. Record all
+      matched cells and exact L2 checks, the first-expulsion endpoint,
+      hostility onset, timing and victim features. Publish a replay and
+      report the result whichever way it goes. E3 and E4 are separate.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -1572,7 +1581,7 @@ claims:
   - id: L2
     title: Mediated hostility and conformist amplification are jointly needed for all-against-one (conjecture)
     priority: P0
-    milestone: M4-minimal-model
+    milestone: E2-endogenous-hostility
     kind: model
     statement: >
       In the full minimal model from the undifferentiated start (experiment
@@ -1621,7 +1630,9 @@ claims:
         role: setup
         evidence: "The model default (eval/models/minimal-model-v0.md). Not ablated; the SCHED switch is not part of this claim."
     review_flags:
-      - "Status stays stated until E2 runs. Settings for lambda, gamma, alpha, eta, delta, tau, M, and seeds are recorded on this claim before the first run."
+      - "Registered in eval/models/e2-design.md before running. H3, lambda 0.50, gamma 2, alpha 0.15, eta 0.10, delta 0.02, tau 1, mu 0.10, beta 1, M = floor(N/2). PCG64, seeds 0 through 19 per size. Connected Watts-Strogatz p = 0.15, k = 4 at 5 and 6 otherwise."
+      - "First exact unanimity after decay, through first expulsion trigger or 600 rounds. At each N = 5, 10, 20 require full >= 11/20, lambda = 0 <= 1/20 and gamma = 1 <= 1/20. All nine must pass. N = 40 and six additional controls are descriptive."
+      - "Status stays stated until the complete registered grid runs. Report refuted at these settings if any check fails. No parameter search."
     status: stated
 
   - id: L3
@@ -2062,3 +2073,4 @@ changelog:
   - "2026-12-25 v0.2.13 adds the M5b schedule audit and L10 to L12 criteria before verification. Clique and wheel pilots already known."
   - "2026-12-25 v0.2.13 records audited L10 to L12, the M5b schedule census and the PR #52 review clarifications for L8 and L9. No G claim, L2 status or contract verdict changes."
   - "2026-12-25 PR #53 review clarifies the limits of L10 and L11 for G4 and the timing of the minority in L9. No status changes."
+  - "2026-12-25 v0.2.14 registers the E2 grid and L2 scoring rule before any trial, following M5b. No status changes."
