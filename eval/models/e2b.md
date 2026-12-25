@@ -27,7 +27,7 @@ The means reflect both when unanimity arrived and whether it arrived within 600 
 
 ## L14 · Growth within each trajectory
 
-At the first crossing of 20% support, follow the leader at that moment for two successive two-round intervals. Ties go to the lowest ID. Count a success only when the second gain exceeds a strictly positive first gain. A different person can ultimately win. All 800 scored runs had complete windows. Each row must show at least ten additional successes per 100 under squared copying.
+At the first crossing of 20% support, follow the leader at that moment for two successive two-round intervals. Ties go to the lowest ID. Count a success only when the second gain exceeds a strictly positive first gain. Someone else can become the first unanimous target. All 800 scored runs had complete windows. Each row must show at least ten additional successes per 100 under squared copying.
 
 | People | Rivalry | Accelerating per 100, linear / squared | Difference per 100 | Squared only / same / linear only | One-sided p |
 |---:|---|---:|---:|---:|---:|
@@ -39,6 +39,22 @@ At the first crossing of 20% support, follow the leader at that moment for two s
 **An exploratory ceiling check** helps explain why the two tests can disagree. After a large first gain there may be too few votes left to exceed it. In the squared shared-desire arm this happened in 89 of 100 runs at 20 people and 78 of 100 at 40. The corresponding linear counts were 79 and 70. In contrast it happened in only one squared possession run at 40, where L14 also failed. The ceiling alone cannot account for all four failures.
 
 The [per-run table](../e2b/outcomes.csv) makes this check reproducible. For each complete window count rows where `gain1 >= n - 1 - c2`. The opening example is seed 1000, `shared_2`, N = 20. For a positive example, seed 1003 in `possession_2` at the same size follows person 7 through 10, 12 and 17 votes. The gains are two and five. Both examples retain the registered windows.
+
+Girard describes false starts before a sudden collapse in the CBC interviews with David Cayley. In the Hoover interview he connects increasing speed to a growing conviction about guilt. L14 tests one interpretation using two intervals after the first 20% crossing. It neither observes belief nor rules out a later rapid collapse around another person.
+
+## Who drew the votes? An exploratory follow-up
+
+Across both sizes and both exponents, 700 of 800 scored runs reached exact unanimity. The other 100 have no first unanimous target to compare. In **231 of 700** the leader at the first 20% crossing differed from the first unanimous target. In **219 of 700** someone else became a unanimous target later, before the end of round 600.
+
+| Rivalry | Runs | Exact hits | Early leader differs from first unanimous target | Another unanimous target later |
+|---|---:|---:|---:|---:|
+| Possession | 400 | 334 | 181/334 (54.2%) | 85/334 (25.4%) |
+| Shared desire | 400 | 366 | 50/366 (13.7%) | 134/366 (36.6%) |
+| Combined | 800 | 700 | 231/700 (33.0%) | 219/700 (31.3%) |
+
+The last two columns can overlap. For example, at N = 20, seed 1000 in `possession_2`, person 16 led early. Person 19 was the first unanimous target at round 8, then person 16 was unanimous at round 369. We count each run at most once per column. A break in unanimity followed by a return to the same person does not count as a change of target.
+
+These post hoc counts mix exponents and condition on reaching unanimity. An earlier first hit allows longer follow-up. The second count measures whether a different unanimous target ever appeared, leaving uninterrupted persistence as a separate question. No one was expelled. Neither count scores G4 or changes L13 or L14.
 
 ## Where hostility begins
 
@@ -53,7 +69,7 @@ Every scored run developed hostility. The median onset round under both exponent
 
 Here an initial match requires the holder and at least one other person to want that holder's object, before applying the prestige filter. In the last two rows every holder starts wanting a different object from the one held. With copying enabled, the median first hostility appeared in round 11 at 20 people and 10.5 at 40. Without copying, no match could form. All 200 histories stayed empty, as required by construction.
 
-These controls show how copying can open a path to rivalry under the stricter rule. They do not establish that the holder served as the model, or that imitation was necessary under ordinary initialization. E2b assumes the route from conflict to hostility. It leaves L2 and the Girard text claims unchanged. Neither test measures permanence, guilt or peace after expulsion.
+These controls show how copying can open a path to rivalry under the stricter rule. They do not establish that the holder served as the model, or that imitation was necessary under ordinary initialization. A chance overlap also satisfies the shared-desire rule. The lab models a collision over a held object without requiring the holder to have directed the other person's desire to it. Reciprocal hostility proposals do not represent desire being reinforced by imitation. E2b assumes the route from conflict to hostility. It leaves L2 and the Girard text claims unchanged. Neither test measures permanence, guilt or peace after expulsion.
 
 ## Reproduction
 
@@ -63,10 +79,11 @@ From the repository root with Python 3.12, use the [pinned packages](../e2/requi
 python -m pip install -r eval/e2/requirements.txt
 python -m eval.e2b
 python -m eval.e2b --replay
+python -m eval.e2b.followup
 python -m eval.e2b --case 20 shared_2 1000
 python -m unittest eval.e2.test_e2 eval.e2b.test_e2b -v
 ```
 
-The default command rescores the [archived histories](../e2b/trials.jsonl.gz) and checks the decoded JSONL digest, per-run table and [results](../e2b/results.json). Replay also regenerates every record from its inputs. The explicit `--write` command generates, replays and replaces all three artifacts. IDs are zero-based, -1 marks an abstention and update times start at one. Blank ledger fields indicate an unobserved event or unavailable window.
+The [identity follow-up](../e2b/followup.py) checks both descriptive counts against the original archive. The default command rescores the [archived histories](../e2b/trials.jsonl.gz) and checks the decoded JSONL digest, per-run table and [results](../e2b/results.json). Replay also regenerates every record from its inputs. The explicit `--write` command generates, replays and replaces all three artifacts. IDs are zero-based, -1 marks an abstention and update times start at one. Blank ledger fields indicate an unobserved event or unavailable window.
 
 The [simulator](../e2b/model.py) uses the [E2 transition](../e2/model.py) with a shared-desire switch. The [scorer](../e2b/score.py) derives both outcomes from individual target vectors. [Tests](../e2b/test_e2b.py) cover the old-state rivalry gate, matching, the last observation, changing leaders, the direction test and replay. These are lab simulations, separate from the Black reproduction contract.

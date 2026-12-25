@@ -2078,6 +2078,8 @@ claims:
       Every non-victim must target one person. An exact hit at T contributes
       T minus one waiting rounds. A miss contributes 600. A shorter wait
       does not establish local acceleration or inevitable convergence.
+      Shared desire permits a chance match. It requires neither designation
+      by the holder nor reciprocal reinforcement of desire.
     stands_in_for: G4
     review_flags:
       - "Registered before running. No hit-only selection. Compare paired waits including misses. Positive linear mean required."
@@ -2119,6 +2121,8 @@ claims:
       non-victim votes. Break ties by lowest ID. Counts at a, a+2, a+4
       must give second gain greater than first gain greater than zero.
       Missing windows score zero. The local test can miss a rapid jump.
+      This is one reading of increasing speed. False starts and a sudden
+      collapse around a later target remain possible. Guilt is unobserved.
     stands_in_for: G4
     review_flags:
       - "Registered before running. All 100 seeds per arm count. Compare acceleration flags within pairs, separately from L13."
@@ -2182,3 +2186,4 @@ changelog:
   - "2026-12-25 PR #54 review separates possession from shared desire, records the mediation limits and distinguishes abstention from targeting somebody else. No status changes."
   - "2026-12-25 v0.2.15 registers E2b, L13 and L14 before any E2b trials. No existing claim changes."
   - "2026-12-25 v0.2.15 records 1,600 E2b trials on fresh seeds. L13 reproduced and L14 refuted at the registered settings. L2, all G claims and the contract are unchanged."
+  - "2026-12-25 PR #55 review clarifies the L13 and L14 limits. The exploratory E2b identity audit counts 231 early mismatches and 219 later changes among 700 first hits. No verdict changes."

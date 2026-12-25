@@ -4,6 +4,7 @@ import unittest
 
 from eval.e2.model import NONE, Rules, State, World, advance, rivalry
 from .__main__ import verify
+from .followup import exact_target, identities
 from .model import ARMS, ROUNDS, SEEDS, SIZES, inputs, keys, start
 from .score import compare, measure, sign_test, summarize, trajectory
 
@@ -145,3 +146,14 @@ class Scoring(unittest.TestCase):
             self.assertLessEqual(cell["accelerating"], cell["windows"])
             if cell["arm"] == "blocked_2":
                 self.assertEqual((cell["hostile"], cell["hits"], cell["windows"]), (0, 0, 0))
+
+    def test_exploratory_identities(self):
+        self.assertIsNone(exact_target([NONE, 0, 0, NONE, 0]))
+        self.assertEqual(exact_target([1, 0, 0, 0, 0]), 0)
+        self.assertEqual(exact_target([1, NONE, 1, 1, 1]), 1)
+        counts = identities()
+        for rule, expected in (("possession", (400, 334, 181, 85)),
+                               ("shared", (400, 366, 50, 134)),
+                               ("all", (800, 700, 231, 219))):
+            self.assertEqual(tuple(counts[rule][k] for k in
+                                   ("runs", "hits", "mismatch", "later_different")), expected)
