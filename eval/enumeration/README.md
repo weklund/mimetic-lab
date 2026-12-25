@@ -14,6 +14,15 @@ Part of issue #14 item 2.
 - `test_side_taking.py` checks L1 and L3-L5 against vertex-valued H1 and a separate deletion calculation. Its tests run under the same discovery command.
 - `test_first_stone.py` checks L8 and L9 against E0, including the two rival choices on the same four-person clique.
 
+## M5b update orders
+
+[Results](../models/update-order.md) compare simultaneous H1, repeated permutations and arbitrary fair schedules on matching withdrawals. `test_update_order.py` regenerates the [census](update-order-results.json). Replay the five-person example or regenerate the results from the repository root.
+
+```sh
+python -m eval.enumeration.update_order --case G30 0 1 3 1
+python -m eval.enumeration.update_order --write
+```
+
 ## E0 census and replay
 
 The [E0 design](../models/e0-design.md) fixes the counting rules. [Results](../models/tipping-point.md) cover all 142 connected graph representatives with legal starts. The [agent table](e0-agents.csv) identifies the vertex, its degree, gains, losses, changes of victim and first positive example. The [JSON](e0-results.json) keeps the no-low control separate from the n individual placements.

@@ -83,3 +83,11 @@ open MimeticLab.SideTaking.FirstStone
 /-- info: 'MimeticLab.SideTaking.FirstStone.Witness.three_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms Witness.three_is_sharp
+
+/-- info: 'MimeticLab.SideTaking.FirstStone.legal_initiation' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms legal_initiation
+
+/-- info: 'MimeticLab.SideTaking.FirstStone.legal_repair' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms legal_repair

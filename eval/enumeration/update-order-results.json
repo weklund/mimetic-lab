@@ -1,0 +1,168 @@
+{
+  "by_n": {
+    "3": {
+      "fair_multiple_outcomes": 0,
+      "fair_multiple_vectors": 0,
+      "fair_sets": {
+        "different": 10,
+        "original": 4,
+        "split": 6
+      },
+      "graphs": 2,
+      "graphs_with_edits": 2,
+      "missed_outcomes": 0,
+      "missed_vectors": 0,
+      "missed_victims": 0,
+      "repeated_orders": {
+        "different": 60,
+        "original": 24,
+        "split": 36
+      },
+      "repeated_sets": {
+        "different": 10,
+        "original": 4,
+        "split": 6
+      },
+      "simultaneous": {
+        "different": 10,
+        "original": 4,
+        "split": 6
+      },
+      "withdrawals": 20
+    },
+    "4": {
+      "fair_multiple_outcomes": 90,
+      "fair_multiple_vectors": 94,
+      "fair_sets": {
+        "different": 10,
+        "different+original": 82,
+        "original": 178,
+        "original+split": 8,
+        "split": 100
+      },
+      "graphs": 6,
+      "graphs_with_edits": 6,
+      "missed_outcomes": 0,
+      "missed_vectors": 0,
+      "missed_victims": 0,
+      "repeated_orders": {
+        "different": 1224,
+        "original": 5352,
+        "split": 2496
+      },
+      "repeated_sets": {
+        "different": 10,
+        "different+original": 82,
+        "original": 178,
+        "original+split": 8,
+        "split": 100
+      },
+      "simultaneous": {
+        "cycle": 56,
+        "different": 18,
+        "original": 194,
+        "split": 110
+      },
+      "withdrawals": 378
+    },
+    "5": {
+      "fair_multiple_outcomes": 601,
+      "fair_multiple_vectors": 667,
+      "fair_sets": {
+        "different": 8,
+        "different+original": 267,
+        "different+original+split": 17,
+        "original": 3101,
+        "original+split": 317,
+        "split": 826
+      },
+      "graphs": 21,
+      "graphs_with_edits": 21,
+      "missed_outcomes": 0,
+      "missed_vectors": 0,
+      "missed_victims": 0,
+      "repeated_orders": {
+        "different": 19360,
+        "original": 406280,
+        "split": 118680
+      },
+      "repeated_sets": {
+        "different": 8,
+        "different+original": 267,
+        "different+original+split": 17,
+        "original": 3101,
+        "original+split": 317,
+        "split": 826
+      },
+      "simultaneous": {
+        "cycle": 229,
+        "different": 66,
+        "original": 3351,
+        "split": 890
+      },
+      "withdrawals": 4536
+    },
+    "6": {
+      "fair_multiple_outcomes": 5455,
+      "fair_multiple_vectors": 6287,
+      "fair_sets": {
+        "different": 6,
+        "different+original": 1073,
+        "different+original+split": 216,
+        "original": 49349,
+        "original+split": 4166,
+        "split": 6710
+      },
+      "graphs": 112,
+      "graphs_with_edits": 112,
+      "missed_outcomes": 0,
+      "missed_vectors": 0,
+      "missed_victims": 0,
+      "repeated_orders": {
+        "different": 407850,
+        "original": 37534380,
+        "split": 6352170
+      },
+      "repeated_sets": {
+        "different": 6,
+        "different+original": 1073,
+        "different+original+split": 216,
+        "original": 49349,
+        "original+split": 4166,
+        "split": 6710
+      },
+      "simultaneous": {
+        "cycle": 1870,
+        "different": 178,
+        "original": 52058,
+        "split": 7414
+      },
+      "withdrawals": 61520
+    }
+  },
+  "first_examples": {
+    "all_three": [
+      "G30",
+      0,
+      1,
+      3,
+      1
+    ],
+    "fair_multiple_outcomes": [
+      "G13",
+      0,
+      1,
+      2,
+      1
+    ],
+    "fair_multiple_vectors": [
+      "G13",
+      0,
+      1,
+      2,
+      1
+    ]
+  },
+  "is_official": false,
+  "schema": "mimetic-lab.update-order.v1"
+}

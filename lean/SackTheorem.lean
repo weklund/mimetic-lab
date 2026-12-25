@@ -12,3 +12,5 @@ public import SackTheorem.TippingPoint
 public import SackTheorem.TippingPointAxiomAudit
 public import SackTheorem.FirstStone
 public import SackTheorem.FirstStoneAxiomAudit
+public import SackTheorem.UpdateOrder
+public import SackTheorem.UpdateOrderAxiomAudit
