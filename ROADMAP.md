@@ -24,9 +24,9 @@ What the lab can establish, claim by claim:
 
 ## Milestones
 
-**Next milestone · [E2, endogenous hostility and nonlinear amplification](eval/models/e2-design.md)**
+**Next milestone · [E2, endogenous hostility and nonlinear amplification](https://github.com/weklund/mimetic-lab/milestone/5)**
 
-Can rivalry generate hostility from an empty start? Does exact unanimity require both copying a mediator’s hostility and amplifying popular targets? E2 tests L2 under one registered parameter grid, with 20 matched seeds per size.
+Can rivalry generate hostility from an empty start? Does exact unanimity require both copying a mediator’s hostility and amplifying popular targets? [E2 refutes L2 on the registered grid](eval/models/e2.md). Rivalry produced the first targets. Even with either mechanism disabled, all 20 runs at each scored size reached unanimity. At 20 people, squared weights cut the median time from 184 to 11 rounds. A separate timing claim would need its own test.
 
 | ID | Question | Done when | Stop rule | Progress and remaining work |
 |---|---|---|---|---|
@@ -37,9 +37,9 @@ Can rivalry generate hostility from an empty start? Does exact unanimity require
 | M4b-tipping-point | Which individuals are pivotal under a one-person threshold change? | Audit the L6 tipping criterion and sharp degree bound. Reproduce L7 on every connected atlas graph through six vertices and publish the agent counts. | End at deterministic E0. No human or stochastic claims. | [Results and replays](eval/models/tipping-point.md) merged in [PR #51](https://github.com/weklund/mimetic-lab/pull/51) for [milestone #2](https://github.com/weklund/mimetic-lab/milestone/2). |
 | M5-first-stone | How far can one accusation spread, and when can a single withdrawal prevent or break unanimity? | Audit L8 and L9, including the degree boundary. Replay the witnesses under E0. | One external edit, no forced holdouts or claims about belief. | [Proofs and examples](eval/models/first-stone.md) merged in [PR #52](https://github.com/weklund/mimetic-lab/pull/52). |
 | M5b-update-order | Can the order of votes decide the victim? | Audit L10 to L12 and compare simultaneous, repeated and fair orders after the same withdrawals through six vertices. | Stop before behavioral or stochastic predictions. | [Results and replays](eval/models/update-order.md) merged in [PR #53](https://github.com/weklund/mimetic-lab/pull/53). |
-| E2-endogenous-hostility | Can hostility and unanimity emerge, and do both mechanisms matter? | Test all nine L2 conditions with matched interventions, publish all arms and replays, and record the result. | Stop at the first trigger or 600 rounds. No retuning. | Next. [Registered design](eval/models/e2-design.md). |
-| M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. Full implementation, E1 docking and the E2 test of L2 remain open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes, O8 to O21 and L2 remain to review. L1 and L3-L12 list their assumptions. |
+| E2-endogenous-hostility | Can hostility and unanimity emerge, and do both mechanisms matter? | Test all nine L2 conditions with matched interventions, publish all arms and replays, and record the result. | Stop at the first trigger or 600 rounds. No retuning. | [Registered design](eval/models/e2-design.md) and [720 trials](eval/models/e2.md). L2 failed six of nine checks. |
+| M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L12 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -66,6 +66,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-25 v0.5 records the E2 test and the scoped refutation of L2. The registered pass marks are unchanged.
 - 2026-12-25 v0.5 makes E2 next after PR #53, preserving the assumption audit and the later M6 test.
 
 - 2026-12-25 v0.4 makes update order the next part of M5b after PR #52. The rest of the assumption audit remains open.

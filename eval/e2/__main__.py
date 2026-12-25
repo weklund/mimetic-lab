@@ -96,14 +96,35 @@ def generate(base=ROOT):
     return summary
 
 
+def diagnostics(base=ROOT):
+    """Exploratory paired timing, conditional on both arms hitting. Never scores L2."""
+    verify(base)
+    records = {(r["n"], r["arm"], r["seed"]): (r["onset"], r["hit_round"])
+               for r in read_archive(base)}
+    rows = []
+    for n in SIZES:
+        full = [records[n, "full", s] for s in SEEDS]
+        for arm in ("no_mediation", "linear", "neither", "no_desire_copy"):
+            paired = [(t, records[n, arm, s][1]) for s, (_, t) in zip(SEEDS, full)
+                      if t is not None and records[n, arm, s][1] is not None]
+            rows.append(dict(n=n, arm=arm, full_hostile_round_one=sum(t == 1 for t, _ in full),
+                             both_hit=len(paired), full_faster=sum(a < b for a, b in paired),
+                             tie=sum(a == b for a, b in paired),
+                             full_slower=sum(a > b for a, b in paired)))
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--write", action="store_true", help="regenerate all registered trials")
     group.add_argument("--replay", action="store_true", help="also rerun and compare every trial")
+    group.add_argument("--diagnostics", action="store_true", help="exploratory timing by pair")
     group.add_argument("--case", nargs=3, metavar=("N", "ARM", "SEED"))
     opts = parser.parse_args()
-    if opts.case:
+    if opts.diagnostics:
+        print(json.dumps(diagnostics(), indent=2))
+    elif opts.case:
         n, arm, seed = opts.case
         trial = run(int(n), int(seed), arm)
         trial["series"] = series(trial)

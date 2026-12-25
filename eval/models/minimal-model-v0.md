@@ -1,6 +1,6 @@
 # Minimal model v0: Girard's cycle as emergent behaviour
 
-Proposed spec, updated 2026-12-25. M4-minimal-model covers L1 and L2. [M4a](side-taking.md) isolates the deterministic H1 step and a single removal for L1 and L3-L5. [M4b](tipping-point.md) covers E0 and L6-L7. The full stochastic model remains open. The headings follow the ODD protocol (Overview, Design concepts, Details) so the description can be checked against the code later.
+Proposed spec, updated 2026-12-25. M4-minimal-model covers L1 and L2. [M4a](side-taking.md) isolates the deterministic H1 step and a single removal for L1 and L3-L5. [M4b](tipping-point.md) covers E0 and L6-L7. [E2](e2.md) tests L2 through the first trigger. The wider stochastic model remains open. The headings follow the ODD protocol (Overview, Design concepts, Details).
 
 Epistemic line: this is the lab's own model. A result here upgrades an L claim only, never a G claim. It is a statement about which stated rules are sufficient for which outcomes, not about people.
 
@@ -96,7 +96,7 @@ E0. Stage 4b alone, exhaustive. [Design](e0-design.md) and [results](tipping-poi
 
 E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` grid, Watts Strogatz graph with Black's `k` and `p`, `N = 50`, 600 steps, no expulsion. Expect the qualitative phase boundary (converged count rises across `gamma` about 1.02 to 1.05). This is a docking check with a tolerance to be set before the run, not a contract claim. If it fails, the discrete target representation is the first suspect; a v1 with continuous hostility would then be a different model with its own claims.
 
-E2. Emergence from the undifferentiated start. Full model, `N` in {5, 10, 20, 40}, 20 seeds each. Measure whether hostility arises (G3 emergent), whether and when a single victim state occurs, and victim features. Ablations: `lambda = 0` (no mediated hostility), `gamma = 1` (no amplification), `beta = 0` (no prestige), TAU_INF, SEED. Settles L2.
+[E2. Emergence from the undifferentiated start](e2.md). The [registered design](e2-design.md) specifies nine matched arms, 20 seeds each at N = 5, 10, 20 and 40, and the synchronous H3 choices where v0 left details open. Measure hostility onset, time to exact unanimity and victim features. Stop at the first expulsion trigger or 600 rounds. N = 40 is exploratory. L2 failed six of nine checks at the scored sizes. Even the linear arm reached exact unanimity in 60/60 scored runs.
 
 E3. Aftermath. Continue E2 past the first expulsion. Compare recurrence time against random removal at the same step and track fraction consumed against `N`. Record pre-removal and immediate residual counts, then count newly hostile survivor pairs and renewed rivalries separately over a window fixed before the run. See [the deletion control](side-taking.md#expulsion-control).
 
@@ -143,6 +143,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-25 links the E2 registration, replay and L2 result.
 - 2026-12-25 documents deterministic thresholds and links the M4b results for E0.
 - 2026-12-25 clarifies the H2 veto, records the scope of T1 and T2 and links the M4a experiment and removal control.
 - 2026-11-12 v0: first draft, from the PR #30 fidelity review and the T1, T2 checks.
