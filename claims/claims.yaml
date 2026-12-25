@@ -2056,6 +2056,7 @@ claims:
       paired direction test in each registered comparison.
     source:
       - "Preregistration eval/models/e2b-design.md. E2 timing in eval/models/e2.md informed this design."
+      - "Registration 0792079. Report eval/models/e2b.md. Code eval/e2b/model.py and eval/e2b/score.py. Replay eval/e2b/trials.jsonl.gz, eval/e2b/outcomes.csv and eval/e2b/results.json."
     assumptions:
       - "Synchronous H3, no deletion, no self votes. Observe all 600 post-decay rounds. PCG64 seeds 1000 through 1099, paired by N and seed. The design fixes all other inputs and controls."
       - "Compare gamma 2 to gamma 1 at N = 20 and 40 with possession rivalry and separately with shared desire required. Alpha 0.15 for all four scored comparisons."
@@ -2079,8 +2080,9 @@ claims:
       does not establish local acceleration or inevitable convergence.
     stands_in_for: G4
     review_flags:
-      - "Register before running. No hit-only selection. Compare paired waits including misses. Positive linear mean required."
-    status: stated
+      - "Registered before running. No hit-only selection. Compare paired waits including misses. Positive linear mean required."
+      - "All four registered comparisons passed after replay. Mean wait fell by 89.3 and 72.4 percent at N = 20, then 87.0 and 89.9 percent at N = 40 (possession then shared). The largest one-sided sign tail was 5.01e-12 or less."
+    status: reproduced
 
   - id: L14
     title: Squared copying increases within-run acceleration
@@ -2094,6 +2096,7 @@ claims:
       test in each registered comparison.
     source:
       - "Preregistration eval/models/e2b-design.md. E2 timing in eval/models/e2.md informed this design."
+      - "Registration 0792079. Report eval/models/e2b.md. Code eval/e2b/model.py and eval/e2b/score.py. Replay eval/e2b/trials.jsonl.gz, eval/e2b/outcomes.csv and eval/e2b/results.json."
     assumptions:
       - "Synchronous H3, no deletion, no self votes. Observe all 600 post-decay rounds. PCG64 seeds 1000 through 1099, paired by N and seed. The design fixes all other inputs and controls."
       - "Compare gamma 2 to gamma 1 at N = 20 and 40 with possession rivalry and separately with shared desire required. Alpha 0.15 for all four scored comparisons."
@@ -2118,8 +2121,9 @@ claims:
       Missing windows score zero. The local test can miss a rapid jump.
     stands_in_for: G4
     review_flags:
-      - "Register before running. All 100 seeds per arm count. Compare acceleration flags within pairs, separately from L13."
-    status: stated
+      - "Registered before running. All 100 seeds per arm count. Compare acceleration flags within pairs, separately from L13."
+      - "All four registered comparisons failed after replay. Extra accelerating runs per 100 were 4 and 0 at N = 20, then 3 and -1 at N = 40 (possession then shared). All 800 scored windows were available. No alternative window was scored."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -2177,3 +2181,4 @@ changelog:
   - "2026-12-25 v0.2.14 records the E2 result. L2 refuted at the registered settings in cdfff03. Six of nine conditions failed. No G claim or contract verdict changes."
   - "2026-12-25 PR #54 review separates possession from shared desire, records the mediation limits and distinguishes abstention from targeting somebody else. No status changes."
   - "2026-12-25 v0.2.15 registers E2b, L13 and L14 before any E2b trials. No existing claim changes."
+  - "2026-12-25 v0.2.15 records 1,600 E2b trials on fresh seeds. L13 reproduced and L14 refuted at the registered settings. L2, all G claims and the contract are unchanged."

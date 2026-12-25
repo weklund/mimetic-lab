@@ -98,6 +98,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E2. Emergence from the undifferentiated start](e2.md). The [registered design](e2-design.md) specifies nine matched arms, 20 seeds each at N = 5, 10, 20 and 40, and the synchronous H3 choices where v0 left details open. Measure hostility onset, time to exact unanimity and victim features. Stop at the first expulsion trigger or 600 rounds. N = 40 is exploratory. L2 failed six of nine checks at the scored sizes. Even the linear arm reached exact unanimity in 60/60 scored runs.
 
+[E2b. The Speed of the Snowball](e2b.md). Compare linear and squared H3 at 20 and 40 people using [fresh matched seeds](e2b-design.md). Shared rivalry additionally requires the holder to want the held object at the start of the round. Observe 600 rounds without expulsion. Squared copying shortened the wait to first unanimity (L13) but failed the separate test of increasingly large gains for a fixed early leader (L14).
+
 E3. Aftermath. Continue E2 past the first expulsion. Compare recurrence time against random removal at the same step and track fraction consumed against `N`. Record pre-removal and immediate residual counts, then count newly hostile survivor pairs and renewed rivalries separately over a window fixed before the run. See [the deletion control](side-taking.md#expulsion-control).
 
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
@@ -143,6 +145,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-25 documents the E2b shared-desire switch and the separate waiting time and recruitment tests.
 - 2026-12-25 links the E2 registration, replay and L2 result and clarifies how initial holdings affect prestige and rivalry.
 - 2026-12-25 documents deterministic thresholds and links the M4b results for E0.
 - 2026-12-25 clarifies the H2 veto, records the scope of T1 and T2 and links the M4a experiment and removal control.
