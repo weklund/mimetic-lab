@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.14 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.15 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -95,6 +95,15 @@ milestones:
       matched cells and exact L2 checks, the first-expulsion endpoint,
       hostility onset, timing and victim features. Publish a replay and
       report the result whichever way it goes. E3 and E4 are separate.
+  E2b-speed:
+    target: L13
+    needs: [L13, L14]
+    next: [G3, G4, G6]
+    done_when: >
+      Register a fresh grid and two distinct decision rules. Replay all
+      1,600 histories, including the shared-desire controls. Report all
+      eight paired comparisons, the negative control and both verdicts
+      regardless of direction. No change to E2 or the text claims.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -2036,6 +2045,82 @@ claims:
       - "eval/enumeration/update-order-results.json records 66,454 withdrawals on 141 graphs and 44,847,912 repeated orders. 6,146 edits had multiple victim outcomes. No terminal vector was missed by repeating permutations in this domain. No general equivalence is claimed."
     status: proved-in-lean
 
+  - id: L13
+    title: Squared copying shortens the wait for exact unanimity
+    priority: P0
+    milestone: E2b-speed
+    kind: model
+    statement: >
+      In E2b, squared copying cuts the mean number of completed rounds
+      before first exact unanimity by at least 20 percent and wins the
+      paired direction test in each registered comparison.
+    source:
+      - "Preregistration eval/models/e2b-design.md. E2 timing in eval/models/e2.md informed this design."
+    assumptions:
+      - "Synchronous H3, no deletion, no self votes. Observe all 600 post-decay rounds. PCG64 seeds 1000 through 1099, paired by N and seed. The design fixes all other inputs and controls."
+      - "Compare gamma 2 to gamma 1 at N = 20 and 40 with possession rivalry and separately with shared desire required. Alpha 0.15 for all four scored comparisons."
+      - "Each comparison must meet the effect threshold and a one-sided exact paired sign tail at most 1/160. Ties drop only from the sign test. All four comparisons must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative recruitment motivates the hypothesis. The exponent and the effect size are lab choices."
+      - assumption: shared-desire-control
+        origin: modeling-convenience
+        role: setup
+        note: "The holder must also want that object under the strict rule. This does not require copying it from the holder."
+      - assumption: synchronous-schedule
+        origin: modeling-convenience
+        role: setup
+    counterexample: Any scored cell falls short on the mean reduction or paired direction test.
+    formalization_delta: >
+      Every non-victim must target one person. An exact hit at T contributes
+      T minus one waiting rounds. A miss contributes 600. A shorter wait
+      does not establish local acceleration or inevitable convergence.
+    stands_in_for: G4
+    review_flags:
+      - "Register before running. No hit-only selection. Compare paired waits including misses. Positive linear mean required."
+    status: stated
+
+  - id: L14
+    title: Squared copying increases within-run acceleration
+    priority: P0
+    milestone: E2b-speed
+    kind: model
+    statement: >
+      In E2b, the fraction of trajectories with increasing positive
+      two-round gains for a fixed early leader is at least ten percentage
+      points higher under squared copying and passes the paired direction
+      test in each registered comparison.
+    source:
+      - "Preregistration eval/models/e2b-design.md. E2 timing in eval/models/e2.md informed this design."
+    assumptions:
+      - "Synchronous H3, no deletion, no self votes. Observe all 600 post-decay rounds. PCG64 seeds 1000 through 1099, paired by N and seed. The design fixes all other inputs and controls."
+      - "Compare gamma 2 to gamma 1 at N = 20 and 40 with possession rivalry and separately with shared desire required. Alpha 0.15 for all four scored comparisons."
+      - "Each comparison must meet the effect threshold and a one-sided exact paired sign tail at most 1/160. Ties drop only from the sign test. All four comparisons must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative recruitment motivates the hypothesis. The exponent and the effect size are lab choices."
+      - assumption: shared-desire-control
+        origin: modeling-convenience
+        role: setup
+        note: "The holder must also want that object under the strict rule. This does not require copying it from the holder."
+      - assumption: synchronous-schedule
+        origin: modeling-convenience
+        role: setup
+    counterexample: Any scored cell falls short on the rate difference or paired direction test.
+    formalization_delta: >
+      Lock the first leader with at least one fifth of all possible
+      non-victim votes. Break ties by lowest ID. Counts at a, a+2, a+4
+      must give second gain greater than first gain greater than zero.
+      Missing windows score zero. The local test can miss a rapid jump.
+    stands_in_for: G4
+    review_flags:
+      - "Register before running. All 100 seeds per arm count. Compare acceleration flags within pairs, separately from L13."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -2091,3 +2176,4 @@ changelog:
   - "2026-12-25 v0.2.14 registers the E2 grid and L2 scoring rule before any trial, following M5b. No status changes."
   - "2026-12-25 v0.2.14 records the E2 result. L2 refuted at the registered settings in cdfff03. Six of nine conditions failed. No G claim or contract verdict changes."
   - "2026-12-25 PR #54 review separates possession from shared desire, records the mediation limits and distinguishes abstention from targeting somebody else. No status changes."
+  - "2026-12-25 v0.2.15 registers E2b, L13 and L14 before any E2b trials. No existing claim changes."
