@@ -1,13 +1,15 @@
-# Sack's Mimetic Theory: Formal Verification in Lean 4
+# Mimetic Lab proofs in Lean 4
 
-This directory formalizes the appendix theorems of Graham Alexander Sack's paper:
+This directory covers Sack’s network model, binary majority imitation and [person-valued side-taking](#side-taking-under-strict-majority). Each proof applies to its own model and assumptions. The [claim map](../claims/claims.yaml) records the scope of each result. No proof upgrades a Girard (G) claim.
+
+## Sack’s network model
+
+Claims S1 to S4 concern the appendix theorems of Graham Alexander Sack’s paper.
 
 > Sack, G.A. (2021). Geometries of Desire: Simulating Rene Girard's Mimetic Theory.
 > In: Yang, Z., von Briesen, E. (eds) Proceedings of the 2020 Conference of The
 > Computational Social Science Society of the Americas. Springer Proceedings in
 > Complexity. Springer, Cham. https://doi.org/10.1007/978-3-030-83418-0_13
-
-These are claims S1 to S4 in [`claims/claims.yaml`](../claims/claims.yaml). A proof here upgrades only the S claim it proves, never a Girard (G) claim.
 
 ## Epistemic limitations
 
@@ -47,7 +49,7 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 `lake build` succeeds even with a `sorry` in a proof; the first CI run of this formalization passed with four. So "proved" is checked mechanically, not asserted here:
 
 - Unproved statements are `proof_wanted` (from Batteries), which nothing can use in a proof.
-- [`SackTheorem/AxiomAudit.lean`](SackTheorem/AxiomAudit.lean) pins, with `#guard_msgs`, the exact axioms each proved theorem depends on. Any `sorryAx`, or any new axiom, fails the build. Add a line there for every new theorem.
+- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean) and [side-taking](SackTheorem/SideTakingAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
 - The library builds with `warningAsError = true` (`lakefile.toml`), so "declaration uses `sorry`", or any other warning, fails the build at the source line.
 - CI also rejects any `sorry` or `admit` in the Lean sources.
 
