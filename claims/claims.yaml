@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.12 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.13 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -76,6 +76,16 @@ milestones:
       one-time withdrawal before and after unanimity, including sharpness
       of the minimum degree guarantee. Replay legal examples with the
       existing E0 rules. Stop before adding beliefs or persistent refusal.
+  M5b-update-order:
+    target: L12
+    needs: [L9, L10, L11, L12]
+    next: [L2, O8, O11]
+    done_when: >
+      Audit sequential H1 convergence, the two-victim witness and an exact
+      finite test for a named victim under all fair schedules. Publish the
+      matched withdrawal census through six vertices for synchronous,
+      repeated permutations and arbitrary fair schedules. Keep the
+      remaining model assumption audit open.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -1892,6 +1902,82 @@ claims:
       - "Witness.three_is_sharp pairs permanent loss and immediate repair on the same clique. The exact one-round test and triangle lemma strengthen the original pass criteria."
     status: proved-in-lean
 
+  - id: L10
+    title: Does sequential H1 settle?
+    priority: P0
+    milestone: M5b-update-order
+    kind: theorem
+    statement: >
+      Every sequential H1 run changes state at most as many times as
+      there are initially disagreeing edges and is eventually constant.
+      Under a fair schedule its limit is an H1 fixed point.
+    source:
+      - "eval/models/update-order-design.md and lean/SackTheorem/UpdateOrder.lean"
+    assumptions:
+      - "Sequential H1 updates one vertex at a time on a fixed finite simple undirected graph. Full non-self targets, strict majority, inertia and a self veto after counting."
+      - "Any order for convergence. Fairness means every person updates infinitely often and is needed for the fixed point guarantee."
+      - "Pass criteria. A bound on changes by the initial disagreeing edge count, eventual constancy and a fair fixed point must all be proved in Lean."
+    depends_on:
+      - assumption: Sequential H1
+        origin: modeling-convenience
+        role: setup
+    counterexample: A run with more changes than initial disagreeing edges or a fair run stabilizing outside the fixed points.
+    formalization_delta: >
+      For G4, termination is compatible with a lasting split. Scheduling and the imitation rule are inputs.
+    stands_in_for: G4
+    status: stated
+
+  - id: L11
+    title: Can timing select a different victim?
+    priority: P0
+    milestone: M5b-update-order
+    kind: theorem
+    statement: >
+      Two fair sequential H1 schedules on the same graph from the
+      same legal one-person withdrawal from unanimity can stabilize
+      with different victims.
+    source:
+      - "eval/models/update-order-design.md and lean/SackTheorem/UpdateOrder.lean"
+    assumptions:
+      - "Sequential H1 updates one vertex at a time on a fixed finite simple undirected graph. Full non-self targets, strict majority, inertia and a self veto after counting."
+      - "A single withdrawal at round zero from a fixed point, followed by ordinary updates."
+      - "Pass criteria. A Lean witness must fix the graph, withdrawal and starting state and establish distinct permanent victims under fair orders."
+    depends_on:
+      - assumption: Sequential H1
+        origin: modeling-convenience
+        role: setup
+    counterexample: A proof that the victim is invariant under all fair schedules from each such start.
+    formalization_delta: >
+      For G4, order is varied externally. The effect says nothing about who chooses the timing or endorses an accusation.
+    stands_in_for: G4
+    status: stated
+
+  - id: L12
+    title: Is the final victim independent of order?
+    priority: P0
+    milestone: M5b-update-order
+    kind: theorem
+    statement: >
+      For a named v, unanimity at v eventually holds forever on every
+      fair sequential H1 run iff all terminal states found by branching
+      over effective changes up to the initial disagreement bound
+      have every other person targeting v. A split fails the test.
+    source:
+      - "eval/models/update-order-design.md and lean/SackTheorem/UpdateOrder.lean"
+    assumptions:
+      - "Sequential H1 updates one vertex at a time on a fixed finite simple undirected graph. Full non-self targets, strict majority, inertia and a self veto after counting."
+      - "Quantify over all fair schedules, including schedules with changing orders. A finite prefix may postpone any vertex."
+      - "Pass criteria. A Lean proof of both directions for a bounded test, plus the separately reported finite census, is required."
+    depends_on:
+      - assumption: Sequential H1
+        origin: modeling-convenience
+        role: setup
+    counterexample: An accepted start with a fair counterexample or a rejected start where every fair run ends at v.
+    formalization_delta: >
+      For G4, robustness concerns public targets at the limit. It does not require agreement on the victim's own target or measure belief, sanction or peace.
+    stands_in_for: G4
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -1941,3 +2027,4 @@ changelog:
   - "2026-12-25 v0.2.11 review of PR #51 clarifies the limits of L6 pivotality and L7 unanimity. No results or statuses change."
   - "2026-12-25 v0.2.12 adds M5-first-stone after PR #51 and records L8 and L9 pass criteria before verification. No change to G claims, L2 or contract verdicts."
   - "2026-12-25 v0.2.12 verification moves L8 and L9 to proved-in-lean with guarded witnesses. The tests check finite cases independently. The schedule and G4 status are unchanged."
+  - "2026-12-25 v0.2.13 adds the M5b schedule audit and L10 to L12 criteria before verification. Clique and wheel pilots already known."
