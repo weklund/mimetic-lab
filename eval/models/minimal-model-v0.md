@@ -63,7 +63,7 @@ Switch SELF: by default no agent ever targets itself, and the victim keeps its o
 |---|---|---|---|
 | G1 borrowed desire | stage 2 | The copying rule is assumed (it is the premise). Convergence of desires onto few objects is emergent. | `alpha = 0`. |
 | G2 internal vs external mediation | `tau` in stage 3 | Rule assumed. Whether distance matters is emergent. | TAU_INF. |
-| G3 rivalry produces hostility | stage 3 | Rule assumed. Whether hostility arises at all is emergent, because it needs desires to converge on capacity 1 objects. Unlike Black, no hostility is seeded. | SEED: skip stages 1 to 3 and seed targets at random (Black mode). |
+| G3 rivalry produces hostility | stage 3 | The rivalry rule is assumed. A desire for an object held by someone else can activate it even if the holder wants a different object. E2 measures the first hostility from an empty start. Initial scarcity can supply a conflict before any desire is copied. | E2 includes a seeded comparison, a no-rivalry control and a no-desire-copy control. |
 | G4 snowball to one | stages 4 and 6 | Must emerge. Never assumed. | `lambda = 0`; H1 vs H2 vs H3; `gamma`. |
 | G5 who the victim is | measured at stage 6 | Must emerge. Never chosen. | None. |
 | G6 peace after expulsion | stages 5 and 6 | Measure recurrence separately from the automatic removal of incident accusations (L5). | RESET: clear all targets after an expulsion (Paes mode), for comparison only. |
@@ -77,7 +77,7 @@ Observation: every per step series the contract's trial schema names (`alive_ids
 
 Two starts.
 
-1. Undifferentiated (the crisis Girard describes, each against each). Equal prestige: `model_i` uniform over neighbours, `holds` assigned to `M < N` agents at random (scarcity), `desire_i` uniform over objects, no targets, `recog = 0`.
+1. Undifferentiated (the crisis Girard describes, each against each). Draw each initial model uniformly among neighbours and each desire uniformly over objects. Assign the M objects to M distinct random holders, with M < N. Start with no targets and recognition off. In [E2](e2-design.md#inputs) the draws carry no prestige bias. Actual prestige can differ immediately because it counts followers and holdings.
 2. Stage 4b alone, exhaustive (E0): `target` is a derangement (every agent targets a distinct other agent), or any assignment with no self target; no objects, no models.
 
 ## 6. Outcome measures
@@ -143,7 +143,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
-- 2026-12-25 links the E2 registration, replay and L2 result.
+- 2026-12-25 links the E2 registration, replay and L2 result and clarifies how initial holdings affect prestige and rivalry.
 - 2026-12-25 documents deterministic thresholds and links the M4b results for E0.
 - 2026-12-25 clarifies the H2 veto, records the scope of T1 and T2 and links the M4a experiment and removal control.
 - 2026-11-12 v0: first draft, from the PR #30 fidelity review and the T1, T2 checks.
