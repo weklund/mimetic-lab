@@ -5,6 +5,7 @@ on:
     paths:
       - 'eval/enumeration/**'
       - 'eval/e2/**'
+      - 'eval/e2b/**'
       - 'eval/models/e2*.md'
       - '.github/workflows/enumeration-tests.yml'
   push:
@@ -13,6 +14,7 @@ on:
     paths:
       - 'eval/enumeration/**'
       - 'eval/e2/**'
+      - 'eval/e2b/**'
       - 'eval/models/e2*.md'
       - '.github/workflows/enumeration-tests.yml'
   workflow_dispatch:
@@ -38,7 +40,7 @@ jobs:
         run: python -m unittest discover -s eval/enumeration -p 'test_*.py' -v
 
   e2:
-    name: E2 trial replay
+    name: E2 and E2b trial replay
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -46,4 +48,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r eval/e2/requirements.txt
-      - run: python -m unittest eval.e2.test_e2 -v
+      - run: python -m unittest eval.e2.test_e2 eval.e2b.test_e2b -v

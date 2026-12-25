@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.5, 2026-12-25. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.6, 2026-12-25. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,9 +24,9 @@ What the lab can establish, claim by claim:
 
 ## Milestones
 
-**Next milestone · [E2, endogenous hostility and nonlinear amplification](https://github.com/weklund/mimetic-lab/milestone/5)**
+**Next milestone · [E2b, The Speed of the Snowball](https://github.com/weklund/mimetic-lab/milestone/6)**
 
-Can rivalry generate hostility from an empty start? Does exact unanimity require both copying a mediator’s hostility and amplifying popular targets? [E2 refutes L2 on the registered grid](eval/models/e2.md). Rivalry produced the first targets. Even with either mechanism disabled, all 20 runs at each scored size reached unanimity. At 20 people, squared weights cut the median time from 184 to 11 rounds. A separate timing claim would need its own test.
+Does squared copying shorten the wait for exact unanimity (L13)? Does recruitment accelerate within a run (L14)? [E2b results](eval/models/e2b.md) show a 72% to 90% drop in mean waiting time across four comparisons. None met the registered requirement for increasing recruitment. The distinction persists when both rivals must want the same held object.
 
 | ID | Question | Done when | Stop rule | Progress and remaining work |
 |---|---|---|---|---|
@@ -37,13 +37,14 @@ Can rivalry generate hostility from an empty start? Does exact unanimity require
 | M4b-tipping-point | Which individuals are pivotal under a one-person threshold change? | Audit the L6 tipping criterion and sharp degree bound. Reproduce L7 on every connected atlas graph through six vertices and publish the agent counts. | End at deterministic E0. No human or stochastic claims. | [Results and replays](eval/models/tipping-point.md) merged in [PR #51](https://github.com/weklund/mimetic-lab/pull/51) for [milestone #2](https://github.com/weklund/mimetic-lab/milestone/2). |
 | M5-first-stone | How far can one accusation spread, and when can a single withdrawal prevent or break unanimity? | Audit L8 and L9, including the degree boundary. Replay the witnesses under E0. | One external edit, no forced holdouts or claims about belief. | [Proofs and examples](eval/models/first-stone.md) merged in [PR #52](https://github.com/weklund/mimetic-lab/pull/52). |
 | M5b-update-order | Can the order of votes decide the victim? | Audit L10 to L12 and compare simultaneous, repeated and fair orders after the same withdrawals through six vertices. | Stop before behavioral or stochastic predictions. | [Results and replays](eval/models/update-order.md) merged in [PR #53](https://github.com/weklund/mimetic-lab/pull/53). |
-| E2-endogenous-hostility | Can hostility and unanimity emerge, and do both mechanisms matter? | Test all nine L2 conditions with matched interventions, publish all arms and replays, and record the result. | Stop at the first trigger or 600 rounds. No retuning. | [Registered design](eval/models/e2-design.md) and [720 trials](eval/models/e2.md). L2 failed six of nine checks. |
+| E2-endogenous-hostility | Can hostility and unanimity emerge, and do both mechanisms matter? | Test all nine L2 conditions with matched interventions, publish all arms and replays, and record the result. | Stop at the first trigger or 600 rounds. No retuning. | [Registered design](eval/models/e2-design.md) and [720 trials](eval/models/e2.md). L2 failed six of nine checks. Merged in [PR #54](https://github.com/weklund/mimetic-lab/pull/54). |
+| E2b-speed | How do the two notions of speed change under a shared-desire control? | Score L13 and L14 independently. Publish the 1,600 histories, paired outcomes, controls and replay. | 600 rounds without removal. No retuning. | [Registered design](eval/models/e2b-design.md) and [results](eval/models/e2b.md). L13 passed four of four. L14 failed four of four. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L12 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L14 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4, M6 follows E2, and M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4, M6 follows E2b, and M7 comes last.
 
 ## Process
 
@@ -66,6 +67,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-25 v0.6 records the E2b replays, L13 timing result and L14 refutation. E3 and M6 remain open.
+- 2026-12-25 v0.6 puts E2b after PR #54 and registers separate tests for waiting time and acceleration.
 - 2026-12-25 v0.5 records the E2 test and the scoped refutation of L2. The registered pass marks are unchanged.
 - 2026-12-25 v0.5 makes E2 next after PR #53, preserving the assumption audit and the later M6 test.
 
