@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [M5b, does dissent survive update order?](eval/models/update-order.md)** The same withdrawal on a five-person tree can restore the original victim, select someone else or leave a permanent split. [Lean proofs](lean/SackTheorem/UpdateOrder.lean) and a [census](eval/enumeration/update-order-results.json) cover sequential convergence, victim selection and order independence (L10 to L12).
+**Next milestone · [E2, endogenous hostility and nonlinear amplification](eval/models/e2.md)** L2 failed six of nine [registered checks](eval/models/e2-design.md). Across the three scored sizes, the full model, the model without mediated hostility and the model with linear copying each reached exact unanimity in 60/60 runs. With 20 people, the median wait rose from 11 to 184 rounds when copying became linear. [Replay all 720 trials](eval/models/e2.md#reproduction).
+
+[M5b, does dissent survive update order?](eval/models/update-order.md). The same withdrawal on a five-person tree can restore the original victim, select someone else or leave a permanent split. [Lean proofs](lean/SackTheorem/UpdateOrder.lean) and a [census](eval/enumeration/update-order-results.json) cover sequential convergence, victim selection and order independence (L10 to L12).
 
 [M5, The First Stone](eval/models/first-stone.md). When nobody names a target, copying alone cannot introduce it. How far can one new accusation travel? Can a single withdrawal break unanimity even if the dissenter rejoins immediately? The [Lean proofs](lean/SackTheorem/FirstStone.lean) give the propagation bound and the exact condition for one-round recovery (L8 and L9).
 
@@ -28,7 +30,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 [M4a, side-taking](eval/models/side-taking.md). Can we tell whether agreement came from independent judgments or from watching others? [Lean proofs](lean/SackTheorem/SideTaking.lean) and [enumeration tests](eval/enumeration/test_side_taking.py) cover fixed points, cascades, a paired visibility experiment and the immediate effect of expulsion (L1, L3-L5).
 
-The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. Its stochastic emergence claim L2 and the durability of peace remain open.
+The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops before removal. Whether peace lasts afterward remains open.
 
 ## License
 

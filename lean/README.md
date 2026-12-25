@@ -91,6 +91,8 @@ The root module imports the proofs and their axiom audit. Each theorem has a gua
 - L11 uses `Clique.two_victims` and `Fork.three_outcomes`. Both start from a one-time withdrawal. The five-person example includes a permanent split.
 - L12 uses `robust_iff` for a finite test over all fair schedules and `quiet_order_iff` for a static test under Quiet. The executable test takes the form `check g (names g v) s (discord g s)`.
 
+The H1 proofs cover deterministic decisions. [E2](../eval/models/e2.md) tests synchronous sampling under H3. Its refutation of L2 is specific to the registered simulation settings.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

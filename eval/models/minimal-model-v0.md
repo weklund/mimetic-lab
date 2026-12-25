@@ -1,6 +1,6 @@
 # Minimal model v0: Girard's cycle as emergent behaviour
 
-Proposed spec, updated 2026-12-25. M4-minimal-model covers L1 and L2. [M4a](side-taking.md) isolates the deterministic H1 step and a single removal for L1 and L3-L5. [M4b](tipping-point.md) covers E0 and L6-L7. The full stochastic model remains open. The headings follow the ODD protocol (Overview, Design concepts, Details) so the description can be checked against the code later.
+Proposed spec, updated 2026-12-25. M4-minimal-model covers L1 and L2. [M4a](side-taking.md) isolates the deterministic H1 step and a single removal for L1 and L3-L5. [M4b](tipping-point.md) covers E0 and L6-L7. [E2](e2.md) tests L2 through the first trigger. The wider stochastic model remains open. The headings follow the ODD protocol (Overview, Design concepts, Details).
 
 Epistemic line: this is the lab's own model. A result here upgrades an L claim only, never a G claim. It is a statement about which stated rules are sufficient for which outcomes, not about people.
 
@@ -63,7 +63,7 @@ Switch SELF: by default no agent ever targets itself, and the victim keeps its o
 |---|---|---|---|
 | G1 borrowed desire | stage 2 | The copying rule is assumed (it is the premise). Convergence of desires onto few objects is emergent. | `alpha = 0`. |
 | G2 internal vs external mediation | `tau` in stage 3 | Rule assumed. Whether distance matters is emergent. | TAU_INF. |
-| G3 rivalry produces hostility | stage 3 | Rule assumed. Whether hostility arises at all is emergent, because it needs desires to converge on capacity 1 objects. Unlike Black, no hostility is seeded. | SEED: skip stages 1 to 3 and seed targets at random (Black mode). |
+| G3 rivalry produces hostility | stage 3 | The rivalry rule is assumed. A desire for an object held by someone else can activate it even if the holder wants a different object. E2 measures the first hostility from an empty start. Initial scarcity can supply a conflict before any desire is copied. | E2 includes a seeded comparison, a no-rivalry control and a no-desire-copy control. |
 | G4 snowball to one | stages 4 and 6 | Must emerge. Never assumed. | `lambda = 0`; H1 vs H2 vs H3; `gamma`. |
 | G5 who the victim is | measured at stage 6 | Must emerge. Never chosen. | None. |
 | G6 peace after expulsion | stages 5 and 6 | Measure recurrence separately from the automatic removal of incident accusations (L5). | RESET: clear all targets after an expulsion (Paes mode), for comparison only. |
@@ -77,7 +77,7 @@ Observation: every per step series the contract's trial schema names (`alive_ids
 
 Two starts.
 
-1. Undifferentiated (the crisis Girard describes, each against each). Equal prestige: `model_i` uniform over neighbours, `holds` assigned to `M < N` agents at random (scarcity), `desire_i` uniform over objects, no targets, `recog = 0`.
+1. Undifferentiated (the crisis Girard describes, each against each). Draw each initial model uniformly among neighbours and each desire uniformly over objects. Assign the M objects to M distinct random holders, with M < N. Start with no targets and recognition off. In [E2](e2-design.md#inputs) the draws carry no prestige bias. Actual prestige can differ immediately because it counts followers and holdings.
 2. Stage 4b alone, exhaustive (E0): `target` is a derangement (every agent targets a distinct other agent), or any assignment with no self target; no objects, no models.
 
 ## 6. Outcome measures
@@ -96,7 +96,7 @@ E0. Stage 4b alone, exhaustive. [Design](e0-design.md) and [results](tipping-poi
 
 E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` grid, Watts Strogatz graph with Black's `k` and `p`, `N = 50`, 600 steps, no expulsion. Expect the qualitative phase boundary (converged count rises across `gamma` about 1.02 to 1.05). This is a docking check with a tolerance to be set before the run, not a contract claim. If it fails, the discrete target representation is the first suspect; a v1 with continuous hostility would then be a different model with its own claims.
 
-E2. Emergence from the undifferentiated start. Full model, `N` in {5, 10, 20, 40}, 20 seeds each. Measure whether hostility arises (G3 emergent), whether and when a single victim state occurs, and victim features. Ablations: `lambda = 0` (no mediated hostility), `gamma = 1` (no amplification), `beta = 0` (no prestige), TAU_INF, SEED. Settles L2.
+[E2. Emergence from the undifferentiated start](e2.md). The [registered design](e2-design.md) specifies nine matched arms, 20 seeds each at N = 5, 10, 20 and 40, and the synchronous H3 choices where v0 left details open. Measure hostility onset, time to exact unanimity and victim features. Stop at the first expulsion trigger or 600 rounds. N = 40 is exploratory. L2 failed six of nine checks at the scored sizes. Even the linear arm reached exact unanimity in 60/60 scored runs.
 
 E3. Aftermath. Continue E2 past the first expulsion. Compare recurrence time against random removal at the same step and track fraction consumed against `N`. Record pre-removal and immediate residual counts, then count newly hostile survivor pairs and renewed rivalries separately over a window fixed before the run. See [the deletion control](side-taking.md#expulsion-control).
 
@@ -143,6 +143,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-25 links the E2 registration, replay and L2 result and clarifies how initial holdings affect prestige and rivalry.
 - 2026-12-25 documents deterministic thresholds and links the M4b results for E0.
 - 2026-12-25 clarifies the H2 veto, records the scope of T1 and T2 and links the M4a experiment and removal control.
 - 2026-11-12 v0: first draft, from the PR #30 fidelity review and the T1, T2 checks.

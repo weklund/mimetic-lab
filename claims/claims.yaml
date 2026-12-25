@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.13 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.14 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -86,6 +86,15 @@ milestones:
       matched withdrawal census through six vertices for synchronous,
       repeated permutations and arbitrary fair schedules. Keep the
       remaining model assumption audit open.
+  E2-endogenous-hostility:
+    target: L2
+    needs: [L2]
+    next: [G3, G4, G5, G6]
+    done_when: >
+      Freeze settings, outcomes and seeds before the run. Record all
+      matched cells and exact L2 checks, the first-expulsion endpoint,
+      hostility onset, timing and victim features. Publish a replay and
+      report the result whichever way it goes. E3 and E4 are separate.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -1572,7 +1581,7 @@ claims:
   - id: L2
     title: Mediated hostility and conformist amplification are jointly needed for all-against-one (conjecture)
     priority: P0
-    milestone: M4-minimal-model
+    milestone: E2-endogenous-hostility
     kind: model
     statement: >
       In the full minimal model from the undifferentiated start (experiment
@@ -1585,31 +1594,45 @@ claims:
       The thresholds are claimed for synchronous update (all agents update at
       once) only.
     source:
-      - "Conjecture motivated by T2 (L1): H1 freezes a derangement at minimum degree two, so a mediator term is the candidate symmetry breaker, and B2 reports that linear transmission (gamma = 1) never converges in Black's model. No run yet."
+      - "Conjecture motivated by T2 (L1): H1 freezes a derangement at minimum degree two, so a mediator term is the candidate symmetry breaker, and B2 reports that linear transmission (gamma = 1) never converges in Black's model."
+      - "Registration cdfff03, eval/models/e2-design.md. Simulation eval/e2/model.py and scoring eval/e2/score.py."
+      - "Report eval/models/e2.md. Evidence eval/e2/trials.jsonl.gz, eval/e2/cells.csv and eval/e2/results.json."
     assumptions:
       - "Stages 1 to 3 on (hostility is not seeded); decay delta above 0; SELF off; synchronous schedule (all agents update at once)."
+      - "All objects have holders. Rivalry can introduce discrete targets when initial or copied desires conflict with holdings. The first adaptive trigger ends a run before removal."
       - "The thresholds one half and one tenth are the pre-registered pass marks, chosen before any run."
       - "Update order: the one-half and one-tenth thresholds are claimed only for synchronous update. The minimal model's SCHED switch (random sequential update, eval/models/minimal-model-v0.md) is not covered; a run under it would be a separate claim, with its own pre-registered marks."
     counterexample: Runs in which single-victim states are common with lambda = 0, or with gamma = 1, or rare with both on, at the fixed settings.
     formalization_delta: >
-      Relative to G4: G1's mediator (copy your model's antagonism) seeds the
-      snowball and G4's multiplication (gamma above 1) carries it; the claim
-      is that both are load-bearing. Hostility itself must arise from stage 3,
-      so G3 is an output here, not an input as in Black. Discrete targets, not
-      continuous hostility; Black's adaptive unanimity threshold is used so E1
-      can dock. A pass upgrades L2 only, never G1, G3, or G4.
-      Update order: synchronous only, as the model's default; frequencies of
-      single-victim states can differ under sequential update.
+      The model assumes a route from competition to hostility. With no
+      targets at initialization, only rivalry can introduce the first one.
+      Initial desires alone can create conflicts over scarce objects.
+      G3 motivates conflict over scarce goods. The holder need neither
+      desire the object nor be the desirer's model. Prestige difference is
+      a proxy for social distance. Alpha copies an object and lambda copies
+      a person as a hostility target. No rule strengthens desire in response
+      to being imitated or represents desire for the model's being.
+      H3 samples discrete targets from neighbor counts and a provisional
+      vote. It still copies neighbors with lambda zero or gamma one. Neither
+      the mediated vote nor nonlinear amplification was necessary for high
+      hit rates on this grid. This tests synchronous updates through the
+      first trigger only. Persistence, sequential updates and behavior after
+      removal remain open. G1, G3 and G4 are unchanged.
     stands_in_for: G4
     depends_on:
       - claim: G1
         origin: girard
-        role: load-bearing
-        note: "Predicted load-bearing (lambda); to be tested by the lambda = 0 ablation."
+        role: setup
+        evidence: "eval/e2/cells.csv. No mediation (lambda zero) reached exact unanimity in 60/60 scored runs. This isolates transmission of hostility only."
       - claim: G4
         origin: girard
+        role: setup
+        evidence: "eval/e2/cells.csv. Linear copying (gamma one) reached exact unanimity in 60/60 scored runs. Nonlinear amplification affected timing."
+      - assumption: rivalry-from-conflicting-desire
+        origin: modeling-convenience
+        note: "The origin tag covers the exact possession rule. Scarcity is compatible with Girard (Hoover interview), but 16/60 scored no-copy runs had no shared desire for a holder's object and still hit."
         role: load-bearing
-        note: "Predicted load-bearing (gamma above 1); to be tested by the gamma = 1 ablation."
+        evidence: "eval/e2/cells.csv. With eta zero, 0/60 scored runs produced hostility. With desire copying off, 60/60 did. This dependence concerns the first target from an empty start."
       - assumption: adaptive-unanimity-threshold
         origin: black-addition
         role: setup
@@ -1621,8 +1644,11 @@ claims:
         role: setup
         evidence: "The model default (eval/models/minimal-model-v0.md). Not ablated; the SCHED switch is not part of this claim."
     review_flags:
-      - "Status stays stated until E2 runs. Settings for lambda, gamma, alpha, eta, delta, tau, M, and seeds are recorded on this claim before the first run."
-    status: stated
+      - "Registered in eval/models/e2-design.md before running. H3, lambda 0.50, gamma 2, alpha 0.15, eta 0.10, delta 0.02, tau 1, mu 0.10, beta 1, M = floor(N/2). PCG64, seeds 0 through 19 per size. Connected Watts-Strogatz p = 0.15, k = 4 at 5 and 6 otherwise."
+      - "First exact unanimity after decay, through first expulsion trigger or 600 rounds. At each N = 5, 10, 20 require full >= 11/20, lambda = 0 <= 1/20 and gamma = 1 <= 1/20. All nine must pass. N = 40 and six additional controls are descriptive."
+      - "Refuted at the registered settings. Each of the three arms reached 20/20 at each scored size. All three full checks passed and all six ablation checks failed. With both changes together, 59/60 hit."
+      - "At N = 20 the median hit round was 11 with squared weights and 184 with linear weights. The paired timing comparison is exploratory and does not change L2."
+    status: refuted
 
   - id: L3
     title: When a direct response can start a majority cascade
@@ -2062,3 +2088,6 @@ changelog:
   - "2026-12-25 v0.2.13 adds the M5b schedule audit and L10 to L12 criteria before verification. Clique and wheel pilots already known."
   - "2026-12-25 v0.2.13 records audited L10 to L12, the M5b schedule census and the PR #52 review clarifications for L8 and L9. No G claim, L2 status or contract verdict changes."
   - "2026-12-25 PR #53 review clarifies the limits of L10 and L11 for G4 and the timing of the minority in L9. No status changes."
+  - "2026-12-25 v0.2.14 registers the E2 grid and L2 scoring rule before any trial, following M5b. No status changes."
+  - "2026-12-25 v0.2.14 records the E2 result. L2 refuted at the registered settings in cdfff03. Six of nine conditions failed. No G claim or contract verdict changes."
+  - "2026-12-25 PR #54 review separates possession from shared desire, records the mediation limits and distinguishes abstention from targeting somebody else. No status changes."

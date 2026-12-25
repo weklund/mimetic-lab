@@ -2,7 +2,7 @@
 
 **Can we tell whether agreement came from a shared judgment or from seeing other people's choices?** One complete snapshot can be ambiguous. A better observation is who switches after exposure, with the evidence and initial choices held fixed.
 
-This is a deterministic intervention in [stage 4b](minimal-model-v0.md#3-process-overview-and-scheduling). The [claim map](../../claims/claims.yaml) separates fixed points (L1), cascades (L3), identification (L4) and the immediate effect of removal (L5). The intervention supplies a starting response. The unseeded stochastic experiment E2 and its claim L2 remain open.
+This is a deterministic intervention in [stage 4b](minimal-model-v0.md#3-process-overview-and-scheduling). The [claim map](../../claims/claims.yaml) separates fixed points (L1), cascades (L3), identification (L4) and the immediate effect of removal (L5). The intervention supplies a starting response. [E2](e2.md) separately tests L2 with no starting targets under stochastic H3.
 
 ## Paired visibility test
 
