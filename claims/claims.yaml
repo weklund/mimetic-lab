@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.10 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.11 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -57,9 +57,18 @@ milestones:
       control, check the rival-majority failure case and specify how to
       measure renewed hostility separately from the immediate count drop.
       See eval/models/side-taking.md. A test on people belongs to M6.
+  M4b-tipping-point:
+    target: L6
+    needs: [L1, L3, L6, L7]
+    next: [L2, O8, O11]
+    done_when: >
+      Complete E0 through six vertices with both start sets, every low
+      placement and the no-low control. Record attractors and paired
+      pivotal individuals. Audit the Lean tipping criterion and degree
+      boundary. Stop before stochastic stages and human predictions.
   M4-minimal-model:
     target: L2
-    needs: [G4, O8, O11, O6, L1, L2]
+    needs: [G4, O8, O11, O6, L1, L2, L6, L7]
     next: [G5, G6]
 
 claims:
@@ -1704,6 +1713,87 @@ claims:
     stands_in_for: G6
     status: proved-in-lean
 
+  - id: L6
+    title: Which single threshold changes can unlock unanimity at v?
+    priority: P0
+    milestone: M4b-tipping-point
+    kind: theorem
+    statement: >
+      In E0, lower only a's vote requirement from strict majority to one,
+      retaining the unique plurality rule. For a legal Quiet start at v
+      with at least two neighbors of a and at most one vote for each rival
+      in a's neighborhood, the change makes v reachable from an H1 failure
+      iff there is an H1 block and every H1 block contains a and leaves it
+      at least two neighbors outside the block other than v. Under these
+      assumptions a hit persists. For all legal starts, a vertex of degree
+      at most three cannot change the trajectory. Degree four can suffice.
+    source:
+      - "eval/models/e0-design.md, paired intervention and wheel. Prior pilot known."
+      - "lean/SackTheorem/TippingPoint.lean, tipping_iff, pulse_tipping_iff, reaches, small_trajectory, boundary and Wheel.wheel_tips."
+      - "lean/SackTheorem/TippingPointAxiomAudit.lean guards every new theorem. See eval/models/tipping-point.md for scope."
+    assumptions:
+      - "E0: synchronous, fixed finite simple undirected graph, one non-self target each, count all labels before the veto. No other stages."
+      - "Quiet: no label other than v has any strict local majority at the start."
+      - "Local sparsity: degree of a at least two and at most one vote at a for each t different from v, initially. Only the block equivalence requires this and Quiet."
+      - "Pass requires an audited Lean equivalence, agreement at degree at most three and a checked degree-four witness. Python counts alone cannot pass L6."
+    depends_on:
+      - assumption: E0
+        origin: modeling-convenience
+        role: setup
+      - assumption: Quiet
+        origin: modeling-convenience
+        role: setup
+      - assumption: Local sparsity
+        origin: modeling-convenience
+        role: setup
+    counterexample: A legal start satisfying the premises that violates either direction, or divergent trajectories with a of degree at most three.
+    formalization_delta: >
+      Relative to G4, targets and a single threshold intervention are inputs.
+      Which blocks they can overcome is an output. The degree bound concerns
+      this intervention alone. A pivotal agent copies an existing local
+      leader. The result says nothing about who first accused v, prestige
+      or intent.
+    stands_in_for: G4
+    review_flags:
+      - "The block equivalence concerns a fixed candidate v. It holds in particular after a pulse on a derangement with minimum degree two."
+      - "The unrestricted boundary is sharp. A difference at degree four requires counts 2,1,1. Lowering only the wheel hub creates permanent unanimity at round two."
+    status: proved-in-lean
+
+  - id: L7
+    title: Pivotal individuals in the finite E0 census
+    priority: P0
+    milestone: M4b-tipping-point
+    kind: model
+    statement: >
+      At least one E0 graph and start has exactly one agent whose lowered
+      threshold creates a single-victim fixed point from a baseline without
+      one. No such intervention works on a vertex of degree below four.
+      Count the full distribution including losses and changes of victim.
+    source:
+      - "eval/models/e0-design.md, census protocol. The five-person pilot was known before the sweep."
+      - "eval/models/tipping-point.md, eval/enumeration/e0-results.json and eval/enumeration/e0-agents.csv. Rebuild with python -m eval.enumeration.e0 --write."
+    assumptions:
+      - "Census: every connected NetworkX atlas representative through six vertices, all legal assignments and the derangement subset. Synchronous, full targets, no removals."
+      - "Pass requires a unique positive pivot somewhere and zero positive pivots below degree four, complete class totals and no T1 or T2 violations under their respective rules. Report all outcomes regardless."
+    depends_on:
+      - assumption: Census
+        origin: modeling-convenience
+        role: setup
+    counterexample: No start with exactly one positive pivot, or a positive pivot below degree four.
+    formalization_delta: >
+      A finite paired intervention for G4. Counts describe labeled starts on
+      graph representatives. Unanimity at v means every other agent targets
+      v. A different target can be observed, but the model cannot identify
+      belief in guilt, the victim's assent or a minority defending v.
+      A loss or change of victim compares two runs. Neither records a
+      killing or ritual substitution. No population frequencies or empirical claims.
+    stands_in_for: G4
+    review_flags:
+      - "Pass on 142 graph representatives and 1,772,007 legal starts. Exactly 207,434 graph-starts have one positive pivot. None of degree below four. All applicable T1 and T2 checks passed."
+      - "10,609,514 one-low comparisons yielded 516,618 gains, 34,453 losses and 16,341 changes of victim. The no-low control matches H1 on every successor."
+      - "The enumeration test regenerates both artifacts. This is finite model evidence, including states outside L6, with no G4 upgrade."
+    status: reproduced
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -1749,3 +1839,5 @@ changelog:
   - "2026-12-07 v0.2.9: B1 points to the C-T2b incomplete-cell rule in eval/contract.md (section C-T2b, PR #42 merge c4e82da): an incomplete cell is INCOMPLETE with no verdict; B1 cannot get an official PASS while any of the 15 cells is INCOMPLETE; a complete cell that misses its published count, or a complete gamma 1.05 cell whose median t95 is inconsistent under rule A, is FAIL, and INCOMPLETE elsewhere does not hide it. B1 status stays reported-by-source; the official C-T2b judge is in open PR #43. The M1 milestone block in this file no longer says the v0.2.1 decision is pending or that C-T2b has no judge anywhere, and no longer says the ROADMAP M1 row omits C-T2b. New claim O22: sequential majority imitation (PR #41 merge 93483a0), one node at a time: every schedule is eventually constant, at most as many steps change the state as the graph has edges, and a fair schedule ends at a synchronous fixed point. O22 is proved-in-lean for that sequential claim only. O5 points to O22 and keeps the K2 2-cycle as synchronous only. Leftovers from PR #40: the first v0.2.8 changelog line lists O3 under class (a) depends on synchronous update, but O3 is continuous-time simultaneous, not synchronous; B4 now says the adaptive trigger zeros aggression to and from the expelled agent; O3 assumptions moved to sit after source, before counterexample, as in the other O claims that have assumptions. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-07 v0.2.9 update: main merged into this branch (main 9cb8064, PR #43 official C-T2b judge). The pending-PR-#43 wording in B1 and the M1 milestone block, and in the ROADMAP M1 row, now records the merged judge output eval/judge/table2b-result.json (judged head 8918ff2): verdict PASS, 15 PASS, 0 FAIL, 0 INCOMPLETE, nothing provisional. eval/judge/README.md calls it the official run; eval/contract.md Current results still says C-T2b has no official verdict yet. Whether the output is an official verdict under the contract's Official verdict condition (3), and whether the PR #42 amendment is in force, waits on Wes's answer. B1 status stays reported-by-source. O22 kept as its own claim, with O5 linking to it. No G claim changed status. Nothing is marked passed under contract v0.2.2. issue 14, issue 15, and issue 16 stay open and are referenced only."
   - "2026-12-25 v0.2.10: M4a-side-taking targets L4. Scope L1 to H1 and record the T1 and T2 proofs. Add L3 (cascade), L4 (snapshot and visibility), L5 (immediate removal) and their axiom audit. Separate alliance and status in O13 pending human review. L2 stays stated. No G claim or contract verdict changes."
+  - "2026-12-25 v0.2.11: M4b-tipping-point follows M4a (PR #50). L6 proves the tipping criterion under explicit vote restrictions and a sharp degree boundary. L7 records the paired E0 sweep through six vertices. No contract verdict, G claim or L2 status changes."
+  - "2026-12-25 v0.2.11 review of PR #51 clarifies the limits of L6 pivotality and L7 unanimity. No results or statuses change."

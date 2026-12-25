@@ -8,3 +8,5 @@ public import SackTheorem.AxiomAudit
 public import SackTheorem.MajorityImitationAxiomAudit
 public import SackTheorem.SideTaking
 public import SackTheorem.SideTakingAxiomAudit
+public import SackTheorem.TippingPoint
+public import SackTheorem.TippingPointAxiomAudit

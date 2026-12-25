@@ -1,6 +1,6 @@
 # Opinion Dynamics Enumeration
 
-Small network opinion dynamics for O5, O6, O7 and the [M4a side-taking checks](../models/side-taking.md).
+Small network opinion dynamics for O5, O6, O7 and the [M4a side-taking checks](../models/side-taking.md) plus [M4b tipping points](../models/tipping-point.md).
 
 Part of issue #14 item 2.
 
@@ -12,6 +12,17 @@ Part of issue #14 item 2.
 - `generate_report.py`: Generate the enumeration report
 - `test_enumeration.py`: Tests verifying O5, O6, O7 properties
 - `test_side_taking.py` checks L1 and L3-L5 against vertex-valued H1 and a separate deletion calculation. Its tests run under the same discovery command.
+
+## E0 census and replay
+
+The [E0 design](../models/e0-design.md) fixes the counting rules. [Results](../models/tipping-point.md) cover all 142 connected graph representatives with legal starts. The [agent table](e0-agents.csv) identifies the vertex, its degree, gains, losses, changes of victim and first positive example. The [JSON](e0-results.json) keeps the no-low control separate from the n individual placements.
+
+```sh
+python -m eval.enumeration.e0 --case G135 103031
+python -m eval.enumeration.e0 --write
+```
+
+The first command prints one case. The second regenerates both committed evidence files. `test_e0.py` compares the entire census in memory, including the applicable T1 and T2 checks.
 
 ## Running Tests
 
@@ -36,4 +47,4 @@ python3 -m eval.enumeration.generate_report > eval/enumeration/REPORT.md
 
 ## Epistemic Status
 
-The [enumeration report](REPORT.md) covers O5, O6 and O7. The [side-taking checks](../models/side-taking.md#verification-and-limits) cover L1 and L3-L5 on finite cases. Their universal statements rely on the [Lean proofs](../../lean/SackTheorem/SideTaking.lean). Passing these tests cannot establish G4, G6 or Girard’s broader theory.
+The [enumeration report](REPORT.md) covers O5, O6 and O7. The [side-taking checks](../models/side-taking.md#verification-and-limits) cover L1 and L3-L5 on finite cases. Their universal statements rely on the [Lean proofs](../../lean/SackTheorem/SideTaking.lean). E0 reproduces L7 and exercises finite cases of L6. [L6’s proof](../../lean/SackTheorem/TippingPoint.lean) states its own conditions. Passing these tests cannot establish G4, G6 or Girard’s broader theory.
