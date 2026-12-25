@@ -1,6 +1,6 @@
 # Opinion Dynamics Enumeration
 
-Small network opinion dynamics for O5, O6, O7 and the [M4a side-taking checks](../models/side-taking.md) plus [M4b tipping points](../models/tipping-point.md).
+Small network opinion dynamics for O5, O6, O7, the [M4a side-taking checks](../models/side-taking.md), [M4b tipping points](../models/tipping-point.md) and [M5, The First Stone](../models/first-stone.md).
 
 Part of issue #14 item 2.
 
@@ -12,6 +12,7 @@ Part of issue #14 item 2.
 - `generate_report.py`: Generate the enumeration report
 - `test_enumeration.py`: Tests verifying O5, O6, O7 properties
 - `test_side_taking.py` checks L1 and L3-L5 against vertex-valued H1 and a separate deletion calculation. Its tests run under the same discovery command.
+- `test_first_stone.py` checks L8 and L9 against E0, including the two rival choices on the same four-person clique.
 
 ## E0 census and replay
 

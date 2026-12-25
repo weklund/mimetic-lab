@@ -10,3 +10,5 @@ public import SackTheorem.SideTaking
 public import SackTheorem.SideTakingAxiomAudit
 public import SackTheorem.TippingPoint
 public import SackTheorem.TippingPointAxiomAudit
+public import SackTheorem.FirstStone
+public import SackTheorem.FirstStoneAxiomAudit

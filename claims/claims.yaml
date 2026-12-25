@@ -1818,10 +1818,11 @@ claims:
       In that case it holds from round one onward.
     source:
       - "eval/models/first-stone.md and lean/SackTheorem/FirstStone.lean"
+      - "lean/SackTheorem/FirstStoneAxiomAudit.lean guards the proofs. eval/enumeration/test_first_stone.py checks E0 separately."
     assumptions:
       - "E0 uses synchronous updates, a fixed finite simple undirected graph, one non-self target each, all votes counted before the veto and no removals."
       - "Initiation changes one target to a previously absent v at round zero. The actor differs from v and immediately resumes the ordinary rule."
-      - "Quiet means no rival of v has a strict local majority anywhere at round zero. Only the H1 sufficiency and persistence result requires it."
+      - "Quiet means no rival of v has a strict local majority anywhere at round zero. Only the H1 sufficiency and persistence results require it."
       - "Pass requires audited Lean proofs of absence, confinement under both rules and the Quiet H1 equivalence, plus a legal positive witness."
     depends_on:
       - assumption: E0
@@ -1839,7 +1840,10 @@ claims:
       explain its propagation only. They say nothing about who initiates,
       why, or whether anyone acts violently.
     stands_in_for: G4
-    status: stated
+    review_flags:
+      - "no_invention and first_stone apply for all rounds, with no Quiet assumption. first_stone_iff and first_stone_persists cover Quiet H1. Witness.center_initiates realizes the positive case."
+      - "A star with a rival majority can alternate instead. See test_center_and_competing_majority. A lowered threshold still requires a unique leader."
+    status: proved-in-lean
 
   - id: L9
     title: When does one withdrawal prevent or undo unanimity?
@@ -1852,9 +1856,12 @@ claims:
       is Quiet, the edit prevents it forever iff some blocking group
       has d as its only original supporter of v. Starting at unanimity,
       minimum degree four guarantees exact recovery in one round.
-      Minimum degree three permits permanent loss of unanimity at v.
+      At minimum degree three, exact one-round recovery fails iff v
+      also targets the rival and an eligible common neighbor of v and d
+      has degree three. A triangle can sustain permanent loss at v.
     source:
       - "eval/models/first-stone.md and lean/SackTheorem/FirstStone.lean"
+      - "lean/SackTheorem/FirstStoneAxiomAudit.lean guards the proofs. eval/enumeration/test_first_stone.py checks E0 separately."
     assumptions:
       - "H1 is synchronous strict majority on the same graph and targets as L8, with inertia on ties and the self veto."
       - "Withdrawal changes one target at round zero. There is no continuing intervention, abstention or removal."
@@ -1862,6 +1869,9 @@ claims:
       - "Pass requires audited Lean proofs of the blocking equivalence, exact one-round repair at minimum degree four and a degree-three counterexample for all rounds."
     depends_on:
       - claim: L3
+        origin: modeling-convenience
+        role: setup
+      - assumption: H1
         origin: modeling-convenience
         role: setup
       - assumption: Withdrawal
@@ -1876,7 +1886,11 @@ claims:
       defense of v, the victim's assent and reconciliation are unobserved.
       The result concerns unanimity at v even if another outcome arises.
     stands_in_for: G4
-    status: stated
+    review_flags:
+      - "withdrawal_iff uses a blocking group with only d originally targeting v. The unedited run must reach v. Only the edited start must be Quiet."
+      - "rejoins, repair_iff and repair_four concern one round. The eligible common neighbor must differ from the rival. A five-vertex wheel recovers at round two in test_delayed_recovery. triangle_loss requires the neighbor and d to be adjacent, both of degree three and both adjacent to v, with v and d targeting the same rival."
+      - "Witness.three_is_sharp pairs permanent loss and immediate repair on the same clique. The exact one-round test and triangle lemma strengthen the original pass criteria."
+    status: proved-in-lean
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -1926,3 +1940,4 @@ changelog:
   - "2026-12-25 v0.2.11: M4b-tipping-point follows M4a (PR #50). L6 proves the tipping criterion under explicit vote restrictions and a sharp degree boundary. L7 records the paired E0 sweep through six vertices. No contract verdict, G claim or L2 status changes."
   - "2026-12-25 v0.2.11 review of PR #51 clarifies the limits of L6 pivotality and L7 unanimity. No results or statuses change."
   - "2026-12-25 v0.2.12 adds M5-first-stone after PR #51 and records L8 and L9 pass criteria before verification. No change to G claims, L2 or contract verdicts."
+  - "2026-12-25 v0.2.12 verification moves L8 and L9 to proved-in-lean with guarded witnesses. The tests check finite cases independently. The schedule and G4 status are unchanged."
