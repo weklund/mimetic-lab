@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.27 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.28 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -201,6 +201,14 @@ milestones:
       Score all nine predictions, archive private and public sequences and
       sensitivities, check the information update and replay every world.
       A positive result is optional. Leave recovery in issue 66.
+  C3-recovery:
+    target: L104
+    needs: [L101, L102, L103, L104, L105, L106, L107, L108]
+    next: [G4, G5]
+    done_when: >
+      Freeze label-blind predictions before opening the answer key. Publish
+      all 19 reference comparisons, confusion matrices, omitted-rule failures,
+      stress results and a replay. No minimum number of positive results.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -5686,6 +5694,246 @@ claims:
       - "Refuted at 2.54 points despite a 20.19 point gap for B. Both silent openings and counteraccusations contribute. Publication is assumed."
     status: refuted
 
+  - id: L101
+    title: How much does seeing the order add?
+    priority: P0
+    milestone: C3-recovery
+    kind: model
+    statement: >
+      Mean recovery in S minus T is within three percentage points of zero.
+    source:
+      - "Preregistration eval/models/c3-design.md. Recovery comparison in issue 66."
+    assumptions:
+      - "Sequential voting within visible cliques. Each bundle supplies 24 four-person groups per view. Include all 512 reference bundles per generator and graph."
+      - "Use the registered adjusted paired block intervals. Every interval must lie in the stated region to reproduce. Unresolved predictions remain in the denominator."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation for distinguishing transmission from rival processes. No textual verdict."
+      - assumption: known-candidates
+        origin: modeling-convenience
+        role: setup
+        note: "Ten candidate rules, equal prior weights, a common fitted gain and a .80 decision threshold."
+    counterexample: >
+      An adjusted interval entirely below minus three or above three points.
+    formalization_delta: >
+      Ordered votes and counts measure spread only. Practical equivalence of this classifier is weaker than equality of public laws.
+    stands_in_for: G4
+    review_flags:
+      - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
+    status: stated
+
+  - id: L102
+    title: Can noisy private reports improve recovery?
+    priority: P0
+    milestone: C3-recovery
+    kind: model
+    statement: >
+      P improves mean recovery over S by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3-design.md. Recovery comparison in issue 66."
+    assumptions:
+      - "Sequential voting within visible cliques. Each bundle supplies 24 four-person groups per view. Include all 512 reference bundles per generator and graph."
+      - "Use the registered adjusted paired block intervals. Every interval must lie in the stated region to reproduce. Unresolved predictions remain in the denominator."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation for distinguishing transmission from rival processes. No textual verdict."
+      - assumption: known-candidates
+        origin: modeling-convenience
+        role: setup
+        note: "Ten candidate rules, equal prior weights, a common fitted gain and a .80 decision threshold."
+    counterexample: >
+      An adjusted upper endpoint below five points.
+    formalization_delta: >
+      Reports are noisy draws conditional on an inclination. They are imperfect indicators of internal change and cannot establish conviction.
+    stands_in_for: G4
+    review_flags:
+      - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
+    status: stated
+
+  - id: L103
+    title: Do interventions separate mechanisms?
+    priority: P0
+    milestone: C3-recovery
+    kind: model
+    statement: >
+      D improves mean recovery over P by at least ten percentage points.
+    source:
+      - "Preregistration eval/models/c3-design.md. Recovery comparison in issue 66."
+    assumptions:
+      - "Sequential voting within visible cliques. Each bundle supplies 24 four-person groups per view. Include all 512 reference bundles per generator and graph."
+      - "Use the registered adjusted paired block intervals. Every interval must lie in the stated region to reproduce. Unresolved predictions remain in the denominator."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation for distinguishing transmission from rival processes. No textual verdict."
+      - assumption: known-candidates
+        origin: modeling-convenience
+        role: setup
+        note: "Ten candidate rules, equal prior weights, a common fitted gain and a .80 decision threshold."
+    counterexample: >
+      An adjusted upper endpoint below ten points.
+    formalization_delta: >
+      Probes replace half the groups at the same budget. This scores the bundle of changes, without isolating each one.
+    stands_in_for: G4
+    review_flags:
+      - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
+    status: stated
+
+  - id: L104
+    title: Can the full design recover a hidden generating rule?
+    priority: P0
+    milestone: C3-recovery
+    kind: model
+    statement: >
+      D recovers at least seventy percent of known labels on average.
+    source:
+      - "Preregistration eval/models/c3-design.md. Recovery comparison in issue 66."
+    assumptions:
+      - "Sequential voting within visible cliques. Each bundle supplies 24 four-person groups per view. Include all 512 reference bundles per generator and graph."
+      - "Use the registered adjusted paired block intervals. Every interval must lie in the stated region to reproduce. Unresolved predictions remain in the denominator."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation for distinguishing transmission from rival processes. No textual verdict."
+      - assumption: known-candidates
+        origin: modeling-convenience
+        role: setup
+        note: "Ten candidate rules, equal prior weights, a common fitted gain and a .80 decision threshold."
+    counterexample: >
+      An adjusted upper endpoint below seventy percent.
+    formalization_delta: >
+      These are known policies with specified likelihoods. Their recovery is conditional on the assumed candidate set.
+    stands_in_for: G4
+    review_flags:
+      - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
+    status: stated
+
+  - id: L105
+    title: Can observers tell memory from familiarity?
+    priority: P0
+    milestone: C3-recovery
+    kind: model
+    statement: >
+      D recovers at least sixty percent each of M and F.
+    source:
+      - "Preregistration eval/models/c3-design.md. Recovery comparison in issue 66."
+    assumptions:
+      - "Sequential voting within visible cliques. Each bundle supplies 24 four-person groups per view. Include all 512 reference bundles per generator and graph."
+      - "Use the registered adjusted graph-specific Wilson intervals. Every interval must lie in the stated region to reproduce. Unresolved predictions remain in the denominator."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation for distinguishing transmission from rival processes. No textual verdict."
+      - assumption: known-candidates
+        origin: modeling-convenience
+        role: setup
+        note: "Ten candidate rules, equal prior weights, a common fitted gain and a .80 decision threshold."
+    counterexample: >
+      Either adjusted upper endpoint below sixty percent.
+    formalization_delta: >
+      These bystanders can have an obstructed desire and can also take up an accusation. The link between G3 and G4 is a lab assumption.
+    stands_in_for: G4
+    review_flags:
+      - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
+    status: stated
+
+  - id: L106
+    title: Can observers identify mixtures?
+    priority: P0
+    milestone: C3-recovery
+    kind: model
+    statement: >
+      D recovers at least fifty percent each of MK and QK.
+    source:
+      - "Preregistration eval/models/c3-design.md. Recovery comparison in issue 66."
+    assumptions:
+      - "Sequential voting within visible cliques. Each bundle supplies 24 four-person groups per view. Include all 512 reference bundles per generator and graph."
+      - "Use the registered adjusted graph-specific Wilson intervals. Every interval must lie in the stated region to reproduce. Unresolved predictions remain in the denominator."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation for distinguishing transmission from rival processes. No textual verdict."
+      - assumption: known-candidates
+        origin: modeling-convenience
+        role: setup
+        note: "Ten candidate rules, equal prior weights, a common fitted gain and a .80 decision threshold."
+    counterexample: >
+      Either adjusted upper endpoint below fifty percent.
+    formalization_delta: >
+      The mixtures average score shifts at fixed weights within each person. A population split between policies is a different process.
+    stands_in_for: G4
+    review_flags:
+      - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
+    status: stated
+
+  - id: L107
+    title: How often is another rule mistaken for M?
+    priority: P0
+    milestone: C3-recovery
+    kind: model
+    statement: >
+      In D at most five percent of cases for each alternative generator receive label M, including the omitted rule.
+    source:
+      - "Preregistration eval/models/c3-design.md. Recovery comparison in issue 66."
+    assumptions:
+      - "Sequential voting within visible cliques. Each bundle supplies 24 four-person groups per view. Include all 512 reference bundles per generator and graph."
+      - "Use the registered adjusted graph-specific Wilson intervals. Every interval must lie in the stated region to reproduce. Unresolved predictions remain in the denominator."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation for distinguishing transmission from rival processes. No textual verdict."
+      - assumption: known-candidates
+        origin: modeling-convenience
+        role: setup
+        note: "Ten candidate rules, equal prior weights, a common fitted gain and a .80 decision threshold."
+    counterexample: >
+      Any adjusted lower endpoint above five percent.
+    formalization_delta: >
+      The denominator includes unresolved cases. Low false attribution can coexist with low recovery.
+    stands_in_for: G4
+    review_flags:
+      - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
+    status: stated
+
+  - id: L108
+    title: Will the classifier decline to label a missing mechanism?
+    priority: P0
+    milestone: C3-recovery
+    kind: model
+    statement: >
+      In D at least fifty percent of cases from omitted rule U receive an unresolved prediction.
+    source:
+      - "Preregistration eval/models/c3-design.md. Recovery comparison in issue 66."
+    assumptions:
+      - "Sequential voting within visible cliques. Each bundle supplies 24 four-person groups per view. Include all 512 reference bundles per generator and graph."
+      - "Use the registered adjusted graph-specific Wilson intervals. Every interval must lie in the stated region to reproduce. Unresolved predictions remain in the denominator."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation for distinguishing transmission from rival processes. No textual verdict."
+      - assumption: known-candidates
+        origin: modeling-convenience
+        role: setup
+        note: "Ten candidate rules, equal prior weights, a common fitted gain and a .80 decision threshold."
+    counterexample: >
+      An adjusted upper endpoint below fifty percent.
+    formalization_delta: >
+      One omitted rule caps the shift from the visible majority. Confidence among included rules need not detect model misspecification.
+    stands_in_for: G4
+    review_flags:
+      - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -5780,3 +6028,4 @@ changelog:
   - "2026-12-26 v0.2.27 registers C2 and L92 to L100 before implementation or trials. All prior claims stand."
   - "2026-12-26 v0.2.27 reports C2. L93 to L98 reproduced. L92, L99 and L100 refuted. Calibration exception for S retained. G claims unchanged."
   - "2026-12-26 separates G3 and G4 assumptions in C2 and adds two exploratory comparisons. Registered decisions unchanged."
+  - "2026-12-26 v0.2.28 registers C3 and L101 to L108 before implementation or trials. All earlier claims stand."

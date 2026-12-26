@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.18, 2026-12-26. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.19, 2026-12-26. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ What the lab can establish, claim by claim:
 
 ## Research priorities
 
-The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1 and C2 address initiation and spread under the second.
+The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2 and C3 address initiation, spread and recovery under the second.
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
@@ -45,11 +45,13 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 ## Milestones
 
-**Next milestone · [C2, Why Bystanders Join](https://github.com/weklund/mimetic-lab/milestone/18)**
+**Next milestone · [C3, Blinded Mechanism Recovery](https://github.com/weklund/mimetic-lab/milestone/19)**
+
+The [registration](eval/models/c3-design.md) asks what an observer can infer about a hidden generating rule from counts, ordered votes, private reports and assigned changes to the situation. Freeze predictions before revealing labels. Keep the empirical and general identification questions in #67 and #68.
+
+**[C2, Why Bystanders Join](https://github.com/weklund/mimetic-lab/milestone/18)**
 
 The [registration](eval/models/c2-design.md) compares private judgments and public actions after the same accusation, then separately allows Blair to publish the private choice studied in C1. The [report](eval/models/c2.md) finds identical probabilities for every public sequence under hostility and conformity in the default scene, with a 17.48 point difference in mean private inclination. The [exploratory comparisons](eval/models/c2.md#two-exploratory-comparisons-after-review) find matching M and K path distributions in 27 of 37 worlds and equal transmission of Blair’s source effect. The separate status [calibration check](eval/models/c2.md#calibration-exception) failed.
-
-**Beyond C2.** C3 in [#66](https://github.com/weklund/mimetic-lab/issues/66) asks how well an observer can recover a hidden rule from withheld cases. Include ambiguous histories, mixtures and an unresolved option. Leave behavioral tests and a general identification result to #67 and #68.
 
 **[C1, The Model as Obstacle](https://github.com/weklund/mimetic-lab/milestone/17)**
 
@@ -88,12 +90,13 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | R1-robustness | Which five findings survive replication and changes in assumptions? | Check a second implementation, report six primary cells and every stress. | No retuning or replacing sparse cases. | [Registration](eval/models/r1-design.md) and [report](eval/models/r1.md). L82, L83, L84 and L86 reproduced. L85 stays stated. Merged in [PR #69](https://github.com/weklund/mimetic-lab/pull/69). |
 | C1-model-obstacle | Does it matter who transmitted a desire when access is blocked? | Prove the source-blind control and report all six comparisons and sensitivities. | Keep the held-out cases and predictions fixed. | [Registration](eval/models/c1-design.md) and [report](eval/models/c1.md). L87 proved in Lean. L88 to L91 reproduced. |
 | C2-bystanders | What makes bystanders join the same accusation? | Score L92 to L100, verify information updates and replay every world. | Stop before mechanism recovery or human inference. | [Registration](eval/models/c2-design.md) after [PR #75](https://github.com/weklund/mimetic-lab/pull/75). [Results](eval/models/c2.md) reproduce L93 to L98 and refute L92, L99 and L100. |
+| C3-recovery | What can a blinded observer infer? | Publish the freeze, L101 to L108 decisions and replay on both held-out graphs. | No tuning after opening the key. | [Registration](eval/models/c3-design.md) after [PR #76](https://github.com/weklund/mimetic-lab/pull/76). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L100 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L108 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. The remaining comparisons and empirical questions stay open. M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. The remaining comparisons and empirical questions stay open. M7 comes last.
 
 ## Process
 
@@ -115,6 +118,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.19 registers C3, the third part of #66, after merging C2.
 
 - 2026-12-26 v0.18 reports C2 and the original calibration exception. C3 remains open.
 - 2026-12-26 v0.18 registers C2, the second part of #66, after merging C1.
