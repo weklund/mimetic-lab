@@ -110,6 +110,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E3d. The Marks of the Victim](e3d.md) Freeze five shortlists before replaying all 39 choices by one surviving accuser. Repeat with fresh draws if the first exact target is identical under every choice. The [registration](e3d-design.md) separates the rate of agreement across choices, prediction conditional on that agreement and persistence under new draws. L31 to L33 passed. L30 and L34 to L36 fell short.
 
+[E3e. The Object of Desire](e3e.md) Vary ownership, demand, early rivalry, local connections and temporary protection after one removal. The [registration](e3e-design.md) fixes six paired comparisons in each of two contexts. L38 to L41 passed. L37 and L42 missed their margins. The refusal rule and network transfers are specific experimental additions.
+
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
 ## 8. Differential predictions
@@ -153,6 +155,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-25 links E3e and its paired tests of possession, rivalry and vulnerability.
 - 2026-12-25 links E3d and its conditional forecasts, exhaustive choices and repeat under fresh draws.
 - 2026-12-25 links E3c, its randomized candidate comparison and the coverage limit for prior hostility.
 - 2026-12-25 links the E3b intervention, replay and conditional findings.

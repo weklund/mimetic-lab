@@ -1,0 +1,354 @@
+{
+  "trials": 3200,
+  "coverage": {
+    "miss": 10,
+    "exact": 990,
+    "abstention": 808,
+    "accusation": 1392
+  },
+  "selection": {
+    "no_X": 20,
+    "no_Y": 0,
+    "no_c": 0,
+    "usable": 1372
+  },
+  "transfers": {
+    "both": 1131,
+    "only_a": 87,
+    "only_b": 102,
+    "neither": 52
+  },
+  "panels": 1372,
+  "paths": 36488,
+  "label_checks": 2744,
+  "updates": 1431136,
+  "events": {
+    "keep": {
+      "base": {
+        "paths": 2744,
+        "i": 334,
+        "j": 8,
+        "c": 11,
+        "other": 2184,
+        "miss": 207,
+        "early_i": 0,
+        "votes20": 14284,
+        "hits": 2537,
+        "share20": 0.13698787785791008
+      },
+      "bare": {
+        "paths": 2744,
+        "i": 348,
+        "j": 6,
+        "c": 14,
+        "other": 2162,
+        "miss": 214,
+        "early_i": 0,
+        "votes20": 14540,
+        "hits": 2530,
+        "share20": 0.13944299524321008
+      },
+      "split": {
+        "paths": 2744,
+        "i": 172,
+        "j": 116,
+        "c": 10,
+        "other": 2227,
+        "miss": 219,
+        "early_i": 0,
+        "votes20": 7120,
+        "hits": 2525,
+        "share20": 0.06828295227865583
+      },
+      "pause": {
+        "paths": 2744,
+        "i": 5,
+        "j": 4,
+        "c": 7,
+        "other": 2584,
+        "miss": 144,
+        "early_i": 0,
+        "votes20": 813,
+        "hits": 2600,
+        "share20": 0.007796915758784717
+      },
+      "thin": {
+        "paths": 2262,
+        "i": 319,
+        "j": 4,
+        "c": 5,
+        "other": 1814,
+        "miss": 120,
+        "early_i": 0,
+        "votes20": 12562,
+        "hits": 2142,
+        "share20": 0.14614453906649913
+      },
+      "thick": {
+        "paths": 2262,
+        "i": 215,
+        "j": 9,
+        "c": 8,
+        "other": 1876,
+        "miss": 154,
+        "early_i": 0,
+        "votes20": 10088,
+        "hits": 2108,
+        "share20": 0.11736237144585603
+      },
+      "protect": {
+        "paths": 2744,
+        "i": 300,
+        "j": 8,
+        "c": 11,
+        "other": 2217,
+        "miss": 208,
+        "early_i": 0,
+        "votes20": 13104,
+        "hits": 2536,
+        "share20": 0.12567132116004295
+      }
+    },
+    "erase": {
+      "base": {
+        "paths": 2744,
+        "i": 865,
+        "j": 19,
+        "c": 22,
+        "other": 1598,
+        "miss": 240,
+        "early_i": 12,
+        "votes20": 33061,
+        "hits": 2504,
+        "share20": 0.3170649838882922
+      },
+      "bare": {
+        "paths": 2744,
+        "i": 880,
+        "j": 16,
+        "c": 30,
+        "other": 1584,
+        "miss": 234,
+        "early_i": 14,
+        "votes20": 33567,
+        "hits": 2510,
+        "share20": 0.32191767684517414
+      },
+      "split": {
+        "paths": 2744,
+        "i": 415,
+        "j": 341,
+        "c": 21,
+        "other": 1688,
+        "miss": 279,
+        "early_i": 1,
+        "votes20": 16881,
+        "hits": 2465,
+        "share20": 0.16189389289550407
+      },
+      "pause": {
+        "paths": 2744,
+        "i": 104,
+        "j": 23,
+        "c": 30,
+        "other": 2395,
+        "miss": 192,
+        "early_i": 0,
+        "votes20": 4405,
+        "hits": 2552,
+        "share20": 0.04224528157127513
+      },
+      "thin": {
+        "paths": 2262,
+        "i": 860,
+        "j": 11,
+        "c": 17,
+        "other": 1253,
+        "miss": 121,
+        "early_i": 18,
+        "votes20": 31507,
+        "hits": 2141,
+        "share20": 0.36654800130299225
+      },
+      "thick": {
+        "paths": 2262,
+        "i": 564,
+        "j": 24,
+        "c": 25,
+        "other": 1443,
+        "miss": 206,
+        "early_i": 5,
+        "votes20": 23926,
+        "hits": 2056,
+        "share20": 0.2783517148308437
+      },
+      "protect": {
+        "paths": 2744,
+        "i": 813,
+        "j": 20,
+        "c": 23,
+        "other": 1649,
+        "miss": 239,
+        "early_i": 0,
+        "votes20": 31129,
+        "hits": 2505,
+        "share20": 0.29853651987110635
+      }
+    }
+  },
+  "checks": [
+    {
+      "claim": "L37",
+      "context": "keep",
+      "observations": 1372,
+      "wins": 10,
+      "ties": 1357,
+      "losses": 5,
+      "effect": 0.09110787172011661,
+      "margin": 1,
+      "p": 0.15087890625,
+      "passed": false
+    },
+    {
+      "claim": "L37",
+      "context": "erase",
+      "observations": 1372,
+      "wins": 18,
+      "ties": 1344,
+      "losses": 10,
+      "effect": 0.20043731778425655,
+      "margin": 1,
+      "p": 0.09246667101979256,
+      "passed": false
+    },
+    {
+      "claim": "L38",
+      "context": "keep",
+      "observations": 1372,
+      "wins": 265,
+      "ties": 1104,
+      "losses": 3,
+      "effect": 11.880466472303207,
+      "margin": 10,
+      "p": 6.764639563947382e-75,
+      "passed": true
+    },
+    {
+      "claim": "L38",
+      "context": "erase",
+      "observations": 1372,
+      "wins": 609,
+      "ties": 754,
+      "losses": 9,
+      "effect": 30.830903790087465,
+      "margin": 10,
+      "p": 3.1887822571914934e-167,
+      "passed": true
+    },
+    {
+      "claim": "L39",
+      "context": "keep",
+      "observations": 1372,
+      "wins": 180,
+      "ties": 1174,
+      "losses": 18,
+      "effect": 9.839650145772595,
+      "margin": 5,
+      "p": 4.255282347743609e-35,
+      "passed": true
+    },
+    {
+      "claim": "L39",
+      "context": "erase",
+      "observations": 1372,
+      "wins": 433,
+      "ties": 908,
+      "losses": 31,
+      "effect": 28.134110787172013,
+      "margin": 5,
+      "p": 4.530240189960631e-92,
+      "passed": true
+    },
+    {
+      "claim": "L40",
+      "context": "keep",
+      "observations": 1372,
+      "wins": 266,
+      "ties": 1106,
+      "losses": 0,
+      "effect": 11.989795918367347,
+      "margin": 5,
+      "p": 8.433758354584419e-81,
+      "passed": true
+    },
+    {
+      "claim": "L40",
+      "context": "erase",
+      "observations": 1372,
+      "wins": 568,
+      "ties": 790,
+      "losses": 14,
+      "effect": 27.7332361516035,
+      "margin": 5,
+      "p": 3.246525145287806e-148,
+      "passed": true
+    },
+    {
+      "claim": "L41",
+      "context": "keep",
+      "observations": 1131,
+      "wins": 119,
+      "ties": 982,
+      "losses": 30,
+      "effect": 4.597701149425287,
+      "margin": 2,
+      "p": 4.79167035125305e-14,
+      "passed": true
+    },
+    {
+      "claim": "L41",
+      "context": "erase",
+      "observations": 1131,
+      "wins": 273,
+      "ties": 839,
+      "losses": 19,
+      "effect": 13.085764809902741,
+      "margin": 2,
+      "p": 4.242476128342434e-59,
+      "passed": true
+    },
+    {
+      "claim": "L42",
+      "context": "keep",
+      "observations": 1372,
+      "wins": 36,
+      "ties": 1333,
+      "losses": 3,
+      "effect": 1.239067055393586,
+      "margin": 2,
+      "p": 1.8044374883174896e-08,
+      "passed": false
+    },
+    {
+      "claim": "L42",
+      "context": "erase",
+      "observations": 1372,
+      "wins": 54,
+      "ties": 1316,
+      "losses": 2,
+      "effect": 1.8950437317784257,
+      "margin": 2,
+      "p": 2.2162827129079687e-14,
+      "passed": false
+    }
+  ],
+  "verdicts": {
+    "L37": "refuted",
+    "L38": "reproduced",
+    "L39": "reproduced",
+    "L40": "reproduced",
+    "L41": "reproduced",
+    "L42": "refuted"
+  },
+  "jsonl_sha256": "de5cdb31a81546fdeef89ad350e25f73e2c475e76bb2d8025d23bf91304e04c9"
+}

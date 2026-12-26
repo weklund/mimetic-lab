@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.20 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.21 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -145,6 +145,14 @@ milestones:
       Register, run and replay 4,400 starts. Publish first targets for
       all 39 ballot choices, forecast coverage, repeat sweeps on fresh
       draws and the seven primary decisions including coverage failures.
+  E3e-object:
+    target: L38
+    needs: [L37, L38, L39, L40, L41, L42]
+    next: [G4, G5]
+    done_when: >
+      Register and replay 3,200 starts, with the surviving accusation
+      kept and erased. Publish selection, intervention coverage,
+      first exact identities, all 12 decisions and the label control.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -3036,6 +3044,245 @@ claims:
       - "10 of 58 starts (17.24 percent) kept the same target for all choices on new draws. Another 2 converged on a new person, 24 split and 22 had misses."
     status: refuted
 
+  - id: L37
+    title: Bare possession
+    priority: P0
+    milestone: E3e-object
+    kind: model
+    statement: >
+      Receiving an undesired holding instead of having none raises the average first exact selection rate by at least one percentage point.
+      Require this margin and the direction test in both contexts.
+    source:
+      - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
+      - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
+      - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Victim signs motivate the question. No guilt variable or moral assessment."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With full coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      Y transfers between its assigned holder and a nonholder with the one-point bonus. Nobody desires Y. The bonus can change later prestige and other contests.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
+      - "Kept +0.0911 and erased +0.2004 percentage points over 1372 starts per context. An undesired holding with its bonus had gains below one point. Both effect and direction criteria failed in both contexts."
+    status: refuted
+
+  - id: L38
+    title: Possession of the sought object
+    priority: P0
+    milestone: E3e-object
+    kind: model
+    statement: >
+      Holding X instead of Y raises the average first exact selection rate by at least ten percentage points.
+      Require this margin and the direction test in both contexts.
+    source:
+      - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
+      - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
+      - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Possession permits rivalry even when the holder neither desires X nor serves as the desirer's model."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility while object rivalry can continue. No transition to object-free conflict is required."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only the identity of the first exact target is measured here. No guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With full coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      Exchange the sought and undesired holdings between two owners. The holding bonuses are fixed. Whether the owner desires X can change.
+      This concerns how position in object rivalry steers later target identity through hostility copying. It identifies no victim mark.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
+      - "Kept +11.8805 and erased +30.8309 percentage points over 1372 starts per context. Selection followed the sought holding at fixed bonuses. Whether either holder wants X can also affect the number of external desirers."
+    status: reproduced
+
+  - id: L39
+    title: Redirected desire
+    priority: P0
+    milestone: E3e-object
+    kind: model
+    statement: >
+      Redirecting half the demand for X to Y, rounded down, reduces the selection advantage in L38 by at least five percentage points.
+      Require this margin and the direction test in both contexts.
+    source:
+      - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
+      - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
+      - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Possession permits rivalry even when the holder neither desires X nor serves as the desirer's model."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility while object rivalry can continue. No transition to object-free conflict is required."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only the identity of the first exact target is measured here. No guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With full coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      Redistribute desires once, holding ownership fixed. The difference of the two paired gains includes subsequent imitation.
+      This concerns how position in object rivalry steers later target identity through hostility copying. It identifies no victim mark.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
+      - "Kept +9.8397 and erased +28.1341 percentage points over 1372 starts per context. The remaining advantage after the demand split was 2.04 and 2.70 points respectively."
+    status: reproduced
+
+  - id: L40
+    title: Early rivalry
+    priority: P0
+    milestone: E3e-object
+    kind: model
+    statement: >
+      Allowing proposals about X in the first five updates raises its holder's first exact selection rate by at least five percentage points compared with pausing those proposals.
+      Require this margin and the direction test in both contexts.
+    source:
+      - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
+      - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
+      - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Possession permits rivalry even when the holder neither desires X nor serves as the desirer's model."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility while object rivalry can continue. No transition to object-free conflict is required."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only the identity of the first exact target is measured here. No guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With full coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      Both directions of rivalry over X pause. Desires, possession and the bonus remain. Later proposals are possible.
+      This concerns how position in object rivalry steers later target identity through hostility copying. It identifies no victim mark.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
+      - "Kept +11.9898 and erased +27.7332 percentage points over 1372 starts per context. Pausing only the first five rounds of proposals about X reduced the number of first exact hits on its holder from 334 to 5 and from 865 to 104 across assignments."
+    status: reproduced
+
+  - id: L41
+    title: Fewer connections
+    priority: P0
+    milestone: E3e-object
+    kind: model
+    statement: >
+      The holder of X is selected first by exact agreement at least two percentage points more often under thin than thick.
+      Require this margin and the direction test in both contexts.
+    source:
+      - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
+      - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
+      - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Victim signs motivate the question. No guilt variable or moral assessment."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With full coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      Transfer two edges in each direction between holders in separate copies, preserving all model links. Compare only starts admitting both transfers. This jointly changes both neighborhoods.
+      Degree changes exposure. The model assigns no duty to defend or avenge a neighbor.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
+      - "Kept +4.5977 and erased +13.0858 percentage points over 1131 starts per context. Only 1,131 usable starts admitted both transfers. The comparison jointly changes exposure at both holders."
+    status: reproduced
+
+  - id: L42
+    title: Lack of temporary protection
+    priority: P0
+    milestone: E3e-object
+    kind: model
+    statement: >
+      The holder of X is selected first by exact agreement at least two percentage points more often without a five-update refusal by two neighbors.
+      Require this margin and the direction test in both contexts.
+    source:
+      - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
+      - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
+      - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Victim signs motivate the question. No guilt variable or moral assessment."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With full coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      Two designated neighbors abstain when they would accuse the holder in the first five updates. This prevents early exact agreement on that person by construction. Compare only starts with both panels available. The update 20 diagnostic is descriptive.
+      Passive refusal omits deterrence by retaliation, active defense, voluntary substitution and any added risk to defenders.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
+      - "Kept +1.2391 and erased +1.8950 percentage points over 1372 starts per context. Both direction tests passed but both effects missed the two-point minimum. At +20 the mean vote-share gaps were 1.13 and 1.85 points, descriptive only."
+    status: refuted
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -3109,3 +3356,6 @@ changelog:
   - "2026-12-25 v0.2.20 registers E3d and L30 to L36 before any E3d trials. All prior claims are unchanged."
   - "2026-12-25 v0.2.20 records E3d, 4,400 starts and 73,593 paths. L31 to L33 reproduced. L30 and L34 to L36 refuted on the registered grid. The tie audit is exploratory. No earlier claim or contract verdict changes."
   - "2026-12-25 v0.2.20 review clarifies what L31 to L35 can predict and adds exploratory demand and tie analyses to eval/models/e3d.md. No verdict changes."
+  - "2026-12-25 v0.2.21 registers E3e and L37 to L42 before implementation and trials. No prior claim changes."
+  - "2026-12-25 v0.2.21 records E3e, 1,372 usable starts and 36,488 paths. L38 to L41 reproduced. L37 and L42 refuted on the registered grid. All earlier claims and contract verdicts unchanged."
+  - "2026-12-25 v0.2.21 review connects L38 to L40 with G3 and G4, narrows the protection reading of L41 and L42, and adds two exploratory tables to eval/models/e3e.md. Verdicts unchanged."
