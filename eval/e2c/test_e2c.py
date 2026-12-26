@@ -1,10 +1,12 @@
 """Boundary cases, intervention checks and complete E2c replay."""
 
+import csv
 from dataclasses import replace
 import unittest
 
 from eval.e2.model import NONE, advance
-from .__main__ import verify
+from .__main__ import ROOT, verify
+from .followup import horizons
 from .model import ARMS, BRANCH, ENTRY, FOLLOW, ROUNDS, SEEDS, SIZES, keys, run, start
 from .score import cell, compare, measure, outcomes, summarize, verdict
 
@@ -157,6 +159,15 @@ class Evidence(unittest.TestCase):
             summarize([record, record])
         with self.assertRaises(ValueError):
             summarize([])
+
+    def test_matched_forecast_horizons(self):
+        with (ROOT / "outcomes.csv").open(newline="") as f:
+            self.assertEqual(list(horizons(csv.DictReader(f))), [
+                (20, 1, 192, 4, 110.5, 153, 7, 32),
+                (20, 2, 200, 3, 11, 156, 16, 28),
+                (40, 1, 67, 51, 367, 54, 2, 11),
+                (40, 2, 200, 7, 39.5, 176, 0, 24),
+            ])
 
     def test_registered_replay(self):
         r = verify(replay=True)

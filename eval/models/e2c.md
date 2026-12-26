@@ -44,6 +44,19 @@ Lock the most targeted person at the first crossing of one fifth of possible non
 
 The largest difference has the narrowest coverage. With 40 people and linear weights only 67 of 200 pairs hit in both arms. The comparison concerns the selected pairs. It does not isolate the effect of shared desire on an arbitrary start.
 
+### Exploratory finding · How much warning did the forecast give?
+
+The more accurate forecast usually came closer to unanimity. On the very same eligible pairs as L15, subtract each arm's own early forecast round from its first hit round. The two medians describe the two sets of lead times. The final column compares the arms within each seed.
+
+| People | Copying | Pairs | Median rounds, shared / possession | Shared shorter / tied / longer |
+|---:|---|---:|---:|---:|
+| 20 | Linear | 192 | 4 / 110.5 | 153 / 7 / 32 |
+| 20 | Squared | 200 | 3 / 11 | 156 / 16 / 28 |
+| 40 | Linear | 67 | 51 / 367 | 54 / 2 / 11 |
+| 40 | Squared | 200 | 7 / 39.5 | 176 / 0 / 24 |
+
+Shared desire left fewer rounds for a lead to change hands in 539 of 659 comparisons. L15 tests accuracy at a fixed vote threshold. Whether the advantage would survive equal advance warning remains open. This [post hoc audit](../e2c/followup.py) changes no registered decision.
+
 ### Coverage and the earliest accusation
 
 Each row below starts with 200 runs. The first forecast uses the leader at the first nonempty vote. The second uses the one-fifth crossing. There were no same-round exclusions. Both accuracies use hits as their denominator. Ties refer to the lead at the two forecast times. The last column includes misses in its denominator. The first nonempty forecast is descriptive.
@@ -112,6 +125,14 @@ Holding the exponent fixed, the descriptive matched replacement counts for share
 
 These are finite observations of public targets in a model. They leave guilt, designation by a model, the consequences of expulsion and all Girard text claims open.
 
+## What the comparison says about Girard
+
+**Selection.** In the Hoover interviews Girard describes people joining a more convincing side and converging on an accusation. The stronger side is the one joined. An early vote lead could therefore be informative even when there is no basis in guilt for choosing the victim (G5). The false starts and shifting crowd in the Job discussion leave room for reversals. L15 measures neither guilt nor belief.
+
+**Persistence.** The cited passages give no required duration for unanimity before removal. L16 prolongs that stage by design. The twenty-round result is specific to these 1,403 hits. A return to the same living person in this simulation differs from repeating a founding act with a substitute. In CBC *Ideas*, *The Scapegoat* (2001), David Cayley narrates the limited duration of the first peace in reporting Girard. Girard then describes the substitution.
+
+**Replacement.** The [claim map](../../claims/claims.yaml) ends G4 at collective alignment. Driving out or killing the victim and the ensuing peace enter G6. L17 observes instability when everyone stays. It cannot tell us whether sparing a victim causes a switch or whether expulsion restores peace.
+
 ## Reproduction
 
 Use Python 3.12 from the repository root.
@@ -120,6 +141,7 @@ Use Python 3.12 from the repository root.
 python -m pip install -r eval/e2/requirements.txt
 python -m eval.e2c
 python -m eval.e2c --replay
+python -m eval.e2c.followup
 python -m eval.e2c --case 20 shared_1 2001
 python -m unittest eval.e2c.test_e2c -v
 ```
