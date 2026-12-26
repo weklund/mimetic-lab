@@ -131,6 +131,8 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 [C3](../eval/models/c3-design.md) adds a blinded prediction task. The base cases give M and F identical likelihoods because the two policies only differ after an unrelated lesson. This is a check on the observation model. Low recovery on the probes is a result about the classifier and measurement budget. It provides no general impossibility theorem.
 
+[C3b](../eval/models/c3b.md) checks another equality by finite computation. With no lesson or obstacle, M, F and R each add the net lead to private inclination on the score scale. Every visible path and report pattern in the tested nonrivalry assignments has the same probability under all three policies. The recovery comparisons and their uncertainty estimates are computational results. C3b adds no Lean theorem.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

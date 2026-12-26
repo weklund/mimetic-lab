@@ -5967,6 +5967,7 @@ claims:
       On the complete clique R and U each raise Alex’s mean vote share by at least five points and mean private inclination by at least ten points after one accusation versus silence.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Enumerate the complete clique at reference settings. Include abstentions."
       - "Compare unrounded point estimates. All required conditions must hold."
@@ -5986,7 +5987,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. R raises mean votes by 11.23 points and private inclination by 17.48. U raises them by 6.97 and 12.11."
+    status: reproduced
 
   - id: L110
     title: Does the size of the lead change recruitment?
@@ -5997,6 +5999,7 @@ claims:
       With one accusation and no rivalry, R exceeds U by at least five points in fourth minus first support for Alex and two points in four-voter unanimity against Alex.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Enumerate the complete clique at reference settings. Include abstentions."
       - "Compare unrounded point estimates. All required conditions must hold."
@@ -6016,7 +6019,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. Growth is 6.00 points for R and minus 2.74 for U. The unanimity gap is 3.92 points."
+    status: reproduced
 
   - id: L111
     title: Do matched lessons separate attention from contagion?
@@ -6027,6 +6031,7 @@ claims:
       The mean guide by blockage interaction B for goal less unrelated in M and B for unrelated in F are each at least ten points. Both B values for R and U and the unrelated B for M vanish to 1e-10 points.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Enumerate the complete clique at reference settings. Include abstentions."
       - "Compare unrounded point estimates. All required conditions must hold."
@@ -6046,7 +6051,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. Both effects are 35.30 points. They reuse one response contrast. All five structural controls equal zero."
+    status: reproduced
 
   - id: L112
     title: Can a blinded observer recognize both contagion rules?
@@ -6057,6 +6063,7 @@ claims:
       R and U recall each reach sixty percent with both available as candidates.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
       - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
@@ -6076,7 +6083,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. R recall is 92.45 percent and U recall 99.61 percent. U precision is 54.37 percent with W present in the balanced sample. See L117."
+    status: reproduced
 
   - id: L113
     title: Does targeted evidence separate memory and familiarity?
@@ -6087,6 +6095,7 @@ claims:
       M and F recall each reach sixty percent.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
       - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
@@ -6106,7 +6115,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. M recall is 88.02 percent and F recall 91.93. Under descriptive stress these fall to 1.43 and 6.38 percent."
+    status: reproduced
 
   - id: L114
     title: Does observing four times as many groups help?
@@ -6117,6 +6127,7 @@ claims:
       Mean recall across M, F, R and U increases by at least twenty points from 24 to 96 groups.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
       - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
@@ -6136,7 +6147,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. Mean recall rises from 45.18 to 93.00 percent, a gain of 47.82 points (45.22 to 50.42)."
+    status: reproduced
 
   - id: L115
     title: How much does requiring confidence cost?
@@ -6147,6 +6159,7 @@ claims:
       At 24 groups, choosing any unique leader instead of requiring .80 raises M recall by at least twenty points and F cases labeled M by at least five points.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
       - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
@@ -6166,7 +6179,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. M recall gains 44.66 points and F cases called M increase by 13.80 points. M precision falls from 88.59 to 66.75 percent."
+    status: reproduced
 
   - id: L116
     title: Do the targeted comparisons improve recovery?
@@ -6177,6 +6191,7 @@ claims:
       At 24 groups, X improves recall over C by at least ten points separately for M, F and R.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
       - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
@@ -6196,7 +6211,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. X gains 20.31 points for M, 35.16 for F and 42.84 for R at 24 groups. No single change was isolated."
+    status: reproduced
 
   - id: L117
     title: Can an omitted intermediate response be mistaken for R or U?
@@ -6207,6 +6223,7 @@ claims:
       Among W cases, the share labeled R and the share labeled U are each at most five percent.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
       - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
@@ -6226,7 +6243,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Refuted. W is called R in 4 of 768 cases and U in 640 of 768 (83.33 percent, 76.64 to 88.40). The U error exceeds the five percent ceiling."
+    status: refuted
 
   - id: L118
     title: Do noisy private reports add information?
@@ -6237,6 +6255,7 @@ claims:
       At 24 groups, reports raise mean M, F, R and U recall over ordered ballots alone by at least five points.
     source:
       - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+      - "Registration 1e55452, freeze 7bcc31a and reveal e50db3b. See eval/models/c3b.md and eval/c3b/."
     assumptions:
       - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
       - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
@@ -6256,7 +6275,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
-    status: stated
+      - "Reproduced. Reports add 29.88 points (27.35 to 32.41). Under stress at 96 groups, mean recall with reports is 22.10 percent versus 46.19 with votes alone."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -6356,3 +6376,4 @@ changelog:
   - "2026-12-26 v0.2.28 reports C3 after publishing predictions and verifying the key. L101, L102, L107 and L108 reproduced. L103 to L106 refuted. G claims unchanged."
   - "2026-12-26 clarifies C3 source memory, report interpretation and the omitted leadership response. No decision changes."
   - "2026-12-26 v0.2.29 registers C3b and L109 to L118 before implementation or trials. Earlier claims unchanged."
+  - "2026-12-26 v0.2.29 reports C3b. L109 through L116 and L118 reproduced. L117 refuted. All earlier claims unchanged."
