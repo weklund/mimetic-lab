@@ -103,6 +103,8 @@ The L5 deletion bounds concern directed accusations immediately after one person
 
 [E3c](../eval/models/e3c-design.md) holds the residual count at one while changing the recipient of the surviving vote. This isolates recipient identity within a fixed post-removal population. The pairing and statistical decisions are simulation checks outside the L5 proof. The [four-branch recount](../eval/models/e3c.md#exploratory-four-branch-analysis) observes agreement in four specific futures. L5 makes no claim about their eventual target.
 
+[E3d](../eval/models/e3d-design.md) compares every legal ballot from one accuser after L5 deletion. It checks a finite set of continuations at fixed draws. The repeat under fresh draws tests how much those draws matter. Neither comparison proves a claim about all futures.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
