@@ -185,6 +185,20 @@ def check_predictions():
     return decisions
 
 
+def check_grid(rows):
+    """Require each preregistered combination exactly once, in any order."""
+    fields = ("condition", "truth", "arm", "groups", "view", "screen")
+    expected = set(product(("reference", "weaker", "noisier", "both"),
+                           (*LABELS, "D", "B"), ARMS, map(str, BUDGETS),
+                           VIEWS, ("off", "on")))
+    observed = [tuple(row[name] for name in fields) for row in rows]
+    unique = set(observed)
+    if len(unique) != len(observed):
+        raise ValueError("duplicate confusion row")
+    if unique != expected:
+        raise ValueError("missing or unexpected confusion row")
+
+
 def check_counts(decisions):
     # Use the released row keys directly without re-creating the permutation.
     keys = json.loads((ROOT / "key.json").read_text())["keys"]
@@ -193,8 +207,7 @@ def check_counts(decisions):
         samples.setdefault((setting, rule), []).append(j)
     with (ROOT / "confusion.csv").open() as f:
         rows = list(csv.DictReader(f))
-    if len(rows) != 672:
-        raise ValueError("incomplete grid")
+    check_grid(rows)
     for row in rows:
         idx = samples[row["condition"], row["truth"]]
         records = decisions[idx, ARMS.index(row["arm"]), BUDGETS.index(int(row["groups"])),

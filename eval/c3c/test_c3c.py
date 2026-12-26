@@ -1,5 +1,6 @@
-"""C3c unit controls. No archived labels or study seed required."""
+"""C3c unit controls, including the public result grid after reveal."""
 
+import csv
 from hashlib import sha256
 from itertools import product
 from pathlib import Path
@@ -11,6 +12,7 @@ import numpy as np
 
 from eval.c2.model import response
 from .__main__ import matches
+from .audit import check_grid
 from .design import BITS, CAL, DOSES, LABELS, PATHS, REJECTED, SIDES, UNKNOWN
 from .direct import STALL, accelerating, summarize, transition
 from .generate import ROOT, SETTINGS, TRUE, encoded, shifts, simulate, write
@@ -150,6 +152,17 @@ class ShapeTests(unittest.TestCase):
             np.testing.assert_array_equal(x, calibration(0, 0, laws))
             for a, i in ((0, 1), (1, 0)):
                 self.assertFalse(np.array_equal(x, calibration(a, i, laws)))
+
+    def test_audit_grid(self):
+        with (ROOT / "confusion.csv").open() as f:
+            rows = list(csv.DictReader(f))
+        check_grid(rows[::-1])
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            check_grid([rows[1], *rows[1:]])
+        with self.assertRaisesRegex(ValueError, "missing"):
+            check_grid(rows[1:])
+        with self.assertRaisesRegex(ValueError, "unexpected"):
+            check_grid([dict(rows[0], screen="other"), *rows[1:]])
 
     def test_denominators(self):
         data = np.full((4, 7, 512, 2, 3, 2), UNKNOWN)
