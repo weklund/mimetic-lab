@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.31 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.32 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -233,6 +233,14 @@ milestones:
       Prove the deterministic result with its boundary. Report all five rules
       under rolling, fading and full memory. Archive complete trajectories,
       failed coalitions, first passage, persistence, decisions and replay.
+  C3e-visibility:
+    target: L144
+    needs: [L141, L142, L143, L144, L145, L146, L147, L148, L149, L150, L151, L152]
+    next: [G4]
+    done_when: >
+      Separate visibility, recency and accumulated weight across all five
+      responses. Publish both openings, clipping sensitivity, the controls,
+      every trajectory, the nineteen comparisons and independent recount.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -6998,6 +7006,366 @@ claims:
       - "Estimate 11.81 percent. Simultaneous interval 9.90 to 13.72."
     status: reproduced
 
+  - id: L141
+    title: Does the C3d contrast replicate?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      The hit rate for all eleven at weight eleven exceeds the rate for the newest four at weight four by at least 30 percentage points.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      This diagonal changes both available weight and who is visible. It repeats the C3d comparison on fresh draws.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L142
+    title: Does extra weight matter when everyone is visible?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      With all eleven visible, moving from total weight four to eleven increases hits by at least 20 percentage points.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      The votes seen are selected by the same rule. Weight changes their influence and all subsequent choices.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L143
+    title: Does extra weight matter with a small sample?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      With four positions sampled uniformly per visit, moving from weight four to eleven increases hits by at least 20 percentage points.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      Each visible vote represents 2.75 positions at the larger weight. This models amplification of a sample.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L144
+    title: Does weight contribute more than visibility?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      The average endpoint weight effect exceeds the absolute average endpoint visibility effect by at least 15 percentage points.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Both cross-panel differences must have lower endpoints at least 15 points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      Use both orders of changing the two factors, giving each equal weight. The signed visibility component may cancel across weights. This attribution concerns the chosen factorial grid.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L145
+    title: Is the endpoint visibility effect small?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      At weights four and eleven separately the hit rate for all eleven is within five percentage points of that for a uniform sample of four.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Every component interval must lie inside its stated closed band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required interval is wholly above or wholly below the band.
+    formalization_delta: >
+      The maximum lead is fixed within weight. A sample is noisier. Similar pooled rates can mask differences within a rule, at the floor or near saturation.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L146
+    title: Does wider visibility help at intermediate weight?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      At weight seven, showing all eleven instead of a uniform sample of four raises the hit rate by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      A middle weight probes a region where neither floor nor ceiling is imposed. It changes the distribution of observed leads.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L147
+    title: Is the endpoint interaction small?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      The difference between the visibility effects at weights eleven and four lies within ten percentage points of zero.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Every component interval must lie inside its stated closed band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required interval is wholly above or wholly below the band.
+    formalization_delta: >
+      An interaction at intermediate weights or within a single rule is outside this endpoint comparison.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L148
+    title: Can selection by recency substitute for uniform sampling?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      At weights four, seven and eleven separately, the hit rate for the newest four is within five percentage points of that for four uniformly sampled positions.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Every component interval must lie inside its stated closed band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required interval is wholly above or wholly below the band.
+    formalization_delta: >
+      Both panels contain four positions. Recency also changes overlap across successive visits.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L149
+    title: Does weight also increase sustained unanimity?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      For all eleven and for uniform samples of four separately, raising weight from four to eleven increases sustained agreement by at least 15 percentage points.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      Agreement must survive twelve more visits at least once. Changing weight can affect arrival and survival.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L150
+    title: Does weight save two rounds?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      For all eleven and for uniform samples of four separately, raising weight from four to eleven saves at least 24 updates in mean capped time to unanimity.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      Misses score 241. Saving time includes changing how often groups ever hit.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L151
+    title: Does the weight advantage survive a divided opening?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      With five initial supporters per side and two blanks, the average endpoint weight effect exceeds the absolute average endpoint visibility effect by at least 15 percentage points.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. Split opening. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Both cross-panel differences must have lower endpoints at least 15 points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      The opening coalitions are assigned. The comparison concerns the same two endpoint weights and panel rules as L144.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
+  - id: L152
+    title: Does the way weight is limited matter?
+    priority: P0
+    milestone: C3e-visibility
+    kind: model
+    statement: >
+      With all eleven visible, clipping the unit-weight lead at magnitude four increases hits by at least five percentage points over rescaling it proportionally to a maximum of four.
+    source:
+      - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+    assumptions:
+      - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
+      - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Accumulation motivates the question. There is no crisis or collective action."
+      - assumption: panel-weight
+        origin: modeling-convenience
+        role: setup
+        note: "The lab assigns visibility and rescales the signed fraction by total weight. C clips the full sum instead."
+    counterexample: >
+      Any required upper endpoint is below its minimum.
+    formalization_delta: >
+      These rules agree at unanimity. Clipping retains unit contributions at small leads and flattens larger ones. Matching a maximum alone leaves the response to partial agreement open.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -7104,3 +7472,4 @@ changelog:
   - "2026-12-26 v0.2.31 registers C3d and L130 through L140 before implementation, proof and trials. Earlier claims unchanged."
   - "2026-12-26 v0.2.31 reports C3d. L130 proved in Lean. L131 to L138 and L140 reproduced. L139 refuted. Earlier claims unchanged."
   - "2026-12-26 clarifies visibility, available pressure, revision and the lab definition of failed recruitment after C3d review. Registered decisions unchanged."
+  - "2026-12-26 v0.2.32 registers C3e and L141 through L152 before implementation or trials. All earlier claims unchanged."

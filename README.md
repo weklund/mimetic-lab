@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [C3d, The Accumulating Crowd](eval/models/c3d.md)** Counting eleven positions instead of four increased both visibility and available pressure. Unanimity rose by 41.96 percentage points under the original scaling and only 0.90 points after wider calibration. [Lean](lean/SackTheorem/AccumulatingCrowd.lean) proves when a lead sustains itself under deterministic choices. [Preregistration](eval/models/c3d-design.md) · [Milestone 22](https://github.com/weklund/mimetic-lab/milestone/22)
+**Next milestone · [C3e, Visibility versus Accumulated Weight](eval/models/c3e-design.md)** How much of the C3d gain comes from seeing more people, and how much from increasing the weight of their votes? [Milestone 23](https://github.com/weklund/mimetic-lab/milestone/23)
+
+**[C3d, The Accumulating Crowd](eval/models/c3d.md)** Counting eleven positions instead of four increased both visibility and available pressure. Unanimity rose by 41.96 percentage points under the original scaling and only 0.90 points after wider calibration. [Lean](lean/SackTheorem/AccumulatingCrowd.lean) proves when a lead sustains itself under deterministic choices. [Preregistration](eval/models/c3d-design.md) · [Milestone 22](https://github.com/weklund/mimetic-lab/milestone/22)
 
 **[C3c, The Shape of the Snowball](eval/models/c3c.md)** Convex and threshold responses missed the acceleration prediction. A post-review check showed the separate five-point margin for local convergence was impossible. The observer rejected all 512 cases of breakdown at a large lead with fixed panels, yet only 26 of 512 cases between the linear and diminishing curves. [Registration](eval/models/c3c-design.md) · [Milestone 21](https://github.com/weklund/mimetic-lab/milestone/21)
 
