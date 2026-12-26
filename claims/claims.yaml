@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.16 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.17 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -113,6 +113,14 @@ milestones:
       Replay 1,600 trajectories and five-round branches after eligible hits.
       Publish all 16 comparisons, coverage and verdicts. Leave expulsion
       and human evidence separate.
+  E3-expulsion-peace:
+    target: L18
+    needs: [L18, L19, L20]
+    next: [G6]
+    done_when: >
+      Register three paired tests before any E3 runs. Replay 1,600
+      starts and all eligible branches. Report all 24 decisions, the
+      deletion bounds, survivor pair histories and repeated removals.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -2264,6 +2272,129 @@ claims:
       - "Two of four passed. At N = 20 reductions were 18.97 and 18.27 percentage points. At N = 40 the reductions were only 3.61 and 1.56 points. A return to the same target is distinct from continuous unanimity."
     status: refuted
 
+  - id: L18
+    title: Expulsion delays single-target concentration relative to random removal
+    priority: P0
+    milestone: E3-expulsion-peace
+    kind: model
+    statement: >
+      Removing the most accused person adds at least five initial
+      crisis-free rounds on average over uniform random removal
+      at the same trigger in every cell.
+      Each of eight comparisons must also pass the paired sign test.
+    source:
+      - "Registration eval/models/e3-design.md. The v0 aftermath experiment and the L5 deletion control in eval/models/side-taking.md motivate the comparison."
+      - "Preregistration a6869dd. Report eval/models/e3.md. Transition and scoring in eval/e3/model.py and eval/e3/score.py. Evidence eval/e3/trials.jsonl.gz, eval/e3/outcomes.csv and eval/e3/results.json."
+    assumptions:
+      - "Synchronous H3. N = 20 and 40, fresh seeds 3000 through 3199, possession and shared rivalry, gamma 1 and 2."
+      - "First adaptive trigger through round 600. Same full state and indexed draws. One intervention and 100 subsequent rounds. Omit the immediate snapshot from scoring."
+      - "Require at least 40 triggers per cell or remain stated. Otherwise require the mean margin and exact one-sided sign tail at most 1/480 in every cell."
+    depends_on:
+      - claim: G6
+        origin: girard
+        role: setup
+        note: "G6 motivates the question. Belief, sacred order and ritual are absent."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: follow-up-window
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, any cell missing the margin or directional criterion.
+    formalization_delta: >
+      More than 80 percent of other living people targeting one person
+      counts as concentration. The registered label "crisis" refers only
+      to that cutoff. Concentration at the first update scores zero.
+      A longer wait can coexist with diffuse hostility. Exact votes among
+      non-targets do not establish the victim's assent.
+    stands_in_for: G6
+    review_flags:
+      - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
+      - "Eight of eight passed. The mean advantage ranged from 9.7 to 38.3 rounds. Concentration was present at the first update in 1,450 of 1,515 random removals. Only 179 selected removals stayed below or at the concentration threshold for all 100 updates."
+    status: reproduced
+
+  - id: L19
+    title: Later hostility falls beyond the passive deletion advantage
+    priority: P0
+    milestone: E3-expulsion-peace
+    kind: model
+    statement: >
+      Over rounds 51 through 100 the mean reduction in unordered
+      hostile pairs under selected versus random removal exceeds
+      the same gap under passive decay by at least one pair in every cell.
+      Each of eight comparisons must also pass the paired sign test.
+    source:
+      - "Registration eval/models/e3-design.md. The v0 aftermath experiment and the L5 deletion control in eval/models/side-taking.md motivate the comparison."
+      - "Preregistration a6869dd. Report eval/models/e3.md. Transition and scoring in eval/e3/model.py and eval/e3/score.py. Evidence eval/e3/trials.jsonl.gz, eval/e3/outcomes.csv and eval/e3/results.json."
+    assumptions:
+      - "Synchronous H3. N = 20 and 40, fresh seeds 3000 through 3199, possession and shared rivalry, gamma 1 and 2."
+      - "First adaptive trigger through round 600. Same full state and indexed draws. One intervention and 100 subsequent rounds. Omit the immediate snapshot from scoring."
+      - "Require at least 40 triggers per cell or remain stated. Otherwise require the mean margin and exact one-sided sign tail at most 1/480 in every cell."
+    depends_on:
+      - claim: G6
+        origin: girard
+        role: setup
+        note: "G6 motivates the question. Belief, sacred order and ritual are absent."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: follow-up-window
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, any cell missing the margin or directional criterion.
+    formalization_delta: >
+      Compare two active branches with copies of their deletion ballots
+      subject only to the same decay draws. Either direction counts.
+      An active difference can reflect reinforcement in the control.
+      Pair counts do not measure reciprocal symmetry, belief in guilt,
+      or whether people credit the victim for peace.
+    stands_in_for: G6
+    review_flags:
+      - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
+      - "Zero of eight passed. Only linear possession at N = 20 met the mean margin. Just 58 of its 190 non-ties favored selected removal after subtracting the passive gap."
+    status: refuted
+
+  - id: L20
+    title: Departure delays single-target concentration beyond clearing accusations
+    priority: P0
+    milestone: E3-expulsion-peace
+    kind: model
+    statement: >
+      Removing the most accused person adds at least five initial
+      crisis-free rounds on average over clearing exactly those votes
+      with everyone staying in every cell.
+      Each of eight comparisons must also pass the paired sign test.
+    source:
+      - "Registration eval/models/e3-design.md. The v0 aftermath experiment and the L5 deletion control in eval/models/side-taking.md motivate the comparison."
+      - "Preregistration a6869dd. Report eval/models/e3.md. Transition and scoring in eval/e3/model.py and eval/e3/score.py. Evidence eval/e3/trials.jsonl.gz, eval/e3/outcomes.csv and eval/e3/results.json."
+    assumptions:
+      - "Synchronous H3. N = 20 and 40, fresh seeds 3000 through 3199, possession and shared rivalry, gamma 1 and 2."
+      - "First adaptive trigger through round 600. Same full state and indexed draws. One intervention and 100 subsequent rounds. Omit the immediate snapshot from scoring."
+      - "Require at least 40 triggers per cell or remain stated. Otherwise require the mean margin and exact one-sided sign tail at most 1/480 in every cell."
+    depends_on:
+      - claim: G6
+        origin: girard
+        role: setup
+        note: "G6 motivates the question. Belief, sacred order and ritual are absent."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: follow-up-window
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, any cell missing the margin or directional criterion.
+    formalization_delta: >
+      Use the L18 endpoint. Clearing retains the victim, holdings and
+      network. Departure changes all three and the voting denominator.
+      Clearing is an imposed ballot edit and models no reconciliation
+      or renunciation. The experiment has no public sanction signal.
+      The registered crisis-free clock measures absence of concentration.
+    stands_in_for: G6
+    review_flags:
+      - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
+      - "Two of eight passed. Only linear possession and squared shared rivalry at N = 20 met both tests. This failure does not establish equivalence."
+    status: refuted
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -2325,3 +2456,6 @@ changelog:
   - "2026-12-25 v0.2.16 registers E2c and the L15 to L17 decisions before any new trials. Existing claims are unchanged."
   - "2026-12-25 v0.2.16 records the E2c replay of 1,600 ordinary histories and 1,403 post-hit branches. L15 reproduced, L16 and L17 refuted on this grid. No earlier claim or contract verdict changes."
   - "2026-12-25 PR #56 review clarifies selection and pre-expulsion persistence. Shared forecasts had shorter horizons in 539 of 659 paired comparisons in the descriptive audit. No verdict changes."
+  - "2026-12-25 v0.2.17 registers E3 and the L18 to L20 decisions before any trials. Earlier claims are unchanged."
+  - "2026-12-25 v0.2.17 records 1,515 eligible E3 triggers in 1,600 starts. L18 reproduced. L19 and L20 refuted on this grid. No earlier claim or contract verdict changed."
+  - "2026-12-25 PR #57 review distinguishes single-target concentration from diffuse crisis. The post hoc E3 holdout audit separates 202 abstentions from 290 other accusations. No registered statement or verdict changed."
