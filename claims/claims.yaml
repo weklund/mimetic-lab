@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.24 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.25 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -177,6 +177,14 @@ milestones:
       Register and replay 3,200 starts, four mechanisms and two controls.
       Report all 16 decisions, target switches, gains and losses of agreement,
       capped waiting, holder selection, activation and exclusions.
+  R1-robustness:
+    target: L84
+    needs: [L82, L83, L84, L85, L86]
+    next: [G3, G4, G5, G6]
+    done_when: >
+      Check the independent engine against the reference, score all six
+      replication cells and publish the robustness map, uncertainty,
+      coverage and replay. Success does not require a positive result.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -5031,6 +5039,187 @@ claims:
       - "Mean +0.0708 percentage points on 1412 seeds. Required at least 2 percentage points. 1 positive, 1411 tied and 0 negative. One-sided p = 0.5 (rounded)."
     status: refuted
 
+  - id: L82
+    title: Waiting under squared copying
+    priority: P0
+    milestone: R1-robustness
+    kind: model
+    statement: >
+      In the R1 synchronous reference with 40 people and possession entry, squared copying reduces the mean capped wait to exact unanimity by at least 20 percent relative to linear copying.
+    source:
+      - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L13."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
+    assumptions:
+      - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
+      - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
+    depends_on:
+      - claim: L13
+        origin: modeling-convenience
+        role: setup
+        note: "The prior design supplies the contrast and margin. Its data and verdict do not enter the decision."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. Outcomes are simulated votes."
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: An eligible primary interval lies below the registered margin under the preregistered rule.
+    formalization_delta: >
+      Wait includes misses at 600. This measures time to a hit and incidence together. It does not measure acceleration within a path.
+      Robustness to other schedules and assumptions is reported separately.
+    stands_in_for: G4
+    review_flags:
+      - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
+      - "1,024 starts. Wait fell 88.09 percent (87.05 to 89.13). All 14 stresses cleared 20 percent for exact agreement."
+    status: reproduced
+
+  - id: L83
+    title: Respite after removing the leading target
+    priority: P0
+    milestone: R1-robustness
+    kind: model
+    statement: >
+      In the R1 synchronous reference with 40 people and possession entry, selected removal delays single-target concentration by at least five updates compared with uniform removal.
+    source:
+      - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L18."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
+    assumptions:
+      - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
+      - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
+    depends_on:
+      - claim: L18
+        origin: modeling-convenience
+        role: setup
+        note: "The prior design supplies the contrast and margin. Its data and verdict do not enter the decision."
+      - claim: G6
+        origin: girard
+        role: setup
+        note: "Motivation only. Outcomes are simulated votes."
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: An eligible primary interval lies below the registered margin under the preregistered rule.
+    formalization_delta: >
+      Use all first triggers, including matching random removals. Concentration can fall while hostility persists. The clearance and late-pair comparisons are descriptive.
+      L83 measures the delay to concentration above 80 percent. It models neither belief in guilt nor misrecognition, and cannot test the reconciliation or durable order in G6.
+      Robustness to other schedules and assumptions is reported separately.
+    stands_in_for: G6
+    review_flags:
+      - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
+      - "Exploratory follow-up in eval/models/r1.md. The original target retained concentration after one update in 1,004 of 1,005 spared cases. Removal and clearance waits differed by at least ten updates in 355 of 1,023 starts."
+      - "1,023 triggers. Delay was 24.23 updates (22.15 to 26.31) against random removal and -0.57 against clearing votes. This leaves peace open."
+    status: reproduced
+
+  - id: L84
+    title: Redirection by one surviving accusation
+    priority: P0
+    milestone: R1-robustness
+    kind: model
+    statement: >
+      In the R1 synchronous reference with 40 people and possession entry, the average advantage of being named on the surviving ballot is at least 20 percentage points for the two alternative recipients.
+    source:
+      - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L25."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
+    assumptions:
+      - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
+      - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
+    depends_on:
+      - claim: L25
+        origin: modeling-convenience
+        role: setup
+        note: "The prior design supplies the contrast and margin. Its data and verdict do not enter the decision."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Motivation only. Outcomes are simulated votes."
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: An eligible primary interval lies below the registered margin under the preregistered rule.
+    formalization_delta: >
+      One residual vote is required. Compare two legal alternatives under identical draws. The model assigns no culpability.
+      Robustness to other schedules and assumptions is reported separately.
+    stands_in_for: G5
+    review_flags:
+      - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
+      - "451 starts with one competing vote. Naming advantage 60.09 points (54.81 to 65.36). On the ring the interval fell below 20 points."
+    status: reproduced
+
+  - id: L85
+    title: Selection of the sought object's holder
+    priority: P0
+    milestone: R1-robustness
+    kind: model
+    statement: >
+      In the R1 synchronous reference with 40 people and possession entry, holding the sought object increases first selection by at least ten percentage points both with the residual accusation kept and with it erased.
+    source:
+      - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L38."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
+    assumptions:
+      - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
+      - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
+    depends_on:
+      - claim: L38
+        origin: modeling-convenience
+        role: setup
+        note: "The prior design supplies the contrast and margin. Its data and verdict do not enter the decision."
+      - claim: G3
+        origin: girard
+        role: setup
+        note: "Motivation only. Outcomes are simulated votes."
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: An eligible primary interval lies below the registered margin under the preregistered rule.
+    formalization_delta: >
+      Use E3e eligibility. Exchange X and Y at fixed holder bonuses, model links and desires. Holder bonuses enter prestige in both assignments.
+      Holding X makes a person an obstacle by assumption. A desirer and the holder can propose mutual accusations within a prestige gap of one.
+      The holder need not desire X or serve as a model. Vote copying and first unanimous selection have no direct preference for the holder.
+      L85 measures the resulting targeting advantage under that rule. It leaves G3 open.
+      Robustness to other schedules and assumptions is reported separately.
+    stands_in_for: G3
+    review_flags:
+      - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
+      - "Exploratory follow-up in eval/models/r1.md. At repair, 117 of 447 original holders both wanted X and served as a model to another desirer. Neither candidate wanted X in 168 starts."
+      - "447 starts. Kept 13.42 points (9.81 to 17.04), erased 35.12 (30.06 to 40.18). Both must clear ten. The kept interval crosses ten, leaving L85 unresolved."
+    status: stated
+
+  - id: L86
+    title: Target switches under sanctions
+    priority: P0
+    milestone: R1-robustness
+    kind: model
+    statement: >
+      In the R1 synchronous reference with 40 people and possession entry, given identical invitations, adding the teacher's sanction switches the first exact target on more than five percent of eligible seeds after erasure with withdrawal scheduled.
+    source:
+      - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L78."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
+    assumptions:
+      - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
+      - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
+    depends_on:
+      - claim: L78
+        origin: modeling-convenience
+        role: setup
+        note: "The prior design supplies the contrast and margin. Its data and verdict do not enter the decision."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Motivation only. Outcomes are simulated votes."
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: An eligible primary interval lies below the registered margin under the preregistered rule.
+    formalization_delta: >
+      Use E3h I and D. Count distinct people on joint hits over all eligible seeds. A switch can start before withdrawal. There are no simultaneous conflicting commands.
+      Robustness to other schedules and assumptions is reported separately.
+    stands_in_for: G5
+    review_flags:
+      - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
+      - "264 switches in 447 starts, 59.06 percent (52.83 to 65.01). Two losses and 65 gains are separate. Fixed and combined were sparse."
+    status: reproduced
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -5116,3 +5305,6 @@ changelog:
   - "2026-12-26 v0.2.24 registers E3h and L66 to L81 before implementation or trials. All previous claims unchanged."
   - "2026-12-26 v0.2.24 records 1412 usable E3h starts and 31064 paths. L68, L70, L77, L78 and L80 reproduced. The remaining 11 E3h claims were refuted on the registered grid. All previous claims unchanged."
   - "2026-12-26 v0.2.24 review clarifies withdrawal, remembered rivalry, direct retaliation and invitation followed by possible sanction. Three exploratory E3h analyses leave the registration and all 16 decisions intact."
+  - "2026-12-26 v0.2.25 registers R1 and L82 to L86 before implementation and trials. Earlier claims unchanged."
+  - "2026-12-26 v0.2.25 reports R1. L82, L83, L84 and L86 reproduced. L85 stays stated. No G claim changes."
+  - "2026-12-26 clarifies L83 and L85 and records three exploratory follow-ups. All registered decisions stand."

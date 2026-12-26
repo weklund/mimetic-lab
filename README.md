@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**Next milestone · [R1, Robustness and Replication](eval/models/r1.md)** Four of five [preregistered findings](eval/models/r1-design.md) reproduced in the reference setting. The effect of holding a sought object remains unresolved when an accusation is visible. See the [14 changes in assumptions](eval/models/r1.md#how-far-the-findings-travel). [Milestone #16](https://github.com/weklund/mimetic-lab/milestone/16) · [Research priorities](ROADMAP.md#research-priorities)
+
 **[E3h, When the Object Disappears](eval/models/e3h.md)** After withdrawal, adding sanctions to invitations switched the first unanimous target in 870 of 1,412 trials with the last vote erased and once with it kept. Five of 16 predictions passed. [Three exploratory follow-ups](eval/models/e3h.md#three-exploratory-follow-ups) trace the accuser, the rivals and the pupil. [Registration](eval/models/e3h-design.md) · [Milestone #15](https://github.com/weklund/mimetic-lab/milestone/15)
 
 **[E3g, The Original Model and Double Mediation](eval/models/e3g.md)** Holding the sought object raised unanimous selection by 17.60 to 20.13 percentage points when the last accusation was erased and at most 0.11 points when it survived. None of the 15 claims met the requirement to pass in both contexts. [Registration](eval/models/e3g-design.md) · [Milestone #14](https://github.com/weklund/mimetic-lab/milestone/14)

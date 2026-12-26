@@ -118,6 +118,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E3h. When the Object Disappears](e3h.md) Compare object-dependent rivalry, enduring rivalry, direct retaliation and a teacher who invites imitation and may then accuse the pupil. The [registration](e3h-design.md) distinguishes a change of target from a gain or loss of agreement. After withdrawal, adding sanctions to the same invitations changed the first target in 61.61% of trials with the vote erased and 0.07% with it kept. L68, L70, L77, L78 and L80 passed. [Three exploratory follow-ups](e3h.md#three-exploratory-follow-ups) distinguish direct replies from vengeance by allies, remembered pairs from attraction to a rival and prior prestige from gains in status. The teacher issues no simultaneous conflicting commands.
 
+[R1. Robustness and Replication](r1.md) tests five earlier findings on fresh starts with a second implementation. The [registration](r1-design.md) separates the six primary comparisons from changes to the graph, population size, vote publication, resistance, copying, hostility, decay and endpoint definitions. L82, L83, L84 and L86 reproduced. L85 stays open.
+
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
 ## 8. Differential predictions
@@ -161,6 +163,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-26 links R1 and the tests of L82 through L86.
 - 2026-12-26 links E3h and the registered victim switching comparisons.
 - 2026-12-25 links E3g and the registered mechanism and timing comparisons.
 - 2026-12-25 links E3f and its paired comparisons of three rivalry rules.
