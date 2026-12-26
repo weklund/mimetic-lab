@@ -95,6 +95,10 @@ The H1 proofs cover deterministic decisions. [E2](../eval/models/e2.md) tests sy
 
 [E2c](../eval/models/e2c.md) records the first unanimous target, interruptions and later returns over a finite window in synchronous H3. L12's guarantee concerns the limit under every fair sequential H1 schedule. The E2c counts impose no such permanence requirement.
 
+## Expulsion and the limits of L5
+
+The L5 deletion bounds concern directed accusations immediately after one person leaves. [E3](../eval/models/e3-design.md) checks both bounds on each triggered state, then starts its clock at the next update. Later crisis times and hostile pairs are simulation endpoints outside the Lean proof.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

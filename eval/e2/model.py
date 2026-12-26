@@ -74,7 +74,8 @@ def initialize(n, seed, seeded):
 def prestige(world, models):
     counts = world.bonus.copy()
     for m in models:
-        counts[m] += 1
+        if m != NONE:
+            counts[m] += 1
     return counts
 
 
@@ -91,8 +92,11 @@ def weighted(weights, u):
 def rivalry(world, state, rank, rules, draws, *, require_shared=False):
     proposals = [set() for _ in state.targets]
     for i, obj in enumerate(state.desires):
+        # In E3 a departed actor has no desire and leaves objects unheld.
+        if obj == NONE:
+            continue
         holder = world.holders[obj]
-        if i == holder or (rules.tau is not None and abs(rank[i] - rank[holder]) > rules.tau):
+        if holder == NONE or i == holder or (rules.tau is not None and abs(rank[i] - rank[holder]) > rules.tau):
             continue
         # E2b gates both proposals on the same old-state desire match.
         if require_shared and state.desires[holder] != obj:
@@ -122,16 +126,16 @@ def advance(world, old, rules, draws, *, require_shared=False):
     if not rules.seeded:
         rank = prestige(world, old.models)
         for i, adj in enumerate(world.neighbors):
-            if draws[i][0] < rules.mu:
+            if adj and draws[i][0] < rules.mu:
                 weights = {j: (1 + rank[j]) ** rules.beta for j in adj}
                 models[i] = weighted(weights, draws[i][1])
-            if draws[i][2] < rules.alpha:
+            if old.models[i] != NONE and draws[i][2] < rules.alpha:
                 desires[i] = old.desires[old.models[i]]
         choices = rivalry(world, old, rank, rules, draws, require_shared=require_shared)
 
     targets = []
     for i, adj in enumerate(world.neighbors):
-        modeled = old.targets[old.models[i]]
+        modeled = old.targets[old.models[i]] if old.models[i] != NONE else NONE
         choice = choices[i]
         if draws[i][6] < rules.mediation and modeled not in (NONE, i):
             choice = modeled
