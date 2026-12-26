@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.26 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.27 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -193,6 +193,14 @@ milestones:
       Prove the negative control, test six registered contrasts across six rules,
       report counterfactuals and sensitivities, and verify every block by replay.
       No positive finding is required. The wider comparison in issue 66 stays open.
+  C2-bystanders:
+    target: L93
+    needs: [L92, L93, L94, L95, L96, L97, L98, L99, L100]
+    next: [G4, G5]
+    done_when: >
+      Score all nine predictions, archive private and public sequences and
+      sensitivities, check the information update and replay every world.
+      A positive result is optional. Leave recovery in issue 66.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -5390,6 +5398,276 @@ claims:
       - "All three differences are 19.50 points (18.55 to 20.45). They equal L88 block by block. The three diagnostics separate specified rules without adding independent replications."
     status: reproduced
 
+  - id: L92
+    title: Can source memory separate rivalry from familiarity?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      In M and F separately, the guide by blockage interaction on A's vote share is at least five points larger for the goal than for unrelated instruction.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      Either rule falls below five points.
+    formalization_delta: >
+      F can reproduce the blocked goal response through attention alone. The comparison asks whether the same diagnostic survives both rules.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
+  - id: L93
+    title: Can private hostility and public conformity share every public path?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      At the default imposed accusation of A, M and K agree within 1e-10 on each path probability and mean private inclination toward A is at least ten points higher in M.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      A larger discrepancy or a private gap below ten points.
+    formalization_delta: >
+      The equations can put the same pressure in private or public choice. A private measure is available to the simulator.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
+  - id: L94
+    title: Can a shared act coordinate side taking?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      In Q the A versus C violator gap in A votes expands more under common recognition than individual recognition by at least ten points when split cost rises from one to four.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      The three-way contrast falls below ten points.
+    formalization_delta: >
+      A shared rule coordinates choices through fixed expectations despite protection of A. This tests a lab rule with no upgrade of O13.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
+  - id: L95
+    title: Does a rising challenger attract more accusations than a pupil?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      In S an independent rank gain for A increases A's vote share by at least fifteen points relative to copying without a gain.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      The contrast falls below fifteen points.
+    formalization_delta: >
+      A challenger threatens incumbents. Status change is imposed and copying without a gain is inert.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
+  - id: L96
+    title: Does expected retaliation magnify protection?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      In the alliance rule the gap in A votes for protecting C versus A grows by at least twenty points as retaliation cost rises from .5 to two.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      The change in the protection gap falls below twenty points.
+    formalization_delta: >
+      The ally faces fixed retaliation costs and can abstain. Coalition formation and realized punishment are omitted.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
+  - id: L97
+    title: Can the crowd change public decisions alone?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      In K the A versus C random majority gap in A votes is at least twenty-five points larger when named than secret. The corresponding private contrast is zero within 1e-10 in probability units.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      The public contrast falls below twenty-five points or the private discrepancy exceeds tolerance.
+    formalization_delta: >
+      Named dissent attracts public pressure. The absence of a private pathway is built in.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
+  - id: L98
+    title: Do independent witnesses move private confidence more than copies?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      In I with secret votes the witness A versus C gap in mean private inclination is at least twenty points larger with independent reports than with copies.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      The private contrast falls below twenty points.
+    formalization_delta: >
+      The observer knows report dependence and infers from predecessors under a specified signal model. A cascade is not required.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
+  - id: L99
+    title: Does publication increase three-vote agreement?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      Following the imposed A opening, sequential exposure raises A's chance of reaching three votes by at least five points over simultaneous choices in M, K and I separately.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order versus simultaneously with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      Any one of the three gains falls below five points.
+    formalization_delta: >
+      Compare visibility schedules on a four-person panel. Three votes are short of G4 unanimity and do not require agreement by B.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
+  - id: L100
+    title: Does an initiator's source history travel through publication?
+    priority: P0
+    milestone: C2-bystanders
+    kind: model
+    statement: >
+      Under bystander rule M, when B publishes the C1 M choice, A's vote share rises at least five points when B learned from A instead of C.
+    source:
+      - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+    assumptions:
+      - "Four bystanders vote once in order with abstention. Mix the three openings under the spontaneous bridge. Enumerate all signals and paths at unit gain."
+      - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. No community unanimity or crisis is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common noisy three-way choice with separate private and public shifts."
+    counterexample: >
+      The unconditional bridge difference falls below five points.
+    formalization_delta: >
+      Transmission passes only through the published choice. Publication is assumed even though C1 measured private nominations. Keep all silences.
+    stands_in_for: G4
+    review_flags:
+      - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -5481,3 +5759,4 @@ changelog:
   - "2026-12-26 v0.2.26 registers C1 and L87 to L91 before implementation or trials. All earlier claims stand."
   - "2026-12-26 v0.2.26 reports C1. L87 proved in Lean. L88 to L91 reproduced on the registered model. G1 to G7 remain open."
   - "2026-12-26 clarifies the private outcome and the limits of the attention rules. All C1 decisions stand."
+  - "2026-12-26 v0.2.27 registers C2 and L92 to L100 before implementation or trials. All prior claims stand."

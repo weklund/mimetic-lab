@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [C1, The Model as Obstacle](eval/models/c1.md)** Four of six rules gave identical private nominations in the [registered](eval/models/c1-design.md) primary comparison. Three additional controls separated those rules. [Lean proof](lean/SackTheorem/SourceControl.lean) · [Milestone #17](https://github.com/weklund/mimetic-lab/milestone/17) · [Village questions](ROADMAP.md#the-village-research-track)
+**Next milestone · [C2, Why Bystanders Join](eval/models/c2-design.md)** The same opening accusation can lead to different private judgments and identical public actions. [Milestone #18](https://github.com/weklund/mimetic-lab/milestone/18)
+
+**[C1, The Model as Obstacle](eval/models/c1.md)** Four of six rules gave identical private nominations in the [registered](eval/models/c1-design.md) primary comparison. Three additional controls separated those rules. [Lean proof](lean/SackTheorem/SourceControl.lean) · [Milestone #17](https://github.com/weklund/mimetic-lab/milestone/17) · [Village questions](ROADMAP.md#the-village-research-track)
 
 **[R1, Robustness and Replication](eval/models/r1.md)** Four of five [preregistered findings](eval/models/r1-design.md) reproduced in the reference setting. The effect of holding a sought object remains unresolved when an accusation is visible. See the [14 changes in assumptions](eval/models/r1.md#how-far-the-findings-travel). [Milestone #16](https://github.com/weklund/mimetic-lab/milestone/16) · [Research priorities](ROADMAP.md#research-priorities)
 
