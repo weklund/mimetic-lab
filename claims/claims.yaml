@@ -6703,7 +6703,7 @@ claims:
     counterexample: >
       The simultaneous upper bound is below the stated minimum.
     formalization_delta: >
-      Averaging over five chosen laws can mask opposite effects. Full memory also raises the largest visible lead.
+      Averaging over five chosen laws can mask opposite effects. Full memory changes visibility and raises the maximum lead from four to eleven. Pressure extrapolates beyond the four calibration doses without a cap.
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
@@ -6735,7 +6735,7 @@ claims:
     counterexample: >
       The simultaneous upper bound is below the stated minimum.
     formalization_delta: >
-      Fading changes both the weight of old positions and the maximum lead.
+      Both arms see eleven positions. Full memory replaces fading weights with equal weights, raising the maximum lead from about 4.57 to eleven. Pressure extrapolates beyond four without a cap.
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
@@ -6767,7 +6767,7 @@ claims:
     counterexample: >
       The simultaneous upper bound is below the stated minimum.
     formalization_delta: >
-      This combines more opportunities and fresh signals. It compares standing positions at fixed times.
+      Comparing update 240 with the freeze at update 12 combines revision with 228 extra turns and fresh signals. It cannot isolate revision alone.
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
@@ -6927,7 +6927,7 @@ claims:
     counterexample: >
       The simultaneous upper bound is below the stated minimum.
     formalization_delta: >
-      The two coalitions are assigned. The experiment omits their origins.
+      The two coalitions are assigned. The experiment omits their origins. Full memory also raises the available lead from four to eleven under the same uncapped extrapolation as L131.
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
@@ -6959,7 +6959,7 @@ claims:
     counterexample: >
       The simultaneous upper bound is below the stated minimum.
     formalization_delta: >
-      This rescales the same five laws, retaining the threshold at three. Realized doses still differ.
+      This rescales the same five laws, retaining the threshold at three. Hits become rare in both arms. The comparison tests a five-point gain at this scale and leaves smaller effects open.
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
@@ -6991,7 +6991,7 @@ claims:
     counterexample: >
       The simultaneous upper bound is below the stated minimum.
     formalization_delta: >
-      This joint event includes redirection. Failed recruitment here involves no killing or expulsion.
+      The lab defines failure by the loss of two supporters before unanimity. This joint event includes redirection. It involves no killing or expulsion and supplies no textual ranking of return and redirection.
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
@@ -7103,3 +7103,4 @@ changelog:
   - "2026-12-26 v0.2.30 records the L120 design failure and C3c scope after review. Registered statements and decisions unchanged."
   - "2026-12-26 v0.2.31 registers C3d and L130 through L140 before implementation, proof and trials. Earlier claims unchanged."
   - "2026-12-26 v0.2.31 reports C3d. L130 proved in Lean. L131 to L138 and L140 reproduced. L139 refuted. Earlier claims unchanged."
+  - "2026-12-26 clarifies visibility, available pressure, revision and the lab definition of failed recruitment after C3d review. Registered decisions unchanged."

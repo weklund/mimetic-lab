@@ -70,7 +70,7 @@ The primary contrast is concentrated in R and V. U barely changes and T has few 
 | V | 8,192 | 129 | 129 | 8,192 | 28 | 8,192 | 6,809 | 2,729 |
 | T | 526 | 2 | 2 | 497 | 497 | 0 | 346 | 73 |
 
-All counts here and below refer to 8,192 full-memory primary groups per rule. The first hit broke within twelve further updates in 6,053 of 8,018 eligible R groups and 28 of 8,192 eligible V groups. Those 28 all later sustained agreement. Late first hits lack a complete follow-up round.
+Each row in this table and the failed-coalition table follows 8,192 full-memory groups with one initial supporter. The first hit broke within twelve further updates in 6,053 of 8,018 eligible R groups and 28 of 8,192 eligible V groups. Those 28 all later sustained agreement. Late first hits lack a complete follow-up round. In this model the group takes no collective action at unanimity. People keep casting noisy ballots. Breaks after agreement are a consequence of that choice and carry no prediction about Girard’s account of what follows unanimity.
 
 An accelerating finish requires the first target to reach four supporters to win, taking fewer updates to go from eight to twelve than from four to eight. V achieved this in 2,729 of 8,192 groups and R in 1,078. Among groups finishing on the first side to four the denominators are 6,809 and 6,368 respectively. A steady sweep can miss this test. [L119](c3c.md) measured increases across three blocks of new voters. The two results concern different events.
 
@@ -84,11 +84,11 @@ An accelerating finish requires the first target to reach four supporters to win
 | V | 70 | 67 | 3 | 0 | 5,011 | 3,181 | 6,324 |
 | T | 8,086 | 315 | 111 | 7,660 | 278 | 248 | 8,192 |
 
-The first side to eight supporters fell to six or fewer before any hit in 27,230 of 40,960 observations. Of those failures 3,647 later converged on that side, 1,191 on the other, and 22,392 never reached unanimity. L140 counts both kinds of recovery over **all** observations, giving 4,838 of 40,960. V almost always avoided this particular failure. R supplied 2,908 of the recoveries. The last three columns cover all groups. Switching means someone named both targets during the path, even across abstentions.
+We define a failed coalition as the first side to eight supporters falling to six or fewer before any hit. Pooling the five primary full-memory rules gives 27,230 failures in 40,960 observations (5 × 8,192). Of those failures 3,647 later converged on that side, 1,191 on the other, and 22,392 never reached unanimity. L140 counts both kinds of recovery over **all** observations, giving 4,838 of 40,960. V almost always avoided this particular failure. R supplied 2,908 of the recoveries. The last three columns cover all groups. Switching means someone named both targets during the path, even across abstentions.
 
 ## Which result survives a different scale?
 
-The split opening assigns five votes to each side and two blanks. The wide setting restores the single opening and changes calibration. These are hit probabilities.
+The split opening assigns five votes to each side and two blanks. The wide setting restores the single opening and changes calibration. Each cell below gives the hit rate in 8,192 groups.
 
 | Rule | Split rolling | Split fading | Split full | Wide rolling | Wide fading | Wide full |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -98,13 +98,13 @@ The split opening assigns five votes to each side and two blanks. The wide setti
 | V | 5.83% | 5.59% | 100.00% | 0.02% | 0.01% | 0.63% |
 | T | 2.87% | 0.95% | 5.64% | 0.73% | 0.46% | 1.81% |
 
-Splitting the opening leaves the mean contrast nearly intact. Under wide calibration, full memory yields just 576 hits against 206 for rolling across 40,960 observations each. L139's upper bound of 4.73 points is below five. The interval includes zero. We can rule out the registered minimum under this design while leaving the sign unresolved.
+Splitting the opening leaves the mean contrast nearly intact. Under wide calibration, full memory yields 576 hits in 40,960 observations (1.41%) and rolling yields 206 in 40,960 (0.50%), pooling five rules per arm. Hits are rare across both arms. Even the highest observed full-memory rate is only 1.81%. L139's upper bound of 4.73 points is below five. The interval includes zero. We can rule out the registered minimum under this design while leaving the sign unresolved.
 
-**Why the scale matters.** The original calibration sets root mean square pressure to two over leads one to four. A rolling panel cannot exceed four. Full memory can reach eleven. Extending the same quadratic curve to eleven gives a pressure of 25.72 on a private input of magnitude one. Matching strength over one to eleven lowers that pressure to 4.01. It also weakens responses at smaller leads in both arms. Wide calibration changes the scale throughout the path, so this comparison alone cannot isolate the effect of the largest doses.
+**Why the scale matters.** L131, L132 and L138 change visibility and the total weight a crowd can exert together. The largest possible lead is four for rolling, about 4.57 for fading and eleven for full memory. The accumulated weight could itself drive recruitment. The original calibration sets root mean square pressure to two over leads one to four. A rolling panel cannot exceed four. Full memory can reach eleven. Extending the same quadratic curve to eleven gives a pressure of 25.72 on a private input of magnitude one. Matching strength over one to eleven lowers that pressure to 4.01. It also weakens responses at smaller leads in both arms. Wide calibration changes the scale throughout the path, so this comparison alone cannot isolate the effect of the largest doses.
 
 ### Exploratory calculation after scoring
 
-[Conditional survival](../c3d/survival.csv) helps explain persistence. Given unanimity and the latent side, every next actor sees eleven supporters for as long as unanimity holds. Let p be the probability of choosing that side, averaging the two possible fresh private signals conditional on the latent side. The probability of surviving the next round is exactly p¹². The endpoints below give the cases of opposed and aligned latent sides. They are conditional probabilities, separate from the Monte Carlo intervals.
+[Conditional survival](../c3d/survival.csv) helps explain persistence. The calculation here applies only to **full memory**. At unanimity every next actor sees eleven supporters for as long as unanimity holds. Rolling memory would expose four, and fading memory would give the eleven a combined weight of about 4.57. Let p be the probability of choosing the unanimous side, averaging the two possible fresh private signals conditional on the latent side. The probability of surviving the next round is exactly p¹². The endpoints below give the cases of opposed and aligned latent sides. They are conditional probabilities, separate from the Monte Carlo intervals.
 
 | Rule and scale | Pressure at eleven | Hold for another round if opposed | If aligned |
 | --- | ---: | ---: | ---: |
@@ -113,7 +113,7 @@ Splitting the opening leaves the mean contrast nearly intact. Under wide calibra
 | Linear, wide | 3.24 | 0.053% | 0.206% |
 | Convex, wide | 4.01 | 0.245% | 0.742% |
 
-This calculation starts at unanimity. It cannot explain how often a group first gets there. A useful next comparison would hold the available pressure range fixed while changing which positions are visible, then vary how often people can revise while holding the signal budget fixed.
+This calculation starts at unanimity. It cannot explain how often a group first gets there. To separate visibility from accumulated weight, a next comparison could vary which positions are visible at a fixed pressure range, then change the pressure range at fixed visibility. A separate test could vary how often people can revise while holding the signal budget fixed.
 
 ## Scope and replay
 

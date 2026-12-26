@@ -49,7 +49,7 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [registration](eval/models/c3d-design.md) lets the same twelve people revise their choices. When does a remembered lead sustain itself? Compare three kinds of memory and five response rules. Separate the deterministic theorem from noisy ballots.
 
-[Results](eval/models/c3d.md) and [the proof](lean/SackTheorem/AccumulatingCrowd.lean) distinguish reaching unanimity from keeping it. Under the linear rule with full memory 98.28% ever agreed and 15.76% agreed at the end. Across five rules the gain over rolling memory fell from 41.96 to 0.90 percentage points after rescaling. L139 failed. A question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is how much remembering more people matters when the range of pressure stays fixed.
+[Results](eval/models/c3d.md) and [the proof](lean/SackTheorem/AccumulatingCrowd.lean) distinguish reaching unanimity from keeping it. Under the linear rule with full memory 98.28% ever agreed and 15.76% agreed at the end. Across five rules the gain over rolling memory fell from 41.96 to 0.90 percentage points after rescaling. L139 failed. A question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is how to separate visibility from accumulated weight by varying each independently.
 
 **[C3c, The Shape of the Snowball](https://github.com/weklund/mimetic-lab/milestone/21)**
 
