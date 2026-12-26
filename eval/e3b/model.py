@@ -1,4 +1,4 @@
-"""E3b branches at the first eligible E3 trigger, preserving original actor IDs."""
+"""E3b branches only if the first E3 trigger has a competing vote, preserving original actor IDs."""
 
 from dataclasses import asdict
 from itertools import product

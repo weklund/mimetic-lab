@@ -2415,6 +2415,7 @@ claims:
       Every required comparison must also pass the paired sign test.
     source:
       - "Registration eval/models/e3b-design.md. The exploratory holdout analysis in eval/models/e3.md motivated the test."
+      - "Preregistration ef0eb2b. Report eval/models/e3b.md. Simulation and scoring in eval/e3b/model.py and eval/e3b/score.py. Evidence eval/e3b/trials.jsonl.gz, eval/e3b/outcomes.csv and eval/e3b/results.json."
     assumptions:
       - "Synchronous H3 at N = 40. Seeds 4000 through 4599, possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by 600 with one competing vote. Hold state and indexed draws fixed. Cross removal or clearing with retaining or erasing the vote. Follow for 100 updates."
@@ -2437,7 +2438,8 @@ claims:
     stands_in_for: G6
     review_flags:
       - "Preregistered. Include ties in means and exclude them from the sign tail. Conditional on a surviving competing vote. No retuning or pooling."
-    status: stated
+      - "Three of four passed. Possession rivalry with squared copying added 0.74 other pairs on average and missed both criteria. The other cells added 16.00 to 19.44."
+    status: refuted
 
   - id: L22
     title: One accusation speeds single-target concentration
@@ -2451,6 +2453,7 @@ claims:
       Every required comparison must also pass the paired sign test.
     source:
       - "Registration eval/models/e3b-design.md. The exploratory holdout analysis in eval/models/e3.md motivated the test."
+      - "Preregistration ef0eb2b. Report eval/models/e3b.md. Simulation and scoring in eval/e3b/model.py and eval/e3b/score.py. Evidence eval/e3b/trials.jsonl.gz, eval/e3b/outcomes.csv and eval/e3b/results.json."
     assumptions:
       - "Synchronous H3 at N = 40. Seeds 4000 through 4599, possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by 600 with one competing vote. Hold state and indexed draws fixed. Cross removal or clearing with retaining or erasing the vote. Follow for 100 updates."
@@ -2473,7 +2476,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Preregistered. Include ties in means and exclude them from the sign tail. Conditional on a surviving competing vote. No retuning or pooling."
-    status: stated
+      - "Three of four passed. Possession rivalry with squared copying cut the wait by 3.42 rounds and missed both criteria. Other reductions ranged from 17.55 to 32.55 rounds."
+    status: refuted
 
   - id: L23
     title: One accusation increases returns to exact agreement
@@ -2487,6 +2491,7 @@ claims:
       Every required comparison must also pass the paired sign test.
     source:
       - "Registration eval/models/e3b-design.md. The exploratory holdout analysis in eval/models/e3.md motivated the test."
+      - "Preregistration ef0eb2b. Report eval/models/e3b.md. Simulation and scoring in eval/e3b/model.py and eval/e3b/score.py. Evidence eval/e3b/trials.jsonl.gz, eval/e3b/outcomes.csv and eval/e3b/results.json."
     assumptions:
       - "Synchronous H3 at N = 40. Seeds 4000 through 4599, possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by 600 with one competing vote. Hold state and indexed draws fixed. Cross removal or clearing with retaining or erasing the vote. Follow for 100 updates."
@@ -2510,7 +2515,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Preregistered. Include ties in means and exclude them from the sign tail. Conditional on a surviving competing vote. No retuning or pooling."
-    status: stated
+      - "Two of four passed. The linear gains were 36.51 and 38.26 percentage points. The squared gains were zero and 5.77 points. Both fell short."
+    status: refuted
 
   - id: L24
     title: A surviving accusation reduces the delay from departure
@@ -2524,6 +2530,7 @@ claims:
       Every required comparison must also pass the paired sign test.
     source:
       - "Registration eval/models/e3b-design.md. The exploratory holdout analysis in eval/models/e3.md motivated the test."
+      - "Preregistration ef0eb2b. Report eval/models/e3b.md. Simulation and scoring in eval/e3b/model.py and eval/e3b/score.py. Evidence eval/e3b/trials.jsonl.gz, eval/e3b/outcomes.csv and eval/e3b/results.json."
     assumptions:
       - "Synchronous H3 at N = 40. Seeds 4000 through 4599, possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by 600 with one competing vote. Hold state and indexed draws fixed. Cross removal or clearing with retaining or erasing the vote. Follow for 100 updates."
@@ -2548,7 +2555,8 @@ claims:
     stands_in_for: G6
     review_flags:
       - "Preregistered. Include ties in means and exclude them from the sign tail. Conditional on a surviving competing vote. No retuning or pooling."
-    status: stated
+      - "Both linear tests passed. The interaction was 36.71 rounds for possession and 22.01 for shared desire. In each, removal delayed concentration with the competing vote erased and hastened it with that vote kept. The reversal is descriptive."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -2615,3 +2623,4 @@ changelog:
   - "2026-12-25 v0.2.17 records 1,515 eligible E3 triggers in 1,600 starts. L18 reproduced. L19 and L20 refuted on this grid. No earlier claim or contract verdict changed."
   - "2026-12-25 PR #57 review distinguishes single-target concentration from diffuse crisis. The post hoc E3 holdout audit separates 202 abstentions from 290 other accusations. No registered statement or verdict changed."
   - "2026-12-25 v0.2.18 registers E3b and L21 to L24 before any E3b runs. No earlier claim changes."
+  - "2026-12-25 v0.2.18 records the E3b replay of 2,400 starts and 951 matched sets of four branches. L21 to L23 refuted on this grid. L24 reproduced under both linear rules. All earlier claims and contract verdicts are unchanged."

@@ -104,6 +104,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E3. Does expulsion restore peace?](e3.md) Use the [registered branches](e3-design.md) at the first adaptive trigger. Selected removal delayed single-target concentration compared with random removal (L18). Late hostility beyond passive decay (L19) and the extra delay over clearing accusations (L20) failed the all-cell requirement. The [deletion control](side-taking.md#expulsion-control), new and renewed survivor pairs and the separate policy of repeated removal distinguish immediate counts from later outcomes.
 
+[E3b. The Last Accusation](e3b.md) Cross removal and clearing with keeping or erasing the final competing vote when the first E3 trigger leaves such a vote. The [registration](e3b-design.md) fixes eligibility at the first trigger, even when this excludes a start. L24 passed under both linear rules. L21 to L23 fell short on the full grid. Counts of hostile pairs, single-target concentration and exact agreement measure different outcomes.
+
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
 ## 8. Differential predictions
@@ -147,6 +149,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-25 links the E3b intervention, replay and conditional findings.
 - 2026-12-25 links E3, its intervention controls and the three results after the first adaptive trigger.
 - 2026-12-25 links the E2c registration and separates selection, continuity and replacement before expulsion.
 - 2026-12-25 documents the E2b shared-desire switch and the separate waiting time and recruitment tests.
