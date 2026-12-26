@@ -1,4 +1,4 @@
-"""Deterministic experiment archives shared by E2b through E3e."""
+"""Deterministic experiment archives shared by E2b through E3f."""
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor

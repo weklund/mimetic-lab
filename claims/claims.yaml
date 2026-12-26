@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.21 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.22 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -153,6 +153,14 @@ milestones:
       Register and replay 3,200 starts, with the surviving accusation
       kept and erased. Publish selection, intervention coverage,
       first exact identities, all 12 decisions and the label control.
+  E3f-rivalry:
+    target: L45
+    needs: [L43, L44, L45, L46, L47, L48, L49, L50]
+    next: [G3, G4, G5]
+    done_when: >
+      Register and replay 3,200 starts, with three nested rivalry rules
+      after removal. Publish selection and opportunity counts, first
+      exact identities and all 16 paired decisions in both contexts.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -3283,6 +3291,366 @@ claims:
       - "Kept +1.2391 and erased +1.8950 percentage points over 1372 starts per context. Both direction tests passed but both effects missed the two-point minimum. At +20 the mean vote-share gaps were 1.13 and 1.85 points, descriptive only."
     status: refuted
 
+  - id: L43
+    title: Holding the sought object under possession
+    priority: P0
+    milestone: E3f-rivalry
+    kind: model
+    statement: >
+      Under possession, holding X instead of Y increases first exact selection by at least ten percentage points.
+      Require this margin and the direction test with the competing accusation kept and erased separately.
+    source:
+      - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
+      - "First exact target by +100. Include misses and inactive starts. At least 40 usable seeds per context or remain stated. Mean includes ties. Exact one-sided sign tail excluding ties at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "The rule supplies a probability of hostility conditional on eligibility. We vary which pairs qualify."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility. Objects can remain salient."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only target identity is measured. The experiment supplies no mark or guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      P requires a distinct living holder close in prestige. Swap holdings at fixed bonuses. The number of external desirers may change by one.
+      This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
+    stands_in_for: G5
+    review_flags:
+      - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
+      - "Kept +10.9342 and erased +29.6178 percentage points across 1413 starts per context. Both margins and both direction tests passed."
+    status: reproduced
+
+  - id: L44
+    title: Holding the sought object under shared desire
+    priority: P0
+    milestone: E3f-rivalry
+    kind: model
+    statement: >
+      Under shared desire, holding X instead of Y increases first exact selection by at least ten percentage points.
+      Require this margin and the direction test with the competing accusation kept and erased separately.
+    source:
+      - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
+      - "First exact target by +100. Include misses and inactive starts. At least 40 usable seeds per context or remain stated. Mean includes ties. Exact one-sided sign tail excluding ties at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "The rule supplies a probability of hostility conditional on eligibility. We vary which pairs qualify."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility. Objects can remain salient."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only target identity is measured. The experiment supplies no mark or guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      S additionally requires that the holder wants the same object. Swap holdings at fixed bonuses. The number of external desirers may change by one.
+      This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
+    stands_in_for: G5
+    review_flags:
+      - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
+      - "Kept +6.6171 and erased +30.2548 percentage points across 1413 starts per context. The kept effect missed ten points despite a clear direction."
+    status: refuted
+
+  - id: L45
+    title: Holding the sought object under mimetic rivalry
+    priority: P0
+    milestone: E3f-rivalry
+    kind: model
+    statement: >
+      Under mimetic rivalry, holding X instead of Y increases first exact selection by at least ten percentage points.
+      Require this margin and the direction test with the competing accusation kept and erased separately.
+    source:
+      - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
+      - "First exact target by +100. Include misses and inactive starts. At least 40 usable seeds per context or remain stated. Mean includes ties. Exact one-sided sign tail excluding ties at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "The rule supplies a probability of hostility conditional on eligibility. We vary which pairs qualify."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility. Objects can remain salient."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only target identity is measured. The experiment supplies no mark or guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      M requires shared desire and a current model link from desirer to holder. It does not establish the origin of desire. Swap holdings at fixed bonuses. The number of external desirers may change by one.
+      This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
+    stands_in_for: G5
+    review_flags:
+      - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
+      - "Kept +0.1415 and erased +19.9222 percentage points across 1413 starts per context. Kept had only four positive and no negative pairs. Erased passed both criteria."
+    status: refuted
+
+  - id: L46
+    title: Early proposals under possession
+    priority: P0
+    milestone: E3f-rivalry
+    kind: model
+    statement: >
+      Under possession, allowing rivalry over X in the first five updates increases its holder's first exact selection by at least five percentage points.
+      Require this margin and the direction test with the competing accusation kept and erased separately.
+    source:
+      - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
+      - "First exact target by +100. Include misses and inactive starts. At least 40 usable seeds per context or remain stated. Mean includes ties. Exact one-sided sign tail excluding ties at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "The rule supplies a probability of hostility conditional on eligibility. We vary which pairs qualify."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility. Objects can remain salient."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only target identity is measured. The experiment supplies no mark or guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      P requires a distinct living holder close in prestige. Compare with suppressing both proposal directions for X only in those updates.
+      This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
+    stands_in_for: G5
+    review_flags:
+      - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
+      - "Kept +10.8634 and erased +26.1146 percentage points across 1413 starts per context. Early proposals cleared five points in both contexts."
+    status: reproduced
+
+  - id: L47
+    title: Early proposals under shared desire
+    priority: P0
+    milestone: E3f-rivalry
+    kind: model
+    statement: >
+      Under shared desire, allowing rivalry over X in the first five updates increases its holder's first exact selection by at least five percentage points.
+      Require this margin and the direction test with the competing accusation kept and erased separately.
+    source:
+      - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
+      - "First exact target by +100. Include misses and inactive starts. At least 40 usable seeds per context or remain stated. Mean includes ties. Exact one-sided sign tail excluding ties at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "The rule supplies a probability of hostility conditional on eligibility. We vary which pairs qualify."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility. Objects can remain salient."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only target identity is measured. The experiment supplies no mark or guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      S additionally requires that the holder wants the same object. Compare with suppressing both proposal directions for X only in those updates.
+      This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
+    stands_in_for: G5
+    review_flags:
+      - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
+      - "Kept +6.6879 and erased +6.2987 percentage points across 1413 starts per context. Early proposals cleared five points in both contexts even though L44 missed its kept margin."
+    status: reproduced
+
+  - id: L48
+    title: Early proposals under mimetic rivalry
+    priority: P0
+    milestone: E3f-rivalry
+    kind: model
+    statement: >
+      Under mimetic rivalry, allowing rivalry over X in the first five updates increases its holder's first exact selection by at least five percentage points.
+      Require this margin and the direction test with the competing accusation kept and erased separately.
+    source:
+      - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
+      - "First exact target by +100. Include misses and inactive starts. At least 40 usable seeds per context or remain stated. Mean includes ties. Exact one-sided sign tail excluding ties at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "The rule supplies a probability of hostility conditional on eligibility. We vary which pairs qualify."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility. Objects can remain salient."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only target identity is measured. The experiment supplies no mark or guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      M requires shared desire and a current model link from desirer to holder. It does not establish the origin of desire. Compare with suppressing both proposal directions for X only in those updates.
+      This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
+    stands_in_for: G5
+    review_flags:
+      - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
+      - "Kept +0.1415 and erased +1.5570 percentage points across 1413 starts per context. Both margins failed. Only erased passed the direction test. Early X opportunities occurred in 609 of 2826 assignments."
+    status: refuted
+
+  - id: L49
+    title: Reduction when requiring shared desire
+    priority: P0
+    milestone: E3f-rivalry
+    kind: model
+    statement: >
+      Moving from possession to shared desire reduces the first exact selection advantage of holding X over Y by at least two percentage points.
+      Require this margin and the direction test with the competing accusation kept and erased separately.
+    source:
+      - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
+      - "First exact target by +100. Include misses and inactive starts. At least 40 usable seeds per context or remain stated. Mean includes ties. Exact one-sided sign tail excluding ties at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "The rule supplies a probability of hostility conditional on eligibility. We vary which pairs qualify."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility. Objects can remain salient."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only target identity is measured. The experiment supplies no mark or guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      P requires a distinct living holder close in prestige. S additionally requires that the holder wants the same object. Subtract the two within-seed holding contrasts. The rule changes for all objects.
+      This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
+    stands_in_for: G5
+    review_flags:
+      - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
+      - "Kept +4.3171 and erased -0.6369 percentage points across 1413 starts per context. The paired drop cleared two points only with the vote kept. The effect reversed sign with the vote erased."
+    status: refuted
+
+  - id: L50
+    title: Reduction when requiring mimetic rivalry
+    priority: P0
+    milestone: E3f-rivalry
+    kind: model
+    statement: >
+      Moving from shared desire to mimetic rivalry reduces the first exact selection advantage of holding X over Y by at least two percentage points.
+      Require this margin and the direction test with the competing accusation kept and erased separately.
+    source:
+      - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
+      - "First exact target by +100. Include misses and inactive starts. At least 40 usable seeds per context or remain stated. Mean includes ties. Exact one-sided sign tail excluding ties at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "The rule supplies a probability of hostility conditional on eligibility. We vary which pairs qualify."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility. Objects can remain salient."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Only target identity is measured. The experiment supplies no mark or guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, either context fails its margin or direction test.
+    formalization_delta: >
+      S additionally requires that the holder wants the same object. M requires shared desire and a current model link from desirer to holder. It does not establish the origin of desire. Subtract the two within-seed holding contrasts. The rule changes for all objects.
+      This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
+    stands_in_for: G5
+    review_flags:
+      - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
+      - "Kept +6.4756 and erased +10.3326 percentage points across 1413 starts per context. Adding a direct model link reduced the holding effect in both contexts. Exposure also changed."
+    status: reproduced
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -3359,3 +3727,6 @@ changelog:
   - "2026-12-25 v0.2.21 registers E3e and L37 to L42 before implementation and trials. No prior claim changes."
   - "2026-12-25 v0.2.21 records E3e, 1,372 usable starts and 36,488 paths. L38 to L41 reproduced. L37 and L42 refuted on the registered grid. All earlier claims and contract verdicts unchanged."
   - "2026-12-25 v0.2.21 review connects L38 to L40 with G3 and G4, narrows the protection reading of L41 and L42, and adds two exploratory tables to eval/models/e3e.md. Verdicts unchanged."
+  - "2026-12-25 v0.2.22 registers E3f and L43 to L50 before implementation or trials. All previous claims unchanged."
+  - "2026-12-25 v0.2.22 records 1413 E3f starts with 33912 paths. L43, L46, L47 and L50 reproduced. L44, L45, L48 and L49 refuted on the registered grid. Prior claims and contract verdicts unchanged."
+  - "2026-12-25 v0.2.22 review clarifies the scope of M in L43 to L50. Two exploratory replays in eval/models/e3f.md track desire sources and first accusations. Decisions unchanged."

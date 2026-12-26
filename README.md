@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [E3e, The Object of Desire](eval/models/e3e.md)** In 1,372 matched starts, acquiring the sought object increased the chance of becoming the first unanimous target by 11.88 percentage points with the competing accusation kept and 30.83 points with it erased. Receiving an unwanted object changed selection by less than a quarter of a point. The network transfer passed both tests. Temporary protection fell short of the two-point minimum. [Preregistration](eval/models/e3e-design.md) · [Milestone #12](https://github.com/weklund/mimetic-lab/milestone/12) · [Replay](eval/models/e3e.md#reproduction).
+**Next milestone · [E3f, The Model Becomes the Obstacle](eval/models/e3f.md)** Adding a direct model link to the shared-desire requirement reduced the effect of holding the sought object on unanimous selection by 6.48 percentage points with a surviving accusation and 10.33 without it. Requiring shared desire alone reduced it only with the accusation kept. [Registration](eval/models/e3f-design.md) · [Milestone #13](https://github.com/weklund/mimetic-lab/milestone/13)
+
+**[E3e, The Object of Desire](eval/models/e3e.md)** In 1,372 matched starts, acquiring the sought object increased the chance of becoming the first unanimous target by 11.88 percentage points with the competing accusation kept and 30.83 points with it erased. Receiving an unwanted object changed selection by less than a quarter of a point. The network transfer passed both tests. Temporary protection fell short of the two-point minimum. [Preregistration](eval/models/e3e-design.md) · [Milestone #12](https://github.com/weklund/mimetic-lab/milestone/12) · [Replay](eval/models/e3e.md#reproduction).
 
 **[E3d, The Marks of the Victim](eval/models/e3d.md)** In 58 of 1,380 eligible starts under squared possession rivalry, all 38 legal nominations and abstention led to the same first unanimous target. The five survivors with the most current rivals included that person in 54 of 58 cases. Only 10 of the 58 repeated for the same person across all choices with fresh draws. An [exploratory comparison](eval/models/e3d.md#does-demand-for-an-object-predict-the-same-people) found the same 54 hits by ranking holders by eligible demand. [Preregistration](eval/models/e3d-design.md) · [Milestone #11](https://github.com/weklund/mimetic-lab/milestone/11) · [Replay](eval/models/e3d.md#reproduction).
 
@@ -44,7 +46,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 [M4a, side-taking](eval/models/side-taking.md). Can we tell whether agreement came from independent judgments or from watching others? [Lean proofs](lean/SackTheorem/SideTaking.lean) and [enumeration tests](eval/enumeration/test_side_taking.py) cover fixed points, cascades, a paired visibility experiment and the immediate effect of expulsion (L1, L3-L5).
 
-The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors, E3b isolates one surviving accusation and E3c varies who it names. E3d checks every possible recipient and abstention. E3e changes the conditions of rivalry and social vulnerability after removal. The effects of recognition and the emergence of ritual remain open.
+The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors, E3b isolates one surviving accusation and E3c varies who it names. E3d checks every possible recipient and abstention. E3e changes the conditions of rivalry and social vulnerability after removal. E3f compares three rivalry rules after that same removal. The effects of recognition and the emergence of ritual remain open.
 
 ## License
 

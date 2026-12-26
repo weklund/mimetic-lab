@@ -112,6 +112,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E3e. The Object of Desire](e3e.md) Vary ownership, demand, early rivalry, local connections and temporary protection after one removal. The [registration](e3e-design.md) fixes six paired comparisons in each of two contexts. L38 to L41 passed. L37 and L42 missed their margins. The refusal rule and network transfers are specific experimental additions.
 
+[E3f. The Model Becomes the Obstacle](e3f.md) Hold entry fixed and gate rivalry after removal by possession, shared desire or shared desire with a directed model link. The [registration](e3f-design.md) separates holding effects, early proposals and changes between rules. L43, L46, L47 and L50 passed. L44, L45, L48 and L49 fell short. The model link reduces opportunities for hostility and cannot establish where a desire originated.
+
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
 ## 8. Differential predictions
@@ -155,6 +157,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-25 links E3f and its paired comparisons of three rivalry rules.
 - 2026-12-25 links E3e and its paired tests of possession, rivalry and vulnerability.
 - 2026-12-25 links E3d and its conditional forecasts, exhaustive choices and repeat under fresh draws.
 - 2026-12-25 links E3c, its randomized candidate comparison and the coverage limit for prior hostility.

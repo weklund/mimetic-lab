@@ -1,6 +1,6 @@
 # Claim map: scheme and rules
 
-Status: draft v0.2.21, 2026-12-25. Working file for the lab. Edit claims in `claims.yaml`; this file only defines the scheme.
+Status: draft v0.2.22, 2026-12-25. Working file for the lab. Edit claims in `claims.yaml`; this file only defines the scheme.
 
 ## Epistemic limit
 
@@ -16,7 +16,7 @@ When this scheme was written (vault checked 2026-11-11, commit 62e9777), the Sec
 |---|---|
 | `id` | Stable ID. Prefix: `G` Girard text, `B` Black model, `S` Sack model, `O` other literature, `L` the lab's own model (`eval/models/`), `W` Wes. Never reuse an ID. |
 | `priority` | `P0` needed by a first milestone, `P1` supports a milestone, `P2` later. |
-| `milestone` | `M1-black-phase-boundary`, `M2-sack-lean`, `M3-literature-map`, `M4a-side-taking`, `M4b-tipping-point`, `M4-minimal-model`, `M5-first-stone`, `M5b-update-order`, `E2-endogenous-hostility`, `E2b-speed`, `E2c-victim-selection`, `E3-expulsion-peace`, `E3b-last-accusation`, `E3c-next-target`, `E3d-marks`, `E3e-object`, or `later`. Definitions of done are in `ROADMAP.md` and, when present, in the `done_when` field of the milestone block at the top of `claims.yaml`. |
+| `milestone` | `M1-black-phase-boundary`, `M2-sack-lean`, `M3-literature-map`, `M4a-side-taking`, `M4b-tipping-point`, `M4-minimal-model`, `M5-first-stone`, `M5b-update-order`, `E2-endogenous-hostility`, `E2b-speed`, `E2c-victim-selection`, `E3-expulsion-peace`, `E3b-last-accusation`, `E3c-next-target`, `E3d-marks`, `E3e-object`, `E3f-rivalry`, or `later`. Definitions of done are in `ROADMAP.md` and, when present, in the `done_when` field of the milestone block at the top of `claims.yaml`. |
 | `kind` | `textual` (claim about what a text says), `empirical` (about the world), `model` (about a stated model), `theorem` (provable in a stated formal system). |
 | `statement` | Wording precise enough to pass or fail. |
 | `source` | Work, edition, page or section. Mark `locator: incomplete` when not checked against the primary text. |
