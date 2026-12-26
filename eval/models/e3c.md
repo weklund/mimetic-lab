@@ -194,6 +194,29 @@ Both event tables are descriptive counts over all eligible starts. The labels a 
 | Shared · squared | original | 2 | 0 | 292 | 0 | 14 | 6 |
 | Shared · squared | erase | 11 | 4 | 34 | 11 | 218 | 36 |
 
+## Exploratory four-branch analysis
+
+Both alternatives are named, each in a separate copy of one start. The question is how many of the two nominations succeed when **both** copies reach exact agreement. These are alternative futures, never two consecutive victims. The first three outcome columns below partition the paired hits. The last three columns are nested counts of identical first targets, irrespective of nomination success. Missing outcomes never count as matches.
+
+| Rivalry · copying | Eligible | Paired hits | Both follow | One follows | Neither follows | Same in A and B | Also in erase | All four |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Possession · linear | 607 | 253 | 238 | 0 | 15 | 15 | 13 | 7 |
+| Possession · squared | 515 | 428 | 232 | 104 | 92 | 86 | 74 | 57 |
+| Shared · linear | 460 | 266 | 257 | 1 | 8 | 8 | 6 | 4 |
+| Shared · squared | 314 | 301 | 278 | 13 | 10 | 11 | 9 | 7 |
+
+In squared possession rivalry, L26 required **246 of 428** paired hits for its exact test. Of the 196 pairs outside the 232 successes, one nomination prevailed in 104 and neither in 92. The failed test leaves open whether a majority would follow both choices on other draws.
+
+Of the 86 pairs selecting the same person after either redirection, 74 (86.0%) selected that person even with the ballot erased. In 57 (66.3%) the original ballot also led to that person. That is **57 of 515 eligible starts (11.1%)**. The [post hoc recount](../e3c/followup.py) tests no new registered claim. Two sampled alternatives and two controls cannot establish invariance to every possible nomination. The shared future draws could also contribute to agreement.
+
+## Interpretation and sources
+
+The experimental draw gives every eligible alternative the same chance to be named. It says nothing about how a crowd chooses whom to accuse. Girard distinguishes the possibility of chance selection from selection by vulnerability or conspicuous characteristics, even when an alleged act really occurred (*The Scapegoat*, trans. Yvonne Freccero, Johns Hopkins, 1986, ch. 2, pp. 17 to 19). He also describes the arbitrariness of the surrogate victim in explaining the reconciliation attributed to that victim (*Violence and the Sacred*, trans. Patrick Gregory, Johns Hopkins, 1977, p. 257). G5 asks whether guilt explains selection. Here we can vary an accusation, but nobody has a guilt variable.
+
+The next target is the first public agreement after one removal. In Girard's CBC conversation with David Cayley (*The Scapegoat*, 2001), ritual substitution involves deliberately repeating an earlier resolution as peace fades. This experiment begins immediately and has no repeated sanction, intervening peace requirement or ritual.
+
+Prestige here is living followers plus a holding bonus. Both high and low positions can be conspicuous. A relative rank cannot identify the signs Girard describes. The candidates had **3 to 10** living neighbors. The model has no protective alliance or retaliation rule. Prior incoming votes measure exposure. The claim about how exposure relates to a later accusation is the lab's own hypothesis.
+
 ## Scope
 
 The experiment changes the recipient of an accusation in a specific model state after one removal. It cannot tell us why the accuser originally chose w, whether anyone believed a charge, whether the person assented, or whether a later sanction or reconciliation occurred. Neither high exposure nor low prestige measures guilt. The distinction in G5 between selection without a basis in guilt and statistical randomness remains important. No result here settles the textual claim.
@@ -206,6 +229,7 @@ Use Python 3.12 at the repository root.
 python -m pip install -r eval/e2/requirements.txt
 python -m eval.e3c
 python -m eval.e3c --replay
+python -m eval.e3c.followup
 python -m eval.e3c --case 40 shared_1 5000
 python -m unittest eval.e3c.test_e3c -v
 ```

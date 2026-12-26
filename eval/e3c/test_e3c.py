@@ -188,3 +188,33 @@ class Evidence(unittest.TestCase):
             self.assertEqual(r["verdicts"][claim], verdict(tests))
             for t in tests:
                 self.assertEqual(t["observations"], t["wins"]+t["ties"]+t["losses"])
+
+
+class ExploratoryChecks(unittest.TestCase):
+    def test_same_target_across_controls(self):
+        import csv
+        from eval.paired_archive import LEDGER
+        from .__main__ import ROOT
+        from .followup import identities, minimum_wins
+
+        with (ROOT / LEDGER).open(newline="") as f:
+            groups = identities(csv.DictReader(f))
+        for c in groups.values():
+            self.assertEqual(c["paired"], c["both"] + c["one"] + c["neither"])
+            self.assertLessEqual(c["all_four"], c["also_erase"])
+            self.assertLessEqual(c["also_erase"], c["same"])
+        fields = ("eligible", "paired", "both", "one", "neither", "same", "also_erase", "all_four")
+        self.assertEqual(tuple(groups["possession_2"][k] for k in fields),
+                         (515, 428, 232, 104, 92, 86, 74, 57))
+        self.assertEqual(minimum_wins(428), 246)
+        for k in (245, 246):
+            self.assertEqual(compare("L26", [1]*k + [0]*(428-k))["passed"], k == 246)
+
+    def test_missing_and_zero_ids(self):
+        from .followup import identities
+
+        row = dict(arm="x", entry="accusation", name_a_exact="0", name_b_exact="0",
+                   a="0", b="1", original_exact="0", erase_exact="0")
+        c = identities([row, dict(row, name_a_exact="", name_b_exact=""),
+                        dict(row, name_a_exact=""), dict(row, entry="miss")])["x"]
+        self.assertEqual((c["eligible"], c["paired"], c["one"], c["all_four"]), (3, 1, 1, 1))
