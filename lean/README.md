@@ -113,7 +113,7 @@ The L5 deletion bounds concern directed accusations immediately after one person
 
 [E3h](../eval/models/e3h-design.md) contrasts targets after a holding is withdrawn. L5 concerns votes immediately after a person leaves. It gives no bound on the identity of the eventual target under new rivalry and sanction rules.
 
-[R1](../eval/models/r1.md) estimates timing and selection under stochastic copying. The deterministic schedule results do not supply a probability for these events. In particular, L5 alone cannot establish how long any respite lasts after removal.
+[R1](../eval/models/r1.md) estimates timing and selection under stochastic copying. The deterministic schedule results do not supply a probability for these events. L5 concerns votes immediately after removal. The [follow-ups](../eval/models/r1.md#three-exploratory-follow-ups) track the original target one update later and compare waiting times over 100 updates. L5 supplies no bound on those waits.
 
 ## Building
 

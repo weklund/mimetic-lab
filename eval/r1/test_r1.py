@@ -126,3 +126,58 @@ class Decisions(TestCase):
         del first["paths"]["squared"]
         with self.assertRaises(ValueError):
             summarize([first])
+
+
+class Exploratory(TestCase):
+    def test_persistence_requires_the_original_recipient_and_strict_threshold(self):
+        from .followup import persists
+        votes = [-1, 0, 0, 0, 0, -1, -1]  # Four of five possible votes.
+        self.assertFalse(persists(votes, 0))
+        votes[5] = 0
+        self.assertTrue(persists(votes, 0))
+        self.assertFalse(persists(votes, 1))
+
+    def test_ties_caps_and_ten_update_boundary(self):
+        from collections import Counter
+        from .followup import respite
+        totals = Counter()
+        for selected, clear in ((None, 91), (1, 11), (None, None), (10, 1)):
+            respite({"selected": {"cross": selected}, "clear": {"cross": clear},
+                     "random": {"cross": 1}}, totals)
+        self.assertEqual(totals, dict(pairs=4, longer=2, shorter=1, tied=1, both_capped=1,
+                                     longer_by_ten_or_more=1, shorter_by_ten_or_more=1,
+                                     selected_total=209, clear_total=200, random_total=0))
+
+    def test_desire_and_link_must_involve_the_same_holder(self):
+        from collections import Counter
+        from .followup import possession
+        counts = Counter()
+        # A wants X but the other desirer follows B, who does not want X.
+        old = State([-1, -1, 1, -1], [0, 1, 0, -1], [-1]*4)
+        self.assertFalse(possession(old, [0, 1, 0, 1], counts))
+        self.assertEqual(counts["no_candidate_with_both"], 1)
+        linked = old._replace(models=[-1, -1, 0, -1])
+        self.assertFalse(possession(linked, [0, 1, 0, 1], counts))
+        self.assertEqual(counts["original_wants_and_is_model"], 1)
+        self.assertTrue(possession(old._replace(desires=[1, 1, 0, -1]), [0, 1, 0, 1], counts))
+
+    def test_reference_followups(self):
+        from .followup import analyze
+        result = analyze()
+        self.assertEqual(result["persistence"], dict(triggers=1023, same_removal=18,
+                                                    spared=1005, at_deletion=1005, after_one=1004))
+        waits = result["respite"]
+        for name, total in (("selected", 25216), ("random", 426), ("clear", 25795)):
+            self.assertAlmostEqual(waits.pop(name + "_mean"), total/1023)
+        self.assertEqual(waits, dict(pairs=1023, longer=330, tied=307, shorter=386,
+                                     longer_by_ten_or_more=166, shorter_by_ten_or_more=189,
+                                     both_capped=13))
+        self.assertEqual(result["possession"], dict(
+            eligible=447, original_wants=199, original_wants_and_is_model=117,
+            no_candidate_with_both=262, neither_wants=168))
+        groups = result["by_initial_desire"]
+        for name, n, keep, erase in (("neither_wants", 168, 21, 50.5),
+                                    ("at_least_one_wants", 279, 39, 106.5)):
+            self.assertEqual(groups[name]["n"], n)
+            self.assertAlmostEqual(groups[name]["L85_keep_pp"], 100*keep/n)
+            self.assertAlmostEqual(groups[name]["L85_erase_pp"], 100*erase/n)

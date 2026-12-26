@@ -5102,10 +5102,12 @@ claims:
     counterexample: An eligible primary interval lies below the registered margin under the preregistered rule.
     formalization_delta: >
       Use all first triggers, including matching random removals. Concentration can fall while hostility persists. The clearance and late-pair comparisons are descriptive.
+      L83 measures the delay to concentration above 80 percent. It models neither belief in guilt nor misrecognition, and cannot test the reconciliation or durable order in G6.
       Robustness to other schedules and assumptions is reported separately.
     stands_in_for: G6
     review_flags:
       - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
+      - "Exploratory follow-up in eval/models/r1.md. The original target retained concentration after one update in 1,004 of 1,005 spared cases. Removal and clearance waits differed by at least ten updates in 355 of 1,023 starts."
       - "1,023 triggers. Delay was 24.23 updates (22.15 to 26.31) against random removal and -0.57 against clearing votes. This leaves peace open."
     status: reproduced
 
@@ -5171,11 +5173,15 @@ claims:
         role: setup
     counterexample: An eligible primary interval lies below the registered margin under the preregistered rule.
     formalization_delta: >
-      Use E3e eligibility and paired exchanges without changing prestige. A possession rule creates opportunities for accusations by assumption.
+      Use E3e eligibility. Exchange X and Y at fixed holder bonuses, model links and desires. Holder bonuses enter prestige in both assignments.
+      Holding X makes a person an obstacle by assumption. A desirer and the holder can propose mutual accusations within a prestige gap of one.
+      The holder need not desire X or serve as a model. Vote copying and first unanimous selection have no direct preference for the holder.
+      L85 measures the resulting targeting advantage under that rule. It leaves G3 open.
       Robustness to other schedules and assumptions is reported separately.
     stands_in_for: G3
     review_flags:
       - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
+      - "Exploratory follow-up in eval/models/r1.md. At repair, 117 of 447 original holders both wanted X and served as a model to another desirer. Neither candidate wanted X in 168 starts."
       - "447 starts. Kept 13.42 points (9.81 to 17.04), erased 35.12 (30.06 to 40.18). Both must clear ten. The kept interval crosses ten, leaving L85 unresolved."
     status: stated
 
@@ -5301,3 +5307,4 @@ changelog:
   - "2026-12-26 v0.2.24 review clarifies withdrawal, remembered rivalry, direct retaliation and invitation followed by possible sanction. Three exploratory E3h analyses leave the registration and all 16 decisions intact."
   - "2026-12-26 v0.2.25 registers R1 and L82 to L86 before implementation and trials. Earlier claims unchanged."
   - "2026-12-26 v0.2.25 reports R1. L82, L83, L84 and L86 reproduced. L85 stays stated. No G claim changes."
+  - "2026-12-26 clarifies L83 and L85 and records three exploratory follow-ups. All registered decisions stand."

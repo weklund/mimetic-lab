@@ -92,6 +92,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-26 adds [three R1 follow-ups](eval/models/r1.md#three-exploratory-follow-ups) on persistence, paired waits and the holder as obstacle. All five decisions stand.
 - 2026-12-26 v0.16 reports R1 with four replications, one unresolved claim and 14 changes in assumptions.
 - 2026-12-26 v0.16 registers R1 after PR #64 and records four research priorities.
 - 2026-12-26 clarifies the scope of the E3h rules and adds three exploratory analyses. All 16 decisions stand.
