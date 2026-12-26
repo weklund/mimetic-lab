@@ -40,9 +40,11 @@ We sum over all 531,441 paths of twelve sequential voters. Starting with one imp
 
 Changing the scaling reverses the ordering of V and R. The differences stay small. The [C3b follow-up](c3b.md#two-exploratory-analyses-after-review) measured curvature in averages across paths. Here a sequence can qualify even while average support declines as the initial accusation leaves view. [E2b](e2b.md) used another population, schedule and definition of growth. Its distinction between speed and acceleration remains relevant.
 
-## 2. Who agrees after a false start?
+The rolling window retains only four actions. It discards the opening and earlier votes as new voters arrive. Mean support for Alex declines across the three blocks under every family in the primary comparison. L119 and L121 concern the frequency of particular late increases. They leave persistent accumulation and revision of earlier votes open.
 
-A false start requires a first-block leader with two or three votes. That leader then ties or trails in the second block, neither side has more than two votes there, and both targets have received votes by then. A sudden finish requires all four new voters in the third block to name the same person. The third and fourth outcome columns split the conditional finish according to whether the early leader returns or the other person becomes the target.
+## 2. Local convergence after a false start
+
+Our lab definition of a false start requires a first-block leader with two or three votes. That leader then ties or trails in the second block, neither side has more than two votes there, and both targets have received votes by then. A sudden finish requires all four new voters in the third block to name the same person. The third and fourth outcome columns split the conditional finish according to whether the early leader returns or the other person becomes the target.
 
 | Rule | False start | Finish given false start | Return | Redirection | Both events over all paths | Final unanimity over all paths |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -53,11 +55,55 @@ A false start requires a first-block leader with two or three votes. That leader
 | V | 21.51% | 2.80% | 0.99% | 1.81% | 0.60% | 3.75% |
 | T | 22.61% | 2.50% | 0.96% | 1.54% | 0.57% | 3.44% |
 
-**L120 refuted.** V and T fell short of R by 0.86 and 1.16 points after a false start. The prediction was a five-point advantage for each. The selected paths differ across rules. The false-start definition itself selects for a stalled leader, so a high share of redirection needs that context.
+**L120 refuted with an infeasible margin.** [The post-review audit](#was-the-l120-margin-possible) shows that neither rule could clear five points. V and T fell short of R by 0.86 and 1.16 points after a false start. The prediction was a five-point advantage for each. The selected paths differ across rules. The false-start definition itself selects for a stalled leader, so a high share of redirection needs that context.
 
 After a qualifying second block the lead has magnitude at most two. T therefore has zero initial pressure on the ninth voter. U responds fully even to a one-vote lead. With mean absolute scaling instead, T has the highest unconditional last-block agreement (6.08%) while remaining below R after a false start (3.44% versus 4.12%). This is agreement among the last four bystanders. We do not observe earlier voters revising their votes or the entire community agreeing.
 
 [Direct archive](../c3c/direct.json) · Each key gives scale, gain and rule. Array positions zero through four give the number of opening accusations. Values are probabilities except for the three expected block counts.
+
+## Three exploratory checks after review
+
+These [calculations](../c3c/followups.py) use one initial accusation of Alex, RMS scaling and reference gain. [The archive](../c3c/followups.json) includes every matched state and the split by target. We retain all preregistered verdicts.
+
+### Was the L120 margin possible?
+
+**No. We chose an unattainable five-point target.** The lab defines a false start as a stalled leader. In [the CBC interviews](https://www.youtube.com/watch?v=wTdvSnj5LBk), Girard describes violence that fails to unify the community. No such killing takes place here. We measure local convergence among four new voters. Even a complete change of target by those four leaves earlier votes intact.
+
+There are 63 possible ordered second blocks after the stall, each compatible with either value of the hidden fact. For each of the resulting 126 states we multiplied the four conditional probabilities of continuing an all-A sequence and did the same for C, then added the two. We used 55-digit arithmetic and checked the probabilities against both existing calculations. The four slots give T zero pressure when voter nine arrives. V still exerts pressure at leads one and two.
+
+Any conditional finish probability averages these state probabilities. Even giving each treatment its highest probability and R its lowest (2.881%), the upper bounds on the advantage are **3.778 points for V** and **2.695 for T**. Against R's actual 3.661%, L120 required 8.661%. The maximum possible values are 6.659% and 5.576%. This is a design failure. The refutation says little about those mechanisms outside this window and conditioning event.
+
+For later registrations, list the admissible states, bound the contrasts and check the [necessary feasibility condition](../feasibility.py) before selecting a margin. When that check is inconclusive, seek explicit joint examples meeting and missing the proposed thresholds. Do not tune a registered threshold to observed rates.
+
+### Early agreement and sustained sweeps
+
+The percentages count uninterrupted agreement on either target from the first vote through the indicated voter. The imposed opening is external. Four unanimous first votes leave no way to qualify for the registered Alex acceleration event if all four name Alex. A full twelve-voter sweep on either side never qualifies.
+
+| Rule | First four | First eight | All twelve |
+| --- | ---: | ---: | ---: |
+| O | 0.942509% | 0.005221% | 0.000032% |
+| U | 4.685123% | 0.206441% | 0.009700% |
+| W | 4.464189% | 0.302082% | 0.021532% |
+| R | 3.930068% | 0.353963% | 0.033303% |
+| V | 3.022904% | 0.373762% | 0.047840% |
+| T | 2.382702% | 0.202416% | 0.017968% |
+
+U leads at four and V at twelve. Even V's full sweep occurs in fewer than five paths per ten thousand in probability terms. The calculation conditions on one latent fact shared across all twelve turns, including in O. Treating its voters as unconditionally independent would give the wrong baseline.
+
+### Same history, different rule
+
+We also held the complete incoming panel and hidden fact fixed. The first two blocks follow R, then each candidate takes over for the last four votes. This gives every rule the same mixture of qualifying states. The last column counts states without weighting them by frequency.
+
+| Rule | Own histories | R histories | States beating R out of 126 |
+| --- | ---: | ---: | ---: |
+| O | 0.943% | 0.943% | 0 |
+| U | 4.483% | 4.483% | 102 |
+| W | 4.180% | 4.162% | 112 |
+| R | 3.661% | 3.661% | 0 |
+| V | 2.797% | 2.831% | 0 |
+| T | 2.501% | 2.565% | 10 |
+
+V falls below R in every eligible state. T beats R in ten, by at most 0.856 points. Selection alone cannot account for the ranking here. The archive includes all six choices of reference mixture.
 
 ## 3. Can a blinded observer identify the curve?
 
@@ -139,4 +185,5 @@ python -m pip install -r eval/e2/requirements.txt
 python -m unittest eval.c3c.test_c3c -v
 python -m eval.c3c --replay
 python -m eval.c3c.audit
+python -m eval.c3c.followups --check
 ```

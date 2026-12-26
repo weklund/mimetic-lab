@@ -6311,7 +6311,7 @@ claims:
     counterexample: >
       Either gain is below two points.
     formalization_delta: >
-      A four-slot window makes local history matter. This tests growth within a sequence, distinct from curvature of average support across voters.
+      A four-slot window makes local history matter. Only the latest four actions count. Support for Alex falls on average in the primary comparison. The path test excludes immediate sweeps and leaves persistent accumulation open.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
@@ -6343,7 +6343,7 @@ claims:
     counterexample: >
       Either conditional gain is below five points.
     formalization_delta: >
-      The comparison selects on early votes. Agreement among the last four new voters does not imply community unanimity or permanent exclusion.
+      The lab defines a false start by a stalled leader. T has zero pressure on voter nine. This measures local convergence among four new voters. No voter revises, a departure from accounts of people changing sides. Neither V nor T could reach the registered margin.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
@@ -6375,7 +6375,7 @@ claims:
     counterexample: >
       Any of the six differences falls below one point.
     formalization_delta: >
-      A local response can have diminishing increments while realized block gains increase. Random signals and ballots can also produce such sequences.
+      A local response can have diminishing increments while realized block gains increase. Random signals and ballots can also produce such sequences. The opening falls out of the four-slot window and nobody revises. This does not test an accumulating community tally.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
@@ -6407,7 +6407,7 @@ claims:
     counterexample: >
       Any upper bound falls below sixty percent.
     formalization_delta: >
-      These are five fixed curves on four nonzero lead sizes. Recovering their labels cannot identify an arbitrary response function.
+      These are five fixed curves on four nonzero lead sizes. Under RMS scaling, W and R agree exactly at lead three, so that fixed dose alone cannot distinguish them. Recovering their labels cannot identify an arbitrary response function.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
@@ -6631,7 +6631,7 @@ claims:
     counterexample: >
       The upper bound is below minus ten points.
     formalization_delta: >
-      The observer keeps the reference model. Separate descriptive conditions vary gain and noise one at a time. This tests a measurement procedure.
+      The observer keeps the reference model. Separate descriptive conditions vary gain and noise one at a time. The two separate stress rows motivate allowing uncertain strength and noise in issue 66.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
@@ -6740,3 +6740,4 @@ changelog:
   - "2026-12-26 v0.2.29 clarifies L109 and L117 after review. Registered statements, artifacts and verdicts unchanged."
   - "2026-12-26 v0.2.30 registers C3c and L119 through L129 before implementation and trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.30 reports C3c. L123, L124 and L126 reproduced. L119 to L122 and L127 to L129 refuted. L125 remains stated. All earlier claims unchanged."
+  - "2026-12-26 v0.2.30 records the L120 design failure and C3c scope after review. Registered statements and decisions unchanged."

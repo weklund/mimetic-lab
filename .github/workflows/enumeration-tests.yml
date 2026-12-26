@@ -22,6 +22,7 @@ on:
       - 'eval/c3/**'
       - 'eval/c3b/**'
       - 'eval/c3c/**'
+      - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
       - 'eval/models/r1*.md'
@@ -52,6 +53,7 @@ on:
       - 'eval/c3/**'
       - 'eval/c3b/**'
       - 'eval/c3c/**'
+      - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
       - 'eval/models/r1*.md'
@@ -272,3 +274,4 @@ jobs:
       - run: python -m unittest eval.c3c.test_c3c -v
       - run: python -m eval.c3c --replay
       - run: python -m eval.c3c.audit
+      - run: python -m eval.c3c.followups --check
