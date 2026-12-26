@@ -5407,6 +5407,7 @@ claims:
       In M and F separately, the guide by blockage interaction on A's vote share is at least five points larger for the goal than for unrelated instruction.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5426,7 +5427,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Refuted as a conjunction. M gives 20.48 points and F gives zero. F treats both lessons alike by construction."
+    status: refuted
 
   - id: L93
     title: Can private hostility and public conformity share every public path?
@@ -5437,6 +5439,7 @@ claims:
       At the default imposed accusation of A, M and K agree within 1e-10 on each path probability and mean private inclination toward A is at least ten points higher in M.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5456,7 +5459,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Reproduced. The largest path discrepancy is zero and the private gap is 17.48 points. There is no active source cue here. Equal total pressure implies matching public laws."
+    status: reproduced
 
   - id: L94
     title: Can a shared act coordinate side taking?
@@ -5467,6 +5471,7 @@ claims:
       In Q the A versus C violator gap in A votes expands more under common recognition than individual recognition by at least ten points when split cost rises from one to four.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5486,7 +5491,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Reproduced at 21.94 points. Q assumes fixed expectations of agreement and ignores the opposing alliance."
+    status: reproduced
 
   - id: L95
     title: Does a rising challenger attract more accusations than a pupil?
@@ -5497,6 +5503,7 @@ claims:
       In S an independent rank gain for A increases A's vote share by at least fifteen points relative to copying without a gain.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5516,7 +5523,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Reproduced at 18.71 points. The separate calibration equality failed because the registered status shift is two when seven other rules add one. No contrast uses the calibration."
+    status: reproduced
 
   - id: L96
     title: Does expected retaliation magnify protection?
@@ -5527,6 +5535,7 @@ claims:
       In the alliance rule the gap in A votes for protecting C versus A grows by at least twenty points as retaliation cost rises from .5 to two.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5546,7 +5555,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Reproduced at 24.07 points. Halving gain reduces this to 12.46 points."
+    status: reproduced
 
   - id: L97
     title: Can the crowd change public decisions alone?
@@ -5557,6 +5567,7 @@ claims:
       In K the A versus C random majority gap in A votes is at least twenty-five points larger when named than secret. The corresponding private contrast is zero within 1e-10 in probability units.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5576,7 +5587,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Reproduced at 60.14 points with a private discrepancy below 1e-15. K places pressure only on public response."
+    status: reproduced
 
   - id: L98
     title: Do independent witnesses move private confidence more than copies?
@@ -5587,6 +5599,7 @@ claims:
       In I with secret votes the witness A versus C gap in mean private inclination is at least twenty points larger with independent reports than with copies.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5606,7 +5619,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Reproduced at 44.07 points. I knows the dependence among reports. Prefix likelihoods checked by signal-history summation."
+    status: reproduced
 
   - id: L99
     title: Does publication increase three-vote agreement?
@@ -5617,6 +5631,7 @@ claims:
       Following the imposed A opening, sequential exposure raises A's chance of reaching three votes by at least five points over simultaneous choices in M, K and I separately.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order versus simultaneously with abstention. Use imposed openings. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5636,7 +5651,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Refuted as a conjunction. M and K each gain 8.66 points. I gains 1.41 points. The imposed opening carries no information."
+    status: refuted
 
   - id: L100
     title: Does an initiator's source history travel through publication?
@@ -5647,6 +5663,7 @@ claims:
       Under bystander rule M, when B publishes the C1 M choice, A's vote share rises at least five points when B learned from A instead of C.
     source:
       - "Preregistration eval/models/c2-design.md. Lab proposal in issue 66 after C1."
+      - "Registration 6998cd5 and report eval/models/c2.md. Full evidence and checks in eval/c2/."
     assumptions:
       - "Four bystanders vote once in order with abstention. Mix the three openings under the spontaneous bridge. Enumerate all signals and paths at unit gain."
       - "Use percentage points and the decision tolerances in the registration. All listed conditions must hold."
@@ -5666,7 +5683,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
-    status: stated
+      - "Refuted at 2.54 points despite a 20.19 point gap for B. Both silent openings and counteraccusations contribute. Publication is assumed."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -5760,3 +5778,4 @@ changelog:
   - "2026-12-26 v0.2.26 reports C1. L87 proved in Lean. L88 to L91 reproduced on the registered model. G1 to G7 remain open."
   - "2026-12-26 clarifies the private outcome and the limits of the attention rules. All C1 decisions stand."
   - "2026-12-26 v0.2.27 registers C2 and L92 to L100 before implementation or trials. All prior claims stand."
+  - "2026-12-26 v0.2.27 reports C2. L93 to L98 reproduced. L92, L99 and L100 refuted. Calibration exception for S retained. G claims unchanged."

@@ -125,6 +125,10 @@ The L5 deletion bounds concern directed accusations immediately after one person
 
 The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Only `zero_interaction` uses an axiom (`propext`). The simulation checks the ordinary rule on the registered blocks. Applying L87 to a particular program at every possible input requires a separate correspondence proof.
 
+### Scope of the bystander comparison
+
+[C2](../eval/models/c2-design.md) changes the setting after a possible first nomination. A public path can agree across rules even when private inclinations differ. The finite comparison uses four bystanders and checks individual path probabilities. L87 concerns equal effective states under a shared transition and readout. It does not certify the C2 Python policies or establish that their private states agree.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
