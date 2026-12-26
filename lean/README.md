@@ -105,6 +105,8 @@ The L5 deletion bounds concern directed accusations immediately after one person
 
 [E3d](../eval/models/e3d-design.md) compares every legal ballot from one accuser after L5 deletion. It checks a finite set of continuations at fixed draws. The repeat under fresh draws tests how much those draws matter. Neither comparison proves a claim about all futures. The [tie calculation](../eval/models/e3d.md#how-often-would-low-degree-pass-under-new-tie-orders) keeps every target fixed and varies only the order of tied ranks.
 
+[E3e](../eval/models/e3e-design.md) takes the same repaired state after one deletion and varies ownership, demand, proposals and local ties. These dynamics and the temporary refusal rule are outside the L5 proof.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
