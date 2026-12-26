@@ -240,3 +240,4 @@ jobs:
       - run: python -m unittest eval.c3.test_c3 eval.c3.test_replay -v
       - run: python -m eval.c3 --replay
       - run: python -m eval.c3.audit
+      - run: python -m eval.c3.followups --check
