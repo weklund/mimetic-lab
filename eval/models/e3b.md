@@ -99,9 +99,34 @@ Early columns are means over eligible starts. Pairs and reciprocal pairs exclude
 
 Under linear copying with shared desire, w was the first focus in 198 of 224 crossings after removal with the accusation kept, compared with 29 of 175 with it erased. These denominators depend on whether a path crossed. They describe the focus of the crowd, without a separate decision about identity.
 
+## Exploratory target identity analysis
+
+Under squared copying with possession rivalry, both removal branches reached exact agreement in **234 of 261** cases. Of the 218 cases reaching it in both branches, 142 had different first unanimous targets. In 130 of those 142, keeping the vote led to w while erasing it led to another person. The remaining 12 changed between two other people.
+
+The [post hoc audit](../e3b/followup.py) compares the first exact targets after intervention, regardless of which person crossed 80% first. **Both** counts matched cases with exact agreement on both paths. Among those, **different** counts changes of identity. Read direction from erased to kept. Toward w means w only when retained. Away means w only when erased. The last two columns can sum to less than the number of changes.
+
+| Intervention | Rivalry | Copying | Starts | Exact kept / erased | Both | Different | Toward w | Away from w |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| Clear | Possession | Linear | 304 | 30 / 42 | 17 | 2 | 2 | 0 |
+| Clear | Possession | Squared | 261 | 247 / 241 | 230 | 168 | 150 | 0 |
+| Clear | Shared | Linear | 230 | 89 / 51 | 29 | 13 | 13 | 0 |
+| Clear | Shared | Squared | 156 | 156 / 156 | 156 | 135 | 135 | 0 |
+| Remove | Possession | Linear | 304 | 141 / 30 | 19 | 6 | 6 | 0 |
+| Remove | Possession | Squared | 261 | 234 / 234 | 218 | 142 | 130 | 0 |
+| Remove | Shared | Linear | 230 | 136 / 48 | 30 | 23 | 23 | 0 |
+| Remove | Shared | Squared | 156 | 151 / 142 | 138 | 119 | 119 | 0 |
+
+The zero away counts describe these paired observations. They establish no general rule. Eligibility for this identity comparison depends on both outcomes and w was already implicated before the intervention. Redirecting a vote toward randomly selected alternatives would separate that prior history from the effect of naming a person. None of these descriptive counts changes L23 or any registered decision.
+
 ## Limits
 
-The experiment identifies a within-model effect at a specific kind of entry. Removal changes who remains, holdings and model links. Clearing votes while retaining the group is an imposed control. The comparison cannot establish a response to a public sanction or an act of forgiveness. A larger number of hostile pairs can coexist with a common target. Timing single-target concentration does not measure the duration of diffuse conflict or the restoration of peace. Belief, assent, misrecognition, crediting the victim for peace and ritual are outside these votes. G4 and G6 remain open.
+The experiment identifies a within-model effect at a specific kind of entry. Removal changes who remains, holdings and model links. Clearing votes while retaining the group is an imposed control. The comparison cannot establish a response to a public sanction or an act of forgiveness. A larger number of hostile pairs can coexist with a common target. Timing single-target concentration does not measure the duration of diffuse conflict or the restoration of peace. G4 and G6 remain open.
+
+**Camps and rivals.** In CBC *Ideas*, *The Scapegoat* (2001), Girard describes several centers of conflict coalescing into two. E3b has no measure of stable opposing camps. Reciprocal votes alone cannot establish the shared desire or mirroring of Girard's doubles. A count of two targets also leaves the affiliations of their accusers unknown.
+
+**Accusation and dissent.** Here h accuses w. In the CBC discussion of the Gospel minority, dissenters defend the original victim's innocence and are themselves at risk. These ballots record no such defense by h or w. The first person to draw unanimous votes is a voting outcome. No second expulsion or collective judgment of guilt is modeled.
+
+**Assent and recurrence.** The victim's own assent, described as an ideal in the discussion of Job, is outside the non-target vote count. The model has no belief in guilt, misrecognition, revelation of innocence, attribution of peace to the victim, divinization or ritual. In the CBC account, peace can fade and renewed rivalry prompt ritual with a substitute. Here observation begins at the first update and lasts 100 rounds. The clock requires no preceding peace or ritual cycle. L23 measures reaching exact agreement after intervention. Entry itself had a holdout.
 
 ## Reproduction
 
@@ -111,6 +136,7 @@ Use Python 3.12 from the repository root.
 python -m pip install -r eval/e2/requirements.txt
 python -m eval.e3b
 python -m eval.e3b --replay
+python -m eval.e3b.followup
 python -m eval.e3b --case 40 shared_1 4001
 python -m unittest eval.e3b.test_e3b -v
 ```

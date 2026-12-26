@@ -2434,7 +2434,8 @@ claims:
     counterexample: Given sufficient coverage, any required cell missing the margin or sign criterion.
     formalization_delta: >
       Overt hostility can spread to others who target the same person.
-      Breadth is distinct from mutual conflict or belief.
+      Breadth is distinct from mutual conflict or belief. Reciprocal
+      votes alone identify neither mimetic doubles nor two camps.
     stands_in_for: G6
     review_flags:
       - "Preregistered. Include ties in means and exclude them from the sign tail. Conditional on a surviving competing vote. No retuning or pooling."
@@ -2472,7 +2473,9 @@ claims:
     counterexample: Given sufficient coverage, any required cell missing the margin or sign criterion.
     formalization_delta: >
       Count updates before a target exceeds 80 percent of possible
-      non-self votes. Cap at 100. Concentration does not imply assent.
+      non-self votes. Cap at 100. The clock starts at the first update
+      without a condition of prior peace. The competing accuser and
+      the person named are not coded as defenders of the victim.
     stands_in_for: G4
     review_flags:
       - "Preregistered. Include ties in means and exclude them from the sign tail. Conditional on a surviving competing vote. No retuning or pooling."
@@ -2480,7 +2483,7 @@ claims:
     status: refuted
 
   - id: L23
-    title: One accusation increases returns to exact agreement
+    title: One accusation increases the rate of exact agreement
     priority: P0
     milestone: E3b-last-accusation
     kind: model
@@ -2512,6 +2515,8 @@ claims:
       Exact means all other survivors name one person. The target's
       vote is free. Missing the window gives zero. This is a finite
       comparison of rates with no claim about eventual agreement.
+      Entry has a holdout. Neither the victim's own assent nor the
+      first unanimous target's identity enters the registered score.
     stands_in_for: G4
     review_flags:
       - "Preregistered. Include ties in means and exclude them from the sign tail. Conditional on a surviving competing vote. No retuning or pooling."
@@ -2551,7 +2556,8 @@ claims:
       Subtract the effect of erasure on the wait when everyone
       stays from its effect after departure. The L22 clock uses
       the living denominator. Clearing is an imposed edit, with
-      no decision to forgive or renounce retaliation.
+      no decision to forgive or renounce retaliation. Revelation of
+      innocence, divinization and ritual substitution are absent.
     stands_in_for: G6
     review_flags:
       - "Preregistered. Include ties in means and exclude them from the sign tail. Conditional on a surviving competing vote. No retuning or pooling."
@@ -2624,3 +2630,4 @@ changelog:
   - "2026-12-25 PR #57 review distinguishes single-target concentration from diffuse crisis. The post hoc E3 holdout audit separates 202 abstentions from 290 other accusations. No registered statement or verdict changed."
   - "2026-12-25 v0.2.18 registers E3b and L21 to L24 before any E3b runs. No earlier claim changes."
   - "2026-12-25 v0.2.18 records the E3b replay of 2,400 starts and 951 matched sets of four branches. L21 to L23 refuted on this grid. L24 reproduced under both linear rules. All earlier claims and contract verdicts are unchanged."
+  - "2026-12-25 PR #58 review clarifies camps, assent, dissent and the observation window. The exploratory identity audit found 142 changes in 218 paired exact hits under removal with squared possession. No registered decision changed."

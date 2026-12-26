@@ -1,10 +1,12 @@
 """E3b eligibility, matched interventions, decision boundaries and complete replay."""
 
+import csv
 import unittest
 
 from eval.e2.model import NONE, advance
 from eval.e3.model import control_draws
-from .__main__ import verify
+from .__main__ import ROOT, verify
+from .followup import identities
 from .model import ARMS, BRANCHES, ENTRY, FOLLOW, N, fork, keys, run, start
 from .score import compare, effects, entry, measure, observe, summarize, verdict
 
@@ -165,6 +167,19 @@ class Evidence(unittest.TestCase):
         r["paths"].pop("clear_keep")
         with self.assertRaises(ValueError):
             measure(r)
+
+    def test_paired_first_exact_identities(self):
+        with (ROOT / "outcomes.csv").open(newline="") as f:
+            groups = identities(csv.DictReader(f))
+        self.assertEqual(len(groups), 8)
+        self.assertEqual(groups["remove", "possession_2"],
+                         dict(starts=261, kept=234, erased=234, both=218,
+                              different=142, toward=130, away=0))
+        for c in groups.values():
+            self.assertLessEqual(c["toward"] + c["away"], c["different"])
+            self.assertLessEqual(c["different"], c["both"])
+            self.assertLessEqual(c["both"], min(c["kept"], c["erased"]))
+            self.assertLessEqual(c["kept"] + c["erased"] - c["both"], c["starts"])
 
     def test_registered_replay(self):
         r = verify(replay=True)
