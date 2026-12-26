@@ -116,3 +116,41 @@ class Decisions(TestCase):
             for first, second in ((a, b), (b, a)):
                 with self.assertRaises(ValueError):
                     compare(first, second)
+
+class IndependentAudit(TestCase):
+    def test_all_trits_and_invalid_code(self):
+        from .audit import unpack
+        data = np.tile(np.arange(243, dtype=np.uint8)[:, None], (1, 48)).tobytes()
+        self.assertEqual(pack(unpack(data, 243)), data)
+        with self.assertRaises(ValueError):
+            unpack(bytes([243])*48, 1)
+
+    def test_selector_and_recount(self):
+        from .audit import recount
+        from .model import exposure_summary, simulate
+        n = 3
+        start = np.zeros((n, 12), dtype=np.int8)
+        start[:, -1] = 1
+        x = np.ones((240, n), dtype=np.int8)
+        x[::2] *= -1
+        samples = (np.arange(720).reshape(240, n)*7) % 330
+        uniform = np.tile([.1, .6, .9], (240, 1))
+        h = np.array([1, -1, 1])
+        for panel, rule in CELLS:
+            path, hist = simulate(panel, rule, start, x, samples, uniform)
+            expected, curve = recount(start, path[:, 12:], h, panel, rule, samples.T)
+            summary, lines = outcomes(path, h)
+            result = {k: int(v.sum()) for k, v in summary.items()}
+            result.update(exposure_summary(panel, rule, hist))
+            self.assertEqual(expected, result)
+            np.testing.assert_array_equal(np.array(curve)[:, 1:], lines)
+
+    def test_independent_decision_audit_rejects_corruption(self):
+        import json
+        from .audit import HERE, decisions
+        result = json.loads((HERE/"results.json").read_text())
+        claims = result["claims"]
+        decisions(result["cells"], claims, result["decomposition"])
+        claims["L144"]["parts"].pop("A11-S4")
+        with self.assertRaises(ValueError):
+            decisions(result["cells"], claims, result["decomposition"])

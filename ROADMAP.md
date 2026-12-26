@@ -49,6 +49,10 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [design](eval/models/c3e-design.md) varies how many positions are visible and their combined weight separately. Seeing the newest four provides a recency comparison. Clipping checks whether the same maximum pressure can yield different outcomes.
 
+[Results](eval/models/c3e.md) reproduce the C3d gap at 42.06 points. Switching from the newest four to random sampling at weight four contributes −2.59 points. Averaging over both orders, increasing weight contributes +43.55 points and broader visibility +1.10. This allocation depends on the chosen panels and pressure rules. The five-point visibility band remains unresolved at weight eleven.
+
+At weight seven the newest four raised unanimity by 11.94 points over a uniform sample of four. The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is how much comes from seeing the newest vote quickly and how much comes from retaining the same people across visits.
+
 **[C3d, The Accumulating Crowd](https://github.com/weklund/mimetic-lab/milestone/22)**
 
 The [registration](eval/models/c3d-design.md) lets the same twelve people revise their choices. When does a remembered lead sustain itself? Compare three kinds of memory and five response rules. Separate the deterministic theorem from noisy ballots.
@@ -126,7 +130,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3b-contagion | Can observers distinguish contagion without prior rivalry from source memory and familiarity? | Publish direct tests, blinded recovery and replay for L109 to L118. | Keep every threshold and budget. No retuning. | [Registration](eval/models/c3b-design.md) after [PR #77](https://github.com/weklund/mimetic-lab/pull/77). [Results](eval/models/c3b.md) reproduce L109 through L116 and L118. L117 fails on the withheld rule W. |
 | C3c-shape | Which responses accelerate recruitment and can an observer recognize a missing explanation? | Publish all five families, blind decisions, fit checks and replay for L119 through L129. | Keep the two omissions hidden from inference. Preserve failures. | [Registration](eval/models/c3c-design.md) after [PR #78](https://github.com/weklund/mimetic-lab/pull/78). [Results](eval/models/c3c.md) reproduce L123, L124 and L126. L119 to L122 and L127 to L129 are refuted. L125 is unresolved. |
 | C3d-crowd | Can remembered support become self-sustaining? | Prove the boundary and test L131 through L140 across three memory rules. | Count current positions once. Keep misses and reversals. | [Registration](eval/models/c3d-design.md) after [PR #79](https://github.com/weklund/mimetic-lab/pull/79). [Results](eval/models/c3d.md) prove L130, reproduce L131 through L138 and L140, and refute L139. |
-| C3e-visibility | Which part of the C3d gap comes from seeing more positions and which from accumulated weight? | Score L141 through L152 under five response rules. | Cross visibility with weight. Check recency, clipping and both openings. | [Registration](eval/models/c3e-design.md) after [PR #80](https://github.com/weklund/mimetic-lab/pull/80). |
+| C3e-visibility | Which part of the C3d gap comes from seeing more positions and which from accumulated weight? | Score L141 through L152 under five response rules. | Cross visibility with weight. Check recency, clipping and both openings. | [Registration](eval/models/c3e-design.md) after [PR #80](https://github.com/weklund/mimetic-lab/pull/80). [Results](eval/models/c3e.md) reproduce L141 to L144, L147 and L149 to L151. L146 and L148 are refuted. L145 and L152 remain open. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L152 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -154,6 +158,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.23 reports the visibility, weight and recency comparisons with full replay.
 
 - 2026-12-26 v0.23 registers C3e after the C3d scale sensitivity result.
 

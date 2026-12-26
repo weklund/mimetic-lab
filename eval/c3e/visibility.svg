@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" role="img">
+<title>Probability of ever reaching unanimity within 240 updates</title>
+<desc>Increasing total weight raises unanimity in all three panels. At weight seven the newest four outperform a random four.</desc>
+<rect width="960" height="478" fill="#fcfbf7"/>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#162e39">
+<rect x="228" y="21" width="15" height="15" fill="#276699"/>
+<text x="251" y="34">All eleven</text>
+<rect x="423" y="21" width="15" height="15" fill="#168375"/>
+<text x="446" y="34">Random four</text>
+<rect x="618" y="21" width="15" height="15" fill="#b74d26"/>
+<text x="641" y="34">Newest four</text>
+<text x="90" y="79" font-size="20" font-weight="600">Five rules equally weighted</text>
+<path d="M90,103v315" stroke="#d4dede"/>
+<text x="90" y="441" text-anchor="middle">0%</text>
+<path d="M165,103v315" stroke="#d4dede"/>
+<text x="165" y="441" text-anchor="middle">25%</text>
+<path d="M240,103v315" stroke="#d4dede"/>
+<text x="240" y="441" text-anchor="middle">50%</text>
+<path d="M315,103v315" stroke="#d4dede"/>
+<text x="315" y="441" text-anchor="middle">75%</text>
+<path d="M390,103v315" stroke="#d4dede"/>
+<text x="390" y="441" text-anchor="middle">100%</text>
+<text x="79" y="141" text-anchor="end">Weight</text>
+<text x="79" y="162" font-weight="600" text-anchor="end">4</text>
+<rect x="90" y="112" width="2.347" height="19" fill="#276699"/>
+<text x="99.347" y="127">0.78%</text>
+<rect x="90" y="138" width="2.296" height="19" fill="#168375"/>
+<text x="99.296" y="153">0.77%</text>
+<rect x="90" y="164" width="10.063" height="19" fill="#b74d26"/>
+<text x="107.063" y="179">3.35%</text>
+<text x="79" y="249" text-anchor="end">Weight</text>
+<text x="79" y="270" font-weight="600" text-anchor="end">7</text>
+<rect x="90" y="220" width="70.100" height="19" fill="#276699"/>
+<text x="167.100" y="235">23.37%</text>
+<rect x="90" y="246" width="69.097" height="19" fill="#168375"/>
+<text x="166.097" y="261">23.03%</text>
+<rect x="90" y="272" width="104.912" height="19" fill="#b74d26"/>
+<text x="201.912" y="287">34.97%</text>
+<text x="79" y="357" text-anchor="end">Weight</text>
+<text x="79" y="378" font-weight="600" text-anchor="end">11</text>
+<rect x="90" y="328" width="136.238" height="19" fill="#276699"/>
+<text x="233.238" y="343">45.41%</text>
+<rect x="90" y="354" width="129.679" height="19" fill="#168375"/>
+<text x="226.679" y="369">43.23%</text>
+<rect x="90" y="380" width="144.119" height="19" fill="#b74d26"/>
+<text x="241.119" y="395">48.04%</text>
+<text x="555" y="79" font-size="20" font-weight="600">Linear response</text>
+<path d="M555,103v315" stroke="#d4dede"/>
+<text x="555" y="441" text-anchor="middle">0%</text>
+<path d="M630,103v315" stroke="#d4dede"/>
+<text x="630" y="441" text-anchor="middle">25%</text>
+<path d="M705,103v315" stroke="#d4dede"/>
+<text x="705" y="441" text-anchor="middle">50%</text>
+<path d="M780,103v315" stroke="#d4dede"/>
+<text x="780" y="441" text-anchor="middle">75%</text>
+<path d="M855,103v315" stroke="#d4dede"/>
+<text x="855" y="441" text-anchor="middle">100%</text>
+<text x="544" y="141" text-anchor="end">Weight</text>
+<text x="544" y="162" font-weight="600" text-anchor="end">4</text>
+<rect x="555" y="112" width="2.618" height="19" fill="#276699"/>
+<text x="564.618" y="127">0.87%</text>
+<rect x="555" y="138" width="2.600" height="19" fill="#168375"/>
+<text x="564.600" y="153">0.87%</text>
+<rect x="555" y="164" width="12.177" height="19" fill="#b74d26"/>
+<text x="574.177" y="179">4.06%</text>
+<text x="544" y="249" text-anchor="end">Weight</text>
+<text x="544" y="270" font-weight="600" text-anchor="end">7</text>
+<rect x="555" y="220" width="67.566" height="19" fill="#276699"/>
+<text x="629.566" y="235">22.52%</text>
+<rect x="555" y="246" width="60.150" height="19" fill="#168375"/>
+<text x="622.150" y="261">20.05%</text>
+<rect x="555" y="272" width="170.178" height="19" fill="#b74d26"/>
+<text x="732.178" y="287">56.73%</text>
+<text x="544" y="357" text-anchor="end">Weight</text>
+<text x="544" y="378" font-weight="600" text-anchor="end">11</text>
+<rect x="555" y="328" width="294.928" height="19" fill="#276699"/>
+<text x="856.928" y="343">98.31%</text>
+<rect x="555" y="354" width="288.739" height="19" fill="#168375"/>
+<text x="850.739" y="369">96.25%</text>
+<rect x="555" y="380" width="299.799" height="19" fill="#b74d26"/>
+<text x="861.799" y="395">99.93%</text>
+</g></svg>

@@ -7015,6 +7015,7 @@ claims:
       The hit rate for all eleven at weight eleven exceeds the rate for the newest four at weight four by at least 30 percentage points.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
@@ -7034,7 +7035,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. A11-R4 42.06 [39.213, 44.904]."
+    status: reproduced
 
   - id: L142
     title: Does extra weight matter when everyone is visible?
@@ -7045,6 +7047,7 @@ claims:
       With all eleven visible, moving from total weight four to eleven increases hits by at least 20 percentage points.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
@@ -7064,7 +7067,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. A11-A4 44.63 [41.785, 47.476]."
+    status: reproduced
 
   - id: L143
     title: Does extra weight matter with a small sample?
@@ -7075,6 +7079,7 @@ claims:
       With four positions sampled uniformly per visit, moving from weight four to eleven increases hits by at least 20 percentage points.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
@@ -7094,7 +7099,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. S11-S4 42.46 [39.615, 45.307]."
+    status: reproduced
 
   - id: L144
     title: Does weight contribute more than visibility?
@@ -7105,6 +7111,7 @@ claims:
       The average endpoint weight effect exceeds the absolute average endpoint visibility effect by at least 15 percentage points.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Both cross-panel differences must have lower endpoints at least 15 points."
@@ -7124,7 +7131,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. A11-S4 44.65 [41.802, 47.493]. S11-A4 42.44 [39.598, 45.289]. The smaller difference measures weight less absolute visibility."
+    status: reproduced
 
   - id: L145
     title: Is the endpoint visibility effect small?
@@ -7135,6 +7143,7 @@ claims:
       At weights four and eleven separately the hit rate for all eleven is within five percentage points of that for a uniform sample of four.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Every component interval must lie inside its stated closed band."
@@ -7154,6 +7163,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+      - "Estimate and simultaneous interval in percentage points. A11-S11 2.19 [-0.659, 5.032]. A4-S4 0.02 [-2.828, 2.863]. The high-weight upper bound narrowly exceeds five."
     status: stated
 
   - id: L146
@@ -7165,6 +7175,7 @@ claims:
       At weight seven, showing all eleven instead of a uniform sample of four raises the hit rate by at least five percentage points.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
@@ -7184,7 +7195,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. A7-S7 0.33 [-2.511, 3.180]."
+    status: refuted
 
   - id: L147
     title: Is the endpoint interaction small?
@@ -7195,6 +7207,7 @@ claims:
       The difference between the visibility effects at weights eleven and four lies within ten percentage points of zero.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Every component interval must lie inside its stated closed band."
@@ -7214,7 +7227,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. A11-S11-A4+S4 2.17 [-3.522, 7.860]."
+    status: reproduced
 
   - id: L148
     title: Can selection by recency substitute for uniform sampling?
@@ -7225,6 +7239,7 @@ claims:
       At weights four, seven and eleven separately, the hit rate for the newest four is within five percentage points of that for four uniformly sampled positions.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Every component interval must lie inside its stated closed band."
@@ -7244,7 +7259,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. R11-S11 4.81 [1.968, 7.659]. R4-S4 2.59 [-0.256, 5.435]. R7-S7 11.94 [9.093, 14.784]. The weight-seven contrast refutes the joint band. The other two remain open."
+    status: refuted
 
   - id: L149
     title: Does weight also increase sustained unanimity?
@@ -7255,6 +7271,7 @@ claims:
       For all eleven and for uniform samples of four separately, raising weight from four to eleven increases sustained agreement by at least 15 percentage points.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
@@ -7274,7 +7291,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. A11-A4 31.87 [29.025, 34.716]. S11-S4 30.56 [27.711, 33.402]."
+    status: reproduced
 
   - id: L150
     title: Does weight save two rounds?
@@ -7285,6 +7303,7 @@ claims:
       For all eleven and for uniform samples of four separately, raising weight from four to eleven saves at least 24 updates in mean capped time to unanimity.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
@@ -7304,7 +7323,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in updates. A4-A11 80.51 [73.677, 87.335]. S4-S11 76.18 [69.346, 83.004]."
+    status: reproduced
 
   - id: L151
     title: Does the weight advantage survive a divided opening?
@@ -7315,6 +7335,7 @@ claims:
       With five initial supporters per side and two blanks, the average endpoint weight effect exceeds the absolute average endpoint visibility effect by at least 15 percentage points.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. Split opening. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Both cross-panel differences must have lower endpoints at least 15 points."
@@ -7334,7 +7355,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. A11-S4 44.51 [41.662, 47.354]. S11-A4 42.27 [39.420, 45.111]. The smaller difference measures weight less absolute visibility."
+    status: reproduced
 
   - id: L152
     title: Does the way weight is limited matter?
@@ -7345,6 +7367,7 @@ claims:
       With all eleven visible, clipping the unit-weight lead at magnitude four increases hits by at least five percentage points over rescaling it proportionally to a maximum of four.
     source:
       - "Preregistration eval/models/c3e-design.md. Visibility and accumulated weight in issue 66 after C3d."
+      - "Results in eval/models/c3e.md and eval/c3e/results.json. Independent recount in eval/c3e/audit.py."
     assumptions:
       - "C3e, twelve people in cyclic order, one at a time over twenty rounds. One opening for Alex. Five C3d rules weighted equally. A hit requires all twelve current positions on one side."
       - "Apply simultaneous bounds for all 19 registered components. Each lower endpoint must reach its stated minimum."
@@ -7364,6 +7387,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
+      - "Estimate and simultaneous interval in percentage points. C-A4 6.22 [3.375, 9.066]. The interval excludes zero but includes the five-point minimum."
     status: stated
 
   - id: W1
@@ -7473,3 +7497,4 @@ changelog:
   - "2026-12-26 v0.2.31 reports C3d. L130 proved in Lean. L131 to L138 and L140 reproduced. L139 refuted. Earlier claims unchanged."
   - "2026-12-26 clarifies visibility, available pressure, revision and the lab definition of failed recruitment after C3d review. Registered decisions unchanged."
   - "2026-12-26 v0.2.32 registers C3e and L141 through L152 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.32 reports C3e. L141 to L144, L147 and L149 to L151 reproduced. L146 and L148 refuted. L145 and L152 stay stated. All earlier claims unchanged."
