@@ -49,6 +49,8 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [registration](eval/models/c3d-design.md) lets the same twelve people revise their choices. When does a remembered lead sustain itself? Compare three kinds of memory and five response rules. Separate the deterministic theorem from noisy ballots.
 
+[Results](eval/models/c3d.md) and [the proof](lean/SackTheorem/AccumulatingCrowd.lean) distinguish reaching unanimity from keeping it. Under the linear rule with full memory 98.28% ever agreed and 15.76% agreed at the end. Across five rules the gain over rolling memory fell from 41.96 to 0.90 percentage points after rescaling. L139 failed. A question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is how much remembering more people matters when the range of pressure stays fixed.
+
 **[C3c, The Shape of the Snowball](https://github.com/weklund/mimetic-lab/milestone/21)**
 
 The [registration](eval/models/c3c-design.md) compares capped, diminishing, linear, convex and threshold responses on a common scale. It separates growth within a sequence from sudden agreement after a false start and asks whether a blinded observer can detect missing explanations.
@@ -119,7 +121,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3-recovery | What can a blinded observer infer? | Publish the freeze, L101 to L108 decisions and replay on both held-out graphs. | No tuning after opening the key. | [Registration](eval/models/c3-design.md) after [PR #76](https://github.com/weklund/mimetic-lab/pull/76). [Results](eval/models/c3.md) reproduce L101, L102, L107 and L108 and refute L103 to L106. |
 | C3b-contagion | Can observers distinguish contagion without prior rivalry from source memory and familiarity? | Publish direct tests, blinded recovery and replay for L109 to L118. | Keep every threshold and budget. No retuning. | [Registration](eval/models/c3b-design.md) after [PR #77](https://github.com/weklund/mimetic-lab/pull/77). [Results](eval/models/c3b.md) reproduce L109 through L116 and L118. L117 fails on the withheld rule W. |
 | C3c-shape | Which responses accelerate recruitment and can an observer recognize a missing explanation? | Publish all five families, blind decisions, fit checks and replay for L119 through L129. | Keep the two omissions hidden from inference. Preserve failures. | [Registration](eval/models/c3c-design.md) after [PR #78](https://github.com/weklund/mimetic-lab/pull/78). [Results](eval/models/c3c.md) reproduce L123, L124 and L126. L119 to L122 and L127 to L129 are refuted. L125 is unresolved. |
-| C3d-crowd | Can remembered support become self-sustaining? | Prove the boundary and test L131 through L140 across three memory rules. | Count current positions once. Keep misses and reversals. | [Registration](eval/models/c3d-design.md) after [PR #79](https://github.com/weklund/mimetic-lab/pull/79). |
+| C3d-crowd | Can remembered support become self-sustaining? | Prove the boundary and test L131 through L140 across three memory rules. | Count current positions once. Keep misses and reversals. | [Registration](eval/models/c3d-design.md) after [PR #79](https://github.com/weklund/mimetic-lab/pull/79). [Results](eval/models/c3d.md) prove L130, reproduce L131 through L138 and L140, and refute L139. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L140 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -147,6 +149,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.22 records the C3d proof, registered tests, failed scale check and independent recount.
 
 - 2026-12-26 v0.22 registers C3d after the C3c feasibility and trajectory checks.
 

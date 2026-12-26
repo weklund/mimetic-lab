@@ -109,6 +109,28 @@ class Paths(TestCase):
         self.assertFalse(values([1]*12 + [0]*12 + [-1]*12)["failed"])
         self.assertFalse(values([1]*6 + [0]*18)["failed"])
 
+    def test_survival(self):
+        from .illustrate import survival
+        for rule in RULES:
+            for last in (4, 11):
+                shift, adverse, favorable = survival(rule, last)
+                self.assertTrue(0 < adverse < favorable < 1)
+                self.assertGreater(shift, 1)
+        self.assertTrue(survival("V", 4)[1] > .99)
+        self.assertTrue(survival("V", 11)[2] < .01)
+
+    def test_independent_event_counters(self):
+        from .audit import recount
+        # Crafted paths include switches, a break right at the boundary and
+        # a second coalition reaching eight before the original one recovers.
+        for votes in ([1]*11+[0]+[-1]*24, [-1]*23, [1]*7+[-1]*12+[1]*12,
+                      [1]*4 + [-1]*9 + [1]*30, [0]*216+[-1]*24, [0]*240):
+            group = path(votes)
+            totals, curve = recount(group, False)
+            events_one, curves = events(group)
+            self.assertEqual(totals, {k: v.sum() for k, v in events_one.items()})
+            np.testing.assert_array_equal(np.array(curve)[:, 1:], curves.T)
+
 
 class Decisions(TestCase):
     def test_marks(self):

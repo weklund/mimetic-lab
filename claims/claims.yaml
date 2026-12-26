@@ -6655,6 +6655,7 @@ claims:
       In the deterministic C3d rule with full memory, a net lead of k+1 forces every subsequent choice to the focal side and preserves its supporters. From the first complete coverage onward all support it. At k an adverse signal to a supporter breaks the bound if pressure at k−1 is at most one.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Lean proof in lean/SackTheorem/AccumulatingCrowd.lean and guards in AccumulatingCrowdAxiomAudit.lean."
     assumptions:
       - "Finite population, one at a time in any order, integer positions from minus one through one. Count all others once. Private signals lie in the closed interval from minus one to one."
       - "Positive integer k. Pressure strictly exceeds one on every net lead at least k. Use sign of private signal plus pressure with zero for a tie. Require checked Lean proofs including the boundary."
@@ -6674,7 +6675,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "No stochastic absorption claim. Coverage is required for unanimity."
-    status: stated
+      - "Proved for any finite population. Strict pressure forces every visit. Full coverage yields persistent unanimity. The boundary allows a supporter to leave."
+    status: proved-in-lean
 
   - id: L131
     title: Does full memory increase unanimity?
@@ -6685,6 +6687,7 @@ claims:
       Averaging U, W, R, V and T equally, full memory raises the probability of ever reaching unanimity over rolling by at least ten percentage points.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6704,7 +6707,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 41.96 percentage points. Simultaneous interval 38.13 to 45.78. The largest gains occur for linear and convex responses. See L139 for scale sensitivity."
+    status: reproduced
 
   - id: L132
     title: Does full memory outperform fading memory?
@@ -6715,6 +6719,7 @@ claims:
       Full memory raises mean hit probability over fading by at least five percentage points.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6734,7 +6739,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 42.23 percentage points. Simultaneous interval 38.40 to 46.05."
+    status: reproduced
 
   - id: L133
     title: Do revisions leave more groups unanimous?
@@ -6745,6 +6751,7 @@ claims:
       Under full memory, mean terminal unanimity with revision exceeds freezing at the end of round one by at least ten percentage points.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6764,7 +6771,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 22.78 percentage points. Simultaneous interval 18.95 to 26.60."
+    status: reproduced
 
   - id: L134
     title: Does convex pressure save a whole round?
@@ -6775,6 +6783,7 @@ claims:
       Under full memory, V saves at least twelve updates over R in mean capped first passage time.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6794,7 +6803,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 42.76 updates. Simultaneous interval 33.58 to 51.94."
+    status: reproduced
 
   - id: L135
     title: Does convex pressure stabilize unanimity?
@@ -6805,6 +6815,7 @@ claims:
       Under full memory, V exceeds R by at least ten percentage points in the probability of sustaining unanimity.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6824,7 +6835,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 41.28 percentage points. Simultaneous interval 37.46 to 45.11."
+    status: reproduced
 
   - id: L136
     title: Does convex pressure accelerate recruitment?
@@ -6835,6 +6847,7 @@ claims:
       Under full memory, V exceeds R by at least five percentage points in the unconditional probability of an accelerating finish.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6854,7 +6867,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 20.15 percentage points. Simultaneous interval 16.33 to 23.98."
+    status: reproduced
 
   - id: L137
     title: Can linear pressure sustain agreement?
@@ -6865,6 +6879,7 @@ claims:
       Under full memory, R exceeds the no-influence control O by at least five percentage points in the probability of sustaining unanimity.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6884,7 +6899,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 58.72 percentage points. Simultaneous interval 54.89 to 62.54."
+    status: reproduced
 
   - id: L138
     title: Can a divided crowd converge?
@@ -6895,6 +6911,7 @@ claims:
       With five supporters on each side and two blanks, full memory raises mean hit probability over rolling by at least ten percentage points.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6914,7 +6931,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 41.73 percentage points. Simultaneous interval 37.91 to 45.56."
+    status: reproduced
 
   - id: L139
     title: Does the memory result survive wider calibration?
@@ -6925,6 +6943,7 @@ claims:
       With RMS calibrated over leads one to eleven, full memory raises mean hit probability over rolling by at least five percentage points.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6944,7 +6963,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 0.90 percentage points. Simultaneous interval -2.92 to 4.73. The upper endpoint excludes five points. The sign remains uncertain."
+    status: refuted
 
   - id: L140
     title: Can a failed coalition precede unanimity?
@@ -6955,6 +6975,7 @@ claims:
       Under full memory, at least five percent of groups on average first reach eight on one side, lose that lead down to six or fewer supporters before any hit, and subsequently reach unanimity on either side.
     source:
       - "Preregistration eval/models/c3d-design.md. Competing explanations in issue 66 after C3c."
+      - "Results in eval/models/c3d.md and eval/c3d/results.json. Independent recount in eval/c3d/audit.py."
     assumptions:
       - "C3d latest positions, twelve voters one at a time in cyclic order for twenty rounds. Primary defaults to one A and RMS over one to four. Mean across rules gives each of five equal weight."
       - "A hit requires twelve simultaneous positions on one side. Sustained requires another twelve updates with the same unanimous side. Use the registered simultaneous lower bound for the stated minimum."
@@ -6974,7 +6995,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic test. The interval covers sampling error under the stated design."
-    status: stated
+      - "Estimate 11.81 percent. Simultaneous interval 9.90 to 13.72."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -7080,3 +7102,4 @@ changelog:
   - "2026-12-26 v0.2.30 reports C3c. L123, L124 and L126 reproduced. L119 to L122 and L127 to L129 refuted. L125 remains stated. All earlier claims unchanged."
   - "2026-12-26 v0.2.30 records the L120 design failure and C3c scope after review. Registered statements and decisions unchanged."
   - "2026-12-26 v0.2.31 registers C3d and L130 through L140 before implementation, proof and trials. Earlier claims unchanged."
+  - "2026-12-26 v0.2.31 reports C3d. L130 proved in Lean. L131 to L138 and L140 reproduced. L139 refuted. Earlier claims unchanged."

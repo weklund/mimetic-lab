@@ -120,6 +120,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [R1. Robustness and Replication](r1.md) tests five earlier findings on fresh starts with a second implementation. The [registration](r1-design.md) separates the six primary comparisons from changes to the graph, population size, vote publication, resistance, copying, hostility, decay and endpoint definitions. L82, L83, L84 and L86 reproduced. L85 stays open.
 
+[C3d. The Accumulating Crowd](c3d.md) allows twelve voters to revise their positions. The [registered](c3d-design.md) test compares recent, fading and full memory. Full memory produces far more unanimity at the original scale. The five-point prediction fails at the wider scale. [L130](../../lean/SackTheorem/AccumulatingCrowd.lean) proves a deterministic sufficient condition with a boundary case.
+
 [C3c. The Shape of the Snowball](c3c.md) compares five responses at a common strength. It measures increasing recruitment within twelve-turn paths and distinguishes an unresolved label from rejection of all available explanations. The [registered](c3c-design.md) fit check catches a breakdown at large leads under fixed exposure but usually misses an intermediate curve.
 
 [C3b. Contagion Without Rivalry](c3b.md) compares the size and sign of the lead as two ways a bystander could take up hostility. Both predict recruitment without prior rivalry. The [registered](c3b-design.md) observer often mislabels a third, diminishing response when it has only the first two forms of contagion available alongside the C3 candidates.
@@ -172,6 +174,8 @@ One dataset, one prediction, one result recorded whatever it is. A second test n
 E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests regenerate the complete JSON counts and agent table through six vertices and check T1 and T2. The replay command in [M4b](tipping-point.md#reproduce) reconstructs per-step JSON series for any case, readable by `eval/judge/judge_common.load_series`. No judge scores them. Stochastic experiments also use NumPy and record their seeds.
 
 ## Change log
+
+- 2026-12-26 links C3d and L130 through L140 on memory, revision and persistence.
 
 - 2026-12-26 links C3c and the L119 through L129 response comparisons.
 - 2026-12-26 links C3b and the L109 through L118 contagion tests.
