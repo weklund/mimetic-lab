@@ -49,7 +49,7 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 `lake build` succeeds even with a `sorry` in a proof; the first CI run of this formalization passed with four. So "proved" is checked mechanically, not asserted here:
 
 - Unproved statements are `proof_wanted` (from Batteries), which nothing can use in a proof.
-- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean), [side-taking](SackTheorem/SideTakingAxiomAudit.lean), [tipping points](SackTheorem/TippingPointAxiomAudit.lean), [the first stone](SackTheorem/FirstStoneAxiomAudit.lean), [update order](SackTheorem/UpdateOrderAxiomAudit.lean) and [source control](SackTheorem/SourceControlAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
+- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean), [side-taking](SackTheorem/SideTakingAxiomAudit.lean), [tipping points](SackTheorem/TippingPointAxiomAudit.lean), [the first stone](SackTheorem/FirstStoneAxiomAudit.lean), [update order](SackTheorem/UpdateOrderAxiomAudit.lean), [source control](SackTheorem/SourceControlAxiomAudit.lean) and [the accumulating crowd](SackTheorem/AccumulatingCrowdAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
 - The library builds with `warningAsError = true` (`lakefile.toml`), so "declaration uses `sorry`", or any other warning, fails the build at the source line.
 - CI also rejects any `sorry` or `admit` in the Lean sources.
 
@@ -134,6 +134,12 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 [C3b](../eval/models/c3b.md) checks another equality by finite computation. With no lesson or obstacle, M, F and R each add the net lead to private inclination on the score scale. Every visible path and report pattern in the tested nonrivalry assignments has the same probability under all three policies. The recovery comparisons and their uncertainty estimates are computational results. C3b adds no Lean theorem.
 
 [C3c](../eval/models/c3c.md) checks finite voting paths with two computations. One sums three successive blocks. The other advances a four-slot history one vote at a time. The agreement concerns a fixed twelve-turn process with five specified curves and a control. The recovery tests are simulation results. C3c adds no Lean theorem.
+
+## C3d · The Accumulating Crowd
+
+[L130](SackTheorem/AccumulatingCrowd.lean) works in `MimeticLab.AccumulatingCrowd`. The net lead is the sum of current positions. `replace_position` subtracts the actor's old contribution before counting the new one. `forced` shows why the total needs one extra vote. If pressure exceeds one at every lead from k onward, an actor facing a total lead of k+1 or more will choose the focal side even with private input −1.
+
+`self_sustaining` proves preservation and nondecreasing lead at every step. `unanimity_after_cover` requires only that each actor has appeared by a given time. Every later state is unanimous. `boundary` shows how a supporter can break the bound one vote lower. All five [guards](SackTheorem/AccumulatingCrowdAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`. The [stochastic experiment](../eval/models/c3d.md) allows dissent even at unanimity.
 
 ## Building
 

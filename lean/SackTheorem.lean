@@ -16,3 +16,5 @@ public import SackTheorem.UpdateOrder
 public import SackTheorem.UpdateOrderAxiomAudit
 public import SackTheorem.SourceControl
 public import SackTheorem.SourceControlAxiomAudit
+public import SackTheorem.AccumulatingCrowd
+public import SackTheorem.AccumulatingCrowdAxiomAudit
