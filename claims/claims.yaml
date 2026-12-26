@@ -7407,6 +7407,7 @@ claims:
       The newest four raise the probability of a hit over a fresh random four by at least eight percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7426,7 +7427,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. 11.997 [9.203, 14.791]."
+    status: reproduced
 
   - id: L154
     title: Does faster transmission help?
@@ -7437,6 +7439,7 @@ claims:
       Averaged over both fixed overlap levels, moving the four appearances two turns earlier raises hits by at least five percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7456,7 +7459,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. 8.493 [5.699, 11.287]."
+    status: reproduced
 
   - id: L155
     title: Does overlap help?
@@ -7467,6 +7471,7 @@ claims:
       Averaged over both delays, raising adjacent overlap from zero to two raises hits by at least five percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7486,7 +7491,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. 0.007 [-2.788, 2.801]. This rules out the five-point gain. Smaller effects remain possible."
+    status: refuted
 
   - id: L156
     title: Does speed contribute more than overlap?
@@ -7497,6 +7503,7 @@ claims:
       The mean speed effect on hits exceeds the absolute mean overlap effect by at least five percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Both diagonal lower endpoints must reach five points."
@@ -7516,7 +7523,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. F2 minus D0 8.500 [5.705, 11.294]. F0 minus D2 8.486 [5.692, 11.281]. Both bounds clear five points. The smaller estimate gives the advantage."
+    status: reproduced
 
   - id: L157
     title: Is the interaction small?
@@ -7527,6 +7535,7 @@ claims:
       The difference between speed effects at overlap two and overlap zero lies within ten percentage points of zero.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. The entire interval must lie inside the stated closed band."
@@ -7546,7 +7555,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. -1.229 [-6.818, 4.360]."
+    status: reproduced
 
   - id: L158
     title: Does speed help when three positions repeat?
@@ -7557,6 +7567,7 @@ claims:
       The newest four raise hits over the same window delayed by two turns by at least five percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7576,6 +7587,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 7.327 [4.532, 10.121]. The interval excludes zero but crosses the minimum."
     status: stated
 
   - id: L159
@@ -7587,6 +7599,7 @@ claims:
       The hit rate of the delayed four-position window lies within five percentage points of a fresh random four.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. The entire interval must lie inside the stated closed band."
@@ -7606,6 +7619,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 4.670 [1.876, 7.465]. The interval excludes zero but crosses the upper equivalence limit."
     status: stated
 
   - id: L160
@@ -7617,6 +7631,7 @@ claims:
       Under the rotating schedules, advancing all appearances by two turns raises mean hits by at least five percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7636,6 +7651,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 7.531 [4.736, 10.325]. The interval excludes zero but crosses the minimum."
     status: stated
 
   - id: L161
@@ -7647,6 +7663,7 @@ claims:
       Under the rotating schedules, using blocks instead of alternation raises mean hits by at least five percentage points across delays.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7666,7 +7683,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. -0.074 [-2.869, 2.720]. This rules out the five-point gain. Smaller effects remain possible."
+    status: refuted
 
   - id: L162
     title: Does speed dominate after a divided opening?
@@ -7677,6 +7695,7 @@ claims:
       With five supporters on each side and two blanks, the mean speed effect exceeds the absolute mean overlap effect by at least five percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. Split opening. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Both diagonal lower endpoints must reach five points."
@@ -7696,7 +7715,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. F2 minus D0 8.568 [5.774, 11.363]. F0 minus D2 8.510 [5.715, 11.304]. Both bounds clear five points. The smaller estimate gives the advantage."
+    status: reproduced
 
   - id: L163
     title: Does the linear rule respond to speed?
@@ -7707,6 +7727,7 @@ claims:
       Under the linear rule alone, the fixed-grid mean speed effect on hits is at least ten percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Linear rule. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7726,7 +7747,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
-    status: stated
+      - "Estimate and simultaneous interval in percentage points. 13.278 [10.484, 16.073]."
+    status: reproduced
 
   - id: L164
     title: Does faster exposure save a round?
@@ -7737,6 +7759,7 @@ claims:
       Averaged across the two fixed overlap levels, faster exposure saves at least twelve updates in mean capped time to the first hit.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7756,6 +7779,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in updates. 15.502 [8.795, 22.209]. The interval excludes zero but crosses the minimum."
     status: stated
 
   - id: L165
@@ -7767,6 +7791,7 @@ claims:
       Averaged across the two fixed overlap levels, faster exposure raises the probability of sustaining unanimity by at least five percentage points.
     source:
       - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
     assumptions:
       - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
       - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
@@ -7786,6 +7811,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 5.269 [2.474, 8.063]. The interval excludes zero but crosses the minimum."
     status: stated
 
   - id: W1
@@ -7898,3 +7924,4 @@ changelog:
   - "2026-12-26 v0.2.32 reports C3e. L141 to L144, L147 and L149 to L151 reproduced. L146 and L148 refuted. L145 and L152 stay stated. All earlier claims unchanged."
   - "2026-12-26 clarifies the fixed multiplier, accumulating net support, conditional survival and sampling variance after C3e review. No change to registered decisions."
   - "2026-12-26 v0.2.33 registers C3f and L153 through L165 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.33 reports C3f. L153, L154, L156, L157, L162 and L163 reproduced. L155 and L161 refuted. L158 to L160 and L164 to L165 stay stated. All earlier claims unchanged."

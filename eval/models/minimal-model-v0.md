@@ -120,6 +120,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [R1. Robustness and Replication](r1.md) tests five earlier findings on fresh starts with a second implementation. The [registration](r1-design.md) separates the six primary comparisons from changes to the graph, population size, vote publication, resistance, copying, hostility, decay and endpoint definitions. L82, L83, L84 and L86 reproduced. L85 stays open.
 
+[C3f. Transmission Speed versus Panel Overlap](c3f.md) keeps the panel at four positions and total weight at seven. In the [registered](c3f-design.md) comparison, earlier visibility increased hits by 8.49 points. Two additional shared positions changed hits by 0.007 points. Both the first appearance and the repeats shifted together.
+
 [C3e. Visibility versus Accumulated Weight](c3e.md) crosses three exposure rules with three total weights. The [preregistered](c3e-design.md) comparison attributes most of the C3d difference to assigned weight. Selection matters too. At weight seven the newest four positions yield 11.94 points more unanimity than a fresh random four.
 
 [C3d. The Accumulating Crowd](c3d.md) allows twelve voters to revise their positions. The [registered](c3d-design.md) test compares recent, fading and full memory. Full memory produces far more unanimity at the original scale. The five-point prediction fails at the wider scale. [L130](../../lean/SackTheorem/AccumulatingCrowd.lean) proves a deterministic sufficient condition with a boundary case.
@@ -176,6 +178,8 @@ One dataset, one prediction, one result recorded whatever it is. A second test n
 E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests regenerate the complete JSON counts and agent table through six vertices and check T1 and T2. The replay command in [M4b](tipping-point.md#reproduce) reconstructs per-step JSON series for any case, readable by `eval/judge/judge_common.load_series`. No judge scores them. Stochastic experiments also use NumPy and record their seeds.
 
 ## Change log
+
+- 2026-12-26 links C3f and L153 through L165 on timing and repeated exposure.
 
 - 2026-12-26 links C3e and L141 through L152 on visibility and accumulated weight.
 

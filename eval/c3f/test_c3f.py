@@ -122,3 +122,40 @@ class Decisions(TestCase):
             for first, second in ((a, b), (b, a)):
                 with self.assertRaises(ValueError):
                     compare(first, second)
+
+class IndependentRecount(TestCase):
+    def test_exposures_by_post_identity(self):
+        from .audit import schedule_counts
+        phase = np.array([0, 0, 0, 1, 2, 2, 3], dtype=np.int32)
+        samples = (np.arange(len(phase)*240).reshape(-1, 240)*71) % 330
+        for panel in PANELS:
+            expected = schedule_counts(panel, phase, samples)
+            self.assertEqual(diagnostics(lags(panel, phase, samples)), expected)
+
+    def test_recovery_after_first_break(self):
+        from .audit import recount
+        tape = np.zeros((4, 252), dtype=np.int8)
+        tape[0, 12:24] = 1
+        tape[0, -30:] = -1
+        tape[1, -23:] = 1
+        tape[2, -24:] = -1
+        h = np.array([1, -1, 1, -1])
+        totals, curves = recount(tape[:, :12], tape[:, 12:], h)
+        events, path = outcomes(tape, h)
+        self.assertEqual(totals, {k: int(v.sum()) for k, v in events.items()})
+        self.assertEqual(totals["sustained"], 2)
+        self.assertEqual(totals["alex"], 2)
+        np.testing.assert_array_equal(np.array(curves)[:, 1:], path)
+
+    def test_audit_rejects_missing_or_changed_component(self):
+        import json
+        from .audit import HERE, audit_score
+        result = json.loads((HERE/"results.json").read_text())
+        audit_score(result)
+        parts = result["claims"]["L156"]["parts"]
+        parts[0]["estimate"] += .01
+        with self.assertRaises(ValueError):
+            audit_score(result)
+        parts.pop(0)
+        with self.assertRaises(ValueError):
+            audit_score(result)

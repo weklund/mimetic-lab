@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" role="img">
+<title>Changes in the chance of reaching unanimity, in percentage points</title>
+<desc>Speed effects are positive. Both estimates for added overlap are near zero. Only the fixed-grid speed interval clears five points.</desc>
+<rect width="980" height="490" fill="#fcfbf7"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#162e39">
+<text x="22" y="32" font-weight="600" font-size="19">Change in unanimity</text>
+<text x="946" y="32" text-anchor="end">Percentage points · 95% simultaneous intervals</text>
+<path d="M308,65v370"  stroke="#ccd4d8" stroke-width="1.5"/>
+<text x="308" y="458" text-anchor="middle">-3</text>
+<path d="M410,65v370"  stroke="#344956" stroke-width="1.5"/>
+<text x="410" y="458" text-anchor="middle">0</text>
+<path d="M580,65v370" stroke-dasharray="5 4" stroke="#b34816" stroke-width="1.5"/>
+<text x="580" y="458" text-anchor="middle">5</text>
+<path d="M750,65v370"  stroke="#ccd4d8" stroke-width="1.5"/>
+<text x="750" y="458" text-anchor="middle">10</text>
+<path d="M818,65v370"  stroke="#ccd4d8" stroke-width="1.5"/>
+<text x="818" y="458" text-anchor="middle">12</text>
+<text x="580" y="481" fill="#a6491d" text-anchor="middle">Registered minimum</text>
+<text x="22" y="80" font-size="18" font-weight="600">Fixed schedules</text>
+<text x="22" y="223" font-size="18" font-weight="600">Rotating schedules</text>
+<text x="22" y="366" font-size="18" font-weight="600">Consecutive window</text>
+<text x="22" y="125">L154 · Earlier by two turns</text>
+<path d="M603.75,119H793.77" stroke="#007668" stroke-width="4"/>
+<circle cx="698.76" cy="119" r="7" fill="#007668"/>
+<text x="935" y="125" text-anchor="end" fill="#007668" font-weight="600">+8.493</text>
+<text x="22" y="171">L155 · Two more shared</text>
+<path d="M315.22,165H505.24" stroke="#185e94" stroke-width="4"/>
+<circle cx="410.23" cy="165" r="7" fill="#185e94"/>
+<text x="935" y="171" text-anchor="end" fill="#185e94" font-weight="600">+0.007</text>
+<text x="22" y="268">L160 · Earlier by two turns</text>
+<path d="M571.03,262H761.05" stroke="#007668" stroke-width="4"/>
+<circle cx="666.04" cy="262" r="7" fill="#007668"/>
+<text x="935" y="268" text-anchor="end" fill="#007668" font-weight="600">+7.531</text>
+<text x="22" y="314">L161 · Blocks vs alternation</text>
+<path d="M312.46,308H502.48" stroke="#185e94" stroke-width="4"/>
+<circle cx="407.47" cy="308" r="7" fill="#185e94"/>
+<text x="935" y="314" text-anchor="end" fill="#185e94" font-weight="600">-0.074</text>
+<text x="22" y="411">L158 · Earlier by two turns</text>
+<path d="M564.10,405H754.12" stroke="#007668" stroke-width="4"/>
+<circle cx="659.11" cy="405" r="7" fill="#007668"/>
+<text x="935" y="411" text-anchor="end" fill="#007668" font-weight="600">+7.327</text>
+</g></svg>
