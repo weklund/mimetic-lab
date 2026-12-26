@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.19 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.20 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -137,6 +137,14 @@ milestones:
       Preregister randomized redirections and replay 4,800 starts.
       Report all four branches, eligibility, paired identities,
       attribute ties and 32 decisions on first exact targets.
+  E3d-marks:
+    target: L30
+    needs: [L30, L31, L32, L33, L34, L35, L36]
+    next: [G4, G5]
+    done_when: >
+      Register, run and replay 4,400 starts. Publish first targets for
+      all 39 ballot choices, forecast coverage, repeat sweeps on fresh
+      draws and the seven primary decisions including coverage failures.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -2783,6 +2791,251 @@ claims:
       - "Inconclusive. Six comparisons passed. With squared copying and shared desire 300 of 314 pairs tied on prior votes. Only 14 remained at each rank, below the registered minimum of 40."
     status: stated
 
+  - id: L30
+    title: A common target across all legal accusations and erasure
+    priority: P0
+    milestone: E3d-marks
+    kind: model
+    statement: >
+      More than five percent of eligible starts have an invariant target.
+      The comparison must also pass the registered upper-tail test.
+    source:
+      - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
+      - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
+      - "Rank all survivors before redirection using the registered random tie order. One observation per seed. Require at least 40 observations in the stated denominator or remain inconclusive. Require exact binomial upper tail at most 1/140."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Signs motivate prediction. Public votes supply no evidence of guilt."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: exhaustive-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, the registered margin or tail criterion fails.
+    formalization_delta: >
+      One fixed accuser and draw sequence. No miss qualifies. The null rate is 1/20.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
+      - "58 of 1,380 eligible starts (4.20 percent) had the same first exact target under every legal choice. The rate fell below the five percent mark."
+    status: refuted
+
+  - id: L31
+    title: Forecast by most current rivals
+    priority: P0
+    milestone: E3d-marks
+    kind: model
+    statement: >
+      Among invariant starts the five survivors with the most current rivals include the invariant target at least 25 percent of the time.
+      The comparison must also pass the registered upper-tail test.
+    source:
+      - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
+      - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
+      - "Rank all survivors before redirection using the registered random tie order. One observation per seed. Require at least 40 observations in the stated denominator or remain inconclusive. Require exact binomial upper tail at most 1/140."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Signs motivate prediction. Public votes supply no evidence of guilt."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: exhaustive-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, the registered margin or tail criterion fails.
+    formalization_delta: >
+      Count distinct possible proposal partners before stochastic gates, with both endpoints included. This lab measure captures involvement in potential conflicts. Girard does not name a rival count as a victim sign. It does not encode which party loses or is judged guilty. Test against uniform five-name coverage of 5/39.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
+      - "The current-rival list included 54 of 58 invariant targets (93.10 percent), or 54 of 1,380 eligible starts. Exploratory tie bounds give 53 to 57 hits. Raw demand predicted 52 targets. Eligible demand matched the same 54 hits as the rival list."
+    status: reproduced
+
+  - id: L32
+    title: Forecast by most prior accusations
+    priority: P0
+    milestone: E3d-marks
+    kind: model
+    statement: >
+      Among invariant starts the five survivors with the most prior accusations include the invariant target at least 25 percent of the time.
+      The comparison must also pass the registered upper-tail test.
+    source:
+      - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
+      - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
+      - "Rank all survivors before redirection using the registered random tie order. One observation per seed. Require at least 40 observations in the stated denominator or remain inconclusive. Require exact binomial upper tail at most 1/140."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Signs motivate prediction. Public votes supply no evidence of guilt."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: exhaustive-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, the registered margin or tail criterion fails.
+    formalization_delta: >
+      Count incoming votes strictly before the trigger, with repetitions. Exposure is a lab forecast, not a measure of guilt. Test against uniform five-name coverage of 5/39.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
+      - "Prior accusations identified 27 of 58 (46.55 percent), or 27 of 1,380 eligible starts. Exposure omits the trigger round."
+    status: reproduced
+
+  - id: L33
+    title: Forecast by lowest degree
+    priority: P0
+    milestone: E3d-marks
+    kind: model
+    statement: >
+      Among invariant starts the five survivors with the lowest degree include the invariant target at least 25 percent of the time.
+      The comparison must also pass the registered upper-tail test.
+    source:
+      - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
+      - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
+      - "Rank all survivors before redirection using the registered random tie order. One observation per seed. Require at least 40 observations in the stated denominator or remain inconclusive. Require exact binomial upper tail at most 1/140."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Signs motivate prediction. Public votes supply no evidence of guilt."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: exhaustive-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, the registered margin or tail criterion fails.
+    formalization_delta: >
+      Living neighbors measure network position. No ability to protect or retaliate is represented. Test against uniform five-name coverage of 5/39.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
+      - "Low degree identified 19 of 58 (32.76 percent), or 19 of 1,380 eligible starts. Exploratory bounds across tie orders range from 11 to 29. The registered order determines the verdict. Independent uniform tie orders on these cases average 16.27 hits and pass with probability 83.70 percent."
+    status: reproduced
+
+  - id: L34
+    title: Forecast by highest prestige
+    priority: P0
+    milestone: E3d-marks
+    kind: model
+    statement: >
+      Among invariant starts the five survivors with the highest prestige include the invariant target at least 25 percent of the time.
+      The comparison must also pass the registered upper-tail test.
+    source:
+      - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
+      - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
+      - "Rank all survivors before redirection using the registered random tie order. One observation per seed. Require at least 40 observations in the stated denominator or remain inconclusive. Require exact binomial upper tail at most 1/140."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Signs motivate prediction. Public votes supply no evidence of guilt."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: exhaustive-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, the registered margin or tail criterion fails.
+    formalization_delta: >
+      Living followers plus a holding bonus give this score. High rank alone cannot establish visibility or royal status. This score tests no general claim about signs at either extreme. Test against uniform five-name coverage of 5/39.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
+      - "High prestige identified 8 of 58 (13.79 percent), or 8 of 1,380 eligible starts. The claim missed both criteria."
+    status: refuted
+
+  - id: L35
+    title: Forecast by lowest prestige
+    priority: P0
+    milestone: E3d-marks
+    kind: model
+    statement: >
+      Among invariant starts the five survivors with the lowest prestige include the invariant target at least 25 percent of the time.
+      The comparison must also pass the registered upper-tail test.
+    source:
+      - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
+      - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
+      - "Rank all survivors before redirection using the registered random tie order. One observation per seed. Require at least 40 observations in the stated denominator or remain inconclusive. Require exact binomial upper tail at most 1/140."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Signs motivate prediction. Public votes supply no evidence of guilt."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: exhaustive-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, the registered margin or tail criterion fails.
+    formalization_delta: >
+      Living followers plus a holding bonus give this score. Low rank alone cannot establish marginality. A conspicuous position can occur at either extreme. Test against uniform five-name coverage of 5/39.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
+      - "Low prestige identified 0 of 58 (zero of 1,380 eligible starts). This predictive result does not isolate an effect of prestige."
+    status: refuted
+
+  - id: L36
+    title: Same person across choices under fresh draws
+    priority: P0
+    milestone: E3d-marks
+    kind: model
+    statement: >
+      In a strict majority of invariant starts a second sweep with fresh update draws selects the same person under all 39 choices.
+      The comparison must also pass the registered upper-tail test.
+    source:
+      - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
+    assumptions:
+      - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
+      - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
+      - "Rank all survivors before redirection using the registered random tie order. One observation per seed. Require at least 40 observations in the stated denominator or remain inconclusive. Require exact binomial upper tail at most 1/140."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Signs motivate prediction. Public votes supply no evidence of guilt."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: exhaustive-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, the registered margin or tail criterion fails.
+    formalization_delta: >
+      The repaired state and accuser stay fixed. Every miss, split or different person counts against persistence. The null rate is 1/2.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
+      - "10 of 58 starts (17.24 percent) kept the same target for all choices on new draws. Another 2 converged on a new person, 24 split and 22 had misses."
+    status: refuted
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -2853,3 +3106,6 @@ changelog:
   - "2026-12-25 v0.2.19 registers E3c and L25 to L29 before any E3c trials. No earlier claim changes."
   - "2026-12-25 v0.2.19 records 4,800 E3c starts and 1,896 matched redirections. L25, L27 and L28 reproduced. L26 refuted on this grid. L29 remains stated for insufficient coverage. Earlier claims and contract verdicts are unchanged."
   - "2026-12-25 v0.2.19 review adds G5 source locators pending human review, qualifies L25 to L29 and records an exploratory four-branch analysis in eval/models/e3c.md. No verdict changes."
+  - "2026-12-25 v0.2.20 registers E3d and L30 to L36 before any E3d trials. All prior claims are unchanged."
+  - "2026-12-25 v0.2.20 records E3d, 4,400 starts and 73,593 paths. L31 to L33 reproduced. L30 and L34 to L36 refuted on the registered grid. The tie audit is exploratory. No earlier claim or contract verdict changes."
+  - "2026-12-25 v0.2.20 review clarifies what L31 to L35 can predict and adds exploratory demand and tie analyses to eval/models/e3d.md. No verdict changes."
