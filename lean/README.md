@@ -141,6 +141,8 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 `self_sustaining` proves preservation and nondecreasing lead at every step. `unanimity_after_cover` requires only that each actor has appeared by a given time. Every later state is unanimous. `boundary` shows how a supporter can break the bound one vote lower. All five [guards](SackTheorem/AccumulatingCrowdAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`. The [stochastic experiment](../eval/models/c3d.md) allows dissent even at unanimity.
 
+[C3e](../eval/models/c3e.md) varies visibility and assigned weight under noisy voting. The equality of conditional one-round survival at the same weight follows from the unanimous exposure and is checked by evaluating the formula for each panel, side and latent sign. L130 retains its deterministic assumptions. None of the C3e simulation estimates is a Lean theorem.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
