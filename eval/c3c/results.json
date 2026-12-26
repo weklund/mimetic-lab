@@ -1,0 +1,269 @@
+{
+  "L119": {
+    "status": "refuted",
+    "components": {
+      "V": {
+        "estimate": -0.008679510024206354,
+        "minimum": 2,
+        "status": "refuted"
+      },
+      "T": {
+        "estimate": -0.05043192220211615,
+        "minimum": 2,
+        "status": "refuted"
+      }
+    }
+  },
+  "L120": {
+    "status": "refuted",
+    "components": {
+      "V": {
+        "estimate": -0.8638764913078544,
+        "minimum": 5,
+        "status": "refuted"
+      },
+      "T": {
+        "estimate": -1.1599820630751305,
+        "minimum": 5,
+        "status": "refuted"
+      }
+    }
+  },
+  "L121": {
+    "status": "refuted",
+    "components": {
+      "rms.U": {
+        "estimate": 0.0017538801362745361,
+        "minimum": 1,
+        "status": "refuted"
+      },
+      "rms.W": {
+        "estimate": 0.18174921992897952,
+        "minimum": 1,
+        "status": "refuted"
+      },
+      "rms.R": {
+        "estimate": 0.2710123249963926,
+        "minimum": 1,
+        "status": "refuted"
+      },
+      "mean.U": {
+        "estimate": 0.0017538801362745361,
+        "minimum": 1,
+        "status": "refuted"
+      },
+      "mean.W": {
+        "estimate": 0.18521553442488198,
+        "minimum": 1,
+        "status": "refuted"
+      },
+      "mean.R": {
+        "estimate": 0.2993284803554751,
+        "minimum": 1,
+        "status": "refuted"
+      }
+    }
+  },
+  "L122": {
+    "status": "refuted",
+    "components": {
+      "U": {
+        "estimate": 77.9296875,
+        "interval": [
+          71.9935616328381,
+          82.90635454239448
+        ],
+        "minimum": 60,
+        "status": "reproduced"
+      },
+      "W": {
+        "estimate": 45.1171875,
+        "interval": [
+          38.67891452988636,
+          51.72319802689116
+        ],
+        "minimum": 60,
+        "status": "refuted"
+      },
+      "R": {
+        "estimate": 47.265625,
+        "interval": [
+          40.76930516103339,
+          53.85587787076203
+        ],
+        "minimum": 60,
+        "status": "refuted"
+      },
+      "V": {
+        "estimate": 74.21875,
+        "interval": [
+          68.05479387108488,
+          79.5507278472986
+        ],
+        "minimum": 60,
+        "status": "reproduced"
+      },
+      "T": {
+        "estimate": 90.234375,
+        "interval": [
+          85.59193151243414,
+          93.49466101971908
+        ],
+        "minimum": 60,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L123": {
+    "status": "reproduced",
+    "components": {
+      "budget": {
+        "estimate": 47.109375,
+        "interval": [
+          43.88217316587148,
+          50.33657683412852
+        ],
+        "minimum": 15,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L124": {
+    "status": "reproduced",
+    "components": {
+      "reports": {
+        "estimate": 10.6640625,
+        "interval": [
+          8.613259631602503,
+          12.714865368397497
+        ],
+        "minimum": 5,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L125": {
+    "status": "stated",
+    "components": {
+      "fixed": {
+        "estimate": 2.3046875,
+        "interval": [
+          -0.541617967269449,
+          5.150992967269449
+        ],
+        "minimum": 5,
+        "status": "stated"
+      }
+    }
+  },
+  "L126": {
+    "status": "reproduced",
+    "components": {
+      "U": {
+        "estimate": 3.3203125,
+        "interval": [
+          1.640852975748901,
+          6.603343067044218
+        ],
+        "maximum": 10,
+        "status": "reproduced"
+      },
+      "W": {
+        "estimate": 2.34375,
+        "interval": [
+          1.0172245987789281,
+          5.307393955369695
+        ],
+        "maximum": 10,
+        "status": "reproduced"
+      },
+      "R": {
+        "estimate": 3.90625,
+        "interval": [
+          2.038227877205079,
+          7.357714658774736
+        ],
+        "maximum": 10,
+        "status": "reproduced"
+      },
+      "V": {
+        "estimate": 4.8828125,
+        "interval": [
+          2.7289537766184107,
+          8.5865662480059
+        ],
+        "maximum": 10,
+        "status": "reproduced"
+      },
+      "T": {
+        "estimate": 5.6640625,
+        "interval": [
+          3.3018656872215475,
+          9.549316328318358
+        ],
+        "maximum": 10,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L127": {
+    "status": "refuted",
+    "components": {
+      "D": {
+        "estimate": 5.078125,
+        "interval": [
+          2.8706614750910813,
+          8.82877404726213
+        ],
+        "minimum": 60,
+        "status": "refuted"
+      },
+      "B": {
+        "estimate": 100.0,
+        "interval": [
+          98.28236741859817,
+          100.0
+        ],
+        "minimum": 60,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L128": {
+    "status": "refuted",
+    "components": {
+      "D": {
+        "estimate": 42.578125,
+        "interval": [
+          36.22402231312682,
+          49.187188773175016
+        ],
+        "maximum": 5,
+        "status": "refuted"
+      },
+      "B": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          1.7176325814018327
+        ],
+        "maximum": 5,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L129": {
+    "status": "refuted",
+    "components": {
+      "both": {
+        "estimate": -65.5859375,
+        "interval": [
+          -68.2914424965219,
+          -62.880432503478104
+        ],
+        "minimum": -10,
+        "status": "refuted"
+      }
+    }
+  }
+}
