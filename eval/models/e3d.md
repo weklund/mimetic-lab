@@ -17,7 +17,7 @@ From this state, replay each of h's 38 legal nominations and abstention. The 39 
 | L30 · Invariance | 58/1380 | 4.20% | > 5% | 0.925278091 | Refuted |
 | L31 · Most current rivals | 54/58 | 93.10% | ≥ 25% | 1.66282907e-43 | Reproduced |
 | L32 · Most prior accusations | 27/58 | 46.55% | ≥ 25% | 3.64418902e-10 | Reproduced |
-| L33 · Lowest degree | 19/58 | 32.76% | ≥ 25% | 6.99955795e-05 | Reproduced |
+| L33 · Lowest degree | 19/58 (11 to 29 across ties) | 32.76% | ≥ 25% | 6.99955795e-05 | Reproduced |
 | L34 · Highest prestige | 8/58 | 13.79% | ≥ 25% | 0.470280936 | Refuted |
 | L35 · Lowest prestige | 0/58 | 0.00% | ≥ 25% | 1 | Refuted |
 | L36 · Same target on a fresh sweep | 10/58 | 17.24% | > 50% | 0.999999955 | Refuted |
@@ -57,25 +57,25 @@ Partial includes every start with 1 to 38 hits, even if those hits all name one 
 
 ### Accuracy before seeing any future
 
-Each rule ranks all 39 survivors. A separate random order, shared across rules in each start, breaks ties. **Conditional** counts correct shortlists among starts that turn out to have an invariant target. **All eligible** divides the same successes by every eligible start, scoring all other starts zero. The tie columns count equal scores at ranks five and six in those two populations. They remain in the analysis. A dash means there are no invariant starts.
+Each rule ranks all 39 survivors. A separate random order, shared across rules in each start, breaks ties. **Conditional** counts correct shortlists among starts that turn out to have an invariant target. **All eligible** divides the same successes by every eligible start, scoring all other starts zero. The tie columns count equal scores at ranks five and six in those two populations. They remain in the analysis. A conditional rate is n/a when there are no invariant starts.
 
 | Setting and first five | Conditional | All eligible | Ties, invariant | Ties, eligible |
 | --- | ---: | ---: | ---: | ---: |
-| Possession · linear · most current rivals | – | 0/217 (0.00%) | 0 | 212 |
-| Possession · linear · most prior accusations | – | 0/217 (0.00%) | 0 | 3 |
-| Possession · linear · lowest degree | – | 0/217 (0.00%) | 0 | 201 |
-| Possession · linear · highest prestige | – | 0/217 (0.00%) | 0 | 181 |
-| Possession · linear · lowest prestige | – | 0/217 (0.00%) | 0 | 216 |
+| Possession · linear · most current rivals | n/a | 0/217 (0.00%) | 0 | 212 |
+| Possession · linear · most prior accusations | n/a | 0/217 (0.00%) | 0 | 3 |
+| Possession · linear · lowest degree | n/a | 0/217 (0.00%) | 0 | 201 |
+| Possession · linear · highest prestige | n/a | 0/217 (0.00%) | 0 | 181 |
+| Possession · linear · lowest prestige | n/a | 0/217 (0.00%) | 0 | 216 |
 | Possession · squared · most current rivals | 54/58 (93.10%) | 54/1380 (3.91%) | 47 | 1028 |
 | Possession · squared · most prior accusations | 27/58 (46.55%) | 27/1380 (1.96%) | 13 | 284 |
 | Possession · squared · lowest degree | 19/58 (32.76%) | 19/1380 (1.38%) | 54 | 1274 |
 | Possession · squared · highest prestige | 8/58 (13.79%) | 8/1380 (0.58%) | 53 | 1206 |
 | Possession · squared · lowest prestige | 0/58 (0.00%) | 0/1380 (0.00%) | 57 | 1364 |
-| Shared · linear · most current rivals | – | 0/134 (0.00%) | 0 | 131 |
-| Shared · linear · most prior accusations | – | 0/134 (0.00%) | 0 | 70 |
-| Shared · linear · lowest degree | – | 0/134 (0.00%) | 0 | 126 |
-| Shared · linear · highest prestige | – | 0/134 (0.00%) | 0 | 109 |
-| Shared · linear · lowest prestige | – | 0/134 (0.00%) | 0 | 134 |
+| Shared · linear · most current rivals | n/a | 0/134 (0.00%) | 0 | 131 |
+| Shared · linear · most prior accusations | n/a | 0/134 (0.00%) | 0 | 70 |
+| Shared · linear · lowest degree | n/a | 0/134 (0.00%) | 0 | 126 |
+| Shared · linear · highest prestige | n/a | 0/134 (0.00%) | 0 | 109 |
+| Shared · linear · lowest prestige | n/a | 0/134 (0.00%) | 0 | 134 |
 | Shared · squared · most current rivals | 3/4 (75.00%) | 3/94 (3.19%) | 4 | 89 |
 | Shared · squared · most prior accusations | 1/4 (25.00%) | 1/94 (1.06%) | 4 | 89 |
 | Shared · squared · lowest degree | 0/4 (0.00%) | 0/94 (0.00%) | 4 | 90 |
@@ -98,6 +98,23 @@ The [post hoc tie audit](../e3d/ties.py) varies only the ordering of people with
 
 Current rivals put the target first outright 41 times. Of its 54 registered hits, 53 were guaranteed regardless of tie order. Low degree is more sensitive. Its guaranteed 11 hits fall below the 25% mark, whereas the registered tie order yielded 19. The registered verdicts stand.
 
+### How often would low degree pass under new tie orders?
+
+The [exploratory recount](../e3d/followup.py) holds all 58 targets fixed and varies only the independent uniform tie order within each start. If b people have lower degree and t people tie with the target (including the target), the chance of making the list is (5 − b) / t clipped to [0, 1]. Convolving the 58 Bernoulli distributions gives the exact distribution of hits. The minimum clearing both registered tests is 15.
+
+The mean is **16.27 hits**, and **83.70%** of the probability mass reaches 15 or more. The registered result remains 19, with 11 guaranteed and 29 possible. This is a tie sensitivity calculation on these same cases. It gives no replication probability for fresh starts.
+
+### Does demand for an object predict the same people?
+
+In 57 of the 58 invariant starts, the target owned an object. Before redirection, count how many *other* survivors want each person's holding. People without a holding receive zero. Rank everyone using the original tie order. Repeat with only desirers satisfying the model's prestige gap of at most one. Both comparisons use the same 58 primary starts.
+
+| Forecast | Top five hits | Also hit by L31 | L31 alone | Demand alone | Neither |
+|---|---:|---:|---:|---:|---:|
+| Demand | 52/58 | 51 | 3 | 1 | 3 |
+| Eligible demand | 54/58 | 54 | 0 | 0 | 4 |
+
+The eligible-demand list predicts the same 54 targets as L31. Their lists need not be identical. Each person can desire only one object, so becoming a rival by wanting someone else's object adds at most one distinct partner to the eligible demand for one's own holding. The two scores overlap by construction. These comparisons motivate separating possession, active rivalry and network position in a fresh experiment. They change none of the seven decisions.
+
 ## Change the future draws
 
 Repeat all 39 choices only for starts with an invariant target. Use the same repaired state and a new independent stream shared across those choices. Require the original ID again in every path. All five repeat categories are mutually exclusive.
@@ -113,6 +130,8 @@ Of the 58 primary cases, 22 had at least one miss on the repeat and 24 reached a
 
 ## Scope
 
+A score predicts selection conditional on a common target. The count of rivals measures involvement in potential conflicts under the lab's proposal rule. It supplies neither the losing side of a visible dispute nor the imputation of guilt in Girard's account (Hoover interview, 2009). Both powerful and marginal people may stand out in that account (see G5). Failure of the two follower-based prestige forecasts bears only on these scores. Low degree counts neighbors. There is no mechanism of protection or retaliation here.
+
 Every legal choice refers to **one accuser**, one initial ballot and a fixed follow-up horizon. Even two matching sweeps cannot imply agreement under every future. The experiment observes public votes after a removal. It contains no measurement of guilt, social protection, ritual substitution or a second sanction. A successful shortlist is a model prediction. [G5](../../claims/claims.yaml) remains open.
 
 ## Reproduction
@@ -124,6 +143,7 @@ python -m pip install -r eval/e2/requirements.txt
 python -m eval.e3d
 python -m eval.e3d --replay
 python -m eval.e3d.ties
+python -m eval.e3d.followup
 python -m eval.e3d --case 40 possession_2 7123
 python -m unittest eval.e3d.test_e3d -v
 ```

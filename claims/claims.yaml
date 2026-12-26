@@ -2854,11 +2854,11 @@ claims:
         role: setup
     counterexample: With sufficient coverage, the registered margin or tail criterion fails.
     formalization_delta: >
-      Count distinct possible proposal partners before stochastic gates, with both endpoints included. This comes from the lab rivalry rule. Test against uniform five-name coverage of 5/39.
+      Count distinct possible proposal partners before stochastic gates, with both endpoints included. This lab measure captures involvement in potential conflicts. Girard does not name a rival count as a victim sign. It does not encode which party loses or is judged guilty. Test against uniform five-name coverage of 5/39.
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-      - "The current-rival list included 54 of 58 invariant targets (93.10 percent), or 54 of 1,380 eligible starts. Exploratory tie bounds give 53 to 57 hits."
+      - "The current-rival list included 54 of 58 invariant targets (93.10 percent), or 54 of 1,380 eligible starts. Exploratory tie bounds give 53 to 57 hits. Raw demand predicted 52 targets. Eligible demand matched the same 54 hits as the rival list."
     status: reproduced
 
   - id: L32
@@ -2928,7 +2928,7 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-      - "Low degree identified 19 of 58 (32.76 percent), or 19 of 1,380 eligible starts. Exploratory bounds across tie orders range from 11 to 29. The registered order determines the verdict."
+      - "Low degree identified 19 of 58 (32.76 percent), or 19 of 1,380 eligible starts. Exploratory bounds across tie orders range from 11 to 29. The registered order determines the verdict. Independent uniform tie orders on these cases average 16.27 hits and pass with probability 83.70 percent."
     status: reproduced
 
   - id: L34
@@ -2959,7 +2959,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, the registered margin or tail criterion fails.
     formalization_delta: >
-      Living followers plus a holding bonus give this score. High rank alone cannot establish visibility or royal status. Test against uniform five-name coverage of 5/39.
+      Living followers plus a holding bonus give this score. High rank alone cannot establish visibility or royal status. This score tests no general claim about signs at either extreme. Test against uniform five-name coverage of 5/39.
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
@@ -2994,7 +2994,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, the registered margin or tail criterion fails.
     formalization_delta: >
-      Living followers plus a holding bonus give this score. Low rank alone cannot establish marginality. Test against uniform five-name coverage of 5/39.
+      Living followers plus a holding bonus give this score. Low rank alone cannot establish marginality. A conspicuous position can occur at either extreme. Test against uniform five-name coverage of 5/39.
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
@@ -3108,3 +3108,4 @@ changelog:
   - "2026-12-25 v0.2.19 review adds G5 source locators pending human review, qualifies L25 to L29 and records an exploratory four-branch analysis in eval/models/e3c.md. No verdict changes."
   - "2026-12-25 v0.2.20 registers E3d and L30 to L36 before any E3d trials. All prior claims are unchanged."
   - "2026-12-25 v0.2.20 records E3d, 4,400 starts and 73,593 paths. L31 to L33 reproduced. L30 and L34 to L36 refuted on the registered grid. The tie audit is exploratory. No earlier claim or contract verdict changes."
+  - "2026-12-25 v0.2.20 review clarifies what L31 to L35 can predict and adds exploratory demand and tie analyses to eval/models/e3d.md. No verdict changes."

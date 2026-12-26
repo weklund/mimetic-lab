@@ -207,3 +207,33 @@ class ExploratoryTies(unittest.TestCase):
             self.assertLessEqual(c["observed"], c["possible"])
         self.assertEqual(dict(summary["rivals"]),
                          dict(certain=53, observed=54, possible=57, unique_first=41))
+
+
+class ReviewFollowup(unittest.TestCase):
+    def test_demand_excludes_self_and_vacancy(self):
+        from .followup import demand
+
+        world = dict(holders=[0, 1, NONE], bonus=[1, 1, 0, 0, 0, 0])
+        state = dict(desires=[0, 1, 0, 2, 2, 2], models=[NONE, 0, 0, 0, NONE, NONE])
+        order = list(reversed(range(6)))
+        self.assertEqual(demand(world, state, order, None), [0, 5, 4, 3, 2])
+        self.assertEqual(demand(world, state, order, 1), order[:5])
+
+    def test_uniform_cutoff(self):
+        from fractions import Fraction
+        from .followup import distribution, tie_probability
+
+        scores = dict(enumerate([1, 2, 3, 4, 5, 5, 5, 6]))
+        ps = [tie_probability(scores, i) for i in (0, 4, 7)]
+        self.assertEqual(ps, [1, Fraction(1, 3), 0])
+        self.assertEqual(distribution(ps), [0, Fraction(2, 3), Fraction(1, 3), 0])
+
+    def test_fixed_archive(self):
+        from .followup import recount
+
+        counts, threshold, expected, passing = recount()
+        self.assertEqual((counts["owner"], counts["degree"], threshold), (57, 19, 15))
+        for name, ref in (("raw", [51, 3, 1, 3]), ("eligible", [54, 0, 0, 4])):
+            self.assertEqual([counts[name, a, b] for a in (1, 0) for b in (1, 0)], ref)
+        self.assertAlmostEqual(float(expected), 16.27071817)
+        self.assertAlmostEqual(float(passing), .837033353)
