@@ -114,7 +114,7 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E3f. The Model Becomes the Obstacle](e3f.md) Hold entry fixed and gate rivalry after removal by possession, shared desire or shared desire with a directed model link. The [registration](e3f-design.md) separates holding effects, early proposals and changes between rules. L43, L46, L47 and L50 passed. L44, L45, L48 and L49 fell short. The model link reduces opportunities for hostility and cannot establish where a desire originated.
 
-[E3g. The Original Model and the Double Bind](e3g.md) Compare the current model with the immediate transmitter of a desire, memory of a rival and feedback on imitation. The [registration](e3g-design.md) also varies the window for rivalry over X. None of L51 to L65 cleared the two-context requirement. L51 to L62 cleared the thresholds with the vote erased. The feedback mechanism combines reciprocal attention and retention. The full double bind remains outside this experiment.
+[E3g. The Original Model and Double Mediation](e3g.md) Compare the current model with the immediate transmitter of a desire, memory of a rival and feedback on imitation. The [registration](e3g-design.md) also varies the window for rivalry over X. None of L51 to L65 cleared the two-context requirement. L51 to L62 cleared the thresholds with the vote erased. The feedback mechanism combines reciprocal attention and retention. The full double bind remains outside this experiment.
 
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 

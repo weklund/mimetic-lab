@@ -3739,7 +3739,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      O requires the holder to have transmitted this desire at adoption, possibly before the link changed. Initial desires have no transmitter. Exchange holdings at fixed bonuses. External demand can change by one.
+      O requires the holder to have transmitted this desire at adoption, possibly before the link changed. Initial desires have no transmitter. The immediate transmitter is a lab choice. The rule does not trace earlier sources. Exchange holdings at fixed bonuses. External demand can change by one.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -3783,7 +3783,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      R retains eligibility after a proposal while both still want the object. A prestige gap can temporarily suspend eligibility. Exchange holdings at fixed bonuses. External demand can change by one.
+      R retains eligibility after a proposal while both still want the object. A prestige gap can temporarily suspend eligibility. Memory ends when shared desire ends. R leaves rivalry that outlives the object untested. Exchange holdings at fixed bonuses. External demand can change by one.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -3827,7 +3827,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      D adds a reverse model link and five updates of desire retention after adoption under M. This bundles attention and reinforcement. Exchange holdings at fixed bonuses. External demand can change by one.
+      D adds a reverse model link and five updates of desire retention after adoption under M. This bundles attention and reinforcement. Double mediation omits the contradictory demands and sanction of a double bind. Exchange holdings at fixed bonuses. External demand can change by one.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -3915,7 +3915,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      O requires the holder to have transmitted this desire at adoption, possibly before the link changed. Initial desires have no transmitter. Suppress both directions over X alone throughout follow-up.
+      O requires the holder to have transmitted this desire at adoption, possibly before the link changed. Initial desires have no transmitter. The immediate transmitter is a lab choice. The rule does not trace earlier sources. Suppress both directions over X alone throughout follow-up.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -3959,7 +3959,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      R retains eligibility after a proposal while both still want the object. A prestige gap can temporarily suspend eligibility. Suppress both directions over X alone throughout follow-up.
+      R retains eligibility after a proposal while both still want the object. A prestige gap can temporarily suspend eligibility. Memory ends when shared desire ends. R leaves rivalry that outlives the object untested. Suppress both directions over X alone throughout follow-up.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -4003,7 +4003,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      D adds a reverse model link and five updates of desire retention after adoption under M. This bundles attention and reinforcement. Suppress both directions over X alone throughout follow-up.
+      D adds a reverse model link and five updates of desire retention after adoption under M. This bundles attention and reinforcement. Double mediation omits the contradictory demands and sanction of a double bind. Suppress both directions over X alone throughout follow-up.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -4091,7 +4091,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      O requires the holder to have transmitted this desire at adoption, possibly before the link changed. Initial desires have no transmitter. The windows have unequal duration. Also report updates 6 to 10 descriptively.
+      O requires the holder to have transmitted this desire at adoption, possibly before the link changed. Initial desires have no transmitter. The immediate transmitter is a lab choice. The rule does not trace earlier sources. The windows have unequal duration. Also report updates 6 to 10 descriptively.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -4135,7 +4135,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      R retains eligibility after a proposal while both still want the object. A prestige gap can temporarily suspend eligibility. The windows have unequal duration. Also report updates 6 to 10 descriptively.
+      R retains eligibility after a proposal while both still want the object. A prestige gap can temporarily suspend eligibility. Memory ends when shared desire ends. R leaves rivalry that outlives the object untested. The windows have unequal duration. Also report updates 6 to 10 descriptively.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -4179,7 +4179,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      D adds a reverse model link and five updates of desire retention after adoption under M. This bundles attention and reinforcement. The windows have unequal duration. Also report updates 6 to 10 descriptively.
+      D adds a reverse model link and five updates of desire retention after adoption under M. This bundles attention and reinforcement. Double mediation omits the contradictory demands and sanction of a double bind. The windows have unequal duration. Also report updates 6 to 10 descriptively.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -4223,7 +4223,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      M requires a current model link from desirer to holder regardless of source. O requires the holder to have transmitted this desire at adoption, possibly before the link changed. Initial desires have no transmitter. Compare holding effects within each seed.
+      M requires a current model link from desirer to holder regardless of source. O requires the holder to have transmitted this desire at adoption, possibly before the link changed. Initial desires have no transmitter. The immediate transmitter is a lab choice. The rule does not trace earlier sources. Compare holding effects within each seed.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -4267,7 +4267,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      M requires a current model link from desirer to holder regardless of source. R retains eligibility after a proposal while both still want the object. A prestige gap can temporarily suspend eligibility. Compare holding effects within each seed.
+      M requires a current model link from desirer to holder regardless of source. R retains eligibility after a proposal while both still want the object. A prestige gap can temporarily suspend eligibility. Memory ends when shared desire ends. R leaves rivalry that outlives the object untested. Compare holding effects within each seed.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -4311,7 +4311,7 @@ claims:
         role: setup
     counterexample: With sufficient coverage, either context fails its margin or direction test.
     formalization_delta: >
-      M requires a current model link from desirer to holder regardless of source. D adds a reverse model link and five updates of desire retention after adoption under M. This bundles attention and reinforcement. Compare holding effects within each seed.
+      M requires a current model link from desirer to holder regardless of source. D adds a reverse model link and five updates of desire retention after adoption under M. This bundles attention and reinforcement. Double mediation omits the contradictory demands and sanction of a double bind. Compare holding effects within each seed.
       This measures a pathway from object rivalry through hostility copying into selection. No injunction or punishment for imitation is modeled.
     stands_in_for: G5
     review_flags:
@@ -4400,3 +4400,4 @@ changelog:
   - "2026-12-25 v0.2.22 review clarifies the scope of M in L43 to L50. Two exploratory replays in eval/models/e3f.md track desire sources and first accusations. Decisions unchanged."
   - "2026-12-25 v0.2.23 registers E3g and L51 to L65 before implementation or trials. All previous claims unchanged."
   - "2026-12-25 v0.2.23 records 1361 usable E3g starts and 108880 paths. L51 to L65 refuted under the two-context requirement. Twelve comparisons passed with the accusation erased. Earlier claims and contract verdicts unchanged."
+  - "2026-12-26 v0.2.23 review clarifies O, R and D. Two exploratory E3g follow-ups compare individual targets and remembered rivalry. All 30 decisions unchanged."

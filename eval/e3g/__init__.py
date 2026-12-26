@@ -1,1 +1,1 @@
-"""E3g. The Original Model and the Double Bind."""
+"""E3g. The Original Model and Double Mediation."""

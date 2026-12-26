@@ -24,7 +24,7 @@ What the lab can establish, claim by claim:
 
 ## Milestones
 
-**Next milestone · [E3g, The Original Model and the Double Bind](https://github.com/weklund/mimetic-lab/milestone/14)**
+**Next milestone · [E3g, The Original Model and Double Mediation](https://github.com/weklund/mimetic-lab/milestone/14)**
 
 [The E3f follow-ups](eval/models/e3f.md#who-transmitted-the-current-desire) separate the current model from the person who supplied the desire and trace late accusations. [E3g](eval/models/e3g-design.md) compares the current model, the original designator, persistence after a proposal and reciprocal feedback. It also varies when rivalry over X is possible.
 
@@ -77,6 +77,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-26 renames the E3g report and milestone to distinguish double mediation from the double bind. Two exploratory audits leave the registration and decisions intact.
 - 2026-12-25 v0.14 reports E3g and all 30 decisions. The original-recipient breakdown is exploratory.
 - 2026-12-25 v0.14 registers E3g and L51 to L65 after PR #62.
 - 2026-12-25 v0.13 records all 16 E3f decisions and opportunity counts. G3, G4 and G5 remain open.

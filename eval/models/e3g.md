@@ -1,4 +1,4 @@
-# E3g · The Original Model and the Double Bind
+# E3g · The Original Model and Double Mediation
 
 **A single surviving accusation dominated all four mechanisms.** With it kept, the effect of holding the sought object X ranged from +0.04 to +0.11 percentage points. With it erased, the effect ranged from +17.60 to +20.13 points. The [registration](https://github.com/weklund/mimetic-lab/blob/9087360a0cdfa516e7b1e6e8eabb79d0889f0d4a/eval/models/e3g-design.md) required each claim to pass separately in both contexts. **All 15 claims failed that requirement.** Twelve of the 15 individual comparisons passed with the accusation erased. None passed with it kept. The difference between contexts is descriptive.
 
@@ -15,7 +15,7 @@ The timing result depends on the interval. With the vote erased, suppressing pro
 | R · Persistent rivalry | A current link as in M or a remembered proposal in the same shared desire spell. Changing model alone does not clear the record. |
 | D · Double mediation | Apply M with feedback. When a pupil adopts the teacher's desire and the teacher still wants it, the teacher takes that pupil as model and retains the desire for the next five updates. |
 
-D combines reciprocal attention and reinforced desire. Five rounds of retention, deterministic response and the lowest-ID pupil in a simultaneous tie are lab choices. The rule models no injunction followed by punishment for imitation. The title recalls the master and pupil example. The double bind itself remains open.
+D combines reciprocal attention and reinforced desire. Five rounds of retention, deterministic response and the lowest-ID pupil in a simultaneous tie are lab choices. The rule models no injunction followed by punishment for imitation. The registration retains its original title. The double bind would require incompatible demands from the same model and a penalty for imitating too well. D tests double mediation only.
 
 ## Sample and endpoint
 
@@ -223,6 +223,28 @@ All tests have 1,361 paired seeds, above the minimum of 40. Compare means includ
 | L65 | keep | 1 | 1359 | 1 | +0.0000 | 0.75 | No |
 | L65 | erase | 188 | 985 | 188 | +0.1470 | 0.52056 | No |
 
+## Who switched when the holding effect barely changed?
+
+These two exploratory follow-ups use the 2,722 erased-vote base assignments for each rule. Compare O, R or D with M on the same seed, assignment and draws. A switch requires two different first exact targets. Count a hit becoming a miss or a miss becoming a hit separately. The final column combines all three kinds of change.
+
+| Rule | Different people | Hit to miss | Miss to hit | Any changed outcome |
+| --- | ---: | ---: | ---: | ---: |
+| O | 985 | 383 | 107 | 1,475 (54.2%) |
+| R | 6 | 2 | 1 | 9 (0.3%) |
+| D | 1,080 | 124 | 253 | 1,457 (53.5%) |
+
+D had 229 changes toward the X holder and 229 away, including transitions involving a miss. That balance explains how the holder's aggregate selection rate could stay fixed despite extensive switching. The small change in the holding contrast also reflects selection of the Y holder. The 53.5% figure includes 377 changes involving a miss. The rate of identity switches alone was 1,080/2,722 (39.7%).
+
+O requires a known transmitter and excludes unchanged initial desires, even if the present holder is the model. At least one eligible X pair appeared in 1,235 O paths and 1,506 M paths. Of these, 404 qualified only in M and 133 only in O. A former model can qualify in O, and stopping times differ between paths. The comparison does not isolate the effect of unknown sources.
+
+## How far did rivalry memory reach?
+
+Among 2,722 R paths, 779 admitted a remembered pair without a current link over **any** object. In 402 paths this happened over X. In 183 a remembered pair without a current link produced at least one raw proposal over X. Across all objects, 133 paths had ballot histories different from M. The ballot comparison covers all 779 paths and is separate from the 183 X proposal paths. Only nine outcomes changed, including six switches between people.
+
+R can renew a contest after the model link changes only while shared desire lasts. The record ends as soon as either party leaves the object. Existing hostility can still spread by copying. Competition that sustains itself after the object recedes, discussed by David Cayley in *The Scapegoat* (CBC, 2001), remains untested here.
+
+The [follow-up script](../e3g/followup.py) uses the archived ballots and ledger. Neither changes a registered decision.
+
 ## Scope and reproduction
 
 The study varies relationships after a common possession entry. It cannot tell us how often each rule would generate a crisis from initialization. The mechanisms assume copying and a probability of hostility. They leave the textual claims about G3, G4 and G5 open. These results identify no victim sign or guilt. The recorded source is an immediate transmitter, without a claim to the ultimate origin of the desire.
@@ -233,6 +255,7 @@ Use Python 3.12 from the repository root.
 python -m pip install -r eval/e2/requirements.txt
 python -m eval.e3g
 python -m eval.e3g --replay
+python -m eval.e3g.followup
 python -m eval.e3g --case 40 possession_2 19041
 python -m unittest eval.e3g.test_e3g -v
 ```

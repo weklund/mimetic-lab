@@ -223,3 +223,19 @@ class Decisions(unittest.TestCase):
                 events = r["events"][c][rule]
                 for dist in (*events["targets"].values(), *events["onset"].values()):
                     self.assertEqual(sum(dist.values()), 2*n)
+
+
+class FollowUp(unittest.TestCase):
+    def test_switches_and_remembered_pairs(self):
+        from .followup import analyze
+        r = analyze()
+        for rule, people, lost, gained in (("O", 985, 383, 107), ("R", 6, 2, 1),
+                                          ("D", 1080, 124, 253)):
+            counts = r["comparisons"][rule]
+            self.assertEqual((counts["paths"], counts["different_people"],
+                              counts["lost_agreement"], counts["gained_agreement"]),
+                             (2722, people, lost, gained))
+        d = r["comparisons"]["D"]
+        self.assertEqual((d["into_holder"], d["away_from_holder"]), (229, 229))
+        self.assertEqual(r["memory"], dict(any_object=779, changed_ballots=133,
+                                           x_eligible=402, x_proposal=183))
