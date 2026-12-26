@@ -111,6 +111,8 @@ The L5 deletion bounds concern directed accusations immediately after one person
 
 [E3g](../eval/models/e3g-design.md) gives two people with identical current links and desires potentially different histories of transmission or rivalry. The fixed-point results do not determine those histories or when accusations begin. The [switching comparison](../eval/models/e3g.md#who-switched-when-the-holding-effect-barely-changed) concerns first targets on paired simulation paths.
 
+[E3h](../eval/models/e3h-design.md) contrasts targets after a holding is withdrawn. L5 concerns votes immediately after a person leaves. It gives no bound on the identity of the eventual target under new rivalry and sanction rules.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
