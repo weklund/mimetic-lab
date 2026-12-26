@@ -1,0 +1,375 @@
+{
+  "trials": 2400,
+  "eligible": 951,
+  "cells": [
+    {
+      "arm": "possession_1",
+      "coverage": {
+        "miss": 148,
+        "exact": 77,
+        "abstention": 71,
+        "accusation": 304
+      },
+      "totals": {
+        "remove_keep": {
+          "pairs": 15127,
+          "reciprocal": 267,
+          "targets": 824,
+          "wait": 6903,
+          "crossed": 285,
+          "on_w": 227,
+          "exact": 141
+        },
+        "remove_erase": {
+          "pairs": 10264,
+          "reciprocal": 276,
+          "targets": 691,
+          "wait": 16797,
+          "crossed": 178,
+          "on_w": 46,
+          "exact": 30
+        },
+        "clear_keep": {
+          "pairs": 18570,
+          "reciprocal": 447,
+          "targets": 1140,
+          "wait": 12373,
+          "crossed": 258,
+          "on_w": 138,
+          "exact": 30
+        },
+        "clear_erase": {
+          "pairs": 17112,
+          "reciprocal": 513,
+          "targets": 1173,
+          "wait": 11106,
+          "crossed": 261,
+          "on_w": 38,
+          "exact": 42
+        }
+      },
+      "interaction_sum": 11161
+    },
+    {
+      "arm": "possession_2",
+      "coverage": {
+        "miss": 0,
+        "exact": 175,
+        "abstention": 164,
+        "accusation": 261
+      },
+      "totals": {
+        "remove_keep": {
+          "pairs": 14757,
+          "reciprocal": 382,
+          "targets": 1355,
+          "wait": 6351,
+          "crossed": 245,
+          "on_w": 159,
+          "exact": 234
+        },
+        "remove_erase": {
+          "pairs": 14564,
+          "reciprocal": 452,
+          "targets": 1386,
+          "wait": 7244,
+          "crossed": 246,
+          "on_w": 9,
+          "exact": 234
+        },
+        "clear_keep": {
+          "pairs": 15233,
+          "reciprocal": 388,
+          "targets": 1385,
+          "wait": 6064,
+          "crossed": 252,
+          "on_w": 175,
+          "exact": 247
+        },
+        "clear_erase": {
+          "pairs": 15310,
+          "reciprocal": 464,
+          "targets": 1442,
+          "wait": 7196,
+          "crossed": 250,
+          "on_w": 11,
+          "exact": 241
+        }
+      },
+      "interaction_sum": -239
+    },
+    {
+      "arm": "shared_1",
+      "coverage": {
+        "miss": 57,
+        "exact": 169,
+        "abstention": 144,
+        "accusation": 230
+      },
+      "totals": {
+        "remove_keep": {
+          "pairs": 10390,
+          "reciprocal": 152,
+          "targets": 483,
+          "wait": 3232,
+          "crossed": 224,
+          "on_w": 198,
+          "exact": 136
+        },
+        "remove_erase": {
+          "pairs": 5919,
+          "reciprocal": 159,
+          "targets": 374,
+          "wait": 9223,
+          "crossed": 175,
+          "on_w": 29,
+          "exact": 48
+        },
+        "clear_keep": {
+          "pairs": 11802,
+          "reciprocal": 220,
+          "targets": 597,
+          "wait": 5456,
+          "crossed": 217,
+          "on_w": 155,
+          "exact": 89
+        },
+        "clear_erase": {
+          "pairs": 8949,
+          "reciprocal": 250,
+          "targets": 554,
+          "wait": 6384,
+          "crossed": 209,
+          "on_w": 28,
+          "exact": 51
+        }
+      },
+      "interaction_sum": 5063
+    },
+    {
+      "arm": "shared_2",
+      "coverage": {
+        "miss": 0,
+        "exact": 241,
+        "abstention": 203,
+        "accusation": 156
+      },
+      "totals": {
+        "remove_keep": {
+          "pairs": 6366,
+          "reciprocal": 76,
+          "targets": 298,
+          "wait": 1205,
+          "crossed": 155,
+          "on_w": 150,
+          "exact": 151
+        },
+        "remove_erase": {
+          "pairs": 3479,
+          "reciprocal": 70,
+          "targets": 230,
+          "wait": 3943,
+          "crossed": 144,
+          "on_w": 17,
+          "exact": 142
+        },
+        "clear_keep": {
+          "pairs": 6754,
+          "reciprocal": 99,
+          "targets": 338,
+          "wait": 1029,
+          "crossed": 156,
+          "on_w": 151,
+          "exact": 156
+        },
+        "clear_erase": {
+          "pairs": 4544,
+          "reciprocal": 101,
+          "targets": 288,
+          "wait": 2280,
+          "crossed": 156,
+          "on_w": 16,
+          "exact": 156
+        }
+      },
+      "interaction_sum": 1487
+    }
+  ],
+  "checks": [
+    {
+      "arm": "possession_1",
+      "claim": "L21",
+      "pairs": 304,
+      "wins": 232,
+      "ties": 13,
+      "losses": 59,
+      "mean": 15.99671052631579,
+      "margin": 5,
+      "p": 1.0220345568648658e-25,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L22",
+      "pairs": 304,
+      "wins": 203,
+      "ties": 31,
+      "losses": 70,
+      "mean": 32.546052631578945,
+      "margin": 5,
+      "p": 1.7184224777575825e-16,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L23",
+      "pairs": 304,
+      "wins": 122,
+      "ties": 171,
+      "losses": 11,
+      "mean": 36.51315789473684,
+      "margin": 10,
+      "p": 3.80181107104106e-25,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L24",
+      "pairs": 304,
+      "wins": 172,
+      "ties": 50,
+      "losses": 82,
+      "mean": 36.713815789473685,
+      "margin": 5,
+      "p": 8.390756247985315e-09,
+      "passed": true
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L21",
+      "pairs": 261,
+      "wins": 137,
+      "ties": 11,
+      "losses": 113,
+      "mean": 0.7394636015325671,
+      "margin": 5,
+      "p": 0.07280857899951976,
+      "passed": false
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L22",
+      "pairs": 261,
+      "wins": 133,
+      "ties": 30,
+      "losses": 98,
+      "mean": 3.421455938697318,
+      "margin": 5,
+      "p": 0.012536057703948509,
+      "passed": false
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L23",
+      "pairs": 261,
+      "wins": 16,
+      "ties": 229,
+      "losses": 16,
+      "mean": 0.0,
+      "margin": 10,
+      "p": 0.5699749670457095,
+      "passed": false
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L21",
+      "pairs": 230,
+      "wins": 191,
+      "ties": 10,
+      "losses": 29,
+      "mean": 19.43913043478261,
+      "margin": 5,
+      "p": 9.754146157738967e-31,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L22",
+      "pairs": 230,
+      "wins": 167,
+      "ties": 16,
+      "losses": 47,
+      "mean": 26.047826086956523,
+      "margin": 5,
+      "p": 2.914610319221056e-17,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L23",
+      "pairs": 230,
+      "wins": 106,
+      "ties": 106,
+      "losses": 18,
+      "mean": 38.26086956521739,
+      "margin": 10,
+      "p": 1.157190346528234e-16,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L24",
+      "pairs": 230,
+      "wins": 106,
+      "ties": 62,
+      "losses": 62,
+      "mean": 22.01304347826087,
+      "margin": 5,
+      "p": 0.0004274382753655731,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L21",
+      "pairs": 156,
+      "wins": 127,
+      "ties": 6,
+      "losses": 23,
+      "mean": 18.506410256410255,
+      "margin": 5,
+      "p": 6.250884554924422e-19,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L22",
+      "pairs": 156,
+      "wins": 128,
+      "ties": 8,
+      "losses": 20,
+      "mean": 17.55128205128205,
+      "margin": 5,
+      "p": 9.020692905076471e-21,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L23",
+      "pairs": 156,
+      "wins": 13,
+      "ties": 139,
+      "losses": 4,
+      "mean": 5.769230769230769,
+      "margin": 10,
+      "p": 0.0245208740234375,
+      "passed": false
+    }
+  ],
+  "verdicts": {
+    "L21": "refuted",
+    "L22": "refuted",
+    "L23": "refuted",
+    "L24": "reproduced"
+  },
+  "jsonl_sha256": "0f6267b42ebee2cc6aba6ddc0ac7c849b976c707da1f4566db273ef9444493e0"
+}

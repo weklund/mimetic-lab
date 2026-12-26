@@ -99,6 +99,8 @@ The H1 proofs cover deterministic decisions. [E2](../eval/models/e2.md) tests sy
 
 The L5 deletion bounds concern directed accusations immediately after one person leaves. [E3](../eval/models/e3-design.md) checks both bounds on each triggered state, then starts its clock at the next update. Later times to single-target concentration and hostile pairs are simulation endpoints outside the Lean proof.
 
+[E3b](../eval/models/e3b-design.md) studies the case with one holdout. L5 allows at most one residual accusation. A vote against a different survivor reaches that bound, while abstaining leaves zero. E3b tests what that single vote changes over time. The [paired changes in target identity](../eval/models/e3b.md#exploratory-target-identity-analysis) are observations. L5 places no bound on who is named later.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

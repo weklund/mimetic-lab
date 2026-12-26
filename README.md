@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [E3, Does Expulsion Restore Peace?](eval/models/e3.md)** Removing the most accused person delayed single-target concentration compared with random removal in all eight settings (L18). Single-target concentration returned within 100 rounds in 1,336 of 1,515 cases. The tests of later hostility beyond passive decay (L19) and extra delay beyond clearing the same accusations (L20) passed in zero and two settings respectively. [Holdout analysis](eval/models/e3.md#exploratory-holdout-analysis) · [Design](eval/models/e3-design.md) · [Replay](eval/models/e3.md#reproduction).
+**Next milestone · [E3b, The Last Accusation](eval/models/e3b.md)** In 951 eligible starts, E3b varied one accusation within the same group. Under both linear rules, expulsion delayed concentration relative to clearing votes when that accusation was erased. Keeping the accusation reversed the mean comparison. The registered interaction passed both tests (L24). The broader predictions about spread, concentration and unanimity (L21 to L23) each fell short under at least one squared rule. [Target identity analysis](eval/models/e3b.md#exploratory-target-identity-analysis) · [Design](eval/models/e3b-design.md) · [Replay](eval/models/e3b.md#reproduction).
+
+[E3, Does Expulsion Restore Peace?](eval/models/e3.md). Removing the most accused person delayed single-target concentration compared with random removal in all eight settings (L18). Single-target concentration returned within 100 rounds in 1,336 of 1,515 cases. The tests of later hostility beyond passive decay (L19) and extra delay beyond clearing the same accusations (L20) passed in zero and two settings respectively. [Holdout analysis](eval/models/e3.md#exploratory-holdout-analysis) · [Design](eval/models/e3-design.md) · [Replay](eval/models/e3.md#reproduction).
 
 [E2c, The Search for a Victim](eval/models/e2c.md). Shared desire improved early prediction of the first unanimous target (L15). None of 1,403 hits survived twenty further rounds without a break, yet 1,151 returned to the original person. The tests of decay and replacement (L16 and L17) failed the [registered criteria](eval/models/e2c-design.md) in two comparisons each. [Replay the histories and branches](eval/models/e2c.md#reproduction).
 
@@ -36,7 +38,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 [M4a, side-taking](eval/models/side-taking.md). Can we tell whether agreement came from independent judgments or from watching others? [Lean proofs](lean/SackTheorem/SideTaking.lean) and [enumeration tests](eval/enumeration/test_side_taking.py) cover fixed points, cascades, a paired visibility experiment and the immediate effect of expulsion (L1, L3-L5).
 
-The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors. The effects of recognition and the emergence of ritual remain open.
+The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors and E3b isolates one surviving accusation. The effects of recognition and the emergence of ritual remain open.
 
 ## License
 
