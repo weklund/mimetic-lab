@@ -1,0 +1,270 @@
+{
+  "L101": {
+    "status": "reproduced",
+    "components": {
+      "S-T": {
+        "estimate": 1.279296875,
+        "interval": [
+          0.678551155818549,
+          1.8800425941814511
+        ],
+        "allowed": [
+          -3,
+          3
+        ],
+        "status": "reproduced"
+      }
+    }
+  },
+  "L102": {
+    "status": "reproduced",
+    "components": {
+      "P-S": {
+        "estimate": 13.017578125000002,
+        "interval": [
+          12.082017283696768,
+          13.953138966303236
+        ],
+        "allowed": [
+          5,
+          100
+        ],
+        "status": "reproduced"
+      }
+    }
+  },
+  "L103": {
+    "status": "refuted",
+    "components": {
+      "D-P": {
+        "estimate": 1.8847656249999998,
+        "interval": [
+          0.4925278443815191,
+          3.2770034056184807
+        ],
+        "allowed": [
+          10,
+          100
+        ],
+        "status": "refuted"
+      }
+    }
+  },
+  "L104": {
+    "status": "refuted",
+    "components": {
+      "D": {
+        "estimate": 52.666015625,
+        "interval": [
+          51.4784529260249,
+          53.8535783239751
+        ],
+        "allowed": [
+          70,
+          100
+        ],
+        "status": "refuted"
+      }
+    }
+  },
+  "L105": {
+    "status": "refuted",
+    "components": {
+      "M": {
+        "estimate": 12.3046875,
+        "interval": [
+          8.394122273769838,
+          17.70485531615019
+        ],
+        "allowed": [
+          60,
+          100
+        ],
+        "status": "refuted"
+      },
+      "F": {
+        "estimate": 19.53125,
+        "interval": [
+          14.53086808879413,
+          25.735663020156785
+        ],
+        "allowed": [
+          60,
+          100
+        ],
+        "status": "refuted"
+      }
+    }
+  },
+  "L106": {
+    "status": "refuted",
+    "components": {
+      "MK": {
+        "estimate": 10.05859375,
+        "interval": [
+          6.583223679574656,
+          15.112325113889835
+        ],
+        "allowed": [
+          50,
+          100
+        ],
+        "status": "refuted"
+      },
+      "QK": {
+        "estimate": 41.69921875,
+        "interval": [
+          34.930922054395374,
+          48.79553674131242
+        ],
+        "allowed": [
+          50,
+          100
+        ],
+        "status": "refuted"
+      }
+    }
+  },
+  "L107": {
+    "status": "reproduced",
+    "components": {
+      "O": {
+        "estimate": 0,
+        "interval": [
+          0.0,
+          1.9758459223809735
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "F": {
+        "estimate": 1.3671875,
+        "interval": [
+          0.4339569639091385,
+          4.222236921531731
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "Q": {
+        "estimate": 0,
+        "interval": [
+          0.0,
+          1.9758459223809735
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "S": {
+        "estimate": 0,
+        "interval": [
+          0.0,
+          1.9758459223809735
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "A": {
+        "estimate": 0,
+        "interval": [
+          0.0,
+          1.9758459223809735
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "K": {
+        "estimate": 0,
+        "interval": [
+          0.0,
+          1.9758459223809735
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "I": {
+        "estimate": 0.09765625,
+        "interval": [
+          0.007980488770940788,
+          2.1593188595428825
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "MK": {
+        "estimate": 0.1953125,
+        "interval": [
+          0.015960977541881576,
+          2.3427917967047915
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "QK": {
+        "estimate": 0,
+        "interval": [
+          0.0,
+          1.9758459223809735
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      },
+      "U": {
+        "estimate": 0,
+        "interval": [
+          0.0,
+          1.9758459223809735
+        ],
+        "allowed": [
+          0,
+          5
+        ],
+        "status": "reproduced"
+      }
+    }
+  },
+  "L108": {
+    "status": "reproduced",
+    "components": {
+      "U": {
+        "estimate": 86.62109375,
+        "interval": [
+          81.09215809133339,
+          90.70287663348525
+        ],
+        "allowed": [
+          50,
+          100
+        ],
+        "status": "reproduced"
+      }
+    }
+  }
+}
