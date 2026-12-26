@@ -5751,7 +5751,7 @@ claims:
     counterexample: >
       An adjusted upper endpoint below five points.
     formalization_delta: >
-      Reports are noisy draws conditional on an inclination. They are imperfect indicators of internal change and cannot establish conviction.
+      Reports are noisy draws conditional on an inclination. A sincere judgment of guilt can itself reflect contagion. They are imperfect indicators of internal change and cannot establish conviction.
     stands_in_for: G4
     review_flags:
       - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
@@ -5847,7 +5847,7 @@ claims:
     counterexample: >
       Either adjusted upper endpoint below sixty percent.
     formalization_delta: >
-      These bystanders can have an obstructed desire and can also take up an accusation. The link between G3 and G4 is a lab assumption.
+      These bystanders can have an obstructed desire and can also take up an accusation. The M rule for hostility with source memory links G3 and G4 by lab assumption. Its recall says nothing general about the recoverability of bystander contagion.
     stands_in_for: G4
     review_flags:
       - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
@@ -5943,7 +5943,7 @@ claims:
     counterexample: >
       An adjusted upper endpoint below fifty percent.
     formalization_delta: >
-      One omitted rule caps the shift from the visible majority. Confidence among included rules need not detect model misspecification.
+      The omitted rule U imitates the leading side without prior rivalry and caps the shift at one. L108 never tests recognition with U available as a label. Confidence among included rules need not detect model misspecification.
     stands_in_for: G4
     review_flags:
       - "Blinded synthetic recovery within a fixed design. Behavioral evidence and general identification stay open."
@@ -6046,3 +6046,4 @@ changelog:
   - "2026-12-26 separates G3 and G4 assumptions in C2 and adds two exploratory comparisons. Registered decisions unchanged."
   - "2026-12-26 v0.2.28 registers C3 and L101 to L108 before implementation or trials. All earlier claims stand."
   - "2026-12-26 v0.2.28 reports C3 after publishing predictions and verifying the key. L101, L102, L107 and L108 reproduced. L103 to L106 refuted. G claims unchanged."
+  - "2026-12-26 clarifies C3 source memory, report interpretation and the omitted leadership response. No decision changes."

@@ -54,7 +54,7 @@ def audit(graph, size, data, expected):
                 if offset < 4 or offset >= 8:
                     ll[3, :, j] += np.log(path[x]).sum(axis=1)
                     ll[4, :, j] += np.log(joint[x, y]).sum(axis=1)
-    weights = np.exp(ll)
+    weights = np.exp(ll - ll.max(axis=2, keepdims=True))
     confident = weights.max(axis=2) >= .8 * weights.sum(axis=2)
     choice = np.where(confident, np.array(LABELS)[weights.argmax(axis=2)], "?")
     if not np.array_equal(choice.T, expected):

@@ -47,7 +47,7 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 **Next milestone · [C3, Blinded Mechanism Recovery](https://github.com/weklund/mimetic-lab/milestone/19)**
 
-The [registration](eval/models/c3-design.md) asks what an observer can infer about a hidden generating rule from counts, ordered votes, private reports and assigned changes to the situation. The [predictions](https://github.com/weklund/mimetic-lab/commit/97ae1cf7d39ca70ba17af3d51b3ddbd1d9db3a0d) were published before opening the key. [Results](eval/models/c3.md) show 52.67% recovery overall and 12.30% for M on the full reference design. Low false attribution coexists with frequent unresolved decisions.
+The [registration](eval/models/c3-design.md) asks what an observer can infer about a hidden generating rule from counts, ordered votes, private reports and assigned changes to the situation. The [predictions](https://github.com/weklund/mimetic-lab/commit/97ae1cf7d39ca70ba17af3d51b3ddbd1d9db3a0d) were published before opening the key. [Results](eval/models/c3.md) show 52.67% recovery overall and 12.30% for M, the lab’s rule for hostility with source memory, on the full reference design. The rule that follows the local majority was withheld from the candidate set. Low false attribution coexists with frequent unresolved decisions.
 
 The comparison in [#66](https://github.com/weklund/mimetic-lab/issues/66) now covers initiation, spread and blinded recovery. The next empirical question in [#67](https://github.com/weklund/mimetic-lab/issues/67) is whether private judgments and public decisions respond differently to seeing an accusation. The general conditions for identification remain with [#68](https://github.com/weklund/mimetic-lab/issues/68).
 
