@@ -1,0 +1,125 @@
+{
+  "decisions": {
+    "L92": {
+      "status": "refuted",
+      "components": {
+        "M": {
+          "points": 20.476601873530242,
+          "margin": 5,
+          "passed": true
+        },
+        "F": {
+          "points": 0.0,
+          "margin": 5,
+          "passed": false
+        }
+      }
+    },
+    "L93": {
+      "status": "reproduced",
+      "components": {
+        "M": {
+          "points": 17.478361375688046,
+          "margin": 10,
+          "discrepancy": 0.0,
+          "ceiling": 1e-10,
+          "passed": true
+        }
+      }
+    },
+    "L94": {
+      "status": "reproduced",
+      "components": {
+        "Q": {
+          "points": 21.944990866089913,
+          "margin": 10,
+          "passed": true
+        }
+      }
+    },
+    "L95": {
+      "status": "reproduced",
+      "components": {
+        "S": {
+          "points": 18.712341955739042,
+          "margin": 15,
+          "passed": true
+        }
+      }
+    },
+    "L96": {
+      "status": "reproduced",
+      "components": {
+        "A": {
+          "points": 24.068106035069736,
+          "margin": 20,
+          "passed": true
+        }
+      }
+    },
+    "L97": {
+      "status": "reproduced",
+      "components": {
+        "K": {
+          "points": 60.13517660199148,
+          "margin": 25,
+          "discrepancy": 5.551115123125783e-17,
+          "ceiling": 1e-10,
+          "passed": true
+        }
+      }
+    },
+    "L98": {
+      "status": "reproduced",
+      "components": {
+        "I": {
+          "points": 44.07355492369709,
+          "margin": 20,
+          "passed": true
+        }
+      }
+    },
+    "L99": {
+      "status": "refuted",
+      "components": {
+        "M": {
+          "points": 8.663333852408655,
+          "margin": 5,
+          "passed": true
+        },
+        "K": {
+          "points": 8.663333852408655,
+          "margin": 5,
+          "passed": true
+        },
+        "I": {
+          "points": 1.4123265455507363,
+          "margin": 5,
+          "passed": false
+        }
+      }
+    },
+    "L100": {
+      "status": "refuted",
+      "components": {
+        "M": {
+          "points": 2.5358882679909653,
+          "margin": 5,
+          "passed": false
+        }
+      }
+    }
+  },
+  "bridge": {
+    "A": [
+      0.3942307692307693,
+      0.08653846153846154,
+      0.5192307692307693
+    ],
+    "C": [
+      0.19230769230769235,
+      0.11538461538461539,
+      0.6923076923076924
+    ]
+  }
+}
