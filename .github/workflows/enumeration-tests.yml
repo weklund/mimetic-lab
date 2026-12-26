@@ -21,6 +21,8 @@ on:
       - 'eval/models/c2*.md'
       - 'eval/c3/**'
       - 'eval/c3b/**'
+      - 'eval/c3c/**'
+      - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
       - 'eval/models/r1*.md'
@@ -50,6 +52,8 @@ on:
       - 'eval/models/c2*.md'
       - 'eval/c3/**'
       - 'eval/c3b/**'
+      - 'eval/c3c/**'
+      - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
       - 'eval/models/r1*.md'
@@ -257,3 +261,17 @@ jobs:
       - run: python -m eval.c3b --replay
       - run: python -m eval.c3b.audit
       - run: python -m eval.c3b.followups --check
+
+  c3c:
+    name: C3c response families, calibrated fit and blinded replay
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - run: python -m unittest eval.c3c.test_c3c -v
+      - run: python -m eval.c3c --replay
+      - run: python -m eval.c3c.audit
+      - run: python -m eval.c3c.followups --check

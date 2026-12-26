@@ -133,6 +133,8 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 [C3b](../eval/models/c3b.md) checks another equality by finite computation. With no lesson or obstacle, M, F and R each add the net lead to private inclination on the score scale. Every visible path and report pattern in the tested nonrivalry assignments has the same probability under all three policies. The recovery comparisons and their uncertainty estimates are computational results. C3b adds no Lean theorem.
 
+[C3c](../eval/models/c3c.md) checks finite voting paths with two computations. One sums three successive blocks. The other advances a four-slot history one vote at a time. The agreement concerns a fixed twelve-turn process with five specified curves and a control. The recovery tests are simulation results. C3c adds no Lean theorem.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
