@@ -19,6 +19,8 @@ on:
       - 'eval/models/c1*.md'
       - 'eval/c2/**'
       - 'eval/models/c2*.md'
+      - 'eval/c3/**'
+      - 'eval/models/c3*.md'
       - 'eval/r1/**'
       - 'eval/models/r1*.md'
       - 'eval/models/e3*.md'
@@ -45,6 +47,8 @@ on:
       - 'eval/models/c1*.md'
       - 'eval/c2/**'
       - 'eval/models/c2*.md'
+      - 'eval/c3/**'
+      - 'eval/models/c3*.md'
       - 'eval/r1/**'
       - 'eval/models/r1*.md'
       - 'eval/models/e3*.md'
@@ -223,3 +227,17 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest eval.c2.test_c2 -v
       - run: python -m eval.c2 --replay
+
+  c3:
+    name: C3 blinded predictions and key replay
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - run: python -m unittest eval.c3.test_c3 eval.c3.test_replay -v
+      - run: python -m eval.c3 --replay
+      - run: python -m eval.c3.audit
+      - run: python -m eval.c3.followups --check
