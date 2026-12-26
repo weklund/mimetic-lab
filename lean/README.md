@@ -109,6 +109,8 @@ The L5 deletion bounds concern directed accusations immediately after one person
 
 [E3f](../eval/models/e3f-design.md) varies the conditions for rivalry after deletion. Sharing a desire with a current model is an observed condition in a simulation. Sack's fixed-point theorem does not imply that the model becomes a rival or a target. The [E3f follow-up](../eval/models/e3f.md#who-transmitted-the-current-desire) reconstructs paths of transmission. A fixed point alone cannot identify that history.
 
+[E3g](../eval/models/e3g-design.md) gives two people with identical current links and desires potentially different histories of transmission or rivalry. The fixed-point results do not determine those histories or when accusations begin.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

@@ -1,0 +1,891 @@
+{
+  "trials": 3200,
+  "coverage": {
+    "miss": 9,
+    "exact": 963,
+    "abstention": 842,
+    "accusation": 1386
+  },
+  "selection": {
+    "no_X": 25,
+    "no_Y": 0,
+    "no_c": 0,
+    "usable": 1361
+  },
+  "paths": 108880,
+  "updates": 3003589,
+  "events": {
+    "keep": {
+      "M": {
+        "assignments": 2722,
+        "activation": {
+          "former": 0,
+          "remembered": 0,
+          "feedback": 0,
+          "blocked": 0
+        },
+        "onset": {
+          "eligible": {
+            "1-5": 612,
+            "6-10": 25,
+            "11-100": 0,
+            "unobserved": 2085
+          },
+          "proposal": {
+            "1-5": 282,
+            "6-10": 18,
+            "11-100": 0,
+            "unobserved": 2422
+          },
+          "ballot": {
+            "1-5": 86,
+            "6-10": 2,
+            "11-100": 1,
+            "unobserved": 2633
+          }
+        },
+        "targets": {
+          "base": {
+            "i": 1,
+            "j": 0,
+            "other": 2715,
+            "miss": 6
+          },
+          "early": {
+            "i": 0,
+            "j": 0,
+            "other": 2720,
+            "miss": 2
+          },
+          "next": {
+            "i": 1,
+            "j": 0,
+            "other": 2715,
+            "miss": 6
+          },
+          "late": {
+            "i": 1,
+            "j": 0,
+            "other": 2715,
+            "miss": 6
+          },
+          "full": {
+            "i": 0,
+            "j": 0,
+            "other": 2720,
+            "miss": 2
+          }
+        }
+      },
+      "O": {
+        "assignments": 2722,
+        "activation": {
+          "former": 742,
+          "remembered": 0,
+          "feedback": 0,
+          "blocked": 0
+        },
+        "onset": {
+          "eligible": {
+            "1-5": 560,
+            "6-10": 15,
+            "11-100": 6,
+            "unobserved": 2141
+          },
+          "proposal": {
+            "1-5": 302,
+            "6-10": 25,
+            "11-100": 5,
+            "unobserved": 2390
+          },
+          "ballot": {
+            "1-5": 108,
+            "6-10": 1,
+            "11-100": 3,
+            "unobserved": 2610
+          }
+        },
+        "targets": {
+          "base": {
+            "i": 3,
+            "j": 0,
+            "other": 2711,
+            "miss": 8
+          },
+          "early": {
+            "i": 0,
+            "j": 0,
+            "other": 2716,
+            "miss": 6
+          },
+          "next": {
+            "i": 3,
+            "j": 0,
+            "other": 2711,
+            "miss": 8
+          },
+          "late": {
+            "i": 3,
+            "j": 0,
+            "other": 2711,
+            "miss": 8
+          },
+          "full": {
+            "i": 0,
+            "j": 0,
+            "other": 2716,
+            "miss": 6
+          }
+        }
+      },
+      "R": {
+        "assignments": 2722,
+        "activation": {
+          "former": 0,
+          "remembered": 142,
+          "feedback": 0,
+          "blocked": 0
+        },
+        "onset": {
+          "eligible": {
+            "1-5": 612,
+            "6-10": 25,
+            "11-100": 0,
+            "unobserved": 2085
+          },
+          "proposal": {
+            "1-5": 282,
+            "6-10": 18,
+            "11-100": 0,
+            "unobserved": 2422
+          },
+          "ballot": {
+            "1-5": 86,
+            "6-10": 2,
+            "11-100": 4,
+            "unobserved": 2630
+          }
+        },
+        "targets": {
+          "base": {
+            "i": 1,
+            "j": 0,
+            "other": 2715,
+            "miss": 6
+          },
+          "early": {
+            "i": 0,
+            "j": 0,
+            "other": 2720,
+            "miss": 2
+          },
+          "next": {
+            "i": 1,
+            "j": 0,
+            "other": 2715,
+            "miss": 6
+          },
+          "late": {
+            "i": 1,
+            "j": 0,
+            "other": 2715,
+            "miss": 6
+          },
+          "full": {
+            "i": 0,
+            "j": 0,
+            "other": 2720,
+            "miss": 2
+          }
+        }
+      },
+      "D": {
+        "assignments": 2722,
+        "activation": {
+          "former": 0,
+          "remembered": 0,
+          "feedback": 2635,
+          "blocked": 318
+        },
+        "onset": {
+          "eligible": {
+            "1-5": 692,
+            "6-10": 38,
+            "11-100": 7,
+            "unobserved": 1985
+          },
+          "proposal": {
+            "1-5": 301,
+            "6-10": 24,
+            "11-100": 5,
+            "unobserved": 2392
+          },
+          "ballot": {
+            "1-5": 87,
+            "6-10": 2,
+            "11-100": 2,
+            "unobserved": 2631
+          }
+        },
+        "targets": {
+          "base": {
+            "i": 1,
+            "j": 0,
+            "other": 2710,
+            "miss": 11
+          },
+          "early": {
+            "i": 0,
+            "j": 0,
+            "other": 2718,
+            "miss": 4
+          },
+          "next": {
+            "i": 1,
+            "j": 0,
+            "other": 2710,
+            "miss": 11
+          },
+          "late": {
+            "i": 0,
+            "j": 0,
+            "other": 2711,
+            "miss": 11
+          },
+          "full": {
+            "i": 0,
+            "j": 0,
+            "other": 2718,
+            "miss": 4
+          }
+        }
+      }
+    },
+    "erase": {
+      "M": {
+        "assignments": 2722,
+        "activation": {
+          "former": 0,
+          "remembered": 0,
+          "feedback": 0,
+          "blocked": 0
+        },
+        "onset": {
+          "eligible": {
+            "1-5": 627,
+            "6-10": 163,
+            "11-100": 716,
+            "unobserved": 1216
+          },
+          "proposal": {
+            "1-5": 299,
+            "6-10": 170,
+            "11-100": 766,
+            "unobserved": 1487
+          },
+          "ballot": {
+            "1-5": 178,
+            "6-10": 128,
+            "11-100": 505,
+            "unobserved": 1911
+          }
+        },
+        "targets": {
+          "base": {
+            "i": 588,
+            "j": 44,
+            "other": 1735,
+            "miss": 355
+          },
+          "early": {
+            "i": 558,
+            "j": 42,
+            "other": 1751,
+            "miss": 371
+          },
+          "next": {
+            "i": 565,
+            "j": 44,
+            "other": 1750,
+            "miss": 363
+          },
+          "late": {
+            "i": 164,
+            "j": 33,
+            "other": 1556,
+            "miss": 969
+          },
+          "full": {
+            "i": 29,
+            "j": 29,
+            "other": 1554,
+            "miss": 1110
+          }
+        }
+      },
+      "O": {
+        "assignments": 2722,
+        "activation": {
+          "former": 1748,
+          "remembered": 0,
+          "feedback": 0,
+          "blocked": 0
+        },
+        "onset": {
+          "eligible": {
+            "1-5": 570,
+            "6-10": 109,
+            "11-100": 556,
+            "unobserved": 1487
+          },
+          "proposal": {
+            "1-5": 316,
+            "6-10": 160,
+            "11-100": 576,
+            "unobserved": 1670
+          },
+          "ballot": {
+            "1-5": 204,
+            "6-10": 136,
+            "11-100": 407,
+            "unobserved": 1975
+          }
+        },
+        "targets": {
+          "base": {
+            "i": 522,
+            "j": 43,
+            "other": 1526,
+            "miss": 631
+          },
+          "early": {
+            "i": 479,
+            "j": 46,
+            "other": 1551,
+            "miss": 646
+          },
+          "next": {
+            "i": 513,
+            "j": 41,
+            "other": 1526,
+            "miss": 642
+          },
+          "late": {
+            "i": 192,
+            "j": 32,
+            "other": 1377,
+            "miss": 1121
+          },
+          "full": {
+            "i": 34,
+            "j": 34,
+            "other": 1366,
+            "miss": 1288
+          }
+        }
+      },
+      "R": {
+        "assignments": 2722,
+        "activation": {
+          "former": 0,
+          "remembered": 779,
+          "feedback": 0,
+          "blocked": 0
+        },
+        "onset": {
+          "eligible": {
+            "1-5": 627,
+            "6-10": 163,
+            "11-100": 719,
+            "unobserved": 1213
+          },
+          "proposal": {
+            "1-5": 299,
+            "6-10": 170,
+            "11-100": 768,
+            "unobserved": 1485
+          },
+          "ballot": {
+            "1-5": 179,
+            "6-10": 134,
+            "11-100": 524,
+            "unobserved": 1885
+          }
+        },
+        "targets": {
+          "base": {
+            "i": 587,
+            "j": 44,
+            "other": 1735,
+            "miss": 356
+          },
+          "early": {
+            "i": 557,
+            "j": 42,
+            "other": 1751,
+            "miss": 372
+          },
+          "next": {
+            "i": 565,
+            "j": 44,
+            "other": 1749,
+            "miss": 364
+          },
+          "late": {
+            "i": 164,
+            "j": 33,
+            "other": 1556,
+            "miss": 969
+          },
+          "full": {
+            "i": 29,
+            "j": 29,
+            "other": 1554,
+            "miss": 1110
+          }
+        }
+      },
+      "D": {
+        "assignments": 2722,
+        "activation": {
+          "former": 0,
+          "remembered": 0,
+          "feedback": 2657,
+          "blocked": 1671
+        },
+        "onset": {
+          "eligible": {
+            "1-5": 713,
+            "6-10": 193,
+            "11-100": 631,
+            "unobserved": 1185
+          },
+          "proposal": {
+            "1-5": 322,
+            "6-10": 183,
+            "11-100": 717,
+            "unobserved": 1500
+          },
+          "ballot": {
+            "1-5": 195,
+            "6-10": 131,
+            "11-100": 453,
+            "unobserved": 1943
+          }
+        },
+        "targets": {
+          "base": {
+            "i": 588,
+            "j": 40,
+            "other": 1868,
+            "miss": 226
+          },
+          "early": {
+            "i": 546,
+            "j": 39,
+            "other": 1901,
+            "miss": 236
+          },
+          "next": {
+            "i": 563,
+            "j": 41,
+            "other": 1888,
+            "miss": 230
+          },
+          "late": {
+            "i": 182,
+            "j": 33,
+            "other": 1826,
+            "miss": 681
+          },
+          "full": {
+            "i": 31,
+            "j": 31,
+            "other": 1870,
+            "miss": 790
+          }
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "claim": "L51",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1360,
+      "losses": 0,
+      "effect": 0.036737692872887584,
+      "margin": 10,
+      "p": 0.5,
+      "passed": false
+    },
+    {
+      "claim": "L51",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 470,
+      "ties": 879,
+      "losses": 12,
+      "effect": 19.985304922850844,
+      "margin": 10,
+      "p": 2.349666603657111e-122,
+      "passed": true
+    },
+    {
+      "claim": "L52",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 3,
+      "ties": 1358,
+      "losses": 0,
+      "effect": 0.11021307861866275,
+      "margin": 10,
+      "p": 0.125,
+      "passed": false
+    },
+    {
+      "claim": "L52",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 418,
+      "ties": 931,
+      "losses": 12,
+      "effect": 17.597354886113152,
+      "margin": 10,
+      "p": 2.6528482351392634e-107,
+      "passed": true
+    },
+    {
+      "claim": "L53",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1360,
+      "losses": 0,
+      "effect": 0.036737692872887584,
+      "margin": 10,
+      "p": 0.5,
+      "passed": false
+    },
+    {
+      "claim": "L53",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 470,
+      "ties": 879,
+      "losses": 12,
+      "effect": 19.948567229977957,
+      "margin": 10,
+      "p": 2.349666603657111e-122,
+      "passed": true
+    },
+    {
+      "claim": "L54",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1360,
+      "losses": 0,
+      "effect": 0.036737692872887584,
+      "margin": 10,
+      "p": 0.5,
+      "passed": false
+    },
+    {
+      "claim": "L54",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 460,
+      "ties": 887,
+      "losses": 14,
+      "effect": 20.132255694342394,
+      "margin": 10,
+      "p": 5.773677693636851e-117,
+      "passed": true
+    },
+    {
+      "claim": "L55",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1360,
+      "losses": 0,
+      "effect": 0.036737692872887584,
+      "margin": 5,
+      "p": 0.5,
+      "passed": false
+    },
+    {
+      "claim": "L55",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 474,
+      "ties": 885,
+      "losses": 2,
+      "effect": 20.536370315944158,
+      "margin": 5,
+      "p": 5.8186364811994086e-139,
+      "passed": true
+    },
+    {
+      "claim": "L56",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 3,
+      "ties": 1358,
+      "losses": 0,
+      "effect": 0.11021307861866275,
+      "margin": 5,
+      "p": 0.125,
+      "passed": false
+    },
+    {
+      "claim": "L56",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 420,
+      "ties": 938,
+      "losses": 3,
+      "effect": 17.92799412196914,
+      "margin": 5,
+      "p": 5.823631092530858e-121,
+      "passed": true
+    },
+    {
+      "claim": "L57",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1360,
+      "losses": 0,
+      "effect": 0.036737692872887584,
+      "margin": 5,
+      "p": 0.5,
+      "passed": false
+    },
+    {
+      "claim": "L57",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 474,
+      "ties": 885,
+      "losses": 2,
+      "effect": 20.49963262307127,
+      "margin": 5,
+      "p": 5.8186364811994086e-139,
+      "passed": true
+    },
+    {
+      "claim": "L58",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1360,
+      "losses": 0,
+      "effect": 0.036737692872887584,
+      "margin": 5,
+      "p": 0.5,
+      "passed": false
+    },
+    {
+      "claim": "L58",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 458,
+      "ties": 902,
+      "losses": 1,
+      "effect": 20.462894930198384,
+      "margin": 5,
+      "p": 3.090223009480861e-136,
+      "passed": true
+    },
+    {
+      "claim": "L59",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 0,
+      "ties": 1360,
+      "losses": 1,
+      "effect": -0.036737692872887584,
+      "margin": 2,
+      "p": 1.0,
+      "passed": false
+    },
+    {
+      "claim": "L59",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 398,
+      "ties": 895,
+      "losses": 68,
+      "effect": 14.474650991917708,
+      "margin": 2,
+      "p": 4.197447289452576e-58,
+      "passed": true
+    },
+    {
+      "claim": "L60",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 0,
+      "ties": 1358,
+      "losses": 3,
+      "effect": -0.11021307861866275,
+      "margin": 2,
+      "p": 1.0,
+      "passed": false
+    },
+    {
+      "claim": "L60",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 326,
+      "ties": 954,
+      "losses": 81,
+      "effect": 10.543717854518736,
+      "margin": 2,
+      "p": 3.212034670058747e-36,
+      "passed": true
+    },
+    {
+      "claim": "L61",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 0,
+      "ties": 1360,
+      "losses": 1,
+      "effect": -0.036737692872887584,
+      "margin": 2,
+      "p": 1.0,
+      "passed": false
+    },
+    {
+      "claim": "L61",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 399,
+      "ties": 894,
+      "losses": 68,
+      "effect": 14.43791329904482,
+      "margin": 2,
+      "p": 2.455151063224678e-58,
+      "passed": true
+    },
+    {
+      "claim": "L62",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 0,
+      "ties": 1361,
+      "losses": 0,
+      "effect": 0.0,
+      "margin": 2,
+      "p": 1.0,
+      "passed": false
+    },
+    {
+      "claim": "L62",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 371,
+      "ties": 917,
+      "losses": 73,
+      "effect": 13.37252020573108,
+      "margin": 2,
+      "p": 2.101968923574572e-49,
+      "passed": true
+    },
+    {
+      "claim": "L63",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1357,
+      "losses": 3,
+      "effect": -0.07347538574577517,
+      "margin": 2,
+      "p": 0.9375,
+      "passed": false
+    },
+    {
+      "claim": "L63",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 245,
+      "ties": 924,
+      "losses": 192,
+      "effect": 2.387950036737693,
+      "margin": 2,
+      "p": 0.006387694656477723,
+      "passed": false
+    },
+    {
+      "claim": "L64",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 0,
+      "ties": 1361,
+      "losses": 0,
+      "effect": 0.0,
+      "margin": 2,
+      "p": 1.0,
+      "passed": false
+    },
+    {
+      "claim": "L64",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1358,
+      "losses": 2,
+      "effect": -0.036737692872887584,
+      "margin": 2,
+      "p": 0.875,
+      "passed": false
+    },
+    {
+      "claim": "L65",
+      "context": "keep",
+      "observations": 1361,
+      "wins": 1,
+      "ties": 1359,
+      "losses": 1,
+      "effect": 0.0,
+      "margin": 2,
+      "p": 0.75,
+      "passed": false
+    },
+    {
+      "claim": "L65",
+      "context": "erase",
+      "observations": 1361,
+      "wins": 188,
+      "ties": 985,
+      "losses": 188,
+      "effect": 0.14695077149155034,
+      "margin": 2,
+      "p": 0.5205602023250137,
+      "passed": false
+    }
+  ],
+  "verdicts": {
+    "L51": "refuted",
+    "L52": "refuted",
+    "L53": "refuted",
+    "L54": "refuted",
+    "L55": "refuted",
+    "L56": "refuted",
+    "L57": "refuted",
+    "L58": "refuted",
+    "L59": "refuted",
+    "L60": "refuted",
+    "L61": "refuted",
+    "L62": "refuted",
+    "L63": "refuted",
+    "L64": "refuted",
+    "L65": "refuted"
+  },
+  "jsonl_sha256": "931439f4109b40c83c6527e2fd2bd0b6ce07e4ae6fe1ad4c5a076bf291a96c72"
+}

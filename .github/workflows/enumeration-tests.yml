@@ -13,6 +13,7 @@ on:
       - 'eval/e3d/**'
       - 'eval/e3e/**'
       - 'eval/e3f/**'
+      - 'eval/e3g/**'
       - 'eval/models/e3*.md'
       - 'eval/paired_archive.py'
       - 'eval/models/e2*.md'
@@ -31,6 +32,7 @@ on:
       - 'eval/e3d/**'
       - 'eval/e3e/**'
       - 'eval/e3f/**'
+      - 'eval/e3g/**'
       - 'eval/models/e3*.md'
       - 'eval/paired_archive.py'
       - 'eval/models/e2*.md'
@@ -144,3 +146,14 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r eval/e2/requirements.txt
       - run: python -m unittest eval.e3f.test_e3f -v
+
+  e3g:
+    name: E3g mechanism and timing replay
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - run: python -m unittest eval.e3g.test_e3g -v
