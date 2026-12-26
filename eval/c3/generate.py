@@ -73,17 +73,30 @@ def encoded(master, keys):
     return (json.dumps(dict(master=master, keys=keys), separators=(",", ":")) + "\n").encode()
 
 
+def check_destination(root, private):
+    checkout = Path(__file__).resolve().parents[2]
+    key = private.resolve()
+    if key.is_relative_to(checkout) or key.is_relative_to(root.resolve()):
+        raise ValueError("keep the answer key outside the checkout and public data directory")
+    for name in ("commitment.txt", "calibration.txt", "observations.txt.gz", "fit.json",
+                 "predictions.txt", "key.json", "confusion.csv", "results.json"):
+        path = root / name
+        if path.exists() or path.is_symlink():
+            raise FileExistsError(f"refusing to replace existing experiment file {path}")
+
+
 def write(root, private):
-    if root.resolve() in private.resolve().parents:
-        raise ValueError("keep the key outside the public data directory")
+    check_destination(root, private)
     master = randbits(128)
     keys = assignment(master)
     data = encoded(master, keys)
     with private.open("xb") as f:
         f.write(data)
-    (root / "commitment.txt").write_text(sha256(data).hexdigest()+"\n")
-    (root / "calibration.txt").write_text("".join(calibration(master)))
-    with gzip.GzipFile(filename=str(root / "observations.txt.gz"), mode="wb", mtime=0) as f:
+    with (root / "commitment.txt").open("x") as f:
+        f.write(sha256(data).hexdigest()+"\n")
+    with (root / "calibration.txt").open("x") as f:
+        f.writelines(calibration(master))
+    with gzip.GzipFile(filename=str(root / "observations.txt.gz"), mode="xb", mtime=0) as f:
         for line in observations(master, keys):
             f.write(line.encode())
 
