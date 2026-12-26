@@ -6295,6 +6295,7 @@ claims:
       With one imposed accusation of Alex, V and T each raise the probability of increasing positive block gains for Alex by at least two percentage points over R.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Twelve sequential voters, three blocks of four, rolling exposure, gain one, RMS scaling unless specified. Increasing gains require the second increase to exceed a strictly positive first."
       - "Use unrounded finite probabilities. The design specifies the false-start and finish conditions. All required components must pass."
@@ -6314,7 +6315,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Refuted. V and T are 0.009 and 0.050 points below R. The acceleration rate is 1.009 percent for R."
+    status: refuted
 
   - id: L120
     title: Do false starts precede sudden agreement?
@@ -6325,6 +6327,7 @@ claims:
       After a false start with one opening accusation of Alex, V and T each raise conditional final-block unanimity by at least five points over R.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Twelve sequential voters, three blocks of four, rolling exposure, gain one, RMS scaling unless specified. Increasing gains require the second increase to exceed a strictly positive first."
       - "Use unrounded finite probabilities. The design specifies the false-start and finish conditions. All required components must pass."
@@ -6344,7 +6347,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Refuted. Conditional final unanimity is 2.80 percent for V and 2.50 for T versus 3.66 for R. Eligible starts differ across rules."
+    status: refuted
 
   - id: L121
     title: Can recruitment accelerate without increasing marginal pressure?
@@ -6355,6 +6359,7 @@ claims:
       With one imposed accusation of Alex, U, W and R each exceed the no-influence control by at least one percentage point in the probability of increasing positive gains for Alex under both RMS and mean absolute scaling.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Twelve sequential voters, three blocks of four, rolling exposure, gain one, RMS scaling unless specified. Increasing gains require the second increase to exceed a strictly positive first."
       - "Use unrounded finite probabilities. The design specifies the false-start and finish conditions. All required components must pass."
@@ -6374,7 +6379,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Refuted. The largest advantage over O is 0.271 points under RMS and 0.299 under mean absolute scaling. Both are below one point."
+    status: refuted
 
   - id: L122
     title: Can the observer recover all five families?
@@ -6385,6 +6391,7 @@ claims:
       Recall for each of U, W, R, V and T is at least sixty percent.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
       - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
@@ -6404,7 +6411,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Refuted. U, V and T clear sixty percent. W reaches 45.12 percent and R reaches 47.27 percent."
+    status: refuted
 
   - id: L123
     title: Does a larger budget separate the curves?
@@ -6415,6 +6423,7 @@ claims:
       Mean recall increases by at least fifteen percentage points from 24 to 96 groups.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
       - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
@@ -6434,7 +6443,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Reproduced. Mean recall gains 47.11 points (43.88 to 50.34)."
+    status: reproduced
 
   - id: L124
     title: Do reports help with shape recovery?
@@ -6445,6 +6455,7 @@ claims:
       At 24 groups, adding before and after reports to ballots increases mean recall by at least five points.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
       - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
@@ -6464,7 +6475,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Reproduced. Reports add 10.66 points (8.61 to 12.71) at 24 groups."
+    status: reproduced
 
   - id: L125
     title: Does holding the exposure fixed help?
@@ -6475,6 +6487,7 @@ claims:
       At 24 groups, fixed panels increase mean recall by at least five points over rolling panels.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
       - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
@@ -6494,6 +6507,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
+      - "Unresolved. Fixed panels gain 2.30 points (minus 0.54 to 5.15). The five-point margin remains inside the interval."
     status: stated
 
   - id: L126
@@ -6505,6 +6519,7 @@ claims:
       For each of the five available generators, the observer rejects the entire menu at most ten percent of the time.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
       - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
@@ -6524,7 +6539,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Reproduced. Rejection ranges from 2.34 to 5.66 percent. All five upper bounds are below ten percent."
+    status: reproduced
 
   - id: L127
     title: Can the observer detect missing responses?
@@ -6535,6 +6551,7 @@ claims:
       The observer rejects the entire menu in at least sixty percent of cases separately for intermediate D and breakdown B.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
       - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
@@ -6554,7 +6571,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Refuted. Rejection is 26 of 512 for D (5.08 percent) and 512 of 512 for B. On rolling panels only 93 B cases are rejected."
+    status: refuted
 
   - id: L128
     title: Does screening prevent confident errors?
@@ -6565,6 +6583,7 @@ claims:
       Among D cases and separately among B cases at most five percent receive any label after screening.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
       - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
@@ -6584,7 +6603,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Refuted. The screen leaves 218 confident labels on 512 D cases (42.58 percent). B has no remaining false labels."
+    status: refuted
 
   - id: L129
     title: Does recovery survive weaker response and noisier reports?
@@ -6595,6 +6615,7 @@ claims:
       With true gain reduced to 0.75 and report noise raised to 0.25, mean recall minus reference is at least minus ten points.
     source:
       - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+      - "Registration 84bfd4d, freeze 236c45d and reveal 1578a8e. See eval/models/c3c.md and eval/c3c/."
     assumptions:
       - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
       - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
@@ -6614,7 +6635,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. Each family is represented by a single curve."
-    status: stated
+      - "Refuted. Mean recall falls 65.59 points (minus 68.29 to minus 62.88 for the signed difference). The observer rejects 2483 of 2560 known-family cases."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -6717,3 +6739,4 @@ changelog:
   - "2026-12-26 v0.2.29 reports C3b. L109 through L116 and L118 reproduced. L117 refuted. All earlier claims unchanged."
   - "2026-12-26 v0.2.29 clarifies L109 and L117 after review. Registered statements, artifacts and verdicts unchanged."
   - "2026-12-26 v0.2.30 registers C3c and L119 through L129 before implementation and trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.30 reports C3c. L123, L124 and L126 reproduced. L119 to L122 and L127 to L129 refuted. L125 remains stated. All earlier claims unchanged."
