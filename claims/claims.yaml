@@ -4363,6 +4363,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       B keeps an unordered pair after an ordinary proposal even if desire or possession ends. Extra proposals still require a prestige gap at most one.
+      Withdrawal ends ordinary contests over X by design. B allows remembered rivalry after loss of X or shared desire. Attraction to the rival itself is unmodeled.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4406,6 +4407,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       C lets each target propose against each previous public accuser with probability .50 on the next update.
+      C adds direct replies only. Replies can repeat and accusations can spread by copying. No rule represents vengeance by allies or indiscriminate redirection.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4449,6 +4451,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       D adds invitation and adoption, then a possible sanction from that same teacher if the pupil matches or exceeds the teacher in prestige. This is a stipulated incentive conflict.
+      D models invitation followed by possible sanction. It omits the simultaneous contradictory demands in Girard's double bind. A pupil can already match the teacher's prestige before the invitation.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4492,6 +4495,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       B keeps an unordered pair after an ordinary proposal even if desire or possession ends. Extra proposals still require a prestige gap at most one.
+      Withdrawal ends ordinary contests over X by design. B allows remembered rivalry after loss of X or shared desire. Attraction to the rival itself is unmodeled.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4535,6 +4539,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       C lets each target propose against each previous public accuser with probability .50 on the next update.
+      C adds direct replies only. Replies can repeat and accusations can spread by copying. No rule represents vengeance by allies or indiscriminate redirection.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4578,6 +4583,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       D adds invitation and adoption, then a possible sanction from that same teacher if the pupil matches or exceeds the teacher in prestige. This is a stipulated incentive conflict.
+      D models invitation followed by possible sanction. It omits the simultaneous contradictory demands in Girard's double bind. A pupil can already match the teacher's prestige before the invitation.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4621,6 +4627,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       B keeps an unordered pair after an ordinary proposal even if desire or possession ends. Extra proposals still require a prestige gap at most one.
+      Withdrawal ends ordinary contests over X by design. B allows remembered rivalry after loss of X or shared desire. Attraction to the rival itself is unmodeled.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4664,6 +4671,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       C lets each target propose against each previous public accuser with probability .50 on the next update.
+      C adds direct replies only. Replies can repeat and accusations can spread by copying. No rule represents vengeance by allies or indiscriminate redirection.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4707,6 +4715,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       D adds invitation and adoption, then a possible sanction from that same teacher if the pupil matches or exceeds the teacher in prestige. This is a stipulated incentive conflict.
+      D models invitation followed by possible sanction. It omits the simultaneous contradictory demands in Girard's double bind. A pupil can already match the teacher's prestige before the invitation.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4750,6 +4759,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       B keeps an unordered pair after an ordinary proposal even if desire or possession ends. Extra proposals still require a prestige gap at most one. A miss scores 101.
+      Withdrawal ends ordinary contests over X by design. B allows remembered rivalry after loss of X or shared desire. Attraction to the rival itself is unmodeled.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G4
     review_flags:
@@ -4793,6 +4803,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       C lets each target propose against each previous public accuser with probability .50 on the next update. A miss scores 101.
+      C adds direct replies only. Replies can repeat and accusations can spread by copying. No rule represents vengeance by allies or indiscriminate redirection.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G4
     review_flags:
@@ -4836,6 +4847,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       D adds invitation and adoption, then a possible sanction from that same teacher if the pupil matches or exceeds the teacher in prestige. This is a stipulated incentive conflict. A miss scores 101.
+      D models invitation followed by possible sanction. It omits the simultaneous contradictory demands in Girard's double bind. A pupil can already match the teacher's prestige before the invitation.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G4
     review_flags:
@@ -4879,6 +4891,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       I matches D without sanctions. Both make identical invitations. Equal or greater pupil prestige is a lab proxy for a threat.
+      D models invitation followed by possible sanction. It omits the simultaneous contradictory demands in Girard's double bind. A pupil can already match the teacher's prestige before the invitation.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4922,6 +4935,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       K clears just the X history at withdrawal. Ordinary votes and other recorded contests survive.
+      Withdrawal ends ordinary contests over X by design. B allows remembered rivalry after loss of X or shared desire. Attraction to the rival itself is unmodeled.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -4965,6 +4979,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       X becomes unheld after five updates. The prestige bonus and copyable desire remain.
+      A requires a holding for ordinary rivalry. Ending ordinary contests over X is an input to withdrawal. Existing public hostility can continue.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -5008,6 +5023,7 @@ claims:
     counterexample: With sufficient coverage the registered size or direction criterion fails.
     formalization_delta: >
       Subtract the paired retention contrast for B from that for A. Historical pairs can renew rivalry even when X has no holder.
+      Withdrawal ends ordinary contests over X by design. B allows remembered rivalry after loss of X or shared desire. Attraction to the rival itself is unmodeled.
       The contrast is conditional on common entry and matched draws.
     stands_in_for: G5
     review_flags:
@@ -5099,3 +5115,4 @@ changelog:
   - "2026-12-26 v0.2.23 review clarifies O, R and D. Two exploratory E3g follow-ups compare individual targets and remembered rivalry. All 30 decisions unchanged."
   - "2026-12-26 v0.2.24 registers E3h and L66 to L81 before implementation or trials. All previous claims unchanged."
   - "2026-12-26 v0.2.24 records 1412 usable E3h starts and 31064 paths. L68, L70, L77, L78 and L80 reproduced. The remaining 11 E3h claims were refuted on the registered grid. All previous claims unchanged."
+  - "2026-12-26 v0.2.24 review clarifies withdrawal, remembered rivalry, direct retaliation and invitation followed by possible sanction. Three exploratory E3h analyses leave the registration and all 16 decisions intact."

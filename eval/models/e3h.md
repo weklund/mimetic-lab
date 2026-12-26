@@ -1,6 +1,6 @@
 # E3h · When the Object Disappears
 
-**Who becomes the next target depends on whether a single accusation survives.** With the vote erased and the sought holding X withdrawn, adding sanctions to the same invitations changed the first unanimous target in **870 of 1,412** paired trials (61.61%). With the vote kept, only **one** pair switched under that comparison. Retaliation showed the opposite pattern against ordinary rivalry, with **8 switches with the vote erased and 112 with it kept**. The differences between vote contexts are descriptive.
+**Who becomes the next target depends on whether a single accusation survives.** With the vote erased and the sought holding X withdrawn, adding sanctions to the same invitations changed the first unanimous target in **870 of 1,412** paired trials (61.61%). With the vote kept, only **one** pair switched under that comparison. Retaliation showed the opposite pattern against ordinary rivalry, with **8 switches with the vote erased and 112 with it kept**. The differences between vote contexts are descriptive. [Three exploratory follow-ups](#three-exploratory-follow-ups) trace who was accused, what the rivals still wanted and when prestige was measured.
 
 **Remembering a rivalry over X rarely changed the victim.** After withdrawal and erasure, 61 paths generated proposals using X history. Keeping that history changed the target once and produced one extra agreement. The original holder was still much more likely to be selected when X remained available under ordinary rivalry (309 versus 81 cases).
 
@@ -14,7 +14,7 @@ Start after a single removal. Keep or erase the last competing vote. Independent
 | --- | --- |
 | A · Object-dependent rivalry | As in E3g R, a desirer and the distinct holder must both want the object and be within one prestige point. Require a current link to the holder as model or an earlier proposal in the same spell of shared desire. Each direction has a 10% chance. |
 | B · Enduring rivalry | Add a memory of the pair and object after any ordinary proposal. Even after desire or possession ends, each direction has a 10% chance if the prestige gap is at most one and the pair is ineligible under A. Multiple objects give no extra chances. |
-| C · Retaliation | Add a 50% chance to accuse each person who publicly named the speaker on the preceding ballot. This includes the last vote when kept. |
+| C · Direct retaliation | Add a 50% chance to accuse each person who publicly named the speaker on the preceding ballot. This includes the last vote when kept. |
 | D · Invitation and sanction | A teacher with a different, available desire invites a pupil to copy it with 25% probability. Acceptance is automatic. If the teacher still wants the object and the pupil now has at least as much prestige, that teacher has one 50% chance to accuse that pupil on the next update. |
 | I · Invitation control | Use D's invitations and adoptions without sanctions. |
 | K · History control | Use B and remove just the history over X at withdrawal. |
@@ -164,6 +164,39 @@ Each nonzero cell gives total events followed by the number of paths with at lea
 | erase | withdraw | I | 2,971 (1,207) | 0 | 0 | 0 | 54,245 (1,369) | 15,232 (1,349) | 0 |
 | erase | withdraw | K | 2,052 (915) | 300 (82) | 0 | 0 | 0 | 0 | 0 |
 
+## Three exploratory follow-ups
+
+These analyses use the same 1,412 seeds after seeing the registered results. Each switch compares **two possible first targets** on matched paths. The experiment stops at first unanimity, so it cannot show successive victims in one continuing crisis. The [replay script](../e3h/followup.py) checks the archived ballots and proposal counts. The following subsets are descriptive and leave all 16 decisions unchanged.
+
+### Who became the target after retaliation?
+
+With the competing vote kept and X withdrawn, let h be the surviving accuser and w the person h named. Compare ordinary rivalry (A) with direct retaliation (C). Of **112 switches**, **105 (93.75%)** went from w under A to h under C. In every one of these 105 cases, w both proposed and publicly returned the accusation against h at +1. The other seven switches ended on someone outside that pair.
+
+C gives each target one chance per accuser to reply on the next update. A reply can prompt another reply and the group can copy accusations. There is no rule for allies taking vengeance on someone's behalf or directing vengeance indiscriminately at bystanders. Girard discusses the former in David Cayley's [*The Scapegoat*](https://www.youtube.com/watch?v=wTdvSnj5LBk) (CBC, 2001). Johnathan Bi discusses the spread and redirection of vengeance in [Lecture IV on the scapegoat mechanism](https://www.johnathanbi.com/p/lecture-iv-the-scapegoat-mechanism-4f7). The 105 cases describe a reversal within a pair. They do not estimate how often an arbitrary accuser will be punished.
+
+### Did the rivals still want X?
+
+With the vote erased, compare B with K, which drops only the history over X at withdrawal. Withdrawal disables ordinary contests over X by design. B still allows a remembered pair to propose accusations even when neither wants X. The prestige restriction stays in force. The table counts each directed proposal from a pair with X in its history, using both people's desires immediately before that update.
+
+| People in the pair still wanting X | Raw proposals after withdrawal |
+| --- | ---: |
+| Both | 128 |
+| One | 14 |
+| Neither | 7 |
+| Total | 149 |
+
+These proposals appeared in **61 paths**. Ten included a proposal after shared desire for X had ended. Only three included one while neither person wanted X. In 29 of the 61 paths the public ballot history differed from K. In 59 the two paths reached agreement on the same person. One path gained agreement and one switched people. On the sole switch, both rivals still wanted X at every proposal from X history after withdrawal.
+
+Cayley describes the rival becoming more compelling than the original object. B imposes a memory of the pair. It never measures attraction to the rival. There are very few observations of proposals once both have lost interest in X, so the failure of L79 tells us little about that account of self-sustaining rivalry.
+
+### Did the pupil already match the teacher?
+
+With the vote erased and X withdrawn, compare identical invitations without sanctions (I) and with them (D). Of **870 switches**, the eventual D target received a raw sanction proposal in **868**. For each of those pupils, take the first update with such a proposal against them. Measure prestige just **before the invitation** one update earlier. In **753 of 868 cases (86.75%)** the pupil already matched or exceeded the prestige of every teacher making that first proposal. The rule uses standing after adoption, with no requirement that copying increased it. A raw proposal can be displaced before the public ballot.
+
+In **641 of the 870 switches**, the I and D ballots first differed by +5, before X was withdrawn. The final agreement could still come later. Sanctions apply to all objects, and this contrast cannot attribute the switch to withdrawal.
+
+The registered shorthand *double bind* refers here to invitation followed by possible sanction from the same teacher. Girard describes simultaneous contradictory demands in his conversation with Cayley. D forces adoption and allows a later accusation. It supplies no simultaneous prohibition, no choice for the pupil and no measure of improved skill.
+
 ## Scope and reproduction
 
 These are simulated choices after a selected crisis. The experiment fixes the rivalry and copying rules, the five-update delay, prestige as a proxy for threat and the teacher's response. D imposes encouragement followed by possible punishment for successful imitation. It establishes no psychological double bind. A switch measures sensitivity to the specified rule under matched draws. It says nothing about guilt or empirical prevalence. G3, G4 and G5 remain open.
@@ -174,6 +207,7 @@ Use Python 3.12 from the repository root.
 python -m pip install -r eval/e2/requirements.txt
 python -m eval.e3h
 python -m eval.e3h --replay
+python -m eval.e3h.followup
 python -m eval.e3h --case 40 possession_2 23010
 python -m unittest eval.e3h.test_e3h -v
 ```

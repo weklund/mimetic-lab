@@ -243,3 +243,34 @@ class Decisions(unittest.TestCase):
             self.assertEqual(p["same"]+p["switch"]+p["gained"], r["branches"][right]["hits"])
         for t in r["checks"]:
             self.assertEqual(t["positive"]+t["zero"]+t["negative"], n)
+
+
+class Exploratory(unittest.TestCase):
+    def test_history_uses_old_desires_and_directed_draws(self):
+        from .followup import history_proposals
+        world = World([[], []], [NONE, 1], [1, 1])
+        memory = Memory(history={(0, 1): {0, 1}})
+        draws = [[.6]*9 for _ in range(2)]
+        extra = [[.6, .01], [.02, .6]]
+        for desires, expected in (([0, 0], 2), ([0, 1], 1), ([1, 1], 0)):
+            old = State([NONE, NONE], desires, [NONE, NONE])
+            self.assertEqual(history_proposals(world, old, memory, 0, draws, extra),
+                             [expected, expected])
+        # An eligible ordinary contest over the second object suppresses history.
+        linked = State([1, NONE], [1, 1], [NONE, NONE])
+        self.assertEqual(history_proposals(world, linked, memory, 0, draws, extra), [])
+
+    def test_exploratory_replays(self):
+        from .followup import analyze
+        results = analyze()
+        self.assertEqual(results["retaliation"], dict(
+            switches=112, recipient_to_accuser=105, immediate_proposal_and_public_reply=105,
+            third_person=7))
+        self.assertEqual(results["rivalry"], dict(
+            paths=61, proposals=149, both=128, one=14, neither=7,
+            paths_without_shared_desire=10, paths_with_neither=3,
+            changed_ballots=29, same=59, switch=1, gained=1,
+            switch_with_both_at_every_proposal=1))
+        self.assertEqual(results["sanctions"], dict(
+            switches=870, target_received_proposal=868, already_at_least_as_prestigious=753,
+            ballots_differed_before_withdrawal=641))

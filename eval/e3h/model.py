@@ -1,4 +1,4 @@
-"""E3h. Object withdrawal, conflict memory, retaliation and the double bind."""
+"""E3h. Object withdrawal, enduring rivalry, direct retaliation, invitation and sanction."""
 
 from dataclasses import asdict, dataclass, field
 

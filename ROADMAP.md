@@ -24,11 +24,11 @@ What the lab can establish, claim by claim:
 
 ## Milestones
 
-**Next milestone · [E3h, When the Object Disappears](https://github.com/weklund/mimetic-lab/milestone/15)**
+**[E3h, When the Object Disappears](https://github.com/weklund/mimetic-lab/milestone/15)**
 
-[E3g](eval/models/e3g.md#who-switched-when-the-holding-effect-barely-changed) found that frequent changes of target can cancel in aggregate. [E3h](eval/models/e3h-design.md) counts switches between distinct people separately from gains and losses of agreement. Withdraw the sought holding and compare object-dependent rivalry, enduring rivalry, retaliation and a model who encourages imitation and then sanctions a threatening pupil.
+[E3g](eval/models/e3g.md#who-switched-when-the-holding-effect-barely-changed) found that frequent changes of target can cancel in aggregate. [E3h](eval/models/e3h-design.md) counts switches between distinct people separately from gains and losses of agreement. Withdrawal ends ordinary contests over X by design. The alternatives allow a pair to remember past rivalry, a person to answer an accusation directly or a teacher to invite imitation and later accuse the pupil.
 
-[Results](eval/models/e3h.md) cover 31,064 paths. With X withdrawn, adding sanctions to invitations changed the first target 870 times with the vote erased and once with it kept. Against ordinary rivalry, retaliation switched 8 targets with the vote erased and 112 with it kept. Remembering a contest over X changed the target once with the vote erased. These comparisons measure sensitivity to the rules on paired paths.
+[Results](eval/models/e3h.md) cover 31,064 paths. With X withdrawn, adding sanctions to invitations changed the first target 870 times with the vote erased and once with it kept. Against ordinary rivalry, retaliation switched 8 targets with the vote erased and 112 with it kept. Remembering a contest over X changed the target once with the vote erased. [Three exploratory follow-ups](eval/models/e3h.md#three-exploratory-follow-ups) trace direct replies, continuing desire for X and the pupil's prestige before the invitation.
 
 | ID | Question | Done when | Stop rule | Progress and remaining work |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-26 clarifies the scope of the E3h rules and adds three exploratory analyses. All 16 decisions stand.
 - 2026-12-26 v0.15 reports E3h, all 16 decisions and 32 comparisons of target identity and agreement. G3, G4 and G5 remain open.
 - 2026-12-26 v0.15 registers E3h and L66 to L81 after PR #63.
 - 2026-12-26 renames the E3g report and milestone to distinguish double mediation from the double bind. Two exploratory audits leave the registration and decisions intact.
