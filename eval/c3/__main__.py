@@ -2,6 +2,7 @@
 
 import argparse
 import gzip
+import json
 from pathlib import Path
 from shutil import copyfile
 import subprocess
@@ -37,6 +38,30 @@ def replay(root, master, keys):
             raise ValueError(f"prediction mismatch in {name}")
 
 
+def verify_result(name, stored, computed):
+    """Permit last-place libm variation only in interval endpoints."""
+    if stored == computed:
+        return
+    if name != "results.json":
+        raise ValueError(f"score mismatch in {name}")
+    expected, actual = json.loads(stored), json.loads(computed)
+    deltas = []
+    for claim, decision in expected.items():
+        for label, cell in decision["components"].items():
+            a = cell.pop("interval")
+            b = actual[claim]["components"][label].pop("interval")
+            if a is None or b is None:
+                if a != b:
+                    raise ValueError("missing interval")
+                continue
+            if len(a) != 2 or len(b) != 2:
+                raise ValueError("invalid interval")
+            deltas.extend(abs(x-y) for x, y in zip(a, b))
+    if expected != actual or not all(d <= 1e-12 for d in deltas):
+        raise ValueError(f"score mismatch in {name}")
+    print("Maximum interval endpoint difference", max(deltas, default=0))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
@@ -65,8 +90,7 @@ def main():
         for name, text in outputs.items():
             (ROOT / name).write_text(text)
     for name, text in outputs.items():
-        if (ROOT / name).read_text() != text:
-            raise ValueError(f"score mismatch in {name}")
+        verify_result(name, (ROOT / name).read_text(), text)
     print("Replayed" if args.replay else "Verified", len(keys), "bundles")
 
 
