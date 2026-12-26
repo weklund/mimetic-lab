@@ -2284,6 +2284,7 @@ claims:
       Each of eight comparisons must also pass the paired sign test.
     source:
       - "Registration eval/models/e3-design.md. The v0 aftermath experiment and the L5 deletion control in eval/models/side-taking.md motivate the comparison."
+      - "Preregistration a6869dd. Report eval/models/e3.md. Transition and scoring in eval/e3/model.py and eval/e3/score.py. Evidence eval/e3/trials.jsonl.gz, eval/e3/outcomes.csv and eval/e3/results.json."
     assumptions:
       - "Synchronous H3. N = 20 and 40, fresh seeds 3000 through 3199, possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger through round 600. Same full state and indexed draws. One intervention and 100 subsequent rounds. Omit the immediate snapshot from scoring."
@@ -2307,7 +2308,8 @@ claims:
     stands_in_for: G6
     review_flags:
       - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
-    status: stated
+      - "Eight of eight passed. The mean advantage ranged from 9.7 to 38.3 rounds. Crisis was present at the first update in 1,450 of 1,515 random removals. Only 179 selected removals stayed below or at the crisis threshold for all 100 updates."
+    status: reproduced
 
   - id: L19
     title: Later hostility falls beyond the passive deletion advantage
@@ -2321,6 +2323,7 @@ claims:
       Each of eight comparisons must also pass the paired sign test.
     source:
       - "Registration eval/models/e3-design.md. The v0 aftermath experiment and the L5 deletion control in eval/models/side-taking.md motivate the comparison."
+      - "Preregistration a6869dd. Report eval/models/e3.md. Transition and scoring in eval/e3/model.py and eval/e3/score.py. Evidence eval/e3/trials.jsonl.gz, eval/e3/outcomes.csv and eval/e3/results.json."
     assumptions:
       - "Synchronous H3. N = 20 and 40, fresh seeds 3000 through 3199, possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger through round 600. Same full state and indexed draws. One intervention and 100 subsequent rounds. Omit the immediate snapshot from scoring."
@@ -2344,7 +2347,8 @@ claims:
     stands_in_for: G6
     review_flags:
       - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
-    status: stated
+      - "Zero of eight passed. Only linear possession at N = 20 met the mean margin. Just 58 of its 190 non-ties favored selected removal after subtracting the passive gap."
+    status: refuted
 
   - id: L20
     title: Departure delays crisis beyond clearing accusations
@@ -2358,6 +2362,7 @@ claims:
       Each of eight comparisons must also pass the paired sign test.
     source:
       - "Registration eval/models/e3-design.md. The v0 aftermath experiment and the L5 deletion control in eval/models/side-taking.md motivate the comparison."
+      - "Preregistration a6869dd. Report eval/models/e3.md. Transition and scoring in eval/e3/model.py and eval/e3/score.py. Evidence eval/e3/trials.jsonl.gz, eval/e3/outcomes.csv and eval/e3/results.json."
     assumptions:
       - "Synchronous H3. N = 20 and 40, fresh seeds 3000 through 3199, possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger through round 600. Same full state and indexed draws. One intervention and 100 subsequent rounds. Omit the immediate snapshot from scoring."
@@ -2381,7 +2386,8 @@ claims:
     stands_in_for: G6
     review_flags:
       - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
-    status: stated
+      - "Two of eight passed. Only linear possession and squared shared rivalry at N = 20 met both tests. This failure does not establish equivalence."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -2445,3 +2451,4 @@ changelog:
   - "2026-12-25 v0.2.16 records the E2c replay of 1,600 ordinary histories and 1,403 post-hit branches. L15 reproduced, L16 and L17 refuted on this grid. No earlier claim or contract verdict changes."
   - "2026-12-25 PR #56 review clarifies selection and pre-expulsion persistence. Shared forecasts had shorter horizons in 539 of 659 paired comparisons in the descriptive audit. No verdict changes."
   - "2026-12-25 v0.2.17 registers E3 and the L18 to L20 decisions before any trials. Earlier claims are unchanged."
+  - "2026-12-25 v0.2.17 records 1,515 eligible E3 triggers in 1,600 starts. L18 reproduced. L19 and L20 refuted on this grid. No earlier claim or contract verdict changed."

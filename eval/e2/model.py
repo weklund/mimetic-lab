@@ -96,7 +96,9 @@ def rivalry(world, state, rank, rules, draws, *, require_shared=False):
         if obj == NONE:
             continue
         holder = world.holders[obj]
-        if holder == NONE or i == holder or (rules.tau is not None and abs(rank[i] - rank[holder]) > rules.tau):
+        if holder == NONE or i == holder:
+            continue
+        if rules.tau is not None and abs(rank[i] - rank[holder]) > rules.tau:
             continue
         # E2b gates both proposals on the same old-state desire match.
         if require_shared and state.desires[holder] != obj:
