@@ -9,9 +9,17 @@ import numpy as np
 from .design import LABELS, PATHS, START
 
 
+def opening_lead(opening):
+    """The imposed opening contributes no vote under silence."""
+    try:
+        return {"A": 1, "C": -1, "-": 0}[opening]
+    except KeyError as error:
+        raise ValueError(f"invalid opening {opening!r}") from error
+
+
 def shifts(rule, w, prefix, likelihood):
     # The policies are evaluated independently of C2's simulator.
-    d = (1 if w.opening == "A" else -1) + prefix.count("A") - prefix.count("C") + 3*w.side
+    d = opening_lead(w.opening) + prefix.count("A") - prefix.count("C") + 3*w.side
     u = int(w.opening == "A") + prefix.count("A") + 3*int(w.side == 1)
     k = d if w.named else 0
     q = 2 * w.act

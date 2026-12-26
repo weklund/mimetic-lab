@@ -1,0 +1,6283 @@
+{
+  "growth": {
+    "O": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      }
+    },
+    "M": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          3.01568414,
+          3.54125705,
+          3.98594975
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          6.82049658,
+          5.65769568,
+          4.34543919
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.40552976,
+          -1.43943218,
+          -1.45100085
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          -0.61558382,
+          -0.6523464,
+          -0.68374337
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      }
+    },
+    "F": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          3.01568414,
+          3.54125705,
+          3.98594975
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          6.82049658,
+          5.65769568,
+          4.34543919
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.40552976,
+          -1.43943218,
+          -1.45100085
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          -0.61558382,
+          -0.6523464,
+          -0.68374337
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          3.01568414,
+          3.54125705,
+          3.98594975
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          6.82049658,
+          5.65769568,
+          4.34543919
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.40552976,
+          -1.43943218,
+          -1.45100085
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          -0.61558382,
+          -0.6523464,
+          -0.68374337
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      }
+    },
+    "Q": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      }
+    },
+    "S": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      }
+    },
+    "A": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      }
+    },
+    "K": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      }
+    },
+    "I": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          0.04419106,
+          0.04425885,
+          0.04432139
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.05352736,
+          0.05374684,
+          0.05395719
+        ],
+        "all_three": true,
+        "last_two": true
+      }
+    },
+    "MK": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          0.45642651,
+          0.49620442,
+          0.53837152
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          1.59933118,
+          1.69572895,
+          1.78896459
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          0.45642651,
+          0.49620442,
+          0.53837152
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          1.59933118,
+          1.69572895,
+          1.78896459
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          1.58855724,
+          1.88127139,
+          2.17235634
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          6.10188519,
+          5.77787236,
+          5.18136237
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.63768407,
+          -0.65170975,
+          -0.65026931
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          1.67308001,
+          1.82053292,
+          1.96006902
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      }
+    },
+    "QK": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          0.45642651,
+          0.49620442,
+          0.53837152
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          1.59933118,
+          1.69572895,
+          1.78896459
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          0.45642651,
+          0.49620442,
+          0.53837152
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          1.59933118,
+          1.69572895,
+          1.78896459
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.6200936,
+          -0.63147432,
+          -0.63903617
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          -0.6200936,
+          -0.63147432,
+          -0.63903617
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.6200936,
+          -0.63147432,
+          -0.63903617
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          -0.6200936,
+          -0.63147432,
+          -0.63903617
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.6200936,
+          -0.63147432,
+          -0.63903617
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          -0.6200936,
+          -0.63147432,
+          -0.63903617
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -0.6200936,
+          -0.63147432,
+          -0.63903617
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          -0.6200936,
+          -0.63147432,
+          -0.63903617
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.09873165,
+          0.11373883,
+          0.13060597
+        ],
+        "all_three": true,
+        "last_two": true
+      }
+    },
+    "R": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          1.76784516,
+          2.00242878,
+          2.22972056
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          4.70908593,
+          4.63872686,
+          4.41552319
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.46069117,
+          0.57370951
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          4.22453409,
+          4.39932726,
+          4.44844727
+        ],
+        "all_three": true,
+        "last_two": true
+      }
+    },
+    "U": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.11686398,
+          0.06241002
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          -1.61370084,
+          -0.70790869,
+          -0.42020753
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          -1.61370084,
+          -0.70790869,
+          -0.42020753
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          -1.61370084,
+          -0.70790869,
+          -0.42020753
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          -1.61370084,
+          -0.70790869,
+          -0.42020753
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.96103932,
+          -1.1362382,
+          -0.79241068
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          -1.96103932,
+          -1.1362382,
+          -0.79241068
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.96103932,
+          -1.1362382,
+          -0.79241068
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          -1.96103932,
+          -1.1362382,
+          -0.79241068
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.96103932,
+          -1.1362382,
+          -0.79241068
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          -1.96103932,
+          -1.1362382,
+          -0.79241068
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.96103932,
+          -1.1362382,
+          -0.79241068
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          -1.96103932,
+          -1.1362382,
+          -0.79241068
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "all_three": false,
+        "last_two": false
+      }
+    },
+    "W": {
+      "silent": {
+        "target": "A",
+        "gains": [
+          0.36256673,
+          0.23691838,
+          0.20519671
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.1.named": {
+        "target": "A",
+        "gains": [
+          -0.22974813,
+          0.15711547,
+          0.28698278
+        ],
+        "all_three": false,
+        "last_two": true
+      },
+      "A.1.secret": {
+        "target": "A",
+        "gains": [
+          -0.22974813,
+          0.15711547,
+          0.28698278
+        ],
+        "all_three": false,
+        "last_two": true
+      },
+      "A.4.named": {
+        "target": "A",
+        "gains": [
+          0.7186344,
+          0.71874954,
+          0.71810959
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "A.4.secret": {
+        "target": "A",
+        "gains": [
+          0.7186344,
+          0.71874954,
+          0.71810959
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.1.named": {
+        "target": "C",
+        "gains": [
+          -0.22974813,
+          0.15711547,
+          0.28698278
+        ],
+        "all_three": false,
+        "last_two": true
+      },
+      "C.1.secret": {
+        "target": "C",
+        "gains": [
+          -0.22974813,
+          0.15711547,
+          0.28698278
+        ],
+        "all_three": false,
+        "last_two": true
+      },
+      "C.4.named": {
+        "target": "C",
+        "gains": [
+          0.7186344,
+          0.71874954,
+          0.71810959
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "C.4.secret": {
+        "target": "C",
+        "gains": [
+          0.7186344,
+          0.71874954,
+          0.71810959
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.03149985,
+          -0.66679397,
+          -0.50304449
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.33364159,
+          0.33670087,
+          0.33846806
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.A.shared.1": {
+        "target": "A",
+        "gains": [
+          -1.03149985,
+          -0.66679397,
+          -0.50304449
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.33364159,
+          0.33670087,
+          0.33846806
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.03149985,
+          -0.66679397,
+          -0.50304449
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.33364159,
+          0.33670087,
+          0.33846806
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "goal.C.shared.1": {
+        "target": "A",
+        "gains": [
+          -1.03149985,
+          -0.66679397,
+          -0.50304449
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "goal.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.33364159,
+          0.33670087,
+          0.33846806
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.03149985,
+          -0.66679397,
+          -0.50304449
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.33364159,
+          0.33670087,
+          0.33846806
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.A.shared.1": {
+        "target": "A",
+        "gains": [
+          -1.03149985,
+          -0.66679397,
+          -0.50304449
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.A.shared.4": {
+        "target": "A",
+        "gains": [
+          0.33364159,
+          0.33670087,
+          0.33846806
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.blocked.1": {
+        "target": "A",
+        "gains": [
+          -1.03149985,
+          -0.66679397,
+          -0.50304449
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.blocked.4": {
+        "target": "A",
+        "gains": [
+          0.33364159,
+          0.33670087,
+          0.33846806
+        ],
+        "all_three": true,
+        "last_two": true
+      },
+      "unrelated.C.shared.1": {
+        "target": "A",
+        "gains": [
+          -1.03149985,
+          -0.66679397,
+          -0.50304449
+        ],
+        "all_three": false,
+        "last_two": false
+      },
+      "unrelated.C.shared.4": {
+        "target": "A",
+        "gains": [
+          0.33364159,
+          0.33670087,
+          0.33846806
+        ],
+        "all_three": true,
+        "last_two": true
+      }
+    }
+  },
+  "margins": {
+    "reference.N.24": {
+      "n": 768,
+      "vote_calls": 158,
+      "calls": 299,
+      "added": 173,
+      "lost": 32,
+      "rivals": {
+        "MK": 632,
+        "I": 43,
+        "M": 58,
+        "QK": 24,
+        "O": 10,
+        "K": 1
+      },
+      "median_vote_margin": 0.59441604,
+      "median_margin": 0.58917967,
+      "mean_margin": 0.32508644,
+      "votes": 0.88727672,
+      "reports": -0.56219027,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.01480453,
+          "reports": 0.0312843,
+          "joint": 0.04608882
+        },
+        {
+          "scene": "A.1.named",
+          "votes": -0.01034849,
+          "reports": 0.00901788,
+          "joint": -0.0013306
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.00244174,
+          "reports": 0.02897877,
+          "joint": 0.03142051
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.0315273,
+          "reports": 0.0314367,
+          "joint": 0.062964
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.02300952,
+          "reports": 0.0224962,
+          "joint": 0.04550572
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.02024766,
+          "reports": 0.01438674,
+          "joint": 0.03463439
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.22636552,
+          "reports": -0.06751395,
+          "joint": 0.15885157
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.18900483,
+          "reports": -0.07500302,
+          "joint": 0.11400182
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.24443876,
+          "reports": -0.06769783,
+          "joint": 0.17674094
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.10504707,
+          "reports": -0.05972804,
+          "joint": -0.16477511
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.12362514,
+          "reports": -0.05588274,
+          "joint": -0.17950788
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.11059132,
+          "reports": -0.06574825,
+          "joint": -0.17633957
+        },
+        {
+          "scene": "C.1.named",
+          "votes": -0.00503253,
+          "reports": 0.03197473,
+          "joint": 0.02694219
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.01180096,
+          "reports": 0.02333529,
+          "joint": 0.03513625
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.0089987,
+          "reports": 0.02202241,
+          "joint": 0.03102111
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.01303692,
+          "reports": 0.01109732,
+          "joint": 0.02413424
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.02025271,
+          "reports": 0.0253718,
+          "joint": 0.04562452
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.01799579,
+          "reports": 0.00751114,
+          "joint": 0.02550693
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.25562226,
+          "reports": -0.0698139,
+          "joint": 0.18580836
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.20750894,
+          "reports": -0.07025251,
+          "joint": 0.13725642
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.22977827,
+          "reports": -0.08170582,
+          "joint": 0.14807244
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.11026766,
+          "reports": -0.06102631,
+          "joint": -0.17129397
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.09251354,
+          "reports": -0.07196275,
+          "joint": -0.16447629
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.07213194,
+          "reports": -0.07476844,
+          "joint": -0.14690038
+        }
+      ]
+    },
+    "reference.N.48": {
+      "n": 768,
+      "vote_calls": 395,
+      "calls": 375,
+      "added": 60,
+      "lost": 80,
+      "rivals": {
+        "MK": 732,
+        "I": 12,
+        "QK": 4,
+        "M": 19,
+        "O": 1
+      },
+      "median_vote_margin": 1.87877194,
+      "median_margin": 1.31107298,
+      "mean_margin": 1.15164876,
+      "votes": 2.61164744,
+      "reports": -1.45999868,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.01381972,
+          "reports": 0.03384879,
+          "joint": 0.04766852
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.00136843,
+          "reports": 0.01336322,
+          "joint": 0.01473166
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.00338261,
+          "reports": 0.02327173,
+          "joint": 0.02665434
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.02755018,
+          "reports": 0.01506055,
+          "joint": 0.04261073
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.02276351,
+          "reports": 0.02473933,
+          "joint": 0.04750284
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.01286682,
+          "reports": 0.01365119,
+          "joint": 0.02651801
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.30084445,
+          "reports": -0.08142201,
+          "joint": 0.21942244
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.26423564,
+          "reports": -0.08837143,
+          "joint": 0.17586421
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.32193451,
+          "reports": -0.0762124,
+          "joint": 0.24572211
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.09499027,
+          "reports": -0.06963962,
+          "joint": -0.16462989
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.11449901,
+          "reports": -0.07886624,
+          "joint": -0.19336526
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.10596559,
+          "reports": -0.09421245,
+          "joint": -0.20017805
+        },
+        {
+          "scene": "C.1.named",
+          "votes": -0.00380287,
+          "reports": 0.0254886,
+          "joint": 0.02168573
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00663856,
+          "reports": 0.02475344,
+          "joint": 0.031392
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00767393,
+          "reports": 0.02642168,
+          "joint": 0.03409561
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.0246643,
+          "reports": 0.01349472,
+          "joint": 0.03815902
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.02012273,
+          "reports": 0.01843098,
+          "joint": 0.03855371
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.01746664,
+          "reports": 0.01233535,
+          "joint": 0.02980199
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.31504796,
+          "reports": -0.0822685,
+          "joint": 0.23277946
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.32767364,
+          "reports": -0.08553825,
+          "joint": 0.24213539
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.28332969,
+          "reports": -0.09168207,
+          "joint": 0.19164762
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.13896051,
+          "reports": -0.06976012,
+          "joint": -0.20872063
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.10583995,
+          "reports": -0.07437002,
+          "joint": -0.18020997
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.1015014,
+          "reports": -0.0825158,
+          "joint": -0.1840172
+        }
+      ]
+    },
+    "reference.N.96": {
+      "n": 768,
+      "vote_calls": 543,
+      "calls": 446,
+      "added": 16,
+      "lost": 113,
+      "rivals": {
+        "MK": 763,
+        "M": 2,
+        "I": 3
+      },
+      "median_vote_margin": 4.80604545,
+      "median_margin": 2.73003472,
+      "mean_margin": 2.56876967,
+      "votes": 5.59974239,
+      "reports": -3.03097271,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.01104385,
+          "reports": 0.02854948,
+          "joint": 0.03959333
+        },
+        {
+          "scene": "A.1.named",
+          "votes": -0.00211015,
+          "reports": 0.01690564,
+          "joint": 0.01479549
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.00472841,
+          "reports": 0.02087691,
+          "joint": 0.02560532
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.02905799,
+          "reports": 0.01627681,
+          "joint": 0.0453348
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.02448107,
+          "reports": 0.02051946,
+          "joint": 0.04500053
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.01431811,
+          "reports": 0.01573625,
+          "joint": 0.03005435
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.30012253,
+          "reports": -0.08191789,
+          "joint": 0.21820464
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.26644526,
+          "reports": -0.08018463,
+          "joint": 0.18626063
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.33449467,
+          "reports": -0.08279669,
+          "joint": 0.25169798
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.10359192,
+          "reports": -0.07458285,
+          "joint": -0.17817477
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.11977191,
+          "reports": -0.07874869,
+          "joint": -0.1985206
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.09503624,
+          "reports": -0.08913003,
+          "joint": -0.18416627
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00095969,
+          "reports": 0.01950907,
+          "joint": 0.02046876
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00947339,
+          "reports": 0.02027647,
+          "joint": 0.02974986
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00472803,
+          "reports": 0.02454855,
+          "joint": 0.02927658
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.02290712,
+          "reports": 0.01564954,
+          "joint": 0.03855666
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.0197685,
+          "reports": 0.02150966,
+          "joint": 0.04127816
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.02042868,
+          "reports": 0.01492087,
+          "joint": 0.03534955
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.33466885,
+          "reports": -0.08077509,
+          "joint": 0.25389375
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.35029872,
+          "reports": -0.08661415,
+          "joint": 0.26368457
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.31823134,
+          "reports": -0.08689503,
+          "joint": 0.23133631
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.12451649,
+          "reports": -0.07794681,
+          "joint": -0.2024633
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.10691803,
+          "reports": -0.07901716,
+          "joint": -0.18593519
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.11427587,
+          "reports": -0.09441284,
+          "joint": -0.20868872
+        }
+      ]
+    },
+    "reference.C.24": {
+      "n": 768,
+      "vote_calls": 8,
+      "calls": 102,
+      "added": 94,
+      "lost": 0,
+      "rivals": {
+        "R": 230,
+        "M": 74,
+        "O": 35,
+        "F": 66,
+        "I": 71,
+        "MK": 268,
+        "K": 13,
+        "QK": 9,
+        "S": 2
+      },
+      "median_vote_margin": -0.39513303,
+      "median_margin": -0.17148405,
+      "mean_margin": -0.4113037,
+      "votes": -0.07565023,
+      "reports": -0.33565346,
+      "per_group": [
+        {
+          "scene": "C1",
+          "votes": -0.00328925,
+          "reports": 0.00524939,
+          "joint": 0.00196015
+        },
+        {
+          "scene": "C1",
+          "votes": -0.00819576,
+          "reports": -0.01330394,
+          "joint": -0.0214997
+        },
+        {
+          "scene": "C1",
+          "votes": 0.01808896,
+          "reports": -0.01508801,
+          "joint": 0.00300095
+        },
+        {
+          "scene": "C2",
+          "votes": -0.00238357,
+          "reports": -0.00100252,
+          "joint": -0.00338609
+        },
+        {
+          "scene": "C2",
+          "votes": -0.03051639,
+          "reports": 0.00542743,
+          "joint": -0.02508896
+        },
+        {
+          "scene": "C2",
+          "votes": -0.02550907,
+          "reports": 0.00245214,
+          "joint": -0.02305693
+        },
+        {
+          "scene": "C3",
+          "votes": 0.06758267,
+          "reports": -0.01350376,
+          "joint": 0.05407891
+        },
+        {
+          "scene": "C3",
+          "votes": 0.03180634,
+          "reports": -0.04264087,
+          "joint": -0.01083454
+        },
+        {
+          "scene": "C3",
+          "votes": 0.03756219,
+          "reports": -0.07687796,
+          "joint": -0.03931577
+        },
+        {
+          "scene": "C4",
+          "votes": -0.01250592,
+          "reports": -0.02004098,
+          "joint": -0.0325469
+        },
+        {
+          "scene": "C4",
+          "votes": 0.02912889,
+          "reports": -0.01899856,
+          "joint": 0.01013032
+        },
+        {
+          "scene": "C4",
+          "votes": 0.01889144,
+          "reports": -0.00185341,
+          "joint": 0.01703803
+        },
+        {
+          "scene": "C5",
+          "votes": -0.01164348,
+          "reports": 0.00654846,
+          "joint": -0.00509502
+        },
+        {
+          "scene": "C5",
+          "votes": -0.01454423,
+          "reports": -0.00268987,
+          "joint": -0.0172341
+        },
+        {
+          "scene": "C5",
+          "votes": -0.01501674,
+          "reports": -0.00108286,
+          "joint": -0.0160996
+        },
+        {
+          "scene": "C6",
+          "votes": -0.02941298,
+          "reports": 0.01349951,
+          "joint": -0.01591347
+        },
+        {
+          "scene": "C6",
+          "votes": -0.01090403,
+          "reports": -0.00513935,
+          "joint": -0.01604338
+        },
+        {
+          "scene": "C6",
+          "votes": -0.01490113,
+          "reports": 0.00751343,
+          "joint": -0.00738771
+        },
+        {
+          "scene": "C7",
+          "votes": 0.00050552,
+          "reports": -0.02581145,
+          "joint": -0.02530593
+        },
+        {
+          "scene": "C7",
+          "votes": 0.01253945,
+          "reports": -0.02881199,
+          "joint": -0.01627254
+        },
+        {
+          "scene": "C7",
+          "votes": -0.01682006,
+          "reports": -0.03131401,
+          "joint": -0.04813407
+        },
+        {
+          "scene": "C8",
+          "votes": -0.03293015,
+          "reports": -0.03400978,
+          "joint": -0.06693993
+        },
+        {
+          "scene": "C8",
+          "votes": -0.01861939,
+          "reports": 0.00063064,
+          "joint": -0.01798876
+        },
+        {
+          "scene": "C8",
+          "votes": -0.04456353,
+          "reports": -0.04480512,
+          "joint": -0.08936866
+        }
+      ]
+    },
+    "reference.C.48": {
+      "n": 768,
+      "vote_calls": 122,
+      "calls": 263,
+      "added": 158,
+      "lost": 17,
+      "rivals": {
+        "R": 259,
+        "MK": 336,
+        "F": 33,
+        "M": 79,
+        "I": 44,
+        "O": 8,
+        "K": 5,
+        "QK": 3,
+        "S": 1
+      },
+      "median_vote_margin": -0.04017594,
+      "median_margin": 0.1842357,
+      "mean_margin": 0.1417481,
+      "votes": 0.42245961,
+      "reports": -0.28071151,
+      "per_group": [
+        {
+          "scene": "C1",
+          "votes": 0.0068192,
+          "reports": 0.01151654,
+          "joint": 0.01833574
+        },
+        {
+          "scene": "C1",
+          "votes": 0.00328215,
+          "reports": -0.0016727,
+          "joint": 0.00160945
+        },
+        {
+          "scene": "C1",
+          "votes": 0.01010079,
+          "reports": -0.01298787,
+          "joint": -0.00288708
+        },
+        {
+          "scene": "C2",
+          "votes": -0.00893545,
+          "reports": -0.00340876,
+          "joint": -0.01234421
+        },
+        {
+          "scene": "C2",
+          "votes": -0.00686346,
+          "reports": 0.00736425,
+          "joint": 0.00050078
+        },
+        {
+          "scene": "C2",
+          "votes": -0.01794579,
+          "reports": 0.02324667,
+          "joint": 0.00530088
+        },
+        {
+          "scene": "C3",
+          "votes": 0.0475588,
+          "reports": -0.01033188,
+          "joint": 0.03722692
+        },
+        {
+          "scene": "C3",
+          "votes": 0.05274525,
+          "reports": -0.0397028,
+          "joint": 0.01304245
+        },
+        {
+          "scene": "C3",
+          "votes": 0.03476468,
+          "reports": -0.02436583,
+          "joint": 0.01039885
+        },
+        {
+          "scene": "C4",
+          "votes": 0.04488309,
+          "reports": -0.02552033,
+          "joint": 0.01936275
+        },
+        {
+          "scene": "C4",
+          "votes": 0.03678059,
+          "reports": -0.01018838,
+          "joint": 0.02659221
+        },
+        {
+          "scene": "C4",
+          "votes": 0.0344438,
+          "reports": 0.00028021,
+          "joint": 0.03472401
+        },
+        {
+          "scene": "C5",
+          "votes": -0.00269589,
+          "reports": 0.00861032,
+          "joint": 0.00591443
+        },
+        {
+          "scene": "C5",
+          "votes": -0.00078588,
+          "reports": 0.00592924,
+          "joint": 0.00514336
+        },
+        {
+          "scene": "C5",
+          "votes": -0.00634944,
+          "reports": 0.00486617,
+          "joint": -0.00148327
+        },
+        {
+          "scene": "C6",
+          "votes": -0.00867475,
+          "reports": 0.00543226,
+          "joint": -0.00324249
+        },
+        {
+          "scene": "C6",
+          "votes": 0.01044899,
+          "reports": -0.00028284,
+          "joint": 0.01016615
+        },
+        {
+          "scene": "C6",
+          "votes": 0.00564151,
+          "reports": -0.00211833,
+          "joint": 0.00352318
+        },
+        {
+          "scene": "C7",
+          "votes": 0.01410095,
+          "reports": -0.00577271,
+          "joint": 0.00832824
+        },
+        {
+          "scene": "C7",
+          "votes": 0.01069055,
+          "reports": -0.00080197,
+          "joint": 0.00988857
+        },
+        {
+          "scene": "C7",
+          "votes": 0.01270416,
+          "reports": -0.02851016,
+          "joint": -0.01580599
+        },
+        {
+          "scene": "C8",
+          "votes": -0.02171215,
+          "reports": -0.01562155,
+          "joint": -0.0373337
+        },
+        {
+          "scene": "C8",
+          "votes": -0.00600847,
+          "reports": -0.00779345,
+          "joint": -0.01380192
+        },
+        {
+          "scene": "C8",
+          "votes": -0.03376342,
+          "reports": -0.01852185,
+          "joint": -0.05228527
+        }
+      ]
+    },
+    "reference.C.96": {
+      "n": 768,
+      "vote_calls": 294,
+      "calls": 371,
+      "added": 115,
+      "lost": 38,
+      "rivals": {
+        "MK": 386,
+        "R": 305,
+        "F": 11,
+        "M": 47,
+        "O": 1,
+        "I": 18
+      },
+      "median_vote_margin": 0.89073365,
+      "median_margin": 1.46782528,
+      "mean_margin": 1.28898051,
+      "votes": 1.38534368,
+      "reports": -0.09636317,
+      "per_group": [
+        {
+          "scene": "C1",
+          "votes": 0.02577733,
+          "reports": 0.00342971,
+          "joint": 0.02920704
+        },
+        {
+          "scene": "C1",
+          "votes": 0.01467091,
+          "reports": -0.00222267,
+          "joint": 0.01244825
+        },
+        {
+          "scene": "C1",
+          "votes": 0.01308144,
+          "reports": 0.00014959,
+          "joint": 0.01323103
+        },
+        {
+          "scene": "C2",
+          "votes": -0.00438485,
+          "reports": 0.01014005,
+          "joint": 0.0057552
+        },
+        {
+          "scene": "C2",
+          "votes": -0.00244967,
+          "reports": 0.01668857,
+          "joint": 0.0142389
+        },
+        {
+          "scene": "C2",
+          "votes": -0.0042072,
+          "reports": 0.02487026,
+          "joint": 0.02066306
+        },
+        {
+          "scene": "C3",
+          "votes": 0.0473613,
+          "reports": -0.01263246,
+          "joint": 0.03472884
+        },
+        {
+          "scene": "C3",
+          "votes": 0.04294204,
+          "reports": -0.01434619,
+          "joint": 0.02859585
+        },
+        {
+          "scene": "C3",
+          "votes": 0.04632729,
+          "reports": -0.01644172,
+          "joint": 0.02988556
+        },
+        {
+          "scene": "C4",
+          "votes": 0.04068081,
+          "reports": -0.00935357,
+          "joint": 0.03132724
+        },
+        {
+          "scene": "C4",
+          "votes": 0.04183195,
+          "reports": -0.00580543,
+          "joint": 0.03602652
+        },
+        {
+          "scene": "C4",
+          "votes": 0.02799518,
+          "reports": -0.01096339,
+          "joint": 0.0170318
+        },
+        {
+          "scene": "C5",
+          "votes": 0.00632551,
+          "reports": 0.00597406,
+          "joint": 0.01229958
+        },
+        {
+          "scene": "C5",
+          "votes": 0.00552957,
+          "reports": 0.01004417,
+          "joint": 0.01557374
+        },
+        {
+          "scene": "C5",
+          "votes": 0.00319144,
+          "reports": 0.01255695,
+          "joint": 0.01574839
+        },
+        {
+          "scene": "C6",
+          "votes": -0.00295797,
+          "reports": 0.0079215,
+          "joint": 0.00496353
+        },
+        {
+          "scene": "C6",
+          "votes": 0.00354036,
+          "reports": 0.00472698,
+          "joint": 0.00826734
+        },
+        {
+          "scene": "C6",
+          "votes": 0.00234848,
+          "reports": 0.00983632,
+          "joint": 0.0121848
+        },
+        {
+          "scene": "C7",
+          "votes": 0.02991427,
+          "reports": -0.00502075,
+          "joint": 0.02489352
+        },
+        {
+          "scene": "C7",
+          "votes": 0.02360986,
+          "reports": -0.00025019,
+          "joint": 0.02335967
+        },
+        {
+          "scene": "C7",
+          "votes": 0.02809665,
+          "reports": -0.02085409,
+          "joint": 0.00724256
+        },
+        {
+          "scene": "C8",
+          "votes": -0.0127669,
+          "reports": -0.00302336,
+          "joint": -0.01579026
+        },
+        {
+          "scene": "C8",
+          "votes": -0.00539316,
+          "reports": -0.01535415,
+          "joint": -0.02074731
+        },
+        {
+          "scene": "C8",
+          "votes": -0.02472872,
+          "reports": -0.01416099,
+          "joint": -0.03888971
+        }
+      ]
+    },
+    "reference.X.24": {
+      "n": 768,
+      "vote_calls": 105,
+      "calls": 398,
+      "added": 305,
+      "lost": 12,
+      "rivals": {
+        "MK": 383,
+        "R": 126,
+        "I": 45,
+        "O": 6,
+        "S": 83,
+        "QK": 89,
+        "F": 18,
+        "M": 15,
+        "K": 3
+      },
+      "median_vote_margin": 0.24308578,
+      "median_margin": 1.98856672,
+      "mean_margin": 1.5560027,
+      "votes": 1.47770198,
+      "reports": 0.07830073,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.01931948,
+          "reports": 0.0392559,
+          "joint": 0.05857538
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.04161298,
+          "reports": 0.01923253,
+          "joint": 0.06084551
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.10908183,
+          "reports": -0.02613422,
+          "joint": 0.08294762
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.02327124,
+          "reports": 0.00674421,
+          "joint": -0.01652703
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.01259291,
+          "reports": 0.02749742,
+          "joint": 0.04009033
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.02286976,
+          "reports": 0.02164707,
+          "joint": 0.04451682
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.05571302,
+          "reports": 0.00094641,
+          "joint": 0.05665943
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.02411596,
+          "reports": -0.03492444,
+          "joint": -0.0590404
+        },
+        {
+          "scene": "goal.A.blocked.1",
+          "votes": 0.00156824,
+          "reports": 0.00372724,
+          "joint": 0.00529549
+        },
+        {
+          "scene": "goal.A.blocked.4",
+          "votes": 0.40834725,
+          "reports": 0.008966,
+          "joint": 0.41731326
+        },
+        {
+          "scene": "goal.A.shared.1",
+          "votes": 0.00108412,
+          "reports": 0.02867037,
+          "joint": 0.02975449
+        },
+        {
+          "scene": "goal.A.shared.4",
+          "votes": 0.1122762,
+          "reports": -0.01132257,
+          "joint": 0.10095363
+        },
+        {
+          "scene": "goal.C.blocked.1",
+          "votes": -0.0168838,
+          "reports": 0.06271121,
+          "joint": 0.04582742
+        },
+        {
+          "scene": "goal.C.blocked.4",
+          "votes": -0.07238531,
+          "reports": 0.00876669,
+          "joint": -0.06361863
+        },
+        {
+          "scene": "goal.C.shared.1",
+          "votes": 0.01440015,
+          "reports": 0.01616534,
+          "joint": 0.03056549
+        },
+        {
+          "scene": "goal.C.shared.4",
+          "votes": 0.12011506,
+          "reports": -0.02366619,
+          "joint": 0.09644887
+        },
+        {
+          "scene": "unrelated.A.blocked.1",
+          "votes": 3.117e-05,
+          "reports": 0.03289003,
+          "joint": 0.03292119
+        },
+        {
+          "scene": "unrelated.A.blocked.4",
+          "votes": 0.14785866,
+          "reports": -0.05209274,
+          "joint": 0.09576592
+        },
+        {
+          "scene": "unrelated.A.shared.1",
+          "votes": 0.01377928,
+          "reports": 0.02684338,
+          "joint": 0.04062267
+        },
+        {
+          "scene": "unrelated.A.shared.4",
+          "votes": 0.18119168,
+          "reports": -0.04986429,
+          "joint": 0.13132739
+        },
+        {
+          "scene": "unrelated.C.blocked.1",
+          "votes": 0.02448571,
+          "reports": 0.02478828,
+          "joint": 0.04927398
+        },
+        {
+          "scene": "unrelated.C.blocked.4",
+          "votes": 0.16937388,
+          "reports": -0.04549573,
+          "joint": 0.12387815
+        },
+        {
+          "scene": "unrelated.C.shared.1",
+          "votes": -0.02003024,
+          "reports": 0.02519545,
+          "joint": 0.00516522
+        },
+        {
+          "scene": "unrelated.C.shared.4",
+          "votes": 0.17868715,
+          "reports": -0.03224664,
+          "joint": 0.14644051
+        }
+      ]
+    },
+    "reference.X.48": {
+      "n": 768,
+      "vote_calls": 383,
+      "calls": 550,
+      "added": 192,
+      "lost": 25,
+      "rivals": {
+        "MK": 547,
+        "R": 79,
+        "QK": 54,
+        "S": 51,
+        "F": 3,
+        "I": 27,
+        "O": 2,
+        "M": 5
+      },
+      "median_vote_margin": 1.61794058,
+      "median_margin": 5.4779436,
+      "mean_margin": 4.7727834,
+      "votes": 4.78945474,
+      "reports": -0.01667134,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.0037869,
+          "reports": 0.03435235,
+          "joint": 0.03813925
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.03511859,
+          "reports": 0.01941637,
+          "joint": 0.05453496
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.17860762,
+          "reports": -0.04432926,
+          "joint": 0.13427836
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.07495334,
+          "reports": -0.04297089,
+          "joint": -0.11792423
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.01282308,
+          "reports": 0.02313984,
+          "joint": 0.03596292
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.0297287,
+          "reports": 0.02308298,
+          "joint": 0.05281168
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.20803233,
+          "reports": -0.0448712,
+          "joint": 0.16316113
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.05099419,
+          "reports": -0.04927911,
+          "joint": -0.1002733
+        },
+        {
+          "scene": "goal.A.blocked.1",
+          "votes": 0.02216515,
+          "reports": 0.01449755,
+          "joint": 0.0366627
+        },
+        {
+          "scene": "goal.A.blocked.4",
+          "votes": 0.61167698,
+          "reports": 0.03653783,
+          "joint": 0.64821482
+        },
+        {
+          "scene": "goal.A.shared.1",
+          "votes": 0.01160918,
+          "reports": 0.04362065,
+          "joint": 0.05522983
+        },
+        {
+          "scene": "goal.A.shared.4",
+          "votes": 0.21022633,
+          "reports": -0.02029928,
+          "joint": 0.18992706
+        },
+        {
+          "scene": "goal.C.blocked.1",
+          "votes": 0.00301914,
+          "reports": 0.06938242,
+          "joint": 0.07240156
+        },
+        {
+          "scene": "goal.C.blocked.4",
+          "votes": -0.03020832,
+          "reports": 0.05541381,
+          "joint": 0.02520549
+        },
+        {
+          "scene": "goal.C.shared.1",
+          "votes": 0.02426386,
+          "reports": 0.01361076,
+          "joint": 0.03787462
+        },
+        {
+          "scene": "goal.C.shared.4",
+          "votes": 0.23731433,
+          "reports": -0.06487275,
+          "joint": 0.17244158
+        },
+        {
+          "scene": "unrelated.A.blocked.1",
+          "votes": -0.00012587,
+          "reports": 0.03390208,
+          "joint": 0.03377621
+        },
+        {
+          "scene": "unrelated.A.blocked.4",
+          "votes": 0.20289698,
+          "reports": -0.05165787,
+          "joint": 0.15123912
+        },
+        {
+          "scene": "unrelated.A.shared.1",
+          "votes": 0.01238538,
+          "reports": 0.03047209,
+          "joint": 0.04285747
+        },
+        {
+          "scene": "unrelated.A.shared.4",
+          "votes": 0.20033188,
+          "reports": -0.05234155,
+          "joint": 0.14799033
+        },
+        {
+          "scene": "unrelated.C.blocked.1",
+          "votes": 0.02343048,
+          "reports": 0.02198997,
+          "joint": 0.04542046
+        },
+        {
+          "scene": "unrelated.C.blocked.4",
+          "votes": 0.25751909,
+          "reports": -0.05260863,
+          "joint": 0.20491046
+        },
+        {
+          "scene": "unrelated.C.shared.1",
+          "votes": -0.00031113,
+          "reports": 0.03399501,
+          "joint": 0.03368388
+        },
+        {
+          "scene": "unrelated.C.shared.4",
+          "votes": 0.26638419,
+          "reports": -0.03851884,
+          "joint": 0.22786536
+        }
+      ]
+    },
+    "reference.X.96": {
+      "n": 768,
+      "vote_calls": 598,
+      "calls": 640,
+      "added": 73,
+      "lost": 31,
+      "rivals": {
+        "MK": 668,
+        "R": 33,
+        "S": 21,
+        "QK": 36,
+        "I": 10
+      },
+      "median_vote_margin": 4.96174028,
+      "median_margin": 11.63780601,
+      "mean_margin": 11.16212952,
+      "votes": 11.99219668,
+      "reports": -0.83006716,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.00531457,
+          "reports": 0.02251631,
+          "joint": 0.02783089
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.02525944,
+          "reports": 0.02373287,
+          "joint": 0.04899231
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.24118972,
+          "reports": -0.05183143,
+          "joint": 0.18935829
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": -0.08910283,
+          "reports": -0.05565539,
+          "joint": -0.14475821
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00700936,
+          "reports": 0.02401517,
+          "joint": 0.03102453
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.0236609,
+          "reports": 0.02362827,
+          "joint": 0.04728917
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.26070699,
+          "reports": -0.05885428,
+          "joint": 0.2018527
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": -0.09114532,
+          "reports": -0.07418883,
+          "joint": -0.16533415
+        },
+        {
+          "scene": "goal.A.blocked.1",
+          "votes": 0.02355348,
+          "reports": 0.0096643,
+          "joint": 0.03321779
+        },
+        {
+          "scene": "goal.A.blocked.4",
+          "votes": 0.80946423,
+          "reports": 0.02548988,
+          "joint": 0.83495411
+        },
+        {
+          "scene": "goal.A.shared.1",
+          "votes": 0.00252012,
+          "reports": 0.03962339,
+          "joint": 0.04214351
+        },
+        {
+          "scene": "goal.A.shared.4",
+          "votes": 0.28383203,
+          "reports": -0.07345603,
+          "joint": 0.210376
+        },
+        {
+          "scene": "goal.C.blocked.1",
+          "votes": 0.00751816,
+          "reports": 0.07991444,
+          "joint": 0.0874326
+        },
+        {
+          "scene": "goal.C.blocked.4",
+          "votes": -0.04184321,
+          "reports": 0.08567245,
+          "joint": 0.04382924
+        },
+        {
+          "scene": "goal.C.shared.1",
+          "votes": 0.01632499,
+          "reports": 0.02439225,
+          "joint": 0.04071724
+        },
+        {
+          "scene": "goal.C.shared.4",
+          "votes": 0.30483761,
+          "reports": -0.07151842,
+          "joint": 0.23331919
+        },
+        {
+          "scene": "unrelated.A.blocked.1",
+          "votes": 0.01038313,
+          "reports": 0.02542842,
+          "joint": 0.03581156
+        },
+        {
+          "scene": "unrelated.A.blocked.4",
+          "votes": 0.27910977,
+          "reports": -0.07655797,
+          "joint": 0.20255179
+        },
+        {
+          "scene": "unrelated.A.shared.1",
+          "votes": 0.0111615,
+          "reports": 0.0277511,
+          "joint": 0.0389126
+        },
+        {
+          "scene": "unrelated.A.shared.4",
+          "votes": 0.25966452,
+          "reports": -0.066857,
+          "joint": 0.19280752
+        },
+        {
+          "scene": "unrelated.C.blocked.1",
+          "votes": 0.01017043,
+          "reports": 0.01552185,
+          "joint": 0.02569228
+        },
+        {
+          "scene": "unrelated.C.blocked.4",
+          "votes": 0.31642621,
+          "reports": -0.07895946,
+          "joint": 0.23746676
+        },
+        {
+          "scene": "unrelated.C.shared.1",
+          "votes": 0.00226953,
+          "reports": 0.03200922,
+          "joint": 0.03427875
+        },
+        {
+          "scene": "unrelated.C.shared.4",
+          "votes": 0.31976383,
+          "reports": -0.05899791,
+          "joint": 0.26076592
+        }
+      ]
+    },
+    "stress.N.24": {
+      "n": 768,
+      "vote_calls": 142,
+      "calls": 287,
+      "added": 175,
+      "lost": 30,
+      "rivals": {
+        "MK": 207,
+        "QK": 308,
+        "I": 163,
+        "O": 78,
+        "M": 2,
+        "K": 10
+      },
+      "median_vote_margin": 0.84980635,
+      "median_margin": 1.56689407,
+      "mean_margin": 1.40601439,
+      "votes": 1.11127075,
+      "reports": 0.29474365,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.01514098,
+          "reports": 0.00518432,
+          "joint": 0.0203253
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.01971417,
+          "reports": -0.02453521,
+          "joint": -0.00482104
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.00623404,
+          "reports": -0.00170094,
+          "joint": 0.0045331
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.02430272,
+          "reports": -0.01657658,
+          "joint": 0.00772614
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.03993758,
+          "reports": 0.01467214,
+          "joint": 0.05460972
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.04134335,
+          "reports": -0.03251419,
+          "joint": 0.00882916
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.0891045,
+          "reports": 0.01859129,
+          "joint": 0.10769579
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.08001231,
+          "reports": 0.02673174,
+          "joint": 0.10674405
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.02609487,
+          "reports": 0.05434849,
+          "joint": 0.08044337
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.08622743,
+          "reports": 0.03423362,
+          "joint": 0.12046105
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.10778126,
+          "reports": 0.02436431,
+          "joint": 0.13214557
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.08083075,
+          "reports": 0.02334824,
+          "joint": 0.10417899
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00431027,
+          "reports": -0.0420229,
+          "joint": -0.03771263
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00990796,
+          "reports": 0.00113443,
+          "joint": 0.01104239
+        },
+        {
+          "scene": "C.1.named",
+          "votes": -0.00319062,
+          "reports": -0.01150814,
+          "joint": -0.01469876
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.04770198,
+          "reports": -0.01459614,
+          "joint": 0.03310585
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.01712079,
+          "reports": 0.00958946,
+          "joint": 0.02671025
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.03059284,
+          "reports": -0.01581698,
+          "joint": 0.01477586
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.04464908,
+          "reports": 0.0269606,
+          "joint": 0.07160968
+        },
+        {
+          "scene": "C.4.named",
+          "votes": -0.01812803,
+          "reports": 0.04068721,
+          "joint": 0.02255919
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.10027451,
+          "reports": 0.03778557,
+          "joint": 0.13806008
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.07901278,
+          "reports": 0.06076178,
+          "joint": 0.13977456
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.0837938,
+          "reports": 0.04212289,
+          "joint": 0.12591669
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.09850142,
+          "reports": 0.03349861,
+          "joint": 0.13200003
+        }
+      ]
+    },
+    "stress.N.48": {
+      "n": 768,
+      "vote_calls": 456,
+      "calls": 545,
+      "added": 141,
+      "lost": 52,
+      "rivals": {
+        "MK": 186,
+        "QK": 380,
+        "I": 157,
+        "O": 45
+      },
+      "median_vote_margin": 2.66063673,
+      "median_margin": 4.26673456,
+      "mean_margin": 4.00752106,
+      "votes": 3.01855747,
+      "reports": 0.98896359,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.00853661,
+          "reports": 0.00222895,
+          "joint": 0.01076556
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.00810205,
+          "reports": -0.01865086,
+          "joint": -0.01054881
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.00593993,
+          "reports": -0.00396747,
+          "joint": 0.00197246
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.03680588,
+          "reports": -0.01547549,
+          "joint": 0.02133039
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.03391382,
+          "reports": 0.0041624,
+          "joint": 0.03807622
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.05055479,
+          "reports": -0.01803014,
+          "joint": 0.03252466
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.10206027,
+          "reports": 0.04001315,
+          "joint": 0.14207342
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.11687507,
+          "reports": 0.04401707,
+          "joint": 0.16089215
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.0975437,
+          "reports": 0.05066411,
+          "joint": 0.14820781
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.12083396,
+          "reports": 0.03584541,
+          "joint": 0.15667937
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.09700325,
+          "reports": 0.05123777,
+          "joint": 0.14824102
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.10058451,
+          "reports": 0.05372856,
+          "joint": 0.15431307
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00951359,
+          "reports": -0.03449201,
+          "joint": -0.02497842
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.01516108,
+          "reports": -0.00825624,
+          "joint": 0.00690484
+        },
+        {
+          "scene": "C.1.named",
+          "votes": -0.00020952,
+          "reports": -0.02098435,
+          "joint": -0.02119387
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.05005561,
+          "reports": -0.01635173,
+          "joint": 0.03370388
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.03217313,
+          "reports": 0.00411669,
+          "joint": 0.03628981
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.03630429,
+          "reports": -0.00256946,
+          "joint": 0.03373483
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.07290196,
+          "reports": 0.06187534,
+          "joint": 0.1347773
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.07142011,
+          "reports": 0.07872053,
+          "joint": 0.15014064
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.0868512,
+          "reports": 0.06673435,
+          "joint": 0.15358555
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.11833469,
+          "reports": 0.05535809,
+          "joint": 0.17369277
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.12894006,
+          "reports": 0.04760282,
+          "joint": 0.17654288
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.10907871,
+          "reports": 0.03695428,
+          "joint": 0.146033
+        }
+      ]
+    },
+    "stress.N.96": {
+      "n": 768,
+      "vote_calls": 667,
+      "calls": 709,
+      "added": 68,
+      "lost": 26,
+      "rivals": {
+        "QK": 487,
+        "MK": 119,
+        "I": 144,
+        "O": 18
+      },
+      "median_vote_margin": 6.2919831,
+      "median_margin": 10.09069388,
+      "mean_margin": 9.83868363,
+      "votes": 6.7642961,
+      "reports": 3.07438753,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.00769438,
+          "reports": 0.00213471,
+          "joint": 0.00982909
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.00894269,
+          "reports": -0.0087191,
+          "joint": 0.00022359
+        },
+        {
+          "scene": "A.1.named",
+          "votes": 0.01391963,
+          "reports": -0.00015854,
+          "joint": 0.01376109
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.04964856,
+          "reports": -0.0076116,
+          "joint": 0.04203695
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.04417776,
+          "reports": 0.00198558,
+          "joint": 0.04616334
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.05476611,
+          "reports": -0.02356351,
+          "joint": 0.0312026
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.0606962,
+          "reports": 0.08275607,
+          "joint": 0.14345227
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.07651722,
+          "reports": 0.07691699,
+          "joint": 0.15343421
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.08192412,
+          "reports": 0.08158286,
+          "joint": 0.16350698
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.16000825,
+          "reports": 0.0623022,
+          "joint": 0.22231046
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.15287702,
+          "reports": 0.06127542,
+          "joint": 0.21415244
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.13331493,
+          "reports": 0.07158534,
+          "joint": 0.20490027
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00176079,
+          "reports": -0.01055852,
+          "joint": -0.00879773
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00936002,
+          "reports": 0.00686942,
+          "joint": 0.01622944
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00849674,
+          "reports": -0.0110101,
+          "joint": -0.00251337
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.05477551,
+          "reports": -0.0196769,
+          "joint": 0.03509861
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.04178948,
+          "reports": -0.00331265,
+          "joint": 0.03847683
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.05078537,
+          "reports": -0.0077193,
+          "joint": 0.04306607
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.07363159,
+          "reports": 0.07158448,
+          "joint": 0.14521607
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.08602018,
+          "reports": 0.09449673,
+          "joint": 0.18051691
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.06699147,
+          "reports": 0.0727595,
+          "joint": 0.13975097
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.14796797,
+          "reports": 0.05446006,
+          "joint": 0.20242802
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.16008579,
+          "reports": 0.06609067,
+          "joint": 0.22617645
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.14492225,
+          "reports": 0.05412709,
+          "joint": 0.19904934
+        }
+      ]
+    },
+    "stress.C.24": {
+      "n": 768,
+      "vote_calls": 8,
+      "calls": 80,
+      "added": 75,
+      "lost": 3,
+      "rivals": {
+        "M": 33,
+        "O": 138,
+        "MK": 265,
+        "K": 63,
+        "QK": 54,
+        "F": 31,
+        "R": 45,
+        "I": 128,
+        "S": 10,
+        "A": 1
+      },
+      "median_vote_margin": -0.36141889,
+      "median_margin": -0.1254276,
+      "mean_margin": -0.33642354,
+      "votes": 0.09571104,
+      "reports": -0.43213459,
+      "per_group": [
+        {
+          "scene": "C1",
+          "votes": 0.0112138,
+          "reports": -0.02763783,
+          "joint": -0.01642403
+        },
+        {
+          "scene": "C1",
+          "votes": -0.01565373,
+          "reports": 0.01252749,
+          "joint": -0.00312624
+        },
+        {
+          "scene": "C1",
+          "votes": -0.0248933,
+          "reports": -0.00824771,
+          "joint": -0.03314101
+        },
+        {
+          "scene": "C2",
+          "votes": -0.01394032,
+          "reports": -0.07097629,
+          "joint": -0.08491661
+        },
+        {
+          "scene": "C2",
+          "votes": -0.01756378,
+          "reports": -0.07279647,
+          "joint": -0.09036025
+        },
+        {
+          "scene": "C2",
+          "votes": -0.02457904,
+          "reports": -0.06225745,
+          "joint": -0.08683649
+        },
+        {
+          "scene": "C3",
+          "votes": 0.00108851,
+          "reports": -0.02151859,
+          "joint": -0.02043007
+        },
+        {
+          "scene": "C3",
+          "votes": 0.01267085,
+          "reports": -0.0100224,
+          "joint": 0.00264845
+        },
+        {
+          "scene": "C3",
+          "votes": 0.06330504,
+          "reports": 0.00153672,
+          "joint": 0.06484176
+        },
+        {
+          "scene": "C4",
+          "votes": 0.06317579,
+          "reports": 0.00191832,
+          "joint": 0.06509411
+        },
+        {
+          "scene": "C4",
+          "votes": 0.0017316,
+          "reports": 0.00572312,
+          "joint": 0.00745471
+        },
+        {
+          "scene": "C4",
+          "votes": 0.03537483,
+          "reports": 0.00329866,
+          "joint": 0.0386735
+        },
+        {
+          "scene": "C5",
+          "votes": -0.00918375,
+          "reports": 0.00637601,
+          "joint": -0.00280774
+        },
+        {
+          "scene": "C5",
+          "votes": -0.01286315,
+          "reports": 0.01038866,
+          "joint": -0.0024745
+        },
+        {
+          "scene": "C5",
+          "votes": 0.00528001,
+          "reports": 0.01520789,
+          "joint": 0.0204879
+        },
+        {
+          "scene": "C6",
+          "votes": -0.03650451,
+          "reports": -0.08285206,
+          "joint": -0.11935656
+        },
+        {
+          "scene": "C6",
+          "votes": -0.02891814,
+          "reports": -0.04753014,
+          "joint": -0.07644828
+        },
+        {
+          "scene": "C6",
+          "votes": -0.01703706,
+          "reports": -0.06632421,
+          "joint": -0.08336127
+        },
+        {
+          "scene": "C7",
+          "votes": 0.01520132,
+          "reports": -0.00651703,
+          "joint": 0.00868429
+        },
+        {
+          "scene": "C7",
+          "votes": 0.04533306,
+          "reports": -0.00562124,
+          "joint": 0.03971182
+        },
+        {
+          "scene": "C7",
+          "votes": 0.00724303,
+          "reports": -0.00508297,
+          "joint": 0.00216006
+        },
+        {
+          "scene": "C8",
+          "votes": 0.0188114,
+          "reports": -0.01522677,
+          "joint": 0.00358463
+        },
+        {
+          "scene": "C8",
+          "votes": -0.00050849,
+          "reports": 0.00775833,
+          "joint": 0.00724984
+        },
+        {
+          "scene": "C8",
+          "votes": 0.01692707,
+          "reports": 0.00574137,
+          "joint": 0.02266844
+        }
+      ]
+    },
+    "stress.C.48": {
+      "n": 768,
+      "vote_calls": 169,
+      "calls": 307,
+      "added": 169,
+      "lost": 31,
+      "rivals": {
+        "I": 105,
+        "O": 134,
+        "MK": 410,
+        "M": 11,
+        "K": 33,
+        "QK": 36,
+        "R": 27,
+        "F": 12
+      },
+      "median_vote_margin": 0.69859122,
+      "median_margin": 1.14603702,
+      "mean_margin": 0.94381474,
+      "votes": 1.26607541,
+      "reports": -0.32226066,
+      "per_group": [
+        {
+          "scene": "C1",
+          "votes": 0.03195276,
+          "reports": 0.00505766,
+          "joint": 0.03701041
+        },
+        {
+          "scene": "C1",
+          "votes": 0.01890481,
+          "reports": 0.0119173,
+          "joint": 0.03082211
+        },
+        {
+          "scene": "C1",
+          "votes": 0.02476971,
+          "reports": 0.01283077,
+          "joint": 0.03760048
+        },
+        {
+          "scene": "C2",
+          "votes": -0.00051189,
+          "reports": -0.06792688,
+          "joint": -0.06843877
+        },
+        {
+          "scene": "C2",
+          "votes": 0.00519945,
+          "reports": -0.05643457,
+          "joint": -0.05123512
+        },
+        {
+          "scene": "C2",
+          "votes": 0.00111345,
+          "reports": -0.07099885,
+          "joint": -0.0698854
+        },
+        {
+          "scene": "C3",
+          "votes": 0.05753489,
+          "reports": 0.00140204,
+          "joint": 0.05893692
+        },
+        {
+          "scene": "C3",
+          "votes": 0.03685755,
+          "reports": 0.00991715,
+          "joint": 0.0467747
+        },
+        {
+          "scene": "C3",
+          "votes": 0.09106635,
+          "reports": -0.00266728,
+          "joint": 0.08839907
+        },
+        {
+          "scene": "C4",
+          "votes": 0.06639276,
+          "reports": 0.01540113,
+          "joint": 0.08179389
+        },
+        {
+          "scene": "C4",
+          "votes": 0.0401138,
+          "reports": 0.01755532,
+          "joint": 0.05766912
+        },
+        {
+          "scene": "C4",
+          "votes": 0.05362325,
+          "reports": 0.02487751,
+          "joint": 0.07850077
+        },
+        {
+          "scene": "C5",
+          "votes": 0.00157588,
+          "reports": 0.02535468,
+          "joint": 0.02693056
+        },
+        {
+          "scene": "C5",
+          "votes": 0.00864948,
+          "reports": 0.02422956,
+          "joint": 0.03287904
+        },
+        {
+          "scene": "C5",
+          "votes": 0.01536986,
+          "reports": 0.01208844,
+          "joint": 0.0274583
+        },
+        {
+          "scene": "C6",
+          "votes": -0.00467819,
+          "reports": -0.0617026,
+          "joint": -0.06638079
+        },
+        {
+          "scene": "C6",
+          "votes": -0.01149599,
+          "reports": -0.05028913,
+          "joint": -0.06178512
+        },
+        {
+          "scene": "C6",
+          "votes": -0.00598735,
+          "reports": -0.05757758,
+          "joint": -0.06356493
+        },
+        {
+          "scene": "C7",
+          "votes": 0.04745884,
+          "reports": 0.00125246,
+          "joint": 0.0487113
+        },
+        {
+          "scene": "C7",
+          "votes": 0.06651036,
+          "reports": 0.00687129,
+          "joint": 0.07338165
+        },
+        {
+          "scene": "C7",
+          "votes": 0.03778481,
+          "reports": 0.00957727,
+          "joint": 0.04736208
+        },
+        {
+          "scene": "C8",
+          "votes": 0.01461827,
+          "reports": 0.0053166,
+          "joint": 0.01993487
+        },
+        {
+          "scene": "C8",
+          "votes": 0.02524689,
+          "reports": 0.00639541,
+          "joint": 0.0316423
+        },
+        {
+          "scene": "C8",
+          "votes": 0.01096795,
+          "reports": 0.01642197,
+          "joint": 0.02738992
+        }
+      ]
+    },
+    "stress.C.96": {
+      "n": 768,
+      "vote_calls": 498,
+      "calls": 560,
+      "added": 114,
+      "lost": 52,
+      "rivals": {
+        "MK": 572,
+        "O": 90,
+        "M": 2,
+        "QK": 11,
+        "R": 9,
+        "I": 69,
+        "F": 1,
+        "K": 14
+      },
+      "median_vote_margin": 3.11846161,
+      "median_margin": 3.640801,
+      "mean_margin": 3.54006004,
+      "votes": 3.92322817,
+      "reports": -0.38316812,
+      "per_group": [
+        {
+          "scene": "C1",
+          "votes": 0.03779816,
+          "reports": 0.00775621,
+          "joint": 0.04555438
+        },
+        {
+          "scene": "C1",
+          "votes": 0.03458307,
+          "reports": 0.00737026,
+          "joint": 0.04195333
+        },
+        {
+          "scene": "C1",
+          "votes": 0.03691585,
+          "reports": 0.00624074,
+          "joint": 0.04315659
+        },
+        {
+          "scene": "C2",
+          "votes": 0.00798016,
+          "reports": -0.06571236,
+          "joint": -0.0577322
+        },
+        {
+          "scene": "C2",
+          "votes": 0.01014166,
+          "reports": -0.04849823,
+          "joint": -0.03835658
+        },
+        {
+          "scene": "C2",
+          "votes": 0.00643381,
+          "reports": -0.06607996,
+          "joint": -0.05964615
+        },
+        {
+          "scene": "C3",
+          "votes": 0.09360748,
+          "reports": 0.01957978,
+          "joint": 0.11318725
+        },
+        {
+          "scene": "C3",
+          "votes": 0.08078514,
+          "reports": 0.01374171,
+          "joint": 0.09452685
+        },
+        {
+          "scene": "C3",
+          "votes": 0.10394357,
+          "reports": 0.02867315,
+          "joint": 0.13261672
+        },
+        {
+          "scene": "C4",
+          "votes": 0.07739284,
+          "reports": 0.0143311,
+          "joint": 0.09172394
+        },
+        {
+          "scene": "C4",
+          "votes": 0.06747394,
+          "reports": 0.02021556,
+          "joint": 0.0876895
+        },
+        {
+          "scene": "C4",
+          "votes": 0.09893834,
+          "reports": 0.01257188,
+          "joint": 0.11151021
+        },
+        {
+          "scene": "C5",
+          "votes": 0.00560213,
+          "reports": 0.01528132,
+          "joint": 0.02088345
+        },
+        {
+          "scene": "C5",
+          "votes": 0.00960718,
+          "reports": 0.02094278,
+          "joint": 0.03054997
+        },
+        {
+          "scene": "C5",
+          "votes": 0.01158695,
+          "reports": 0.01256275,
+          "joint": 0.0241497
+        },
+        {
+          "scene": "C6",
+          "votes": 0.01081468,
+          "reports": -0.04904287,
+          "joint": -0.0382282
+        },
+        {
+          "scene": "C6",
+          "votes": 0.0152779,
+          "reports": -0.0475947,
+          "joint": -0.0323168
+        },
+        {
+          "scene": "C6",
+          "votes": 0.01486637,
+          "reports": -0.05698408,
+          "joint": -0.04211771
+        },
+        {
+          "scene": "C7",
+          "votes": 0.08347068,
+          "reports": 0.00902766,
+          "joint": 0.09249835
+        },
+        {
+          "scene": "C7",
+          "votes": 0.06786765,
+          "reports": 0.01945413,
+          "joint": 0.08732178
+        },
+        {
+          "scene": "C7",
+          "votes": 0.07749817,
+          "reports": 0.01270448,
+          "joint": 0.09020265
+        },
+        {
+          "scene": "C8",
+          "votes": 0.0089298,
+          "reports": 0.00847585,
+          "joint": 0.01740565
+        },
+        {
+          "scene": "C8",
+          "votes": 0.01588895,
+          "reports": 0.00242453,
+          "joint": 0.01831347
+        },
+        {
+          "scene": "C8",
+          "votes": 0.00340258,
+          "reports": 0.00676629,
+          "joint": 0.01016887
+        }
+      ]
+    },
+    "stress.X.24": {
+      "n": 768,
+      "vote_calls": 111,
+      "calls": 426,
+      "added": 323,
+      "lost": 8,
+      "rivals": {
+        "S": 190,
+        "I": 128,
+        "O": 47,
+        "MK": 114,
+        "QK": 271,
+        "F": 1,
+        "K": 10,
+        "M": 2,
+        "R": 5
+      },
+      "median_vote_margin": 0.45351202,
+      "median_margin": 2.36667848,
+      "mean_margin": 2.22706373,
+      "votes": 0.64379105,
+      "reports": 1.58327268,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.01533883,
+          "reports": -0.00794115,
+          "joint": 0.00739767
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.04055103,
+          "reports": -0.01225693,
+          "joint": 0.0282941
+        },
+        {
+          "scene": "A.4.named",
+          "votes": -0.02264548,
+          "reports": 0.07252008,
+          "joint": 0.0498746
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.13597228,
+          "reports": 0.05984978,
+          "joint": 0.19582206
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00980661,
+          "reports": 0.01238702,
+          "joint": 0.02219363
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.04662766,
+          "reports": -0.01503347,
+          "joint": 0.03159419
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.01701946,
+          "reports": 0.04713706,
+          "joint": 0.06415652
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.10922385,
+          "reports": 0.03660163,
+          "joint": 0.14582548
+        },
+        {
+          "scene": "goal.A.blocked.1",
+          "votes": 0.03244048,
+          "reports": 0.04491479,
+          "joint": 0.07735527
+        },
+        {
+          "scene": "goal.A.blocked.4",
+          "votes": 0.08198045,
+          "reports": 0.06957943,
+          "joint": 0.15155988
+        },
+        {
+          "scene": "goal.A.shared.1",
+          "votes": 0.00462379,
+          "reports": 0.04920472,
+          "joint": 0.05382851
+        },
+        {
+          "scene": "goal.A.shared.4",
+          "votes": 0.00022222,
+          "reports": 0.10143877,
+          "joint": 0.10166099
+        },
+        {
+          "scene": "goal.C.blocked.1",
+          "votes": 0.01643071,
+          "reports": 0.05032014,
+          "joint": 0.06675085
+        },
+        {
+          "scene": "goal.C.blocked.4",
+          "votes": -0.03217904,
+          "reports": 0.14935632,
+          "joint": 0.11717728
+        },
+        {
+          "scene": "goal.C.shared.1",
+          "votes": 0.01107033,
+          "reports": 0.0407265,
+          "joint": 0.05179683
+        },
+        {
+          "scene": "goal.C.shared.4",
+          "votes": 0.00405502,
+          "reports": 0.11312414,
+          "joint": 0.11717916
+        },
+        {
+          "scene": "unrelated.A.blocked.1",
+          "votes": -0.0249018,
+          "reports": 0.05461359,
+          "joint": 0.02971178
+        },
+        {
+          "scene": "unrelated.A.blocked.4",
+          "votes": 0.04187078,
+          "reports": 0.14757338,
+          "joint": 0.18944416
+        },
+        {
+          "scene": "unrelated.A.shared.1",
+          "votes": 0.03640345,
+          "reports": 0.05484143,
+          "joint": 0.09124488
+        },
+        {
+          "scene": "unrelated.A.shared.4",
+          "votes": 0.02449689,
+          "reports": 0.15484428,
+          "joint": 0.17934116
+        },
+        {
+          "scene": "unrelated.C.blocked.1",
+          "votes": 0.01941788,
+          "reports": 0.06080083,
+          "joint": 0.0802187
+        },
+        {
+          "scene": "unrelated.C.blocked.4",
+          "votes": 0.01891076,
+          "reports": 0.12813005,
+          "joint": 0.14704081
+        },
+        {
+          "scene": "unrelated.C.shared.1",
+          "votes": 0.0092216,
+          "reports": 0.06205776,
+          "joint": 0.07127936
+        },
+        {
+          "scene": "unrelated.C.shared.4",
+          "votes": 0.04783329,
+          "reports": 0.10848257,
+          "joint": 0.15631586
+        }
+      ]
+    },
+    "stress.X.48": {
+      "n": 768,
+      "vote_calls": 422,
+      "calls": 680,
+      "added": 270,
+      "lost": 12,
+      "rivals": {
+        "S": 172,
+        "I": 127,
+        "QK": 349,
+        "O": 33,
+        "MK": 85,
+        "K": 1,
+        "R": 1
+      },
+      "median_vote_margin": 1.98336381,
+      "median_margin": 6.25012273,
+      "mean_margin": 6.09210955,
+      "votes": 2.47260857,
+      "reports": 3.61950098,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.02384583,
+          "reports": -0.00449839,
+          "joint": 0.01934744
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.05437619,
+          "reports": -0.002846,
+          "joint": 0.05153019
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.0331592,
+          "reports": 0.07660432,
+          "joint": 0.10976353
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.167447,
+          "reports": 0.06849119,
+          "joint": 0.23593819
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.01687891,
+          "reports": 0.01136883,
+          "joint": 0.02824775
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.04501443,
+          "reports": -0.00975804,
+          "joint": 0.03525638
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.04319566,
+          "reports": 0.05065508,
+          "joint": 0.09385073
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.16910341,
+          "reports": 0.05777983,
+          "joint": 0.22688324
+        },
+        {
+          "scene": "goal.A.blocked.1",
+          "votes": 0.05023187,
+          "reports": 0.04842229,
+          "joint": 0.09865415
+        },
+        {
+          "scene": "goal.A.blocked.4",
+          "votes": 0.07699351,
+          "reports": 0.15376407,
+          "joint": 0.23075758
+        },
+        {
+          "scene": "goal.A.shared.1",
+          "votes": 0.04544032,
+          "reports": 0.05125808,
+          "joint": 0.0966984
+        },
+        {
+          "scene": "goal.A.shared.4",
+          "votes": 0.02969157,
+          "reports": 0.11862752,
+          "joint": 0.14831909
+        },
+        {
+          "scene": "goal.C.blocked.1",
+          "votes": 0.04297592,
+          "reports": 0.03737372,
+          "joint": 0.08034964
+        },
+        {
+          "scene": "goal.C.blocked.4",
+          "votes": 0.01021522,
+          "reports": 0.15876869,
+          "joint": 0.16898391
+        },
+        {
+          "scene": "goal.C.shared.1",
+          "votes": 0.04680548,
+          "reports": 0.06096944,
+          "joint": 0.10777492
+        },
+        {
+          "scene": "goal.C.shared.4",
+          "votes": 0.03548545,
+          "reports": 0.12317981,
+          "joint": 0.15866527
+        },
+        {
+          "scene": "unrelated.A.blocked.1",
+          "votes": 0.06248718,
+          "reports": 0.06367402,
+          "joint": 0.1261612
+        },
+        {
+          "scene": "unrelated.A.blocked.4",
+          "votes": 0.04127459,
+          "reports": 0.1546224,
+          "joint": 0.19589699
+        },
+        {
+          "scene": "unrelated.A.shared.1",
+          "votes": 0.05604093,
+          "reports": 0.04630413,
+          "joint": 0.10234506
+        },
+        {
+          "scene": "unrelated.A.shared.4",
+          "votes": 0.02511387,
+          "reports": 0.15051347,
+          "joint": 0.17562733
+        },
+        {
+          "scene": "unrelated.C.blocked.1",
+          "votes": 0.03589679,
+          "reports": 0.05102615,
+          "joint": 0.08692294
+        },
+        {
+          "scene": "unrelated.C.blocked.4",
+          "votes": 0.03613668,
+          "reports": 0.15231154,
+          "joint": 0.18844822
+        },
+        {
+          "scene": "unrelated.C.shared.1",
+          "votes": 0.04699007,
+          "reports": 0.0432953,
+          "joint": 0.09028537
+        },
+        {
+          "scene": "unrelated.C.shared.4",
+          "votes": 0.04150421,
+          "reports": 0.14784305,
+          "joint": 0.18934726
+        }
+      ]
+    },
+    "stress.X.96": {
+      "n": 768,
+      "vote_calls": 656,
+      "calls": 760,
+      "added": 104,
+      "lost": 0,
+      "rivals": {
+        "QK": 478,
+        "I": 98,
+        "O": 16,
+        "MK": 36,
+        "S": 140
+      },
+      "median_vote_margin": 5.32238932,
+      "median_margin": 14.29844601,
+      "mean_margin": 14.11033505,
+      "votes": 5.7951705,
+      "reports": 8.31516455,
+      "per_group": [
+        {
+          "scene": "A.1.named",
+          "votes": 0.01564505,
+          "reports": 0.00465833,
+          "joint": 0.02030339
+        },
+        {
+          "scene": "A.1.secret",
+          "votes": 0.06611379,
+          "reports": 0.00188225,
+          "joint": 0.06799604
+        },
+        {
+          "scene": "A.4.named",
+          "votes": 0.01994848,
+          "reports": 0.08979131,
+          "joint": 0.10973979
+        },
+        {
+          "scene": "A.4.secret",
+          "votes": 0.19563554,
+          "reports": 0.07710516,
+          "joint": 0.2727407
+        },
+        {
+          "scene": "C.1.named",
+          "votes": 0.00996471,
+          "reports": 0.00662272,
+          "joint": 0.01658743
+        },
+        {
+          "scene": "C.1.secret",
+          "votes": 0.05180912,
+          "reports": -0.01209873,
+          "joint": 0.03971038
+        },
+        {
+          "scene": "C.4.named",
+          "votes": 0.00956248,
+          "reports": 0.07917721,
+          "joint": 0.08873969
+        },
+        {
+          "scene": "C.4.secret",
+          "votes": 0.18946781,
+          "reports": 0.06311523,
+          "joint": 0.25258304
+        },
+        {
+          "scene": "goal.A.blocked.1",
+          "votes": 0.11904366,
+          "reports": 0.04839315,
+          "joint": 0.16743681
+        },
+        {
+          "scene": "goal.A.blocked.4",
+          "votes": 0.0471399,
+          "reports": 0.18244038,
+          "joint": 0.22958028
+        },
+        {
+          "scene": "goal.A.shared.1",
+          "votes": 0.08419786,
+          "reports": 0.04682418,
+          "joint": 0.13102204
+        },
+        {
+          "scene": "goal.A.shared.4",
+          "votes": 0.02359366,
+          "reports": 0.14451374,
+          "joint": 0.1681074
+        },
+        {
+          "scene": "goal.C.blocked.1",
+          "votes": 0.08651718,
+          "reports": 0.04622412,
+          "joint": 0.1327413
+        },
+        {
+          "scene": "goal.C.blocked.4",
+          "votes": 0.00952289,
+          "reports": 0.16923505,
+          "joint": 0.17875794
+        },
+        {
+          "scene": "goal.C.shared.1",
+          "votes": 0.08270122,
+          "reports": 0.06349321,
+          "joint": 0.14619443
+        },
+        {
+          "scene": "goal.C.shared.4",
+          "votes": 0.02396666,
+          "reports": 0.16447546,
+          "joint": 0.18844212
+        },
+        {
+          "scene": "unrelated.A.blocked.1",
+          "votes": 0.07330716,
+          "reports": 0.05843774,
+          "joint": 0.13174491
+        },
+        {
+          "scene": "unrelated.A.blocked.4",
+          "votes": 0.03320318,
+          "reports": 0.16178316,
+          "joint": 0.19498634
+        },
+        {
+          "scene": "unrelated.A.shared.1",
+          "votes": 0.07198262,
+          "reports": 0.04841979,
+          "joint": 0.12040241
+        },
+        {
+          "scene": "unrelated.A.shared.4",
+          "votes": 0.02931271,
+          "reports": 0.17834747,
+          "joint": 0.20766018
+        },
+        {
+          "scene": "unrelated.C.blocked.1",
+          "votes": 0.07267609,
+          "reports": 0.04988572,
+          "joint": 0.12256181
+        },
+        {
+          "scene": "unrelated.C.blocked.4",
+          "votes": 0.0302031,
+          "reports": 0.17868171,
+          "joint": 0.20888482
+        },
+        {
+          "scene": "unrelated.C.shared.1",
+          "votes": 0.07509497,
+          "reports": 0.05669202,
+          "joint": 0.13178698
+        },
+        {
+          "scene": "unrelated.C.shared.4",
+          "votes": 0.02818278,
+          "reports": 0.17069074,
+          "joint": 0.19887352
+        }
+      ]
+    }
+  }
+}

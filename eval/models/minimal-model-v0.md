@@ -120,6 +120,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [R1. Robustness and Replication](r1.md) tests five earlier findings on fresh starts with a second implementation. The [registration](r1-design.md) separates the six primary comparisons from changes to the graph, population size, vote publication, resistance, copying, hostility, decay and endpoint definitions. L82, L83, L84 and L86 reproduced. L85 stays open.
 
+[C3b. Contagion Without Rivalry](c3b.md) compares the size and sign of the lead as two ways a bystander could take up hostility. Both predict recruitment without prior rivalry. The [registered](c3b-design.md) observer often mislabels a third, diminishing response when it has only the first two forms of contagion available alongside the C3 candidates.
+
 [C3. Blinded Mechanism Recovery](c3.md) asks whether an observer can recover a hidden C2 policy from repeated four-bystander groups. Its [registered](c3-design.md) classifier operates on two held-out visibility networks. Noisy private reports help overall. The classifier rarely identifies M even when it generated the data.
 
 [C2. Why Bystanders Join](c2.md) compares ten bystander rules in a separate four-voter setting. After the same imposed accusation, adopting hostility and publicly conforming can yield the same law over complete sequences. The [registered](c2-design.md) bridge lets C1 supply the opening separately. The threshold of three votes is weaker than G4 unanimity. No one is expelled.
@@ -169,6 +171,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-26 links C3b and the L109 through L118 contagion tests.
 - 2026-12-26 links C3 and the L101 through L108 recovery tests.
 - 2026-12-26 links C2, L92 through L100 and the separate bystander comparison.
 - 2026-12-26 links C1, L87 through L91 and the private nomination experiment.

@@ -1,0 +1,214 @@
+{
+  "L109": {
+    "status": "reproduced",
+    "components": {
+      "R.A": {
+        "estimate": 11.22512132059112,
+        "minimum": 5,
+        "status": "reproduced"
+      },
+      "R.after": {
+        "estimate": 17.478361375688046,
+        "minimum": 10,
+        "status": "reproduced"
+      },
+      "U.A": {
+        "estimate": 6.971049533450313,
+        "minimum": 5,
+        "status": "reproduced"
+      },
+      "U.after": {
+        "estimate": 12.108946038645097,
+        "minimum": 10,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L110": {
+    "status": "reproduced",
+    "components": {
+      "growth": {
+        "estimate": 8.741811558790314,
+        "minimum": 5,
+        "status": "reproduced"
+      },
+      "unanimity": {
+        "estimate": 3.9238170123501463,
+        "minimum": 2,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L111": {
+    "status": "reproduced",
+    "components": {
+      "M": {
+        "estimate": 35.30078038625316,
+        "minimum": 10,
+        "status": "reproduced"
+      },
+      "F": {
+        "estimate": 35.30078038625316,
+        "minimum": 10,
+        "status": "reproduced"
+      },
+      "maximum_absolute_control": {
+        "estimate": 0.0,
+        "maximum": 1e-10,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L112": {
+    "status": "reproduced",
+    "components": {
+      "R": {
+        "estimate": 92.44791666666666,
+        "interval": [
+          87.15157230063106,
+          95.6690971014294
+        ],
+        "minimum": 60,
+        "status": "reproduced"
+      },
+      "U": {
+        "estimate": 99.609375,
+        "interval": [
+          96.84389259541965,
+          99.94958912907433
+        ],
+        "minimum": 60,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L113": {
+    "status": "reproduced",
+    "components": {
+      "M": {
+        "estimate": 88.02083333333334,
+        "interval": [
+          81.93175030578846,
+          92.25118056967673
+        ],
+        "minimum": 60,
+        "status": "reproduced"
+      },
+      "F": {
+        "estimate": 91.92708333333334,
+        "interval": [
+          86.52213179146035,
+          95.28233307805947
+        ],
+        "minimum": 60,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L114": {
+    "status": "reproduced",
+    "components": {
+      "focal": {
+        "estimate": 47.819010416666664,
+        "interval": [
+          45.21944672794019,
+          50.41857410539314
+        ],
+        "minimum": 20,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L115": {
+    "status": "reproduced",
+    "components": {
+      "M": {
+        "estimate": 44.661458333333336,
+        "interval": [
+          39.37705195991326,
+          49.94586470675341
+        ],
+        "minimum": 20,
+        "status": "reproduced"
+      },
+      "F_as_M": {
+        "estimate": 13.802083333333334,
+        "interval": [
+          10.252001137726847,
+          17.35216552893982
+        ],
+        "minimum": 5,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L116": {
+    "status": "reproduced",
+    "components": {
+      "M": {
+        "estimate": 20.3125,
+        "interval": [
+          15.780379985544979,
+          24.84462001445502
+        ],
+        "minimum": 10,
+        "status": "reproduced"
+      },
+      "F": {
+        "estimate": 35.15625,
+        "interval": [
+          28.80355035764168,
+          41.508949642358324
+        ],
+        "minimum": 10,
+        "status": "reproduced"
+      },
+      "R": {
+        "estimate": 42.838541666666664,
+        "interval": [
+          37.1590469976322,
+          48.518036335701126
+        ],
+        "minimum": 10,
+        "status": "reproduced"
+      }
+    }
+  },
+  "L117": {
+    "status": "refuted",
+    "components": {
+      "R": {
+        "estimate": 0.5208333333333333,
+        "interval": [
+          0.08938003870016419,
+          3.37118936994102
+        ],
+        "maximum": 5,
+        "status": "reproduced"
+      },
+      "U": {
+        "estimate": 83.33333333333334,
+        "interval": [
+          76.63620110487939,
+          88.40088897772023
+        ],
+        "maximum": 5,
+        "status": "refuted"
+      }
+    }
+  },
+  "L118": {
+    "status": "reproduced",
+    "components": {
+      "focal": {
+        "estimate": 29.8828125,
+        "interval": [
+          27.352293078584587,
+          32.41333192141541
+        ],
+        "minimum": 5,
+        "status": "reproduced"
+      }
+    }
+  }
+}
