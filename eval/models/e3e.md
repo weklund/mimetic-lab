@@ -87,9 +87,39 @@ These descriptive counts combine A and B in each row. Hits partition into i, j, 
 | erase · thick | 2262 | 2056 | 206 | 564 | 24 | 25 | 1443 | 5 | 27.84% |
 | erase · protect | 2744 | 2505 | 239 | 813 | 20 | 23 | 1649 | 0 | 29.85% |
 
+## Did either holder want X?
+
+This exploratory analysis counts how many of a and b wanted X at entry, then counts how many ever wanted X in the five states used to propose rivalry at +1 through +5. Each definition partitions all 1,372 starts separately. We replay the original desire stream for both assignments. Neither votes nor ownership labels change it at fixed bonuses. Group membership always uses the unsplit stream, even for L39.
+
+| Timing · holders wanting X | Seeds | Kept L38 | L39 | L40 | Erased L38 | L39 | L40 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Entry · neither | 539 | +9.28 | +8.53 | +9.18 | +25.23 | +25.70 | +24.21 |
+| Entry · one | 560 | +12.41 | +9.55 | +12.50 | +31.61 | +27.41 | +30.09 |
+| Entry · both | 273 | +15.93 | +13.00 | +16.48 | +40.29 | +34.43 | +29.85 |
+| Five updates · neither | 474 | +8.44 | +7.81 | +8.33 | +24.05 | +23.95 | +23.00 |
+| Five updates · one | 582 | +12.63 | +10.40 | +12.71 | +31.70 | +29.73 | +30.15 |
+| Five updates · both | 316 | +15.66 | +11.87 | +16.14 | +39.40 | +31.49 | +30.38 |
+
+All effects are paired means in percentage points. In the 474 starts with neither holder interested throughout the window, suppressing early X rivalry still reduced selection of X's holder by 8.33 points with the accusation kept and 23.00 points with it erased. The possession rule permits proposals against an uninterested owner. Shared desire elsewhere or later is possible. These groups differ in other ways and cannot identify the effect of imposing a shared-desire rule.
+
+## Where did selection go after temporary refusal?
+
+This second exploratory comparison pairs each base path with its two-neighbor refusal path. A veto changes an early ballot. Away counts a first exact target of i in base followed by someone else or a miss under refusal. Into counts the reverse switch. Each context has two assignments per seed.
+
+| Context | Pairs | Veto | Away | To someone else | To a miss | Into i | Net away |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Kept | 2,744 | 736 | 37 | 33 | 4 | 3 | 34 |
+| Erased | 2,744 | 1,026 | 54 | 47 | 7 | 2 | 52 |
+
+Among switches away, 33/37 and 47/54 ended in exact agreement on a different person. None of those replacements belonged to the panel. All switches away involved a base hit **after** +5, so none merely blocked an already imminent exact hit during the refusal. A miss means no exact agreement by +100. Both follow-ups are descriptive and leave all twelve registered decisions unchanged.
+
 ## Scope
 
-The study covers one fixed model setting, one removal, two residual-ballot contexts and one follow-up horizon. The network transfer changes exposure on both sides. Temporary refusal is a lab rule, with no retaliation or belief in innocence. Neither intervention measures actual social protection. A public vote supplies no evidence about guilt. [G5](../../claims/claims.yaml) remains open.
+L38 to L40 concern how a position in object rivalry can steer later selection through hostility copying. The claim map links that pathway to G3 and G4 and retains G5 for the identity measured. Possession permits rivalry without shared desire or a direct model link. Objects can remain salient. The experiment identifies no victim mark and supplies no evidence of guilt.
+
+L41 varies network exposure at both holders. Degree alone cannot establish who would intervene. L42 measures passive refusal only. It omits the prospect of vengeance discussed by Johnathan Bi in his fourth Girard lecture, active defense against accusers and the risk of becoming a target described in Girard's discussion with David Cayley (*The Scapegoat*, CBC, 2001), and voluntary substitution as in Judah's offer for Benjamin. There is no defender-risk rule. The missed L42 margin leaves those mechanisms untested. [G5](../../claims/claims.yaml) remains open.
+
+The [follow-up script](../e3e/followup.py) checks the registered evidence before recomputing the two tables. The study covers one model setting, one removal, two residual-ballot contexts and one follow-up horizon.
 
 ## Reproduction
 
@@ -99,6 +129,7 @@ Use Python 3.12 from the repository root.
 python -m pip install -r eval/e2/requirements.txt
 python -m eval.e3e
 python -m eval.e3e --replay
+python -m eval.e3e.followup
 python -m eval.e3e --case 40 possession_2 11019
 python -m unittest eval.e3e.test_e3e -v
 ```

@@ -218,3 +218,18 @@ class Evidence(unittest.TestCase):
             for e in events.values():
                 self.assertEqual(e["hits"] + e["miss"], e["paths"])
                 self.assertEqual(sum(e[k] for k in ("i", "j", "c", "other")), e["hits"])
+
+
+class FollowUp(unittest.TestCase):
+    def test_desire_windows_and_substitution(self):
+        from .followup import analyze
+        groups, shifts = analyze()
+        for timing, sizes, effects in (("entry", [539, 560, 273], [9.2764, 25.2319]),
+                                       ("window", [474, 582, 316], [8.4388, 24.0506])):
+            self.assertEqual([groups[f"{timing}_{k}"]["n"] for k in range(3)], sizes)
+            for context, effect in zip(CONTEXTS, effects, strict=True):
+                self.assertAlmostEqual(groups[timing+"_0"][context+"_L38"], effect, places=4)
+        for context, counts in (("keep", [736, 37, 33, 4, 3]), ("erase", [1026, 54, 47, 7, 2])):
+            r = shifts[context]
+            self.assertEqual([r[k] for k in ("veto", "away", "another", "miss", "into")], counts)
+            self.assertEqual((r["paths"], r["panel"], r["early"]), (2744, 0, 0))

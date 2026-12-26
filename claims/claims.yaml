@@ -3095,10 +3095,18 @@ claims:
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
       - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
     depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Possession permits rivalry even when the holder neither desires X nor serves as the desirer's model."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility while object rivalry can continue. No transition to object-free conflict is required."
       - claim: G5
         origin: girard
         role: setup
-        note: "Victim signs motivate the question. No guilt variable or moral assessment."
+        note: "Only the identity of the first exact target is measured here. No guilt variable."
       - assumption: adaptive-trigger
         origin: black-addition
         role: setup
@@ -3108,6 +3116,7 @@ claims:
     counterexample: With full coverage, either context fails its margin or direction test.
     formalization_delta: >
       Exchange the sought and undesired holdings between two owners. The holding bonuses are fixed. Whether the owner desires X can change.
+      This concerns how position in object rivalry steers later target identity through hostility copying. It identifies no victim mark.
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
@@ -3130,10 +3139,18 @@ claims:
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
       - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
     depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Possession permits rivalry even when the holder neither desires X nor serves as the desirer's model."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility while object rivalry can continue. No transition to object-free conflict is required."
       - claim: G5
         origin: girard
         role: setup
-        note: "Victim signs motivate the question. No guilt variable or moral assessment."
+        note: "Only the identity of the first exact target is measured here. No guilt variable."
       - assumption: adaptive-trigger
         origin: black-addition
         role: setup
@@ -3143,6 +3160,7 @@ claims:
     counterexample: With full coverage, either context fails its margin or direction test.
     formalization_delta: >
       Redistribute desires once, holding ownership fixed. The difference of the two paired gains includes subsequent imitation.
+      This concerns how position in object rivalry steers later target identity through hostility copying. It identifies no victim mark.
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
@@ -3165,10 +3183,18 @@ claims:
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
       - "First exact target by +100. Misses give zero. At least 40 observations in each context or remain stated. Require the mean margin including ties and a one-sided exact sign tail at most 1/240 excluding ties."
     depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Possession permits rivalry even when the holder neither desires X nor serves as the desirer's model."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "H3 copies hostility while object rivalry can continue. No transition to object-free conflict is required."
       - claim: G5
         origin: girard
         role: setup
-        note: "Victim signs motivate the question. No guilt variable or moral assessment."
+        note: "Only the identity of the first exact target is measured here. No guilt variable."
       - assumption: adaptive-trigger
         origin: black-addition
         role: setup
@@ -3178,6 +3204,7 @@ claims:
     counterexample: With full coverage, either context fails its margin or direction test.
     formalization_delta: >
       Both directions of rivalry over X pause. Desires, possession and the bonus remain. Later proposals are possible.
+      This concerns how position in object rivalry steers later target identity through hostility copying. It identifies no victim mark.
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
@@ -3213,6 +3240,7 @@ claims:
     counterexample: With full coverage, either context fails its margin or direction test.
     formalization_delta: >
       Transfer two edges in each direction between holders in separate copies, preserving all model links. Compare only starts admitting both transfers. This jointly changes both neighborhoods.
+      Degree changes exposure. The model assigns no duty to defend or avenge a neighbor.
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
@@ -3248,6 +3276,7 @@ claims:
     counterexample: With full coverage, either context fails its margin or direction test.
     formalization_delta: >
       Two designated neighbors abstain when they would accuse the holder in the first five updates. This prevents early exact agreement on that person by construction. Compare only starts with both panels available. The update 20 diagnostic is descriptive.
+      Passive refusal omits deterrence by retaliation, active defense, voluntary substitution and any added risk to defenders.
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
@@ -3329,3 +3358,4 @@ changelog:
   - "2026-12-25 v0.2.20 review clarifies what L31 to L35 can predict and adds exploratory demand and tie analyses to eval/models/e3d.md. No verdict changes."
   - "2026-12-25 v0.2.21 registers E3e and L37 to L42 before implementation and trials. No prior claim changes."
   - "2026-12-25 v0.2.21 records E3e, 1,372 usable starts and 36,488 paths. L38 to L41 reproduced. L37 and L42 refuted on the registered grid. All earlier claims and contract verdicts unchanged."
+  - "2026-12-25 v0.2.21 review connects L38 to L40 with G3 and G4, narrows the protection reading of L41 and L42, and adds two exploratory tables to eval/models/e3e.md. Verdicts unchanged."
