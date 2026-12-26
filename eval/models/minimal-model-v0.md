@@ -106,6 +106,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E3b. The Last Accusation](e3b.md) Cross removal and clearing with keeping or erasing the final competing vote when the first E3 trigger leaves such a vote. The [registration](e3b-design.md) fixes eligibility at the first trigger, even when this excludes a start. L24 passed under both linear rules. L21 to L23 fell short on the full grid. Counts of hostile pairs, single-target concentration and exact agreement measure different outcomes.
 
+[E3c. Who Becomes the Next Target?](e3c.md) Redirect the last accusation toward two random alternatives in copies of the same repaired state. The [registration](e3c-design.md) separates nomination effects across all eligible starts from joint outcomes conditional on exact hits. L25, L27 and L28 passed. L26 failed one setting and L29 lacked coverage for two comparisons.
+
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
 ## 8. Differential predictions
@@ -149,6 +151,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-25 links E3c, its randomized candidate comparison and the coverage limit for prior hostility.
 - 2026-12-25 links the E3b intervention, replay and conditional findings.
 - 2026-12-25 links E3, its intervention controls and the three results after the first adaptive trigger.
 - 2026-12-25 links the E2c registration and separates selection, continuity and replacement before expulsion.

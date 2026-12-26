@@ -1,0 +1,820 @@
+{
+  "trials": 4800,
+  "eligible": 1896,
+  "cells": [
+    {
+      "arm": "possession_1",
+      "coverage": {
+        "miss": 315,
+        "exact": 162,
+        "abstention": 116,
+        "accusation": 607
+      },
+      "identities": {
+        "both_follow": 238,
+        "reversed": 0,
+        "same": 15,
+        "other_switch": 0,
+        "only_a": 26,
+        "only_b": 21,
+        "neither": 307
+      },
+      "attribute_ties": {
+        "prestige": 132,
+        "degree": 183,
+        "prior": 99
+      },
+      "events": {
+        "name_a": {
+          "focus": {
+            "a": 393,
+            "b": 2,
+            "w": 56,
+            "h": 7,
+            "another": 95,
+            "none": 54
+          },
+          "exact": {
+            "a": 254,
+            "b": 0,
+            "w": 6,
+            "h": 0,
+            "another": 19,
+            "none": 328
+          }
+        },
+        "name_b": {
+          "focus": {
+            "a": 2,
+            "b": 397,
+            "w": 53,
+            "h": 4,
+            "another": 84,
+            "none": 67
+          },
+          "exact": {
+            "a": 0,
+            "b": 249,
+            "w": 4,
+            "h": 0,
+            "another": 21,
+            "none": 333
+          }
+        },
+        "original": {
+          "focus": {
+            "a": 4,
+            "b": 2,
+            "w": 457,
+            "h": 6,
+            "another": 94,
+            "none": 44
+          },
+          "exact": {
+            "a": 0,
+            "b": 1,
+            "w": 273,
+            "h": 0,
+            "another": 14,
+            "none": 319
+          }
+        },
+        "erase": {
+          "focus": {
+            "a": 11,
+            "b": 3,
+            "w": 100,
+            "h": 10,
+            "another": 231,
+            "none": 252
+          },
+          "exact": {
+            "a": 0,
+            "b": 2,
+            "w": 21,
+            "h": 0,
+            "another": 55,
+            "none": 529
+          }
+        }
+      }
+    },
+    {
+      "arm": "possession_2",
+      "coverage": {
+        "miss": 4,
+        "exact": 369,
+        "abstention": 312,
+        "accusation": 515
+      },
+      "identities": {
+        "both_follow": 232,
+        "reversed": 0,
+        "same": 86,
+        "other_switch": 110,
+        "only_a": 38,
+        "only_b": 28,
+        "neither": 21
+      },
+      "attribute_ties": {
+        "prestige": 122,
+        "degree": 172,
+        "prior": 335
+      },
+      "events": {
+        "name_a": {
+          "focus": {
+            "a": 330,
+            "b": 4,
+            "w": 10,
+            "h": 11,
+            "another": 136,
+            "none": 24
+          },
+          "exact": {
+            "a": 318,
+            "b": 3,
+            "w": 9,
+            "h": 10,
+            "another": 126,
+            "none": 49
+          }
+        },
+        "name_b": {
+          "focus": {
+            "a": 1,
+            "b": 310,
+            "w": 12,
+            "h": 12,
+            "another": 148,
+            "none": 32
+          },
+          "exact": {
+            "a": 1,
+            "b": 290,
+            "w": 12,
+            "h": 12,
+            "another": 141,
+            "none": 59
+          }
+        },
+        "original": {
+          "focus": {
+            "a": 3,
+            "b": 8,
+            "w": 326,
+            "h": 8,
+            "another": 147,
+            "none": 23
+          },
+          "exact": {
+            "a": 3,
+            "b": 6,
+            "w": 318,
+            "h": 7,
+            "another": 131,
+            "none": 50
+          }
+        },
+        "erase": {
+          "focus": {
+            "a": 8,
+            "b": 10,
+            "w": 31,
+            "h": 16,
+            "another": 426,
+            "none": 24
+          },
+          "exact": {
+            "a": 8,
+            "b": 7,
+            "w": 30,
+            "h": 16,
+            "another": 410,
+            "none": 44
+          }
+        }
+      }
+    },
+    {
+      "arm": "shared_1",
+      "coverage": {
+        "miss": 100,
+        "exact": 310,
+        "abstention": 330,
+        "accusation": 460
+      },
+      "identities": {
+        "both_follow": 257,
+        "reversed": 0,
+        "same": 8,
+        "other_switch": 1,
+        "only_a": 29,
+        "only_b": 33,
+        "neither": 132
+      },
+      "attribute_ties": {
+        "prestige": 99,
+        "degree": 148,
+        "prior": 270
+      },
+      "events": {
+        "name_a": {
+          "focus": {
+            "a": 382,
+            "b": 0,
+            "w": 17,
+            "h": 3,
+            "another": 47,
+            "none": 11
+          },
+          "exact": {
+            "a": 277,
+            "b": 0,
+            "w": 3,
+            "h": 2,
+            "another": 13,
+            "none": 165
+          }
+        },
+        "name_b": {
+          "focus": {
+            "a": 0,
+            "b": 375,
+            "w": 18,
+            "h": 2,
+            "another": 51,
+            "none": 14
+          },
+          "exact": {
+            "a": 0,
+            "b": 284,
+            "w": 1,
+            "h": 1,
+            "another": 13,
+            "none": 161
+          }
+        },
+        "original": {
+          "focus": {
+            "a": 0,
+            "b": 1,
+            "w": 395,
+            "h": 4,
+            "another": 51,
+            "none": 9
+          },
+          "exact": {
+            "a": 0,
+            "b": 0,
+            "w": 286,
+            "h": 0,
+            "another": 10,
+            "none": 164
+          }
+        },
+        "erase": {
+          "focus": {
+            "a": 3,
+            "b": 6,
+            "w": 59,
+            "h": 16,
+            "another": 238,
+            "none": 138
+          },
+          "exact": {
+            "a": 0,
+            "b": 5,
+            "w": 14,
+            "h": 2,
+            "another": 59,
+            "none": 380
+          }
+        }
+      }
+    },
+    {
+      "arm": "shared_2",
+      "coverage": {
+        "miss": 1,
+        "exact": 447,
+        "abstention": 438,
+        "accusation": 314
+      },
+      "identities": {
+        "both_follow": 278,
+        "reversed": 0,
+        "same": 11,
+        "other_switch": 12,
+        "only_a": 7,
+        "only_b": 2,
+        "neither": 4
+      },
+      "attribute_ties": {
+        "prestige": 61,
+        "degree": 103,
+        "prior": 300
+      },
+      "events": {
+        "name_a": {
+          "focus": {
+            "a": 293,
+            "b": 0,
+            "w": 3,
+            "h": 1,
+            "another": 13,
+            "none": 4
+          },
+          "exact": {
+            "a": 292,
+            "b": 0,
+            "w": 3,
+            "h": 1,
+            "another": 12,
+            "none": 6
+          }
+        },
+        "name_b": {
+          "focus": {
+            "a": 2,
+            "b": 286,
+            "w": 2,
+            "h": 1,
+            "another": 16,
+            "none": 7
+          },
+          "exact": {
+            "a": 2,
+            "b": 283,
+            "w": 2,
+            "h": 1,
+            "another": 15,
+            "none": 11
+          }
+        },
+        "original": {
+          "focus": {
+            "a": 2,
+            "b": 0,
+            "w": 292,
+            "h": 0,
+            "another": 17,
+            "none": 3
+          },
+          "exact": {
+            "a": 2,
+            "b": 0,
+            "w": 292,
+            "h": 0,
+            "another": 14,
+            "none": 6
+          }
+        },
+        "erase": {
+          "focus": {
+            "a": 11,
+            "b": 4,
+            "w": 34,
+            "h": 11,
+            "another": 227,
+            "none": 27
+          },
+          "exact": {
+            "a": 11,
+            "b": 4,
+            "w": 34,
+            "h": 11,
+            "another": 218,
+            "none": 36
+          }
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "arm": "possession_1",
+      "claim": "L25",
+      "rank": null,
+      "observations": 607,
+      "wins": 265,
+      "ties": 342,
+      "losses": 0,
+      "effect": 41.4332784184514,
+      "threshold": 20,
+      "p": 1.6867516709168837e-80,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L26",
+      "rank": null,
+      "observations": 253,
+      "wins": 238,
+      "ties": 0,
+      "losses": 15,
+      "effect": 94.07114624505928,
+      "threshold": 50,
+      "p": 4.110995796323615e-53,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L27",
+      "rank": "lower",
+      "observations": 475,
+      "wins": 191,
+      "ties": 284,
+      "losses": 0,
+      "effect": 40.21052631578947,
+      "threshold": 10,
+      "p": 3.1861838222649046e-58,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L27",
+      "rank": "higher",
+      "observations": 475,
+      "wins": 186,
+      "ties": 289,
+      "losses": 0,
+      "effect": 39.1578947368421,
+      "threshold": 10,
+      "p": 1.0195788231247695e-56,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L28",
+      "rank": "lower",
+      "observations": 424,
+      "wins": 182,
+      "ties": 242,
+      "losses": 0,
+      "effect": 42.924528301886795,
+      "threshold": 10,
+      "p": 1.6313261169996311e-55,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L28",
+      "rank": "higher",
+      "observations": 424,
+      "wins": 174,
+      "ties": 250,
+      "losses": 0,
+      "effect": 41.0377358490566,
+      "threshold": 10,
+      "p": 4.176194859519056e-53,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L29",
+      "rank": "lower",
+      "observations": 508,
+      "wins": 233,
+      "ties": 275,
+      "losses": 0,
+      "effect": 45.86614173228347,
+      "threshold": 10,
+      "p": 7.24454326306137e-71,
+      "passed": true
+    },
+    {
+      "arm": "possession_1",
+      "claim": "L29",
+      "rank": "higher",
+      "observations": 508,
+      "wins": 229,
+      "ties": 279,
+      "losses": 0,
+      "effect": 45.07874015748032,
+      "threshold": 10,
+      "p": 1.1591269220898192e-69,
+      "passed": true
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L25",
+      "rank": null,
+      "observations": 515,
+      "wins": 373,
+      "ties": 141,
+      "losses": 1,
+      "effect": 58.640776699029125,
+      "threshold": 20,
+      "p": 9.745696655292093e-111,
+      "passed": true
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L26",
+      "rank": null,
+      "observations": 428,
+      "wins": 232,
+      "ties": 0,
+      "losses": 196,
+      "effect": 54.205607476635514,
+      "threshold": 50,
+      "p": 0.04528459066439451,
+      "passed": false
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L27",
+      "rank": "lower",
+      "observations": 393,
+      "wins": 238,
+      "ties": 155,
+      "losses": 0,
+      "effect": 60.55979643765903,
+      "threshold": 10,
+      "p": 2.263919769706678e-72,
+      "passed": true
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L27",
+      "rank": "higher",
+      "observations": 393,
+      "wins": 226,
+      "ties": 167,
+      "losses": 0,
+      "effect": 57.50636132315522,
+      "threshold": 10,
+      "p": 9.273015376718553e-69,
+      "passed": true
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L28",
+      "rank": "lower",
+      "observations": 343,
+      "wins": 198,
+      "ties": 144,
+      "losses": 1,
+      "effect": 57.434402332361515,
+      "threshold": 10,
+      "p": 2.4892061111444567e-58,
+      "passed": true
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L28",
+      "rank": "higher",
+      "observations": 343,
+      "wins": 194,
+      "ties": 149,
+      "losses": 0,
+      "effect": 56.559766763848394,
+      "threshold": 10,
+      "p": 3.982729777831131e-59,
+      "passed": true
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L29",
+      "rank": "lower",
+      "observations": 180,
+      "wins": 102,
+      "ties": 77,
+      "losses": 1,
+      "effect": 56.111111111111114,
+      "threshold": 10,
+      "p": 1.0255191767873153e-29,
+      "passed": true
+    },
+    {
+      "arm": "possession_2",
+      "claim": "L29",
+      "rank": "higher",
+      "observations": 180,
+      "wins": 108,
+      "ties": 72,
+      "losses": 0,
+      "effect": 60.0,
+      "threshold": 10,
+      "p": 3.0814879110195774e-33,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L25",
+      "rank": null,
+      "observations": 460,
+      "wins": 304,
+      "ties": 156,
+      "losses": 0,
+      "effect": 60.97826086956522,
+      "threshold": 20,
+      "p": 3.068183415811079e-92,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L26",
+      "rank": null,
+      "observations": 266,
+      "wins": 257,
+      "ties": 0,
+      "losses": 9,
+      "effect": 96.61654135338345,
+      "threshold": 50,
+      "p": 1.4000252342892713e-64,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L27",
+      "rank": "lower",
+      "observations": 361,
+      "wins": 221,
+      "ties": 140,
+      "losses": 0,
+      "effect": 61.21883656509695,
+      "threshold": 10,
+      "p": 2.967364920549937e-67,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L27",
+      "rank": "higher",
+      "observations": 361,
+      "wins": 221,
+      "ties": 140,
+      "losses": 0,
+      "effect": 61.21883656509695,
+      "threshold": 10,
+      "p": 2.967364920549937e-67,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L28",
+      "rank": "lower",
+      "observations": 312,
+      "wins": 200,
+      "ties": 112,
+      "losses": 0,
+      "effect": 64.1025641025641,
+      "threshold": 10,
+      "p": 6.223015277861142e-61,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L28",
+      "rank": "higher",
+      "observations": 312,
+      "wins": 185,
+      "ties": 127,
+      "losses": 0,
+      "effect": 59.294871794871796,
+      "threshold": 10,
+      "p": 2.039157646249539e-56,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L29",
+      "rank": "lower",
+      "observations": 190,
+      "wins": 113,
+      "ties": 77,
+      "losses": 0,
+      "effect": 59.473684210526315,
+      "threshold": 10,
+      "p": 9.62964972193618e-35,
+      "passed": true
+    },
+    {
+      "arm": "shared_1",
+      "claim": "L29",
+      "rank": "higher",
+      "observations": 190,
+      "wins": 115,
+      "ties": 75,
+      "losses": 0,
+      "effect": 60.526315789473685,
+      "threshold": 10,
+      "p": 2.407412430484045e-35,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L25",
+      "rank": null,
+      "observations": 314,
+      "wins": 295,
+      "ties": 19,
+      "losses": 0,
+      "effect": 91.24203821656052,
+      "threshold": 20,
+      "p": 1.5709099088952725e-89,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L26",
+      "rank": null,
+      "observations": 301,
+      "wins": 278,
+      "ties": 0,
+      "losses": 23,
+      "effect": 92.35880398671097,
+      "threshold": 50,
+      "p": 4.4383144090189617e-57,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L27",
+      "rank": "lower",
+      "observations": 253,
+      "wins": 236,
+      "ties": 17,
+      "losses": 0,
+      "effect": 93.28063241106719,
+      "threshold": 10,
+      "p": 9.055679078826712e-72,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L27",
+      "rank": "higher",
+      "observations": 253,
+      "wins": 225,
+      "ties": 28,
+      "losses": 0,
+      "effect": 88.93280632411067,
+      "threshold": 10,
+      "p": 1.8546030753437107e-68,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L28",
+      "rank": "lower",
+      "observations": 211,
+      "wins": 199,
+      "ties": 12,
+      "losses": 0,
+      "effect": 94.31279620853081,
+      "threshold": 10,
+      "p": 1.2446030555722283e-60,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L28",
+      "rank": "higher",
+      "observations": 211,
+      "wins": 200,
+      "ties": 11,
+      "losses": 0,
+      "effect": 94.7867298578199,
+      "threshold": 10,
+      "p": 6.223015277861142e-61,
+      "passed": true
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L29",
+      "rank": "lower",
+      "observations": 14,
+      "wins": 12,
+      "ties": 2,
+      "losses": 0,
+      "effect": 85.71428571428571,
+      "threshold": 10,
+      "p": 0.000244140625,
+      "passed": null
+    },
+    {
+      "arm": "shared_2",
+      "claim": "L29",
+      "rank": "higher",
+      "observations": 14,
+      "wins": 12,
+      "ties": 2,
+      "losses": 0,
+      "effect": 85.71428571428571,
+      "threshold": 10,
+      "p": 0.000244140625,
+      "passed": null
+    }
+  ],
+  "verdicts": {
+    "L25": "reproduced",
+    "L26": "refuted",
+    "L27": "reproduced",
+    "L28": "reproduced",
+    "L29": "stated"
+  },
+  "jsonl_sha256": "74f95c6cb38704ba92e96dd9c586da3a4c52934fa412dbe9d7427f7949456172"
+}

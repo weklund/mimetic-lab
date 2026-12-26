@@ -26,7 +26,7 @@ What the lab can establish, claim by claim:
 
 **Next milestone · [E3c, Who Becomes the Next Target?](https://github.com/weklund/mimetic-lab/milestone/10)**
 
-[E3b's identity audit](eval/models/e3b.md#exploratory-target-identity-analysis) found different targets at equal agreement rates. [E3c](eval/models/e3c-design.md) redirects the same vote toward two randomly chosen survivors and tests whether the first exact target follows that choice across differences in prestige, degree and prior hostility.
+[E3b's identity audit](eval/models/e3b.md#exploratory-target-identity-analysis) led to [E3c](eval/models/e3c.md). Naming a candidate increased the chance of exact selection by 41.43 to 91.24 points across the four settings. The advantage held at both prestige and degree ranks. The test of following both nominations fell short in one setting. Prior hostility remains inconclusive because of ties.
 
 | ID | Question | Done when | Stop rule | Progress and remaining work |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ What the lab can establish, claim by claim:
 | E2c-victim-selection | Who becomes the first unanimous target and how long does agreement last? | Publish L15 to L17 verdicts, histories, branch replays and all 16 comparisons. | No deletion, fixed entry and follow-up windows, no retuning. | [Registration](eval/models/e2c-design.md) and [results](eval/models/e2c.md). L15 passed 4/4. L16 passed 6/8 and L17 passed 2/4. Both required every comparison. Merged in [PR #56](https://github.com/weklund/mimetic-lab/pull/56). |
 | E3-expulsion-peace | Does peace persist after removal? | Publish L18 to L20, all 24 decisions, survivor pairs, recurrence and fraction removed by size. | One registered grid. Separate the immediate deletion effect, keep recognition for E4. | [Registration](eval/models/e3-design.md) and [results](eval/models/e3.md). L18 passed 8/8, L19 passed 0/8 and L20 passed 2/8. Merged in [PR #57](https://github.com/weklund/mimetic-lab/pull/57). |
 | E3b-last-accusation | What changes when the final competing vote survives? | Publish L21 to L24, four matched branches, denominators and all 14 tests. | First trigger only. No replacement starts. | [Registration](eval/models/e3b-design.md) and [results](eval/models/e3b.md). L21 and L22 passed 3/4 each, L23 passed 2/4 and L24 passed 2/2. Merged in [PR #58](https://github.com/weklund/mimetic-lab/pull/58). |
-| E3c-next-target | Who becomes the first exact target after redirection? | Publish L25 to L29, coverage and 32 decisions. | One registered grid, no resampling for hits or attribute differences. | [Registration](eval/models/e3c-design.md) on 4,800 starts. |
+| E3c-next-target | Who becomes the first exact target after redirection? | Publish L25 to L29, coverage and 32 decisions. | One registered grid, no resampling for hits or attribute differences. | [Registration](eval/models/e3c-design.md) and [results](eval/models/e3c.md). L25 passed 4/4, L26 passed 3/4, L27 and L28 passed 8/8 each. L29 had six passes and two inconclusive comparisons. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L29 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -71,6 +71,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-25 v0.10 records all 32 E3c comparisons and the coverage limit on L29. G5 remains open.
 - 2026-12-25 v0.10 registers E3c and L25 to L29 after PR #58.
 - 2026-12-25 v0.9 records 951 eligible E3b triggers, the linear interaction and three failed grid-wide claims. The G claims are unchanged.
 - 2026-12-25 v0.9 puts E3b after PR #57 and registers L21 to L24.

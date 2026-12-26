@@ -2584,6 +2584,7 @@ claims:
       Every required comparison must also pass its directional test.
     source:
       - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
     assumptions:
       - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
@@ -2607,7 +2608,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
-    status: stated
+      - "Four of four passed. Average naming gains ranged from 41.43 to 91.24 percentage points across 314 to 607 eligible starts per setting, including missed hits."
+    status: reproduced
 
   - id: L26
     title: Both first exact targets follow the two nominations
@@ -2621,6 +2623,7 @@ claims:
       Every required comparison must also pass its directional test.
     source:
       - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
     assumptions:
       - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
@@ -2644,7 +2647,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
-    status: stated
+      - "Three of four passed. With squared possession rivalry 232 of 428 paired hits followed both nominations. The 54.21 percent majority missed the 1/640 sign criterion."
+    status: refuted
 
   - id: L27
     title: The naming advantage persists across prestige ranks
@@ -2659,6 +2663,7 @@ claims:
       Every required comparison must also pass its directional test.
     source:
       - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
     assumptions:
       - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
@@ -2682,7 +2687,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
-    status: stated
+      - "Eight of eight passed. The naming gain exceeded ten points for each prestige rank. The comparison does not establish equal effects or a causal role for prestige."
+    status: reproduced
 
   - id: L28
     title: The naming advantage persists across network degrees
@@ -2697,6 +2703,7 @@ claims:
       Every required comparison must also pass its directional test.
     source:
       - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
     assumptions:
       - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
@@ -2720,7 +2727,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
-    status: stated
+      - "Eight of eight passed. Gains cleared the threshold separately for both degree ranks. Degree measures living neighbors, only one aspect of network position."
+    status: reproduced
 
   - id: L29
     title: The naming advantage persists across prior hostility levels
@@ -2735,6 +2743,7 @@ claims:
       Every required comparison must also pass its directional test.
     source:
       - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
     assumptions:
       - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
       - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
@@ -2758,6 +2767,7 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
+      - "Inconclusive. Six comparisons passed. With squared copying and shared desire 300 of 314 pairs tied on prior votes. Only 14 remained at each rank, below the registered minimum of 40."
     status: stated
 
   - id: W1
@@ -2828,3 +2838,4 @@ changelog:
   - "2026-12-25 v0.2.18 records the E3b replay of 2,400 starts and 951 matched sets of four branches. L21 to L23 refuted on this grid. L24 reproduced under both linear rules. All earlier claims and contract verdicts are unchanged."
   - "2026-12-25 PR #58 review clarifies camps, assent, dissent and the observation window. The exploratory identity audit found 142 changes in 218 paired exact hits under removal with squared possession. No registered decision changed."
   - "2026-12-25 v0.2.19 registers E3c and L25 to L29 before any E3c trials. No earlier claim changes."
+  - "2026-12-25 v0.2.19 records 4,800 E3c starts and 1,896 matched redirections. L25, L27 and L28 reproduced. L26 refuted on this grid. L29 remains stated for insufficient coverage. Earlier claims and contract verdicts are unchanged."

@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [E3b, The Last Accusation](eval/models/e3b.md)** In 951 eligible starts, E3b varied one accusation within the same group. Under both linear rules, expulsion delayed concentration relative to clearing votes when that accusation was erased. Keeping the accusation reversed the mean comparison. The registered interaction passed both tests (L24). The broader predictions about spread, concentration and unanimity (L21 to L23) each fell short under at least one squared rule. [Target identity analysis](eval/models/e3b.md#exploratory-target-identity-analysis) · [Design](eval/models/e3b-design.md) · [Replay](eval/models/e3b.md#reproduction).
+**Next milestone · [E3c, Who Becomes the Next Target?](eval/models/e3c.md)** Across 1,896 eligible starts, redirecting one accusation increased the named person's chance of becoming the first unanimous target by 41.43 to 91.24 percentage points across four settings. The advantage held for lower and higher prestige and degree (L25, L27 and L28). The stricter test of following both nominations (L26) fell short in one setting. Prior hostility (L29) remains inconclusive. [Design](eval/models/e3c-design.md) · [Replay](eval/models/e3c.md#reproduction).
+
+[E3b, The Last Accusation](eval/models/e3b.md). In 951 eligible starts, E3b varied one accusation within the same group. Under both linear rules, expulsion delayed concentration relative to clearing votes when that accusation was erased. Keeping the accusation reversed the mean comparison. The registered interaction passed both tests (L24). The broader predictions about spread, concentration and unanimity (L21 to L23) each fell short under at least one squared rule. [Target identity analysis](eval/models/e3b.md#exploratory-target-identity-analysis) · [Design](eval/models/e3b-design.md) · [Replay](eval/models/e3b.md#reproduction).
 
 [E3, Does Expulsion Restore Peace?](eval/models/e3.md). Removing the most accused person delayed single-target concentration compared with random removal in all eight settings (L18). Single-target concentration returned within 100 rounds in 1,336 of 1,515 cases. The tests of later hostility beyond passive decay (L19) and extra delay beyond clearing the same accusations (L20) passed in zero and two settings respectively. [Holdout analysis](eval/models/e3.md#exploratory-holdout-analysis) · [Design](eval/models/e3-design.md) · [Replay](eval/models/e3.md#reproduction).
 
@@ -38,7 +40,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 [M4a, side-taking](eval/models/side-taking.md). Can we tell whether agreement came from independent judgments or from watching others? [Lean proofs](lean/SackTheorem/SideTaking.lean) and [enumeration tests](eval/enumeration/test_side_taking.py) cover fixed points, cascades, a paired visibility experiment and the immediate effect of expulsion (L1, L3-L5).
 
-The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors and E3b isolates one surviving accusation. The effects of recognition and the emergence of ritual remain open.
+The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors, E3b isolates one surviving accusation and E3c varies who it names. The effects of recognition and the emergence of ritual remain open.
 
 ## License
 
