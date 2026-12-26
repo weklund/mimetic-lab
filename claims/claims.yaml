@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.29 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.30 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -217,6 +217,14 @@ milestones:
       Enumerate direct uptake without rivalry and compare blinded recovery
       of U, R, M and F. Publish the prediction freeze, all thresholds,
       budgets, probe comparisons, stress results and replay. Retain all misses.
+  C3c-shape:
+    target: L122
+    needs: [L119, L120, L121, L122, L123, L124, L125, L126, L127, L128, L129]
+    next: [G4]
+    done_when: >
+      Publish twelve-turn calculations, recovery and model fit for all five
+      response families. Preserve both omissions, all parameter settings,
+      the prediction freeze, answer key, verdicts and replay.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -6278,6 +6286,336 @@ claims:
       - "Reproduced. Reports add 29.88 points (27.35 to 32.41). Under stress at 96 groups, mean recall with reports is 22.10 percent versus 46.19 with votes alone."
     status: reproduced
 
+  - id: L119
+    title: Do convex and threshold responses accelerate recruitment?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      With one imposed accusation of Alex, V and T each raise the probability of increasing positive block gains for Alex by at least two percentage points over R.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Twelve sequential voters, three blocks of four, rolling exposure, gain one, RMS scaling unless specified. Increasing gains require the second increase to exceed a strictly positive first."
+      - "Use unrounded finite probabilities. The design specifies the false-start and finish conditions. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      Either gain is below two points.
+    formalization_delta: >
+      A four-slot window makes local history matter. This tests growth within a sequence, distinct from curvature of average support across voters.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L120
+    title: Do false starts precede sudden agreement?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      After a false start with one opening accusation of Alex, V and T each raise conditional final-block unanimity by at least five points over R.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Twelve sequential voters, three blocks of four, rolling exposure, gain one, RMS scaling unless specified. Increasing gains require the second increase to exceed a strictly positive first."
+      - "Use unrounded finite probabilities. The design specifies the false-start and finish conditions. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      Either conditional gain is below five points.
+    formalization_delta: >
+      The comparison selects on early votes. Agreement among the last four new voters does not imply community unanimity or permanent exclusion.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L121
+    title: Can recruitment accelerate without increasing marginal pressure?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      With one imposed accusation of Alex, U, W and R each exceed the no-influence control by at least one percentage point in the probability of increasing positive gains for Alex under both RMS and mean absolute scaling.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Twelve sequential voters, three blocks of four, rolling exposure, gain one, RMS scaling unless specified. Increasing gains require the second increase to exceed a strictly positive first."
+      - "Use unrounded finite probabilities. The design specifies the false-start and finish conditions. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      Any of the six differences falls below one point.
+    formalization_delta: >
+      A local response can have diminishing increments while realized block gains increase. Random signals and ballots can also produce such sequences.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L122
+    title: Can the observer recover all five families?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      Recall for each of U, W, R, V and T is at least sixty percent.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
+      - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      Any upper bound falls below sixty percent.
+    formalization_delta: >
+      These are five fixed curves on four nonzero lead sizes. Recovering their labels cannot identify an arbitrary response function.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L123
+    title: Does a larger budget separate the curves?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      Mean recall increases by at least fifteen percentage points from 24 to 96 groups.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
+      - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      The upper bound falls below fifteen points.
+    formalization_delta: >
+      The first 24 groups remain in each larger sample. More groups need not repair a misspecified menu.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L124
+    title: Do reports help with shape recovery?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      At 24 groups, adding before and after reports to ballots increases mean recall by at least five points.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
+      - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      The upper bound falls below five points.
+    formalization_delta: >
+      Reports measure private inclination with known noise in the reference condition. Measurement in people may change the decisions observed.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L125
+    title: Does holding the exposure fixed help?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      At 24 groups, fixed panels increase mean recall by at least five points over rolling panels.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
+      - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      The upper bound falls below five points.
+    formalization_delta: >
+      Holding a lead constant allows exposure without local feedback. The rolling arm lets each vote replace the oldest visible slot.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L126
+    title: Does the fit screen protect the known cases?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      For each of the five available generators, the observer rejects the entire menu at most ten percent of the time.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
+      - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      Any lower bound exceeds ten percent.
+    formalization_delta: >
+      The check uses simulated reference ranks for a particular statistic. A high rank is compatible with other unmeasured departures.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L127
+    title: Can the observer detect missing responses?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      The observer rejects the entire menu in at least sixty percent of cases separately for intermediate D and breakdown B.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
+      - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      Either upper bound is below sixty percent.
+    formalization_delta: >
+      One omission interpolates two candidates. The other loses its effect at the largest lead. The two tests do not cover every possible omitted rule.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L128
+    title: Does screening prevent confident errors?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      Among D cases and separately among B cases at most five percent receive any label after screening.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
+      - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      Either lower bound exceeds five percent.
+    formalization_delta: >
+      Failure to reject, failure to choose and evidence for a correct rule have different meanings. No offered label is correct for these cases.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
+  - id: L129
+    title: Does recovery survive weaker response and noisier reports?
+    priority: P0
+    milestone: C3c-shape
+    kind: model
+    statement: >
+      With true gain reduced to 0.75 and report noise raised to 0.25, mean recall minus reference is at least minus ten points.
+    source:
+      - "Preregistration eval/models/c3c-design.md. Response families in issue 66 after C3b."
+    assumptions:
+      - "Defaults are fixed panels, RMS scaling, reference, 96 groups and both reports plus votes unless varied. Recall counts rejected and unresolved decisions as misses. Mean recall equally weights the five candidates."
+      - "Use registered simultaneous intervals for 18 components, a minimum weight of 0.80 and the five-candidate calibration screen. All required components must pass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Cumulative hostility motivates the question. No prior crisis is modeled."
+      - assumption: response-shape
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the curves, scale, observation window, latent fact and response law."
+    counterexample: >
+      The upper bound is below minus ten points.
+    formalization_delta: >
+      The observer keeps the reference model. Separate descriptive conditions vary gain and noise one at a time. This tests a measurement procedure.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic comparison. Each family is represented by a single curve."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -6378,3 +6716,4 @@ changelog:
   - "2026-12-26 v0.2.29 registers C3b and L109 to L118 before implementation or trials. Earlier claims unchanged."
   - "2026-12-26 v0.2.29 reports C3b. L109 through L116 and L118 reproduced. L117 refuted. All earlier claims unchanged."
   - "2026-12-26 v0.2.29 clarifies L109 and L117 after review. Registered statements, artifacts and verdicts unchanged."
+  - "2026-12-26 v0.2.30 registers C3c and L119 through L129 before implementation and trials. All earlier claims unchanged."
