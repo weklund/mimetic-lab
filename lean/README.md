@@ -49,7 +49,7 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 `lake build` succeeds even with a `sorry` in a proof; the first CI run of this formalization passed with four. So "proved" is checked mechanically, not asserted here:
 
 - Unproved statements are `proof_wanted` (from Batteries), which nothing can use in a proof.
-- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean), [side-taking](SackTheorem/SideTakingAxiomAudit.lean), [tipping points](SackTheorem/TippingPointAxiomAudit.lean), [the first stone](SackTheorem/FirstStoneAxiomAudit.lean) [update order](SackTheorem/UpdateOrderAxiomAudit.lean) and [source control](SackTheorem/SourceControlAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
+- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean), [side-taking](SackTheorem/SideTakingAxiomAudit.lean), [tipping points](SackTheorem/TippingPointAxiomAudit.lean), [the first stone](SackTheorem/FirstStoneAxiomAudit.lean), [update order](SackTheorem/UpdateOrderAxiomAudit.lean) and [source control](SackTheorem/SourceControlAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
 - The library builds with `warningAsError = true` (`lakefile.toml`), so "declaration uses `sorry`", or any other warning, fails the build at the source line.
 - CI also rejects any `sorry` or `admit` in the Lean sources.
 

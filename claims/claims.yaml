@@ -5284,7 +5284,9 @@ claims:
     counterexample: >
       The adjusted upper bound falls below five points.
     formalization_delta: >
-      Transmission of a desire determines attention by assumption. The effect on nominations follows from attention, perception and choice. No crowd is observed.
+      Transmission of a desire determines attention by assumption. The effect on nominations follows from attention, perception and choice.
+      M omits reinforced desire in the model, reciprocal imitation and attraction to the obstacle.
+      B's private nomination precedes any public accusation, retaliation or spread under G4.
     stands_in_for: G3
     review_flags:
       - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
@@ -5381,6 +5383,7 @@ claims:
       At least one adjusted upper bound falls below five points.
     formalization_delta: >
       F, T, D and M coincide by construction on the main histories. These contrasts probe specific restrictions on memory and attribution. Other accounts can match them.
+      Familiarity can overlap with source memory. F, T and D are constructed comparisons, with no claim that Girard treats them as distinct rivals.
     stands_in_for: G3
     review_flags:
       - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
@@ -5477,3 +5480,4 @@ changelog:
   - "2026-12-26 clarifies L83 and L85 and records three exploratory follow-ups. All registered decisions stand."
   - "2026-12-26 v0.2.26 registers C1 and L87 to L91 before implementation or trials. All earlier claims stand."
   - "2026-12-26 v0.2.26 reports C1. L87 proved in Lean. L88 to L91 reproduced on the registered model. G1 to G7 remain open."
+  - "2026-12-26 clarifies the private outcome and the limits of the attention rules. All C1 decisions stand."

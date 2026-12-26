@@ -109,6 +109,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-26 clarifies that C1 ends before a public accusation. Its attention rules cover only part of model-obstacle rivalry.
 - 2026-12-26 v0.17 reports C1, the negative control and six paired comparisons. C2 and C3 remain open.
 - 2026-12-26 v0.17 registers C1 after PR #69 and records the five Village questions.
 - 2026-12-26 adds [three R1 follow-ups](eval/models/r1.md#three-exploratory-follow-ups) on persistence, paired waits and the holder as obstacle. All five decisions stand.
