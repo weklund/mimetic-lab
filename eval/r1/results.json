@@ -1,0 +1,2158 @@
+{
+  "trials": 5504,
+  "paths": 43882,
+  "updates": 4828635,
+  "verdicts": {
+    "L82": "reproduced",
+    "L83": "reproduced",
+    "L84": "reproduced",
+    "L85": "stated",
+    "L86": "reproduced"
+  },
+  "settings": {
+    "reference": {
+      "starts": 1024,
+      "entry": {
+        "miss": 1,
+        "exact": 307,
+        "abstention": 265,
+        "one": 451,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 4,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 447
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 1024,
+            "estimate": 88.0889763471,
+            "low": 87.0463160893,
+            "high": 89.1316366048,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 1023,
+            "estimate": 24.2326490714,
+            "low": 22.1511549329,
+            "high": 26.3141432098,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 451,
+            "estimate": 60.088691796,
+            "low": 54.8128387972,
+            "high": 65.3645447948,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 447,
+            "estimate": 13.4228187919,
+            "low": 9.8070515989,
+            "high": 17.038585985,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 447,
+            "estimate": 35.1230425056,
+            "low": 30.0622770382,
+            "high": 40.183807973,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 447,
+            "estimate": 59.0604026846,
+            "low": 52.8311484009,
+            "high": 65.0118175809,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 96,
+          "switch": 264,
+          "lost": 2,
+          "gained": 65,
+          "neither": 20
+        },
+        "means": {
+          "linear": 473.4404296875,
+          "squared": 56.3916015625,
+          "vs_clear": -0.5659824046920822,
+          "late_pairs": 0.035347018572825024
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 1024,
+            "estimate": 75.8868116652,
+            "low": 74.0231937084,
+            "high": 77.750429622,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 1023,
+            "estimate": 25.541544477,
+            "low": 23.9360646612,
+            "high": 27.1470242928,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 451,
+            "estimate": 60.421286031,
+            "low": 56.5032418095,
+            "high": 64.3393302526,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 447,
+            "estimate": 13.6465324385,
+            "low": 10.9521634175,
+            "high": 16.3409014594,
+            "label": "supported"
+          },
+          "L85_erase": {
+            "n": 447,
+            "estimate": 35.5704697987,
+            "low": 31.8214427764,
+            "high": 39.3194968209,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 447,
+            "estimate": 60.1789709172,
+            "low": 55.5726939864,
+            "high": 64.611785107,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 96,
+          "switch": 269,
+          "lost": 1,
+          "gained": 61,
+          "neither": 20
+        },
+        "means": {
+          "linear": 205.2373046875,
+          "squared": 49.4892578125,
+          "vs_clear": -0.844574780058651,
+          "late_pairs": 0.035347018572825024
+        }
+      }
+    },
+    "ring": {
+      "starts": 320,
+      "entry": {
+        "miss": 26,
+        "exact": 92,
+        "abstention": 67,
+        "one": 135,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 6,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 129
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 53.8377079525,
+            "low": 50.4253465482,
+            "high": 57.2500693568,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 294,
+            "estimate": 64.8163265306,
+            "low": 60.4154663474,
+            "high": 69.2171867138,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 135,
+            "estimate": 11.4814814815,
+            "low": 6.8801401237,
+            "high": 16.0828228393,
+            "label": "below"
+          },
+          "L85_keep": {
+            "n": 129,
+            "estimate": 9.3023255814,
+            "low": 5.448560852,
+            "high": 13.1560903108,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 129,
+            "estimate": 24.0310077519,
+            "low": 17.9203070425,
+            "high": 30.1417084613,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 129,
+            "estimate": 26.3565891473,
+            "low": 19.5172526119,
+            "high": 34.5633480217,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 37,
+          "switch": 34,
+          "lost": 5,
+          "gained": 24,
+          "neither": 29
+        },
+        "means": {
+          "linear": 543.61875,
+          "squared": 250.946875,
+          "vs_clear": -0.6938775510204082,
+          "late_pairs": 0.48965986394557826
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 22.3774975589,
+            "low": 14.7589166286,
+            "high": 29.9960784891,
+            "label": "uncertain"
+          },
+          "L83": {
+            "n": 294,
+            "estimate": 66.4319727891,
+            "low": 62.1002670852,
+            "high": 70.7636784931,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 135,
+            "estimate": 12.2222222222,
+            "low": 7.4480716066,
+            "high": 16.9963728379,
+            "label": "below"
+          },
+          "L85_keep": {
+            "n": 129,
+            "estimate": 11.2403100775,
+            "low": 7.170323507,
+            "high": 15.3102966481,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 129,
+            "estimate": 26.3565891473,
+            "low": 20.060552606,
+            "high": 32.6526256886,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 129,
+            "estimate": 27.1317829457,
+            "low": 20.2030354527,
+            "high": 35.3831192585,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 37,
+          "switch": 35,
+          "lost": 5,
+          "gained": 23,
+          "neither": 29
+        },
+        "means": {
+          "linear": 297.634375,
+          "squared": 231.03125,
+          "vs_clear": -0.3401360544217687,
+          "late_pairs": 0.48965986394557826
+        }
+      }
+    },
+    "hubs": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 108,
+        "abstention": 89,
+        "one": 123,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 0,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 123
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 92.0180541969,
+            "low": 91.2385488473,
+            "high": 92.7975595465,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 5.76875,
+            "low": 5.3829654531,
+            "high": 6.1545345469,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 123,
+            "estimate": 80.081300813,
+            "low": 73.8086457643,
+            "high": 86.3539558617,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 123,
+            "estimate": 1.6260162602,
+            "low": -0.6182312252,
+            "high": 3.8702637455,
+            "label": "below"
+          },
+          "L85_erase": {
+            "n": 123,
+            "estimate": 15.8536585366,
+            "low": 10.2746596733,
+            "high": 21.4326573999,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 123,
+            "estimate": 62.6016260163,
+            "low": 53.790858887,
+            "high": 70.6490996945,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 16,
+          "switch": 77,
+          "lost": 1,
+          "gained": 27,
+          "neither": 2
+        },
+        "means": {
+          "linear": 182.090625,
+          "squared": 14.534375,
+          "vs_clear": -0.228125,
+          "late_pairs": 0.0034375
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 88.5636356652,
+            "low": 87.4956555317,
+            "high": 89.6316157986,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 5.884375,
+            "low": 5.4835759438,
+            "high": 6.2851740562,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 123,
+            "estimate": 80.8943089431,
+            "low": 74.6440904353,
+            "high": 87.1445274509,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 123,
+            "estimate": 1.6260162602,
+            "low": -0.6182312252,
+            "high": 3.8702637455,
+            "label": "below"
+          },
+          "L85_erase": {
+            "n": 123,
+            "estimate": 15.8536585366,
+            "low": 10.2746596733,
+            "high": 21.4326573999,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 123,
+            "estimate": 63.4146341463,
+            "low": 54.6161728964,
+            "high": 71.4005572066,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 16,
+          "switch": 78,
+          "lost": 0,
+          "gained": 28,
+          "neither": 1
+        },
+        "means": {
+          "linear": 81.346875,
+          "squared": 9.303125,
+          "vs_clear": -0.234375,
+          "late_pairs": 0.0034375
+        }
+      }
+    },
+    "smaller": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 106,
+        "abstention": 61,
+        "one": 153,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 1,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 152
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 89.5820542661,
+            "low": 88.1154480873,
+            "high": 91.0486604448,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 17.284375,
+            "low": 15.026993672,
+            "high": 19.541756328,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 153,
+            "estimate": 68.954248366,
+            "low": 62.4637432174,
+            "high": 75.4447535146,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 152,
+            "estimate": 9.5394736842,
+            "low": 5.6871683711,
+            "high": 13.3917789974,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 152,
+            "estimate": 27.3026315789,
+            "low": 20.9754101146,
+            "high": 33.6298530432,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 152,
+            "estimate": 55.9210526316,
+            "low": 47.9788459056,
+            "high": 63.571353981,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 39,
+          "switch": 85,
+          "lost": 2,
+          "gained": 20,
+          "neither": 6
+        },
+        "means": {
+          "linear": 341.028125,
+          "squared": 35.528125,
+          "vs_clear": -1.18125,
+          "late_pairs": -0.0011875
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 76.8654493803,
+            "low": 73.241921247,
+            "high": 80.4889775136,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 18.278125,
+            "low": 15.9829910597,
+            "high": 20.5732589403,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 153,
+            "estimate": 68.954248366,
+            "low": 62.4637432174,
+            "high": 75.4447535146,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 152,
+            "estimate": 9.5394736842,
+            "low": 5.6871683711,
+            "high": 13.3917789974,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 152,
+            "estimate": 27.3026315789,
+            "low": 20.9754101146,
+            "high": 33.6298530432,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 152,
+            "estimate": 56.5789473684,
+            "low": 48.6332141503,
+            "high": 64.2003412793,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 39,
+          "switch": 86,
+          "lost": 2,
+          "gained": 19,
+          "neither": 6
+        },
+        "means": {
+          "linear": 136.403125,
+          "squared": 31.55625,
+          "vs_clear": -1.0625,
+          "late_pairs": -0.0011875
+        }
+      }
+    },
+    "larger": {
+      "starts": 320,
+      "entry": {
+        "miss": 1,
+        "exact": 32,
+        "abstention": 72,
+        "one": 141,
+        "multiple": 74
+      },
+      "selection": {
+        "no_X": 1,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 140
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 83.4978280137,
+            "low": 81.824826734,
+            "high": 85.1708292934,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 319,
+            "estimate": 36.0532915361,
+            "low": 32.6909037791,
+            "high": 39.415679293,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 141,
+            "estimate": 37.2340425532,
+            "low": 30.2308975223,
+            "high": 44.2371875841,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 140,
+            "estimate": 22.1428571429,
+            "low": 16.4122927165,
+            "high": 27.8734215692,
+            "label": "supported"
+          },
+          "L85_erase": {
+            "n": 140,
+            "estimate": 34.6428571429,
+            "low": 27.8393701282,
+            "high": 41.4463441575,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 140,
+            "estimate": 66.4285714286,
+            "low": 58.2600111298,
+            "high": 73.7196422866,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 23,
+          "switch": 93,
+          "lost": 1,
+          "gained": 19,
+          "neither": 4
+        },
+        "means": {
+          "linear": 571.19375,
+          "squared": 94.259375,
+          "vs_clear": 2.5329153605015673,
+          "late_pairs": -0.015297805642633229
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 77.08484159,
+            "low": 74.3813819703,
+            "high": 79.7883012097,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 319,
+            "estimate": 37.2664576803,
+            "low": 33.8758730549,
+            "high": 40.6570423056,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 141,
+            "estimate": 39.3617021277,
+            "low": 32.2616739412,
+            "high": 46.4617303141,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 140,
+            "estimate": 22.8571428571,
+            "low": 17.032618487,
+            "high": 28.6816672273,
+            "label": "supported"
+          },
+          "L85_erase": {
+            "n": 140,
+            "estimate": 35.7142857143,
+            "low": 28.8107590701,
+            "high": 42.6178123585,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 140,
+            "estimate": 67.1428571429,
+            "low": 58.9956446617,
+            "high": 74.3744284684,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 23,
+          "switch": 94,
+          "lost": 1,
+          "gained": 18,
+          "neither": 4
+        },
+        "means": {
+          "linear": 362.5875,
+          "squared": 83.0875,
+          "vs_clear": 1.9184952978056427,
+          "late_pairs": -0.015297805642633229
+        }
+      }
+    },
+    "fixed": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 139,
+        "abstention": 137,
+        "one": 44,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 0,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 44
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 94.3478384609,
+            "low": 92.8596252508,
+            "high": 95.8360516709,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 2.05625,
+            "low": 1.4829144065,
+            "high": 2.6295855935,
+            "label": "below"
+          },
+          "L84": {
+            "n": 44,
+            "estimate": 53.4090909091,
+            "low": 39.7426755659,
+            "high": 67.0755062522,
+            "label": "sparse"
+          },
+          "L85_keep": {
+            "n": 44,
+            "estimate": 0.0,
+            "low": -3.1861962868,
+            "high": 3.1861962868,
+            "label": "sparse"
+          },
+          "L85_erase": {
+            "n": 44,
+            "estimate": 5.6818181818,
+            "low": -1.5949331467,
+            "high": 12.9585695104,
+            "label": "sparse"
+          },
+          "L86": {
+            "n": 44,
+            "estimate": 88.6363636364,
+            "low": 76.0208475834,
+            "high": 95.0472193989,
+            "label": "sparse"
+          }
+        },
+        "pairs": {
+          "same": 1,
+          "switch": 39,
+          "lost": 0,
+          "gained": 4,
+          "neither": 0
+        },
+        "means": {
+          "linear": 109.803125,
+          "squared": 6.20625,
+          "vs_clear": -0.50625,
+          "late_pairs": 0.0029375
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 86.1807988788,
+            "low": 82.0624506638,
+            "high": 90.2991470937,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 2.26875,
+            "low": 1.6583495807,
+            "high": 2.8791504193,
+            "label": "below"
+          },
+          "L84": {
+            "n": 44,
+            "estimate": 53.4090909091,
+            "low": 39.7426755659,
+            "high": 67.0755062522,
+            "label": "sparse"
+          },
+          "L85_keep": {
+            "n": 44,
+            "estimate": 0.0,
+            "low": -3.1861962868,
+            "high": 3.1861962868,
+            "label": "sparse"
+          },
+          "L85_erase": {
+            "n": 44,
+            "estimate": 5.6818181818,
+            "low": -1.5949331467,
+            "high": 12.9585695104,
+            "label": "sparse"
+          },
+          "L86": {
+            "n": 44,
+            "estimate": 93.1818181818,
+            "low": 81.7749556298,
+            "high": 97.6540604093,
+            "label": "sparse"
+          }
+        },
+        "pairs": {
+          "same": 1,
+          "switch": 41,
+          "lost": 0,
+          "gained": 2,
+          "neither": 0
+        },
+        "means": {
+          "linear": 22.296875,
+          "squared": 3.08125,
+          "vs_clear": -0.60625,
+          "late_pairs": 0.0029375
+        }
+      }
+    },
+    "shuffled": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 113,
+        "abstention": 107,
+        "one": 100,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 1,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 99
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 84.3644888391,
+            "low": 82.4835044122,
+            "high": 86.2454732659,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 10.596875,
+            "low": 9.0621144299,
+            "high": 12.1316355701,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 100,
+            "estimate": 46.0,
+            "low": 37.4499049458,
+            "high": 54.5500950542,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 99,
+            "estimate": 7.5757575758,
+            "low": 2.4321860572,
+            "high": 12.7193290943,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 99,
+            "estimate": 15.1515151515,
+            "low": 8.4841446065,
+            "high": 21.8188856965,
+            "label": "uncertain"
+          },
+          "L86": {
+            "n": 99,
+            "estimate": 75.7575757576,
+            "low": 66.457184494,
+            "high": 83.1337106419,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 14,
+          "switch": 75,
+          "lost": 0,
+          "gained": 8,
+          "neither": 2
+        },
+        "means": {
+          "linear": 153.296875,
+          "squared": 23.96875,
+          "vs_clear": -0.325,
+          "late_pairs": -0.0009375
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 65.1596677974,
+            "low": 60.682688442,
+            "high": 69.6366471528,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 12.36875,
+            "low": 10.5652912354,
+            "high": 14.1722087646,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 100,
+            "estimate": 46.5,
+            "low": 37.9982607732,
+            "high": 55.0017392268,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 99,
+            "estimate": 7.5757575758,
+            "low": 2.4321860572,
+            "high": 12.7193290943,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 99,
+            "estimate": 15.1515151515,
+            "low": 8.4841446065,
+            "high": 21.8188856965,
+            "label": "uncertain"
+          },
+          "L86": {
+            "n": 99,
+            "estimate": 75.7575757576,
+            "low": 66.457184494,
+            "high": 83.1337106419,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 14,
+          "switch": 75,
+          "lost": 0,
+          "gained": 8,
+          "neither": 2
+        },
+        "means": {
+          "linear": 53.43125,
+          "squared": 18.615625,
+          "vs_clear": -0.39375,
+          "late_pairs": -0.0009375
+        }
+      }
+    },
+    "resist": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 74,
+        "abstention": 172,
+        "one": 74,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 2,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 72
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 89.5452247107,
+            "low": 88.5576030788,
+            "high": 90.5328463427,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 25.365625,
+            "low": 22.6403396999,
+            "high": 28.0909103001,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 74,
+            "estimate": 54.7297297297,
+            "low": 44.2024376436,
+            "high": 65.2570218159,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 72,
+            "estimate": 4.8611111111,
+            "low": 0.4580893544,
+            "high": 9.2641328678,
+            "label": "below"
+          },
+          "L85_erase": {
+            "n": 72,
+            "estimate": 26.3888888889,
+            "low": 17.5120181475,
+            "high": 35.2657596303,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 72,
+            "estimate": 62.5,
+            "low": 50.9528990269,
+            "high": 72.7808216582,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 18,
+          "switch": 45,
+          "lost": 0,
+          "gained": 7,
+          "neither": 2
+        },
+        "means": {
+          "linear": 525.328125,
+          "squared": 54.921875,
+          "vs_clear": 0.2125,
+          "late_pairs": 0.10725
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 82.0792587425,
+            "low": 79.8485763554,
+            "high": 84.3099411297,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 26.85625,
+            "low": 24.0066048124,
+            "high": 29.7058951876,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 74,
+            "estimate": 57.4324324324,
+            "low": 46.9876187693,
+            "high": 67.8772460956,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 72,
+            "estimate": 5.5555555556,
+            "low": 0.9867632257,
+            "high": 10.1243478854,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 72,
+            "estimate": 27.0833333333,
+            "low": 18.2138140389,
+            "high": 35.9528526277,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 72,
+            "estimate": 63.8888888889,
+            "low": 52.3524804674,
+            "high": 74.0183202938,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 18,
+          "switch": 46,
+          "lost": 0,
+          "gained": 6,
+          "neither": 2
+        },
+        "means": {
+          "linear": 237.434375,
+          "squared": 42.55,
+          "vs_clear": 0.55625,
+          "late_pairs": 0.10725
+        }
+      }
+    },
+    "heterogeneous": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 85,
+        "abstention": 83,
+        "one": 152,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 1,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 151
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 88.6697973369,
+            "low": 87.6114532982,
+            "high": 89.7281413755,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 27.3625,
+            "low": 24.481631961,
+            "high": 30.243368039,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 152,
+            "estimate": 56.5789473684,
+            "low": 49.7525925379,
+            "high": 63.405302199,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 151,
+            "estimate": 11.9205298013,
+            "low": 7.9374432606,
+            "high": 15.903616342,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 151,
+            "estimate": 23.8410596026,
+            "low": 18.1024392115,
+            "high": 29.5796799938,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 151,
+            "estimate": 70.1986754967,
+            "low": 62.4759443157,
+            "high": 76.9191895617,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 35,
+          "switch": 106,
+          "lost": 0,
+          "gained": 9,
+          "neither": 1
+        },
+        "means": {
+          "linear": 501.75625,
+          "squared": 56.85,
+          "vs_clear": 0.684375,
+          "late_pairs": 0.1093125
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 77.4782230576,
+            "low": 74.9621857639,
+            "high": 79.9942603514,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 29.678125,
+            "low": 26.6612088604,
+            "high": 32.6950411396,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 152,
+            "estimate": 56.9078947368,
+            "low": 50.1205658776,
+            "high": 63.6952235961,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 151,
+            "estimate": 12.2516556291,
+            "low": 8.2411694577,
+            "high": 16.2621418006,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 151,
+            "estimate": 24.1721854305,
+            "low": 18.3586997366,
+            "high": 29.9856711243,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 151,
+            "estimate": 70.1986754967,
+            "low": 62.4759443157,
+            "high": 76.9191895617,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 35,
+          "switch": 106,
+          "lost": 0,
+          "gained": 9,
+          "neither": 1
+        },
+        "means": {
+          "linear": 222.784375,
+          "squared": 50.175,
+          "vs_clear": 1.35625,
+          "late_pairs": 0.1093125
+        }
+      }
+    },
+    "slow-copy": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 82,
+        "abstention": 96,
+        "one": 142,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 0,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 142
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 89.043284116,
+            "low": 87.9926821385,
+            "high": 90.0938860935,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 31.4125,
+            "low": 28.2152671867,
+            "high": 34.6097328133,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 142,
+            "estimate": 54.5774647887,
+            "low": 47.453406979,
+            "high": 61.7015225985,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 142,
+            "estimate": 10.5633802817,
+            "low": 6.3131164052,
+            "high": 14.8136441581,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 142,
+            "estimate": 19.3661971831,
+            "low": 14.0151191251,
+            "high": 24.7172752411,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 142,
+            "estimate": 73.9436619718,
+            "low": 66.1612745173,
+            "high": 80.4646990227,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 26,
+          "switch": 105,
+          "lost": 4,
+          "gained": 6,
+          "neither": 1
+        },
+        "means": {
+          "linear": 506.68125,
+          "squared": 55.515625,
+          "vs_clear": 2.34375,
+          "late_pairs": -0.0043124999999999995
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 78.9172391233,
+            "low": 76.3796034286,
+            "high": 81.4548748181,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 33.078125,
+            "low": 29.81688257,
+            "high": 36.33936743,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 142,
+            "estimate": 54.9295774648,
+            "low": 47.7783081752,
+            "high": 62.0808467544,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 142,
+            "estimate": 10.9154929577,
+            "low": 6.6331631143,
+            "high": 15.1978228012,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 142,
+            "estimate": 19.3661971831,
+            "low": 14.0151191251,
+            "high": 24.7172752411,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 142,
+            "estimate": 73.9436619718,
+            "low": 66.1612745173,
+            "high": 80.4646990227,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 26,
+          "switch": 105,
+          "lost": 4,
+          "gained": 6,
+          "neither": 1
+        },
+        "means": {
+          "linear": 229.275,
+          "squared": 48.3375,
+          "vs_clear": 2.03125,
+          "late_pairs": -0.0043124999999999995
+        }
+      }
+    },
+    "fast-copy": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 94,
+        "abstention": 75,
+        "one": 151,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 7,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 144
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 87.6059939583,
+            "low": 86.2086477453,
+            "high": 89.0033401714,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 21.359375,
+            "low": 18.7398466178,
+            "high": 23.9789033822,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 151,
+            "estimate": 58.2781456954,
+            "low": 51.3605400718,
+            "high": 65.1957513189,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 144,
+            "estimate": 21.1805555556,
+            "low": 15.6679306523,
+            "high": 26.6931804588,
+            "label": "supported"
+          },
+          "L85_erase": {
+            "n": 144,
+            "estimate": 45.4861111111,
+            "low": 38.6628575394,
+            "high": 52.3093646828,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 144,
+            "estimate": 38.8888888889,
+            "low": 31.3140987693,
+            "high": 47.0410931672,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 46,
+          "switch": 56,
+          "lost": 1,
+          "gained": 21,
+          "neither": 20
+        },
+        "means": {
+          "linear": 471.725,
+          "squared": 58.465625,
+          "vs_clear": 0.546875,
+          "late_pairs": 0.1138125
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 73.6172847346,
+            "low": 70.0268708518,
+            "high": 77.2076986173,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 22.853125,
+            "low": 20.0819820289,
+            "high": 25.6242679711,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 151,
+            "estimate": 58.940397351,
+            "low": 52.0439316154,
+            "high": 65.8368630866,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 144,
+            "estimate": 21.875,
+            "low": 16.2668507684,
+            "high": 27.4831492316,
+            "label": "supported"
+          },
+          "L85_erase": {
+            "n": 144,
+            "estimate": 45.8333333333,
+            "low": 39.0383807907,
+            "high": 52.628285876,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 144,
+            "estimate": 38.8888888889,
+            "low": 31.3140987693,
+            "high": 47.0410931672,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 46,
+          "switch": 56,
+          "lost": 1,
+          "gained": 21,
+          "neither": 20
+        },
+        "means": {
+          "linear": 196.85,
+          "squared": 51.934375,
+          "vs_clear": 0.628125,
+          "late_pairs": 0.1138125
+        }
+      }
+    },
+    "low-hostility": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 98,
+        "abstention": 81,
+        "one": 141,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 1,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 140
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 89.4877975724,
+            "low": 88.3556053204,
+            "high": 90.6199898243,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 20.8875,
+            "low": 18.1956725972,
+            "high": 23.5793274028,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 141,
+            "estimate": 69.5035460993,
+            "low": 62.757374831,
+            "high": 76.2497173676,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 140,
+            "estimate": 8.5714285714,
+            "low": 4.7310105633,
+            "high": 12.4118465796,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 140,
+            "estimate": 21.4285714286,
+            "low": 15.3737780238,
+            "high": 27.4833648334,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 140,
+            "estimate": 65.0,
+            "low": 56.7944674946,
+            "high": 72.4043464943,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 16,
+          "switch": 91,
+          "lost": 1,
+          "gained": 24,
+          "neither": 8
+        },
+        "means": {
+          "linear": 438.18125,
+          "squared": 46.0625,
+          "vs_clear": 0.64375,
+          "late_pairs": 0.111875
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 75.9651167162,
+            "low": 72.7832214503,
+            "high": 79.147011982,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 22.46875,
+            "low": 19.5992182573,
+            "high": 25.3382817427,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 141,
+            "estimate": 69.5035460993,
+            "low": 62.757374831,
+            "high": 76.2497173676,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 140,
+            "estimate": 8.5714285714,
+            "low": 4.7310105633,
+            "high": 12.4118465796,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 140,
+            "estimate": 22.1428571429,
+            "low": 15.9169874721,
+            "high": 28.3687268136,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 140,
+            "estimate": 65.0,
+            "low": 56.7944674946,
+            "high": 72.4043464943,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 16,
+          "switch": 91,
+          "lost": 1,
+          "gained": 24,
+          "neither": 8
+        },
+        "means": {
+          "linear": 166.26875,
+          "squared": 39.9625,
+          "vs_clear": 0.71875,
+          "late_pairs": 0.111875
+        }
+      }
+    },
+    "high-hostility": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 99,
+        "abstention": 82,
+        "one": 139,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 2,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 137
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 86.9525777352,
+            "low": 85.4857369079,
+            "high": 88.4194185626,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 26.7375,
+            "low": 23.8973751779,
+            "high": 29.5776248221,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 139,
+            "estimate": 34.8920863309,
+            "low": 28.1308084765,
+            "high": 41.6533641854,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 137,
+            "estimate": 18.2481751825,
+            "low": 12.7922147346,
+            "high": 23.7041356303,
+            "label": "supported"
+          },
+          "L85_erase": {
+            "n": 137,
+            "estimate": 36.1313868613,
+            "low": 29.3408759693,
+            "high": 42.9218977533,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 137,
+            "estimate": 56.9343065693,
+            "low": 48.5652033005,
+            "high": 64.925142624,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 36,
+          "switch": 78,
+          "lost": 0,
+          "gained": 18,
+          "neither": 5
+        },
+        "means": {
+          "linear": 496.075,
+          "squared": 64.725,
+          "vs_clear": -1.028125,
+          "late_pairs": 0.0011875
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 77.1311454985,
+            "low": 74.2310593144,
+            "high": 80.0312316826,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 28.340625,
+            "low": 25.3787834641,
+            "high": 31.3024665359,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 139,
+            "estimate": 35.9712230216,
+            "low": 29.1089500101,
+            "high": 42.8334960331,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 137,
+            "estimate": 18.6131386861,
+            "low": 13.1447798776,
+            "high": 24.0814974946,
+            "label": "supported"
+          },
+          "L85_erase": {
+            "n": 137,
+            "estimate": 36.8613138686,
+            "low": 29.9548865188,
+            "high": 43.7677412184,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 137,
+            "estimate": 57.6642335766,
+            "low": 49.2925205612,
+            "high": 65.6178617763,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 36,
+          "switch": 79,
+          "lost": 0,
+          "gained": 17,
+          "neither": 5
+        },
+        "means": {
+          "linear": 250.81875,
+          "squared": 57.359375,
+          "vs_clear": -0.85,
+          "late_pairs": 0.0011875
+        }
+      }
+    },
+    "more-decay": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 86,
+        "abstention": 147,
+        "one": 87,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 1,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 86
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 87.8354033191,
+            "low": 86.7260978159,
+            "high": 88.9447088224,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 27.146875,
+            "low": 24.2314792565,
+            "high": 30.0622707435,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 87,
+            "estimate": 54.5977011494,
+            "low": 45.168732738,
+            "high": 64.0266695609,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 86,
+            "estimate": 7.5581395349,
+            "low": 2.8274004762,
+            "high": 12.2888785936,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 86,
+            "estimate": 28.488372093,
+            "low": 20.4583293436,
+            "high": 36.5184148425,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 86,
+            "estimate": 65.1162790698,
+            "low": 54.5935520022,
+            "high": 74.346316452,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 14,
+          "switch": 56,
+          "lost": 0,
+          "gained": 12,
+          "neither": 4
+        },
+        "means": {
+          "linear": 523.85625,
+          "squared": 63.725,
+          "vs_clear": 1.921875,
+          "late_pairs": -0.0085625
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 77.184985859,
+            "low": 74.3841934329,
+            "high": 79.9857782852,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 28.51875,
+            "low": 25.552452067,
+            "high": 31.485047933,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 87,
+            "estimate": 56.8965517241,
+            "low": 47.6684413924,
+            "high": 66.1246620559,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 86,
+            "estimate": 8.1395348837,
+            "low": 3.3144754775,
+            "high": 12.96459429,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 86,
+            "estimate": 29.0697674419,
+            "low": 21.0520998472,
+            "high": 37.0874350366,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 86,
+            "estimate": 66.2790697674,
+            "low": 55.782560759,
+            "high": 75.3834514224,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 15,
+          "switch": 57,
+          "lost": 0,
+          "gained": 11,
+          "neither": 3
+        },
+        "means": {
+          "linear": 227.61875,
+          "squared": 51.93125,
+          "vs_clear": 0.421875,
+          "late_pairs": -0.0085625
+        }
+      }
+    },
+    "combined": {
+      "starts": 320,
+      "entry": {
+        "miss": 0,
+        "exact": 54,
+        "abstention": 223,
+        "one": 43,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 0,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 43
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 78.3692641214,
+            "low": 75.6868707505,
+            "high": 81.0516574923,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 4.28125,
+            "low": 4.0479229314,
+            "high": 4.5145770686,
+            "label": "below"
+          },
+          "L84": {
+            "n": 43,
+            "estimate": 56.976744186,
+            "low": 42.9190729589,
+            "high": 71.0344154132,
+            "label": "sparse"
+          },
+          "L85_keep": {
+            "n": 43,
+            "estimate": 5.8139534884,
+            "low": -0.0282884182,
+            "high": 11.656195395,
+            "label": "sparse"
+          },
+          "L85_erase": {
+            "n": 43,
+            "estimate": 20.9302325581,
+            "low": 10.0003987656,
+            "high": 31.8600663507,
+            "label": "sparse"
+          },
+          "L86": {
+            "n": 43,
+            "estimate": 39.5348837209,
+            "low": 26.3653147583,
+            "high": 54.4209369371,
+            "label": "sparse"
+          }
+        },
+        "pairs": {
+          "same": 9,
+          "switch": 17,
+          "lost": 0,
+          "gained": 13,
+          "neither": 4
+        },
+        "means": {
+          "linear": 77.840625,
+          "squared": 16.8375,
+          "vs_clear": -0.071875,
+          "late_pairs": -0.0066875
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 72.5408700471,
+            "low": 69.7178105308,
+            "high": 75.3639295634,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 320,
+            "estimate": 4.296875,
+            "low": 4.0593829098,
+            "high": 4.5343670902,
+            "label": "below"
+          },
+          "L84": {
+            "n": 43,
+            "estimate": 58.1395348837,
+            "low": 43.9505216143,
+            "high": 72.3285481531,
+            "label": "sparse"
+          },
+          "L85_keep": {
+            "n": 43,
+            "estimate": 5.8139534884,
+            "low": -0.0282884182,
+            "high": 11.656195395,
+            "label": "sparse"
+          },
+          "L85_erase": {
+            "n": 43,
+            "estimate": 20.9302325581,
+            "low": 10.0003987656,
+            "high": 31.8600663507,
+            "label": "sparse"
+          },
+          "L86": {
+            "n": 43,
+            "estimate": 46.511627907,
+            "low": 32.5110577041,
+            "high": 61.0843595277,
+            "label": "sparse"
+          }
+        },
+        "pairs": {
+          "same": 10,
+          "switch": 20,
+          "lost": 0,
+          "gained": 10,
+          "neither": 3
+        },
+        "means": {
+          "linear": 22.55625,
+          "squared": 6.19375,
+          "vs_clear": -0.084375,
+          "late_pairs": -0.0066875
+        }
+      }
+    },
+    "subset": {
+      "starts": 320,
+      "entry": {
+        "miss": 1,
+        "exact": 86,
+        "abstention": 84,
+        "one": 149,
+        "multiple": 0
+      },
+      "selection": {
+        "no_X": 2,
+        "no_Y": 0,
+        "no_c": 0,
+        "usable": 147
+      },
+      "standard": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 88.069734075,
+            "low": 86.7095693481,
+            "high": 89.4298988018,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 319,
+            "estimate": 25.2288401254,
+            "low": 22.4525256572,
+            "high": 28.0051545935,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 149,
+            "estimate": 60.067114094,
+            "low": 52.9607459204,
+            "high": 67.1734822675,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 147,
+            "estimate": 13.9455782313,
+            "low": 9.0497966067,
+            "high": 18.8413598558,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 147,
+            "estimate": 32.9931972789,
+            "low": 26.5424713571,
+            "high": 39.4439232007,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 147,
+            "estimate": 60.5442176871,
+            "low": 52.4713416141,
+            "high": 68.0800374579,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 27,
+          "switch": 89,
+          "lost": 1,
+          "gained": 23,
+          "neither": 7
+        },
+        "means": {
+          "linear": 476.990625,
+          "squared": 56.90625,
+          "vs_clear": 0.09090909090909091,
+          "late_pairs": 0.11561128526645767
+        }
+      },
+      "alternative": {
+        "cells": {
+          "L82": {
+            "n": 320,
+            "estimate": 75.3964825671,
+            "low": 72.0268222468,
+            "high": 78.7661428874,
+            "label": "supported"
+          },
+          "L83": {
+            "n": 319,
+            "estimate": 27.1943573668,
+            "low": 24.2244397806,
+            "high": 30.1642749529,
+            "label": "supported"
+          },
+          "L84": {
+            "n": 149,
+            "estimate": 60.067114094,
+            "low": 52.9607459204,
+            "high": 67.1734822675,
+            "label": "supported"
+          },
+          "L85_keep": {
+            "n": 147,
+            "estimate": 14.2857142857,
+            "low": 9.3700764311,
+            "high": 19.2013521403,
+            "label": "uncertain"
+          },
+          "L85_erase": {
+            "n": 147,
+            "estimate": 32.9931972789,
+            "low": 26.5424713571,
+            "high": 39.4439232007,
+            "label": "supported"
+          },
+          "L86": {
+            "n": 147,
+            "estimate": 62.5850340136,
+            "low": 54.535602654,
+            "high": 69.99346269,
+            "label": "supported"
+          }
+        },
+        "pairs": {
+          "same": 27,
+          "switch": 92,
+          "lost": 0,
+          "gained": 21,
+          "neither": 7
+        },
+        "means": {
+          "linear": 202.5625,
+          "squared": 49.8375,
+          "vs_clear": 0.29153605015673983,
+          "late_pairs": 0.11561128526645767
+        }
+      }
+    }
+  }
+}

@@ -15,6 +15,8 @@ on:
       - 'eval/e3f/**'
       - 'eval/e3g/**'
       - 'eval/e3h/**'
+      - 'eval/r1/**'
+      - 'eval/models/r1*.md'
       - 'eval/models/e3*.md'
       - 'eval/paired_archive.py'
       - 'eval/models/e2*.md'
@@ -35,6 +37,8 @@ on:
       - 'eval/e3f/**'
       - 'eval/e3g/**'
       - 'eval/e3h/**'
+      - 'eval/r1/**'
+      - 'eval/models/r1*.md'
       - 'eval/models/e3*.md'
       - 'eval/paired_archive.py'
       - 'eval/models/e2*.md'
@@ -170,3 +174,22 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r eval/e2/requirements.txt
       - run: python -m unittest eval.e3h.test_e3h -v
+
+  r1:
+    name: R1 replication and replay ${{ matrix.shard }}
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - if: matrix.shard == 0
+        run: |
+          python -m unittest eval.r1.test_r1 -v
+          python -m eval.r1 --compare
+      - run: python -m eval.r1 --replay --shard ${{ matrix.shard }} 6
