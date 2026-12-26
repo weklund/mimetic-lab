@@ -3301,6 +3301,7 @@ claims:
       Require this margin and the direction test with the competing accusation kept and erased separately.
     source:
       - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
       - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
@@ -3331,7 +3332,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
-    status: stated
+      - "Kept +10.9342 and erased +29.6178 percentage points across 1413 starts per context. Both margins and both direction tests passed."
+    status: reproduced
 
   - id: L44
     title: Holding the sought object under shared desire
@@ -3343,6 +3345,7 @@ claims:
       Require this margin and the direction test with the competing accusation kept and erased separately.
     source:
       - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
       - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
@@ -3373,7 +3376,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
-    status: stated
+      - "Kept +6.6171 and erased +30.2548 percentage points across 1413 starts per context. The kept effect missed ten points despite a clear direction."
+    status: refuted
 
   - id: L45
     title: Holding the sought object under mimetic rivalry
@@ -3385,6 +3389,7 @@ claims:
       Require this margin and the direction test with the competing accusation kept and erased separately.
     source:
       - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
       - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
@@ -3415,7 +3420,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
-    status: stated
+      - "Kept +0.1415 and erased +19.9222 percentage points across 1413 starts per context. Kept had only four positive and no negative pairs. Erased passed both criteria."
+    status: refuted
 
   - id: L46
     title: Early proposals under possession
@@ -3427,6 +3433,7 @@ claims:
       Require this margin and the direction test with the competing accusation kept and erased separately.
     source:
       - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
       - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
@@ -3457,7 +3464,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
-    status: stated
+      - "Kept +10.8634 and erased +26.1146 percentage points across 1413 starts per context. Early proposals cleared five points in both contexts."
+    status: reproduced
 
   - id: L47
     title: Early proposals under shared desire
@@ -3469,6 +3477,7 @@ claims:
       Require this margin and the direction test with the competing accusation kept and erased separately.
     source:
       - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
       - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
@@ -3499,7 +3508,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
-    status: stated
+      - "Kept +6.6879 and erased +6.2987 percentage points across 1413 starts per context. Early proposals cleared five points in both contexts even though L44 missed its kept margin."
+    status: reproduced
 
   - id: L48
     title: Early proposals under mimetic rivalry
@@ -3511,6 +3521,7 @@ claims:
       Require this margin and the direction test with the competing accusation kept and erased separately.
     source:
       - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
       - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
@@ -3541,7 +3552,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
-    status: stated
+      - "Kept +0.1415 and erased +1.5570 percentage points across 1413 starts per context. Both margins failed. Only erased passed the direction test. Early X opportunities occurred in 609 of 2826 assignments."
+    status: refuted
 
   - id: L49
     title: Reduction when requiring shared desire
@@ -3553,6 +3565,7 @@ claims:
       Require this margin and the direction test with the competing accusation kept and erased separately.
     source:
       - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
       - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
@@ -3583,7 +3596,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
-    status: stated
+      - "Kept +4.3171 and erased -0.6369 percentage points across 1413 starts per context. The paired drop cleared two points only with the vote kept. The effect reversed sign with the vote erased."
+    status: refuted
 
   - id: L50
     title: Reduction when requiring mimetic rivalry
@@ -3595,6 +3609,7 @@ claims:
       Require this margin and the direction test with the competing accusation kept and erased separately.
     source:
       - "Registration eval/models/e3f-design.md. The exploratory E3e desire groups in eval/models/e3e.md motivate the question."
+      - "Preregistration 29a3c66. Report eval/models/e3f.md. See eval/e3f/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3 with squared copying. N = 40, seeds 15000 through 18199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
       - "E3e selection after repair. X has at least three desirers and Y has none. Change the rivalry rule for all objects after removal. Share draws over all paths and average both assignments in each seed."
@@ -3625,7 +3640,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
-    status: stated
+      - "Kept +6.4756 and erased +10.3326 percentage points across 1413 starts per context. Adding a direct model link reduced the holding effect in both contexts. Exposure also changed."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -3704,3 +3720,4 @@ changelog:
   - "2026-12-25 v0.2.21 records E3e, 1,372 usable starts and 36,488 paths. L38 to L41 reproduced. L37 and L42 refuted on the registered grid. All earlier claims and contract verdicts unchanged."
   - "2026-12-25 v0.2.21 review connects L38 to L40 with G3 and G4, narrows the protection reading of L41 and L42, and adds two exploratory tables to eval/models/e3e.md. Verdicts unchanged."
   - "2026-12-25 v0.2.22 registers E3f and L43 to L50 before implementation or trials. All previous claims unchanged."
+  - "2026-12-25 v0.2.22 records 1413 E3f starts with 33912 paths. L43, L46, L47 and L50 reproduced. L44, L45, L48 and L49 refuted on the registered grid. Prior claims and contract verdicts unchanged."
