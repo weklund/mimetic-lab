@@ -1,0 +1,356 @@
+{
+  "trials": 4400,
+  "primary": "possession_2",
+  "cells": {
+    "possession_1": {
+      "arm": "possession_1",
+      "starts": 400,
+      "coverage": {
+        "miss": 95,
+        "exact": 54,
+        "abstention": 34,
+        "accusation": 217
+      },
+      "outcomes": {
+        "no_hits": 40,
+        "partial": 176,
+        "different": 1,
+        "invariant": 0
+      },
+      "roles": {
+        "accuser": 0,
+        "original": 0,
+        "other": 0
+      },
+      "forecasts": {
+        "rivals": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 212,
+          "invariant_ties": 0
+        },
+        "prior": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 3,
+          "invariant_ties": 0
+        },
+        "degree": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 201,
+          "invariant_ties": 0
+        },
+        "high": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 181,
+          "invariant_ties": 0
+        },
+        "low": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 216,
+          "invariant_ties": 0
+        }
+      },
+      "repeats": {
+        "no_hits": 0,
+        "partial": 0,
+        "different": 0,
+        "new_id": 0,
+        "same_id": 0
+      },
+      "paths": 8463,
+      "updates": 488328
+    },
+    "possession_2": {
+      "arm": "possession_2",
+      "starts": 3200,
+      "coverage": {
+        "miss": 8,
+        "exact": 983,
+        "abstention": 829,
+        "accusation": 1380
+      },
+      "outcomes": {
+        "no_hits": 3,
+        "partial": 670,
+        "different": 649,
+        "invariant": 58
+      },
+      "roles": {
+        "accuser": 5,
+        "original": 9,
+        "other": 44
+      },
+      "forecasts": {
+        "rivals": {
+          "wins": 54,
+          "conditional": 0.9310344827586207,
+          "eligible_rate": 0.0391304347826087,
+          "ties": 1028,
+          "invariant_ties": 47
+        },
+        "prior": {
+          "wins": 27,
+          "conditional": 0.46551724137931033,
+          "eligible_rate": 0.01956521739130435,
+          "ties": 284,
+          "invariant_ties": 13
+        },
+        "degree": {
+          "wins": 19,
+          "conditional": 0.3275862068965517,
+          "eligible_rate": 0.013768115942028985,
+          "ties": 1274,
+          "invariant_ties": 54
+        },
+        "high": {
+          "wins": 8,
+          "conditional": 0.13793103448275862,
+          "eligible_rate": 0.005797101449275362,
+          "ties": 1206,
+          "invariant_ties": 53
+        },
+        "low": {
+          "wins": 0,
+          "conditional": 0.0,
+          "eligible_rate": 0.0,
+          "ties": 1364,
+          "invariant_ties": 57
+        }
+      },
+      "repeats": {
+        "no_hits": 0,
+        "partial": 22,
+        "different": 24,
+        "new_id": 2,
+        "same_id": 10
+      },
+      "paths": 56082,
+      "updates": 2150055
+    },
+    "shared_1": {
+      "arm": "shared_1",
+      "starts": 400,
+      "coverage": {
+        "miss": 40,
+        "exact": 103,
+        "abstention": 123,
+        "accusation": 134
+      },
+      "outcomes": {
+        "no_hits": 14,
+        "partial": 111,
+        "different": 9,
+        "invariant": 0
+      },
+      "roles": {
+        "accuser": 0,
+        "original": 0,
+        "other": 0
+      },
+      "forecasts": {
+        "rivals": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 131,
+          "invariant_ties": 0
+        },
+        "prior": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 70,
+          "invariant_ties": 0
+        },
+        "degree": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 126,
+          "invariant_ties": 0
+        },
+        "high": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 109,
+          "invariant_ties": 0
+        },
+        "low": {
+          "wins": 0,
+          "conditional": null,
+          "eligible_rate": 0.0,
+          "ties": 134,
+          "invariant_ties": 0
+        }
+      },
+      "repeats": {
+        "no_hits": 0,
+        "partial": 0,
+        "different": 0,
+        "new_id": 0,
+        "same_id": 0
+      },
+      "paths": 5226,
+      "updates": 242525
+    },
+    "shared_2": {
+      "arm": "shared_2",
+      "starts": 400,
+      "coverage": {
+        "miss": 0,
+        "exact": 145,
+        "abstention": 161,
+        "accusation": 94
+      },
+      "outcomes": {
+        "no_hits": 0,
+        "partial": 32,
+        "different": 58,
+        "invariant": 4
+      },
+      "roles": {
+        "accuser": 0,
+        "original": 1,
+        "other": 3
+      },
+      "forecasts": {
+        "rivals": {
+          "wins": 3,
+          "conditional": 0.75,
+          "eligible_rate": 0.031914893617021274,
+          "ties": 89,
+          "invariant_ties": 4
+        },
+        "prior": {
+          "wins": 1,
+          "conditional": 0.25,
+          "eligible_rate": 0.010638297872340425,
+          "ties": 89,
+          "invariant_ties": 4
+        },
+        "degree": {
+          "wins": 0,
+          "conditional": 0.0,
+          "eligible_rate": 0.0,
+          "ties": 90,
+          "invariant_ties": 4
+        },
+        "high": {
+          "wins": 0,
+          "conditional": 0.0,
+          "eligible_rate": 0.0,
+          "ties": 82,
+          "invariant_ties": 3
+        },
+        "low": {
+          "wins": 0,
+          "conditional": 0.0,
+          "eligible_rate": 0.0,
+          "ties": 92,
+          "invariant_ties": 4
+        }
+      },
+      "repeats": {
+        "no_hits": 0,
+        "partial": 2,
+        "different": 2,
+        "new_id": 0,
+        "same_id": 0
+      },
+      "paths": 3822,
+      "updates": 83564
+    }
+  },
+  "checks": [
+    {
+      "claim": "L30",
+      "wins": 58,
+      "observations": 1380,
+      "rate": 0.042028985507246375,
+      "null": "1/20",
+      "margin": false,
+      "p": 0.9252780913895314,
+      "status": "refuted"
+    },
+    {
+      "claim": "L31",
+      "wins": 54,
+      "observations": 58,
+      "rate": 0.9310344827586207,
+      "null": "5/39",
+      "margin": true,
+      "p": 1.6628290682733928e-43,
+      "status": "reproduced"
+    },
+    {
+      "claim": "L32",
+      "wins": 27,
+      "observations": 58,
+      "rate": 0.46551724137931033,
+      "null": "5/39",
+      "margin": true,
+      "p": 3.644189022062545e-10,
+      "status": "reproduced"
+    },
+    {
+      "claim": "L33",
+      "wins": 19,
+      "observations": 58,
+      "rate": 0.3275862068965517,
+      "null": "5/39",
+      "margin": true,
+      "p": 6.999557946882142e-05,
+      "status": "reproduced"
+    },
+    {
+      "claim": "L34",
+      "wins": 8,
+      "observations": 58,
+      "rate": 0.13793103448275862,
+      "null": "5/39",
+      "margin": false,
+      "p": 0.4702809355742764,
+      "status": "refuted"
+    },
+    {
+      "claim": "L35",
+      "wins": 0,
+      "observations": 58,
+      "rate": 0.0,
+      "null": "5/39",
+      "margin": false,
+      "p": 1.0,
+      "status": "refuted"
+    },
+    {
+      "claim": "L36",
+      "wins": 10,
+      "observations": 58,
+      "rate": 0.1724137931034483,
+      "null": "1/2",
+      "margin": false,
+      "p": 0.9999999552029879,
+      "status": "refuted"
+    }
+  ],
+  "verdicts": {
+    "L30": "refuted",
+    "L31": "reproduced",
+    "L32": "reproduced",
+    "L33": "reproduced",
+    "L34": "refuted",
+    "L35": "refuted",
+    "L36": "refuted"
+  },
+  "jsonl_sha256": "57b560b36f245329acb16144cea152d4ee29fd185b165a71f7192949b4e1f42e"
+}

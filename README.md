@@ -20,7 +20,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [E3d, The Marks of the Victim](eval/models/e3d-design.md)** Can we forecast who becomes the first unanimous target across all 38 possible nominations and abstention? [Milestone #11](https://github.com/weklund/mimetic-lab/milestone/11) tests five forecasts and repeats the comparison with fresh draws.
+**Next milestone · [E3d, The Marks of the Victim](eval/models/e3d.md)** In 58 of 1,380 eligible starts under squared possession rivalry, all 38 legal nominations and abstention led to the same first unanimous target. The five survivors with the most current rivals included that person in 54 of 58 cases. Only 10 of the 58 repeated for the same person across all choices with fresh draws. [Preregistration](eval/models/e3d-design.md) · [Milestone #11](https://github.com/weklund/mimetic-lab/milestone/11) · [Replay](eval/models/e3d.md#reproduction).
 
 **[E3c, Who Becomes the Next Target?](eval/models/e3c.md)** Across 1,896 eligible starts, redirecting one accusation increased the named person's chance of becoming the first unanimous target by 41.43 to 91.24 percentage points across four settings. The advantage held for lower and higher prestige and degree (L25, L27 and L28). The stricter test of following both nominations (L26) fell short in one setting. Prior hostility (L29) remains inconclusive. An [exploratory recount](eval/models/e3c.md#exploratory-four-branch-analysis) found the same first target in all four futures for 57 of 515 eligible squared-possession starts. [Design](eval/models/e3c-design.md) · [Replay](eval/models/e3c.md#reproduction).
 
@@ -42,7 +42,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 [M4a, side-taking](eval/models/side-taking.md). Can we tell whether agreement came from independent judgments or from watching others? [Lean proofs](lean/SackTheorem/SideTaking.lean) and [enumeration tests](eval/enumeration/test_side_taking.py) cover fixed points, cascades, a paired visibility experiment and the immediate effect of expulsion (L1, L3-L5).
 
-The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors, E3b isolates one surviving accusation and E3c varies who it names. The effects of recognition and the emergence of ritual remain open.
+The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors, E3b isolates one surviving accusation and E3c varies who it names. E3d checks every possible recipient and abstention. The effects of recognition and the emergence of ritual remain open.
 
 ## License
 

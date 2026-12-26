@@ -2801,6 +2801,7 @@ claims:
       The comparison must also pass the registered upper-tail test.
     source:
       - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
       - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
@@ -2822,7 +2823,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-    status: stated
+      - "58 of 1,380 eligible starts (4.20 percent) had the same first exact target under every legal choice. The rate fell below the five percent mark."
+    status: refuted
 
   - id: L31
     title: Forecast by most current rivals
@@ -2834,6 +2836,7 @@ claims:
       The comparison must also pass the registered upper-tail test.
     source:
       - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
       - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
@@ -2855,7 +2858,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-    status: stated
+      - "The current-rival list included 54 of 58 invariant targets (93.10 percent), or 54 of 1,380 eligible starts. Exploratory tie bounds give 53 to 57 hits."
+    status: reproduced
 
   - id: L32
     title: Forecast by most prior accusations
@@ -2867,6 +2871,7 @@ claims:
       The comparison must also pass the registered upper-tail test.
     source:
       - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
       - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
@@ -2888,7 +2893,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-    status: stated
+      - "Prior accusations identified 27 of 58 (46.55 percent), or 27 of 1,380 eligible starts. Exposure omits the trigger round."
+    status: reproduced
 
   - id: L33
     title: Forecast by lowest degree
@@ -2900,6 +2906,7 @@ claims:
       The comparison must also pass the registered upper-tail test.
     source:
       - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
       - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
@@ -2921,7 +2928,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-    status: stated
+      - "Low degree identified 19 of 58 (32.76 percent), or 19 of 1,380 eligible starts. Exploratory bounds across tie orders range from 11 to 29. The registered order determines the verdict."
+    status: reproduced
 
   - id: L34
     title: Forecast by highest prestige
@@ -2933,6 +2941,7 @@ claims:
       The comparison must also pass the registered upper-tail test.
     source:
       - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
       - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
@@ -2954,7 +2963,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-    status: stated
+      - "High prestige identified 8 of 58 (13.79 percent), or 8 of 1,380 eligible starts. The claim missed both criteria."
+    status: refuted
 
   - id: L35
     title: Forecast by lowest prestige
@@ -2966,6 +2976,7 @@ claims:
       The comparison must also pass the registered upper-tail test.
     source:
       - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
       - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
@@ -2987,7 +2998,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-    status: stated
+      - "Low prestige identified 0 of 58 (zero of 1,380 eligible starts). This predictive result does not isolate an effect of prestige."
+    status: refuted
 
   - id: L36
     title: Same person across choices under fresh draws
@@ -2999,6 +3011,7 @@ claims:
       The comparison must also pass the registered upper-tail test.
     source:
       - "Registration eval/models/e3d-design.md. Motivated by the exploratory four-branch analysis in eval/models/e3c.md."
+      - "Preregistration 6382622. See eval/models/e3d.md and eval/e3d/ for the simulator, scorer, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, N = 40. Primary possession rivalry with squared copying, seeds 7000 through 10199. The other three settings are descriptive."
       - "First adaptive trigger through round 600 with a competing accusation. Remove the leading target once. Invariance means the same first exact target by +100 for every recipient and abstention, sharing future draws."
@@ -3020,7 +3033,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No optional stopping. Outcome conditional on one accuser, a specific horizon and one removal."
-    status: stated
+      - "10 of 58 starts (17.24 percent) kept the same target for all choices on new draws. Another 2 converged on a new person, 24 split and 22 had misses."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -3093,3 +3107,4 @@ changelog:
   - "2026-12-25 v0.2.19 records 4,800 E3c starts and 1,896 matched redirections. L25, L27 and L28 reproduced. L26 refuted on this grid. L29 remains stated for insufficient coverage. Earlier claims and contract verdicts are unchanged."
   - "2026-12-25 v0.2.19 review adds G5 source locators pending human review, qualifies L25 to L29 and records an exploratory four-branch analysis in eval/models/e3c.md. No verdict changes."
   - "2026-12-25 v0.2.20 registers E3d and L30 to L36 before any E3d trials. All prior claims are unchanged."
+  - "2026-12-25 v0.2.20 records E3d, 4,400 starts and 73,593 paths. L31 to L33 reproduced. L30 and L34 to L36 refuted on the registered grid. The tie audit is exploratory. No earlier claim or contract verdict changes."

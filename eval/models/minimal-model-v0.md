@@ -108,6 +108,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E3c. Who Becomes the Next Target?](e3c.md) Redirect the last accusation toward two random alternatives in copies of the same repaired state. The [registration](e3c-design.md) separates nomination effects across all eligible starts from joint outcomes conditional on exact hits. L25, L27 and L28 passed. L26 failed one setting and L29 lacked coverage for two comparisons.
 
+[E3d. The Marks of the Victim](e3d.md) Freeze five shortlists before replaying all 39 choices by one surviving accuser. Repeat with fresh draws if the first exact target is identical under every choice. The [registration](e3d-design.md) separates the rate of agreement across choices, prediction conditional on that agreement and persistence under new draws. L31 to L33 passed. L30 and L34 to L36 fell short.
+
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
 ## 8. Differential predictions
@@ -151,6 +153,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-25 links E3d and its conditional forecasts, exhaustive choices and repeat under fresh draws.
 - 2026-12-25 links E3c, its randomized candidate comparison and the coverage limit for prior hostility.
 - 2026-12-25 links the E3b intervention, replay and conditional findings.
 - 2026-12-25 links E3, its intervention controls and the three results after the first adaptive trigger.
