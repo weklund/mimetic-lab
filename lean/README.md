@@ -93,6 +93,8 @@ The root module imports the proofs and their axiom audit. Each theorem has a gua
 
 The H1 proofs cover deterministic decisions. [E2](../eval/models/e2.md) tests synchronous sampling under H3. Its refutation of L2 is specific to the registered simulation settings. [E2b](../eval/models/e2b.md) measures the time to a first unanimous vote and short-term recruitment for a fixed leader. The Lean convergence bound counts sequential H1 changes. It gives no bound on either stochastic measurement.
 
+[E2c](../eval/models/e2c.md) records the first unanimous target, interruptions and later returns over a finite window in synchronous H3. L12's guarantee concerns the limit under every fair sequential H1 schedule. The E2c counts impose no such permanence requirement.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

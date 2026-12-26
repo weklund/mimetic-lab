@@ -140,6 +140,14 @@ def advance(world, old, rules, draws, *, require_shared=False):
     return State(models, desires, targets)
 
 
+def exact_target(votes):
+    """Every actor except the target must name that person. Input has no self votes."""
+    for v in votes[:2]:
+        if v >= 0 and votes.count(v) == len(votes) - 1:
+            return v
+    return None
+
+
 def trigger(targets):
     """First eligible victim, using integer comparisons before any deletion."""
     n = len(targets)

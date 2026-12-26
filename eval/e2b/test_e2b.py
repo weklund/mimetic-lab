@@ -2,9 +2,9 @@
 
 import unittest
 
-from eval.e2.model import NONE, Rules, State, World, advance, rivalry
+from eval.e2.model import NONE, Rules, State, World, advance, exact_target, rivalry
 from .__main__ import verify
-from .followup import exact_target, identities
+from .followup import identities
 from .model import ARMS, ROUNDS, SEEDS, SIZES, inputs, keys, start
 from .score import compare, measure, sign_test, summarize, trajectory
 

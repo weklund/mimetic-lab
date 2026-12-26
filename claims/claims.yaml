@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.15 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.16 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -104,6 +104,15 @@ milestones:
       1,600 histories, including the shared-desire controls. Report all
       eight paired comparisons, the negative control and both verdicts
       regardless of direction. No change to E2 or the text claims.
+  E2c-victim-selection:
+    target: L15
+    needs: [L15, L16, L17]
+    next: [G4, G5, G6]
+    done_when: >
+      Register the selection, continuous unanimity and replacement tests.
+      Replay 1,600 trajectories and five-round branches after eligible hits.
+      Publish all 16 comparisons, coverage and verdicts. Leave expulsion
+      and human evidence separate.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -2129,6 +2138,132 @@ claims:
       - "All four registered comparisons failed after replay. Extra accelerating runs per 100 were 4 and 0 at N = 20, then 3 and -1 at N = 40 (possession then shared). All 800 scored windows were available. No alternative window was scored."
     status: refuted
 
+  - id: L15
+    title: An early leader predicts selection better under shared desire
+    priority: P0
+    milestone: E2c-victim-selection
+    kind: model
+    statement: >
+      Among pairs with an early forecast before a first hit in both arms,
+      requiring shared desire improves prediction of the first unanimous
+      target by at least 15 percentage points over possession rivalry.
+      All four size by exponent comparisons must also pass the sign test.
+    source:
+      - "Registration eval/models/e2c-design.md. The exploratory follow-up in eval/models/e2b.md motivated this test."
+      - "Preregistration d26e0b4. Report eval/models/e2c.md. Simulation and scoring in eval/e2c/model.py and eval/e2c/score.py. Evidence eval/e2c/trials.jsonl.gz, eval/e2c/outcomes.csv and eval/e2c/results.json."
+    assumptions:
+      - "Synchronous H3 at N = 20 and 40. Matched seeds 2000 through 2199, ordinary possession and shared-desire rules, gamma 1 and 2. All other inputs are in the design."
+      - "No deletion. First exact hit by round 600, then 100 rounds of ordinary follow-up. A hit requires every non-victim to target one person."
+      - "All comparisons require at least 40 eligible pairs. Otherwise the claim stays stated and inconclusive. Apply the registered margin and a one-sided exact sign tail at most 1/320 to each comparison."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The lab defines the endpoint, window and numeric pass mark."
+      - assumption: synchronous-schedule
+        origin: modeling-convenience
+        role: setup
+      - assumption: no-deletion
+        origin: modeling-convenience
+        role: setup
+    counterexample: Any eligible comparison falls short on the 15 point margin or paired sign requirement.
+    formalization_delta: >
+      Freeze the leader at the first crossing of one fifth of possible
+      votes, breaking ties by lowest ID. This measures predictability among
+      eligible pairs. It neither measures guilt nor establishes why the
+      holder and the other person want the same object. Absence of a
+      basis in guilt allows statistical predictability. Shared forecasts
+      usually had less lead time in the post hoc audit.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered before running. Include ties in rate differences. No pooling or replacement seeds. A claim passes only if all of its comparisons pass."
+      - "Four of four passed. The paired early forecast improved by 21.00 to 55.22 percentage points across 67 to 200 eligible pairs per comparison. Conditional on both hits."
+    status: reproduced
+
+  - id: L16
+    title: Disabling decay after selection preserves continuous unanimity
+    priority: P0
+    milestone: E2c-victim-selection
+    kind: model
+    statement: >
+      Branching immediately after a first hit and disabling decay increases
+      uninterrupted unanimity for the same person through five further
+      rounds by at least 20 percentage points. All eight cells must also
+      pass the paired sign test.
+    source:
+      - "Registration eval/models/e2c-design.md. The exploratory follow-up in eval/models/e2b.md motivated this test."
+      - "Preregistration d26e0b4. Report eval/models/e2c.md. Simulation and scoring in eval/e2c/model.py and eval/e2c/score.py. Evidence eval/e2c/trials.jsonl.gz, eval/e2c/outcomes.csv and eval/e2c/results.json."
+    assumptions:
+      - "Synchronous H3 at N = 20 and 40. Matched seeds 2000 through 2199, ordinary possession and shared-desire rules, gamma 1 and 2. All other inputs are in the design."
+      - "No deletion. First exact hit by round 600, then 100 rounds of ordinary follow-up. A hit requires every non-victim to target one person."
+      - "All comparisons require at least 40 eligible pairs. Otherwise the claim stays stated and inconclusive. Apply the registered margin and a one-sided exact sign tail at most 1/320 to each comparison."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The lab defines the endpoint, window and numeric pass mark."
+      - assumption: synchronous-schedule
+        origin: modeling-convenience
+        role: setup
+      - assumption: no-deletion
+        origin: modeling-convenience
+        role: setup
+    counterexample: Any eligible cell falls short on the 20 point margin or paired sign requirement.
+    formalization_delta: >
+      Branch from the same full state with identical draws and change
+      only decay for five rounds. Any interruption fails even if the same
+      target later returns. This tests a model mechanism before removal.
+      The cited accounts give no pre-expulsion persistence timescale.
+      Returning to the same person differs from ritual substitution.
+      Unanimity on a ballot does not establish belief or peace.
+    stands_in_for: G4
+    review_flags:
+      - "Preregistered before running. Include ties in rate differences. No pooling or replacement seeds. A claim passes only if all of its comparisons pass."
+      - "Six of eight passed. Both linear possession comparisons missed the 20 point requirement. Of 1,403 hits, 48 survived five rounds with decay and 485 without. No ordinary hit survived 20 uninterrupted rounds."
+    status: refuted
+
+  - id: L17
+    title: Squared copying reduces replacement of the unanimous target
+    priority: P0
+    milestone: E2c-victim-selection
+    kind: model
+    statement: >
+      Among seeds reaching unanimity under both exponents, squared copying
+      reduces the rate of a different unanimous target over the next 100
+      rounds by at least 10 percentage points. All four size by rivalry
+      comparisons must also pass the sign test.
+    source:
+      - "Registration eval/models/e2c-design.md. The exploratory follow-up in eval/models/e2b.md motivated this test."
+      - "Preregistration d26e0b4. Report eval/models/e2c.md. Simulation and scoring in eval/e2c/model.py and eval/e2c/score.py. Evidence eval/e2c/trials.jsonl.gz, eval/e2c/outcomes.csv and eval/e2c/results.json."
+    assumptions:
+      - "Synchronous H3 at N = 20 and 40. Matched seeds 2000 through 2199, ordinary possession and shared-desire rules, gamma 1 and 2. All other inputs are in the design."
+      - "No deletion. First exact hit by round 600, then 100 rounds of ordinary follow-up. A hit requires every non-victim to target one person."
+      - "All comparisons require at least 40 eligible pairs. Otherwise the claim stays stated and inconclusive. Apply the registered margin and a one-sided exact sign tail at most 1/320 to each comparison."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The lab defines the endpoint, window and numeric pass mark."
+      - assumption: synchronous-schedule
+        origin: modeling-convenience
+        role: setup
+      - assumption: no-deletion
+        origin: modeling-convenience
+        role: setup
+    counterexample: Any eligible comparison falls short on the 10 point margin or paired sign requirement.
+    formalization_delta: >
+      Compare each path to its own first unanimous target. A different
+      exact target counts once even if the original person later returns.
+      The absence of a switch includes runs with no further unanimity.
+      No expulsion occurs and the comparison is conditional on both hits.
+      G4 ends at alignment. This model-only instability test omits the
+      removal and peace in G6 and cannot identify the effect of removal.
+    stands_in_for: G4
+    review_flags:
+      - "Preregistered before running. Include ties in rate differences. No pooling or replacement seeds. A claim passes only if all of its comparisons pass."
+      - "Two of four passed. At N = 20 reductions were 18.97 and 18.27 percentage points. At N = 40 the reductions were only 3.61 and 1.56 points. A return to the same target is distinct from continuous unanimity."
+    status: refuted
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -2187,3 +2322,6 @@ changelog:
   - "2026-12-25 v0.2.15 registers E2b, L13 and L14 before any E2b trials. No existing claim changes."
   - "2026-12-25 v0.2.15 records 1,600 E2b trials on fresh seeds. L13 reproduced and L14 refuted at the registered settings. L2, all G claims and the contract are unchanged."
   - "2026-12-25 PR #55 review clarifies the L13 and L14 limits. The exploratory E2b identity audit counts 231 early mismatches and 219 later changes among 700 first hits. No verdict changes."
+  - "2026-12-25 v0.2.16 registers E2c and the L15 to L17 decisions before any new trials. Existing claims are unchanged."
+  - "2026-12-25 v0.2.16 records the E2c replay of 1,600 ordinary histories and 1,403 post-hit branches. L15 reproduced, L16 and L17 refuted on this grid. No earlier claim or contract verdict changes."
+  - "2026-12-25 PR #56 review clarifies selection and pre-expulsion persistence. Shared forecasts had shorter horizons in 539 of 659 paired comparisons in the descriptive audit. No verdict changes."

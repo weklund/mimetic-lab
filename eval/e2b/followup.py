@@ -4,17 +4,11 @@ from collections import Counter
 import gzip
 import json
 
-from .__main__ import ARCHIVE, ROOT, verify
+from eval.e2.model import exact_target
+from eval.paired_archive import ARCHIVE
+from .__main__ import ROOT, verify
 from .model import SCORED
 from .score import trajectory
-
-
-def exact_target(votes):
-    """Every actor except the target must name that person. Input has no self votes."""
-    for v in votes[:2]:
-        if v >= 0 and votes.count(v) == len(votes) - 1:
-            return v
-    return None
 
 
 def identities(base=ROOT):
