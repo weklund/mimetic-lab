@@ -6,6 +6,12 @@
 
 Nine of ten registered claims passed. **L117 failed.** The classifier could recognize the leading-side rule almost every time it was true, yet only 54.37% of the times it chose that label was it right in this balanced sample.
 
+## Scope of the comparison
+
+[G4](../../claims/claims.yaml) describes a community in crisis. Here we assign an opening accusation or silence. There is no modeled crisis, no transition from many conflicts to one and no prior crisis required to produce the recorded votes. C3b tests one step in the wider account.
+
+The [Hoover interview](https://www.youtube.com/watch?v=BNkSBy5wWDk) describes a conflict attracting bystanders and gathering speed. Stronger collective recruitment can arise from feedback even if individual responses have diminishing increments. R accumulates every additional vote, U models taking sides and W challenges a reading that requires increasing marginal pressure. Convex and threshold responses remain untested in C3b. [Doran, p. 11, n. 14](https://lonerganresource.com/media/pdf/books/1/53%20-%20The%20Non-Violent%20Cross.pdf#page=11) also attributes the passage about multiplying attraction to *Things Hidden*, p. 26. This is secondary corroboration. The original print locator still needs verification.
+
 ## 1. Can hostility spread without rivalry?
 
 Blair accuses Alex. Four bystanders vote in order for Alex, Casey or neither. In these groups everyone sees earlier votes. Nobody wanted a contested object, received a lesson or saw a violation. The opening carries no information about the hidden fact. We calculate every path, retaining abstentions.
@@ -121,6 +127,36 @@ Under stress with reports, the classifier assigned the mixture MK to 730 of 768 
 
 For [#66](https://github.com/weklund/mimetic-lab/issues/66), these results support varying the size of the lead, the lesson and access separately, and checking whether the candidate set omits plausible responses. For [#67](https://github.com/weklund/mimetic-lab/issues/67), the empirical question is whether an imposed accusation shifts private judgment, public alignment or both when participants have no stake in the dispute. The [identification question](https://github.com/weklund/mimetic-lab/issues/68) remains open beyond the specified models. Nothing here establishes what motivates actual bystanders, displacement of blame, collective expulsion or subsequent peace. G1 through G7 remain unchanged.
 
+## Two exploratory analyses after review
+
+The [calculations](../c3b/followups.py) and [results](../c3b/followups.json) use the original archive. Neither changes a registered decision.
+
+### Can gains increase under a diminishing response?
+
+For every rule and all 25 assignments we took successive changes in the probability of naming the opening target, or Alex after silence. These are means over all paths. The columns below use a single named accusation, in percentage points.
+
+| Rule | First to second | Second to third | Third to fourth | Three positive, increasing gains across 25 assignments |
+| --- | ---: | ---: | ---: | ---: |
+| R | +1.768 | +2.002 | +2.230 | 21 |
+| U | −1.614 | −0.708 | −0.420 | 0 |
+| W | −0.230 | +0.157 | +0.287 | 8 |
+
+We require each gain and increase to exceed 1e-10 points. W shows two increasing positive gains after the initial decline here. All eight full successes occur with four endorsements in X's lesson cells, where Casey has committed a violation. They give **one effective example** because W ignores lesson, guide and access. The changes are tiny (+0.33364, +0.33670, +0.33847). In the corresponding four-endorsement situation with no violation, W's gains are +0.71863, +0.71875 and +0.71811. Magnitude and curvature are separate. Even learning I passes the ordering check in 25 cells with changes near 0.044 points. This checks a shape in four marginal vote probabilities. It does not establish acceleration within individual trajectories or an accelerating crisis.
+
+### Why did more evidence strengthen an incorrect label?
+
+We first reproduced every frozen classification and pairwise decision on W. For each case we measured U's natural log likelihood minus the best other candidate's. Positive values favor U. These medians cover all 768 reference W cases in X, including unresolved calls. The closest competitor can differ by view, budget and case.
+
+| Groups | Median gap, votes | Median gap, with reports | U calls, votes | U calls, with reports | Calls added / lost |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 24 | 0.24 | 1.99 | 105 | 398 | 305 / 12 |
+| 48 | 1.62 | 5.48 | 383 | 550 | 192 / 25 |
+| 96 | 4.96 | 11.64 | 598 | 640 | 73 / 31 |
+
+At 96 groups the closest alternative with reports was MK in 668 cases. Holding each case's full-data rival fixed (first in menu order on exact ties), decompose the **mean** log gap of +11.16 into votes (+11.99) and reports conditional on votes (−0.83). The one-endorsement groups contributed +1.97 and four-endorsement groups +9.19 in total. The largest contribution per group (+0.835) came when Alex taught the goal, blocked access and had four accusations. Four accusations with secret voting and no lesson favored the alternative for both opening targets (−0.145 and −0.165 per group).
+
+These are descriptive contributions against a rival selected using the same data. Adding reports can change which alternative is strongest and how much weight the other candidates share. That is why a negative conditional contribution can coexist with more U calls. The observer cannot name W. More evidence can widen a gap among available explanations even when all of them miss the generating rule.
+
 ## Decisions, uncertainty and reproduction
 
 [All components](../c3b/results.json) use unrounded estimates. L109 to L111 use full finite enumeration at reference settings. L112 to L118 use the 13 preregistered recovery comparisons. The [design](c3b-design.md#registered-recovery-decisions) specifies Bonferroni adjustment for approximate simultaneous 95% coverage, graph-specific Wilson bounds for levels and 384 paired replicate blocks for differences. These intervals measure simulation uncertainty under fixed assumptions. They say nothing about human populations. A verdict requires all its components to pass. Any component wholly outside the allowed range refutes the claim.
@@ -140,6 +176,9 @@ python -m pip install -r eval/e2/requirements.txt
 python -m unittest eval.c3b.test_c3b -v
 python -m eval.c3b --replay
 python -m eval.c3b.audit
+python -m eval.c3b.followups --check
 ```
+
+After review we corrected a latent silent-opening error in C3 and C3b likelihoods. Silence now contributes zero, invalid symbols fail, and tests compare all candidate path laws with the simulator. The registered classifier inputs contain only openings A and C. The separate direct calculation already handled silence correctly. Both frozen replays are unchanged.
 
 Replay regenerates observations and predictions byte for byte after decompression, verifies the key and both CSV files, and checks verdicts and recovery estimates exactly. It permits at most 1e-12 absolute difference in direct enumeration values and interval endpoints across platforms. The one-time generation and freeze commands refuse to overwrite the archive.

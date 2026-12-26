@@ -51,6 +51,8 @@ The [registration](eval/models/c3b-design.md) tests how much an accusation sprea
 
 The [frozen predictions](https://github.com/weklund/mimetic-lab/commit/7bcc31a67c0e257a238390bebfc78a6ee43afde5) preceded release of the answer key. [Results](eval/models/c3b.md) show why a high recovery rate can mislead. With 96 groups and reports the classifier recovered the four focal rules 93.00% of the time on average. It mistook the withheld diminishing response for imitation of the leading side in 640 of 768 cases. Under weaker responses and noisier reports together, average recovery fell to 22.10%.
 
+[The two C3b follow-ups](eval/models/c3b.md#two-exploratory-analyses-after-review) show increasing gains under one diminishing response and locate the largest contributions to the erroneous U classification.
+
 The open question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is how to recognize when the available explanations miss the actual response. [#67](https://github.com/weklund/mimetic-lab/issues/67) concerns human evidence and [#68](https://github.com/weklund/mimetic-lab/issues/68) asks what can be identified more generally.
 
 **[C3, Blinded Mechanism Recovery](https://github.com/weklund/mimetic-lab/milestone/19)**

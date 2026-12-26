@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from eval.c3.design import GRAPHS, PATHS, START
-from eval.c3.likelihood import law
+from eval.c3.likelihood import law, opening_lead
 from .design import ALL, ARMS, BLOCKS, BUDGETS, CUTOFFS, LABELS, SCHEDULE
 
 BITS = np.unpackbits(np.arange(256, dtype=np.uint8)[:, None], axis=1)
@@ -21,7 +21,7 @@ def leading_side(scene, graph):
     joint = np.zeros((81, 4, 4, 2))
     for t, start in enumerate(START[graph]):
         d = np.array([p[start:t].count("A") - p[start:t].count("C") for p in PATHS])
-        d += (1 if scene.opening == "A" else -1) + 3*scene.side
+        d += opening_lead(scene.opening) + 3*scene.side
         vote = np.array(["AC-".index(p[t]) for p in PATHS])
         for signal in (1, -1):
             x = scene.act + signal

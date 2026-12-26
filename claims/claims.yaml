@@ -5983,7 +5983,7 @@ claims:
     counterexample: >
       Any of the four gains falls below its registered minimum.
     formalization_delta: >
-      U and R respond to votes with no object, guide or prior rivalry. The potency of the imposed opening is conditional on those shifts.
+      U and R respond to votes with no object, guide or prior rivalry. The potency of the imposed opening is conditional on those shifts. C3b omits the prior crisis in G4.
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
@@ -6239,7 +6239,7 @@ claims:
     counterexample: >
       Either lower bound exceeds five percent.
     formalization_delta: >
-      The classifier lacks W. A false call may reflect an incomplete menu rather than weak evidence.
+      The classifier lacks W. A false call may reflect an incomplete menu rather than weak evidence. A diminishing individual shift can coexist with increasing collective gains. Convex and threshold shifts were outside C3b.
     stands_in_for: G4
     review_flags:
       - "Synthetic model comparison. The behavioral and general identification questions remain open."
@@ -6377,3 +6377,4 @@ changelog:
   - "2026-12-26 clarifies C3 source memory, report interpretation and the omitted leadership response. No decision changes."
   - "2026-12-26 v0.2.29 registers C3b and L109 to L118 before implementation or trials. Earlier claims unchanged."
   - "2026-12-26 v0.2.29 reports C3b. L109 through L116 and L118 reproduced. L117 refuted. All earlier claims unchanged."
+  - "2026-12-26 v0.2.29 clarifies L109 and L117 after review. Registered statements, artifacts and verdicts unchanged."

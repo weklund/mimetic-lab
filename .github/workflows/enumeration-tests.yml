@@ -256,3 +256,4 @@ jobs:
       - run: python -m unittest eval.c3b.test_c3b -v
       - run: python -m eval.c3b --replay
       - run: python -m eval.c3b.audit
+      - run: python -m eval.c3b.followups --check

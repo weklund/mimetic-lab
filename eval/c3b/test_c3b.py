@@ -1,5 +1,6 @@
 """Controls for generation, masked inference, exact paths and score accounting."""
 
+from dataclasses import replace
 from itertools import product
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -58,6 +59,23 @@ class ContagionTests(unittest.TestCase):
             p = enumerate_group(rule, SILENT)[1]
             for path in PATHS:
                 self.assertAlmostEqual(p[path], p[path.translate(swap)], places=13)
+
+    def test_silent_observer(self):
+        for rule in LABELS:
+            _, paths = enumerate_group(rule, SILENT)
+            law = joint_table(rule, SILENT, "complete")
+            np.testing.assert_allclose(law.sum(axis=1), [paths[p] for p in PATHS],
+                                       atol=1e-14, rtol=0)
+            for g in GRAPHS:
+                table = joint_table(rule, SILENT, g)
+                for p in PATHS:
+                    i = PATHS.index(p)
+                    self.assertAlmostEqual(table[i].sum(),
+                                           signal_sum(rule, SILENT, g, p, None), places=13)
+                    self.assertAlmostEqual(table[i, 85],
+                                           signal_sum(rule, SILENT, g, p, "01010101"), places=13)
+            with self.assertRaises(ValueError):
+                joint_table(rule, replace(SILENT, opening="?"), "pairs")
 
     def test_c2_identity(self):
         archived = tree("M", "open:A", 1, "sequential")["paths"]
