@@ -120,6 +120,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [R1. Robustness and Replication](r1.md) tests five earlier findings on fresh starts with a second implementation. The [registration](r1-design.md) separates the six primary comparisons from changes to the graph, population size, vote publication, resistance, copying, hostility, decay and endpoint definitions. L82, L83, L84 and L86 reproduced. L85 stays open.
 
+[C1. The Model as Obstacle](c1.md) isolates a private decision by one seeker and a simultaneous reverse choice before public votes. This is a separate three-person model. Its [registration](c1-design.md) pairs source histories within a fixed access condition. Four rules give identical initial predictions and separate on the diagnostic histories. [L87](../../lean/SackTheorem/SourceControl.lean) states the conditions for complete source blindness.
+
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
 ## 8. Differential predictions
@@ -163,6 +165,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-26 links C1, L87 through L91 and the private nomination experiment.
 - 2026-12-26 links R1 and the tests of L82 through L86.
 - 2026-12-26 links E3h and the registered victim switching comparisons.
 - 2026-12-25 links E3g and the registered mechanism and timing comparisons.

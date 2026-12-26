@@ -5237,6 +5237,7 @@ claims:
       Equal effective states and a common draw stream imply identical effective states and ballots at every time under source-blind dynamics and readout. Hence the paired source by access interaction vanishes.
     source:
       - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+      - "Registration 20fd2a7 and report eval/models/c1.md. Proof lean/SackTheorem/SourceControl.lean and SourceControlAxiomAudit.lean."
     assumptions:
       - "An arbitrary discrete schedule encoded by shared draws. Require a Lean proof including the zero interaction and an axiom guard."
     depends_on:
@@ -5255,7 +5256,8 @@ claims:
     stands_in_for: G1
     review_flags:
       - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
-    status: stated
+      - "Equal effective states and common draws suffice when the ballot too ignores the hidden history. A counterexample isolates the ballot premise. The proof does not verify the Python implementation."
+    status: proved-in-lean
 
   - id: L88
     title: Nomination when the model blocks access
@@ -5266,6 +5268,7 @@ claims:
       With M on the goal histories, the source gap in private nominations of A is at least five percentage points larger under blocked than shared access.
     source:
       - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+      - "Registration 20fd2a7 and report eval/models/c1.md. Simulator, exact integration, ledger and replay in eval/c1/."
     assumptions:
       - "Synchronous first private choices before visibility. Seeds 40000 through 51999, all 12000 paired blocks, abstentions included. Six adjusted intervals. Zero variance or an interval crossing the margin leaves the cell unresolved."
       - "At least five points for the M goal interaction."
@@ -5285,7 +5288,8 @@ claims:
     stands_in_for: G3
     review_flags:
       - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
-    status: stated
+      - "M goal interaction 19.50 points (18.55 to 20.45). F, T and D make the same choices in the primary histories by construction."
+    status: reproduced
 
   - id: L89
     title: Salience without a joint term
@@ -5296,6 +5300,7 @@ claims:
       L produces a goal interaction of at least two percentage points despite separable source and obstacle multipliers on odds against abstention conditional on the look.
     source:
       - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+      - "Registration 20fd2a7 and report eval/models/c1.md. Simulator, exact integration, ledger and replay in eval/c1/."
     assumptions:
       - "Synchronous first private choices before visibility. Seeds 40000 through 51999, all 12000 paired blocks, abstentions included. Six adjusted intervals. Zero variance or an interval crossing the margin leaves the cell unresolved."
       - "At least two points for the L goal interaction."
@@ -5315,7 +5320,8 @@ claims:
     stands_in_for: G3
     review_flags:
       - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
-    status: stated
+      - "L goal interaction 8.17 points (7.10 to 9.23). An interaction in probabilities alone cannot identify the mechanism."
+    status: reproduced
 
   - id: L90
     title: Excess over simple salience
@@ -5326,6 +5332,7 @@ claims:
       On goal histories the interaction for M exceeds that for L by at least two percentage points.
     source:
       - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+      - "Registration 20fd2a7 and report eval/models/c1.md. Simulator, exact integration, ledger and replay in eval/c1/."
     assumptions:
       - "Synchronous first private choices before visibility. Seeds 40000 through 51999, all 12000 paired blocks, abstentions included. Six adjusted intervals. Zero variance or an interval crossing the margin leaves the cell unresolved."
       - "At least two points for the paired M minus L goal interactions."
@@ -5345,7 +5352,8 @@ claims:
     stands_in_for: G3
     review_flags:
       - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
-    status: stated
+      - "Excess 11.33 points (9.89 to 12.78). It is sensitive to strength. At .65 focus the integrated advantage is only 1.50 points."
+    status: reproduced
 
   - id: L91
     title: Can the diagnostic histories separate attention rules?
@@ -5356,6 +5364,7 @@ claims:
       Each diagnostic interaction difference reaches five percentage points. Compare F minus T for unrelated mentorship, T minus M for skill and D minus M for goal under outage versus shared access.
     source:
       - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+      - "Registration 20fd2a7 and report eval/models/c1.md. Simulator, exact integration, ledger and replay in eval/c1/."
     assumptions:
       - "Synchronous first private choices before visibility. Seeds 40000 through 51999, all 12000 paired blocks, abstentions included. Six adjusted intervals. Zero variance or an interval crossing the margin leaves the cell unresolved."
       - "Require all three lower bounds to reach five points. One shortfall suffices to refute the conjunction."
@@ -5375,7 +5384,8 @@ claims:
     stands_in_for: G3
     review_flags:
       - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
-    status: stated
+      - "All three differences are 19.50 points (18.55 to 20.45). They equal L88 block by block. The three diagnostics separate specified rules without adding independent replications."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -5466,3 +5476,4 @@ changelog:
   - "2026-12-26 v0.2.25 reports R1. L82, L83, L84 and L86 reproduced. L85 stays stated. No G claim changes."
   - "2026-12-26 clarifies L83 and L85 and records three exploratory follow-ups. All registered decisions stand."
   - "2026-12-26 v0.2.26 registers C1 and L87 to L91 before implementation or trials. All earlier claims stand."
+  - "2026-12-26 v0.2.26 reports C1. L87 proved in Lean. L88 to L91 reproduced on the registered model. G1 to G7 remain open."
