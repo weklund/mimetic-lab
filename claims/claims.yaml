@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.28 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.29 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -209,6 +209,14 @@ milestones:
       Freeze label-blind predictions before opening the answer key. Publish
       all 19 reference comparisons, confusion matrices, omitted-rule failures,
       stress results and a replay. No minimum number of positive results.
+  C3b-contagion:
+    target: L112
+    needs: [L109, L110, L111, L112, L113, L114, L115, L116, L117, L118]
+    next: [G4, G5]
+    done_when: >
+      Enumerate direct uptake without rivalry and compare blinded recovery
+      of U, R, M and F. Publish the prediction freeze, all thresholds,
+      budgets, probe comparisons, stress results and replay. Retain all misses.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -5950,6 +5958,306 @@ claims:
       - "Reproduced. D leaves 86.62 percent of U unresolved (81.09 to 90.70). It assigns 137 of 1024 to a known label."
     status: reproduced
 
+  - id: L109
+    title: Does one accusation recruit bystanders without rivalry?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      On the complete clique R and U each raise Alex’s mean vote share by at least five points and mean private inclination by at least ten points after one accusation versus silence.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Enumerate the complete clique at reference settings. Include abstentions."
+      - "Compare unrounded point estimates. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      Any of the four gains falls below its registered minimum.
+    formalization_delta: >
+      U and R respond to votes with no object, guide or prior rivalry. The potency of the imposed opening is conditional on those shifts.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L110
+    title: Does the size of the lead change recruitment?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      With one accusation and no rivalry, R exceeds U by at least five points in fourth minus first support for Alex and two points in four-voter unanimity against Alex.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Enumerate the complete clique at reference settings. Include abstentions."
+      - "Compare unrounded point estimates. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      Either gap falls below its minimum.
+    formalization_delta: >
+      Visible counts enter R linearly and U only by sign. Four votes do not settle acceleration or wider unanimity.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L111
+    title: Do matched lessons separate attention from contagion?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      The mean guide by blockage interaction B for goal less unrelated in M and B for unrelated in F are each at least ten points. Both B values for R and U and the unrelated B for M vanish to 1e-10 points.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Enumerate the complete clique at reference settings. Include abstentions."
+      - "Compare unrounded point estimates. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      An effect misses ten points or a required zero exceeds tolerance.
+    formalization_delta: >
+      Source-dependent response is a G3 and G4 coupling by assumption. R and U ignore history. Their structural zeros serve as controls.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L112
+    title: Can a blinded observer recognize both contagion rules?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      R and U recall each reach sixty percent with both available as candidates.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
+      - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      Either upper bound falls below sixty percent.
+    formalization_delta: >
+      U was unavailable to the C3 observer. Both rules are possible readings of uptake without prior rivalry.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L113
+    title: Does targeted evidence separate memory and familiarity?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      M and F recall each reach sixty percent.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
+      - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      Either upper bound falls below sixty percent.
+    formalization_delta: >
+      A lesson history and access are assigned. A high recovery rate need not imply that real bystanders retain these histories.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L114
+    title: Does observing four times as many groups help?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      Mean recall across M, F, R and U increases by at least twenty points from 24 to 96 groups.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
+      - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      The upper bound is below twenty points.
+    formalization_delta: >
+      The added groups repeat assigned situations and the first 24 are shared across budgets.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L115
+    title: How much does requiring confidence cost?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      At 24 groups, choosing any unique leader instead of requiring .80 raises M recall by at least twenty points and F cases labeled M by at least five points.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
+      - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      Either upper bound falls short of the corresponding margin.
+    formalization_delta: >
+      Less abstention by the classifier can raise both sensitivity and false attribution.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L116
+    title: Do the targeted comparisons improve recovery?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      At 24 groups, X improves recall over C by at least ten points separately for M, F and R.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
+      - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      Any upper bound is below ten points.
+    formalization_delta: >
+      The two packages differ in several cues. Keep the number of groups fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L117
+    title: Can an omitted intermediate response be mistaken for R or U?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      Among W cases, the share labeled R and the share labeled U are each at most five percent.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
+      - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      Either lower bound exceeds five percent.
+    formalization_delta: >
+      The classifier lacks W. A false call may reflect an incomplete menu rather than weak evidence.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
+  - id: L118
+    title: Do noisy private reports add information?
+    priority: P0
+    milestone: C3b-contagion
+    kind: model
+    statement: >
+      At 24 groups, reports raise mean M, F, R and U recall over ordered ballots alone by at least five points.
+    source:
+      - "Preregistration eval/models/c3b-design.md. Comparison in issue 66 following C3."
+    assumptions:
+      - "Sequential four-person voting. Reference recovery on pairs and triple graphs, all cases included. Defaults are X, reports and votes, 96 groups and .80 unless varied in the statement."
+      - "Use adjusted intervals as registered and retain unresolved predictions in the denominator. All required conditions must hold."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivation only. The effect of observed hostility on a score is assumed."
+      - assumption: common-response
+        origin: modeling-convenience
+        role: setup
+        note: "Common C2 response and C3 measurement equations. Four voters, two possible targets and abstention."
+    counterexample: >
+      The upper bound falls below five points.
+    formalization_delta: >
+      A sincere private judgment can itself reflect contagion. The simulated measurement does not reveal motives.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic model comparison. The behavioral and general identification questions remain open."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -6047,3 +6355,4 @@ changelog:
   - "2026-12-26 v0.2.28 registers C3 and L101 to L108 before implementation or trials. All earlier claims stand."
   - "2026-12-26 v0.2.28 reports C3 after publishing predictions and verifying the key. L101, L102, L107 and L108 reproduced. L103 to L106 refuted. G claims unchanged."
   - "2026-12-26 clarifies C3 source memory, report interpretation and the omitted leadership response. No decision changes."
+  - "2026-12-26 v0.2.29 registers C3b and L109 to L118 before implementation or trials. Earlier claims unchanged."
