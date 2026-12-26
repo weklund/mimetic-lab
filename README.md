@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [E3g, The Original Model and Double Mediation](eval/models/e3g.md)** Holding the sought object raised unanimous selection by 17.60 to 20.13 percentage points when the last accusation was erased and at most 0.11 points when it survived. None of the 15 claims met the requirement to pass in both contexts. [Registration](eval/models/e3g-design.md) · [Milestone #14](https://github.com/weklund/mimetic-lab/milestone/14)
+**Next milestone · [E3h, When the Object Disappears](eval/models/e3h-design.md)** [Milestone #15](https://github.com/weklund/mimetic-lab/milestone/15) tests four mechanisms and victim-identity switching.
+
+**[E3g, The Original Model and Double Mediation](eval/models/e3g.md)** Holding the sought object raised unanimous selection by 17.60 to 20.13 percentage points when the last accusation was erased and at most 0.11 points when it survived. None of the 15 claims met the requirement to pass in both contexts. [Registration](eval/models/e3g-design.md) · [Milestone #14](https://github.com/weklund/mimetic-lab/milestone/14)
 
 **[E3f, The Model Becomes the Obstacle](eval/models/e3f.md)** Adding a direct model link to the shared-desire requirement reduced the effect of holding the sought object on unanimous selection by 6.48 percentage points with a surviving accusation and 10.33 without it. Requiring shared desire alone reduced it only with the accusation kept. [Registration](eval/models/e3f-design.md) · [Milestone #13](https://github.com/weklund/mimetic-lab/milestone/13)
 

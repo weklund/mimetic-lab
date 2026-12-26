@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.23 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.24 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -169,6 +169,14 @@ milestones:
       Register and replay 3,200 starts with four rivalry mechanisms and
       five proposal windows. Report all 30 paired decisions, opportunity
       and onset counts, matched durations and activation checks.
+  E3h-switching:
+    target: L66
+    needs: [L66, L67, L68, L69, L70, L71, L72, L73, L74, L75, L76, L77, L78, L79, L80, L81]
+    next: [G3, G4, G5]
+    done_when: >
+      Register and replay 3,200 starts, four mechanisms and two controls.
+      Report all 16 decisions, target switches, gains and losses of agreement,
+      capped waiting, holder selection, activation and exclusions.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -4319,6 +4327,662 @@ claims:
       - "Kept +0.0000 and erased +0.1470 percentage points over 1361 starts per context. Neither context cleared two points. Erased had 188 positive and 188 negative seeds despite frequent feedback."
     status: refuted
 
+  - id: L66
+    title: Victim switching under object-independent rivalry with the vote erased
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the residual vote erased and X withdrawn, moving from A to object-independent rivalry switches the first exact target on more than five percent of usable seeds.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Switches require two hits on distinct IDs. All other pairs score zero. Exact binomial upper tail at the stated nonzero floor. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      B keeps an unordered pair after an ordinary proposal even if desire or possession ends. Extra proposals still require a prestige gap at most one.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L67
+    title: Victim switching under reciprocal escalation with the vote erased
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the residual vote erased and X withdrawn, moving from A to reciprocal escalation switches the first exact target on more than five percent of usable seeds.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Switches require two hits on distinct IDs. All other pairs score zero. Exact binomial upper tail at the stated nonzero floor. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      C lets each target propose against each previous public accuser with probability .50 on the next update.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L68
+    title: Victim switching under the double bind with the vote erased
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the residual vote erased and X withdrawn, moving from A to the double bind switches the first exact target on more than five percent of usable seeds.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Switches require two hits on distinct IDs. All other pairs score zero. Exact binomial upper tail at the stated nonzero floor. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      D adds invitation and adoption, then a possible sanction from that same teacher if the pupil matches or exceeds the teacher in prestige. This is a stipulated incentive conflict.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L69
+    title: Victim switching under object-independent rivalry with the vote kept
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the residual vote kept and X withdrawn, moving from A to object-independent rivalry switches the first exact target on more than five percent of usable seeds.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Switches require two hits on distinct IDs. All other pairs score zero. Exact binomial upper tail at the stated nonzero floor. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      B keeps an unordered pair after an ordinary proposal even if desire or possession ends. Extra proposals still require a prestige gap at most one.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L70
+    title: Victim switching under reciprocal escalation with the vote kept
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the residual vote kept and X withdrawn, moving from A to reciprocal escalation switches the first exact target on more than five percent of usable seeds.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Switches require two hits on distinct IDs. All other pairs score zero. Exact binomial upper tail at the stated nonzero floor. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      C lets each target propose against each previous public accuser with probability .50 on the next update.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L71
+    title: Victim switching under the double bind with the vote kept
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the residual vote kept and X withdrawn, moving from A to the double bind switches the first exact target on more than five percent of usable seeds.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Switches require two hits on distinct IDs. All other pairs score zero. Exact binomial upper tail at the stated nonzero floor. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      D adds invitation and adoption, then a possible sanction from that same teacher if the pupil matches or exceeds the teacher in prestige. This is a stipulated incentive conflict.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L72
+    title: Holder selection under object-independent rivalry
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased and X withdrawn, moving from A to object-independent rivalry increases first exact selection of the original X holder by at least two percentage points.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Mean including ties and an exact fair sign upper tail excluding ties. Misses score zero for selection and 101 for waiting. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      B keeps an unordered pair after an ordinary proposal even if desire or possession ends. Extra proposals still require a prestige gap at most one.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L73
+    title: Holder selection under reciprocal escalation
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased and X withdrawn, moving from A to reciprocal escalation decreases first exact selection of the original X holder by at least two percentage points.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Mean including ties and an exact fair sign upper tail excluding ties. Misses score zero for selection and 101 for waiting. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      C lets each target propose against each previous public accuser with probability .50 on the next update.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L74
+    title: Holder selection under the double bind
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased and X withdrawn, moving from A to the double bind decreases first exact selection of the original X holder by at least two percentage points.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Mean including ties and an exact fair sign upper tail excluding ties. Misses score zero for selection and 101 for waiting. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      D adds invitation and adoption, then a possible sanction from that same teacher if the pupil matches or exceeds the teacher in prestige. This is a stipulated incentive conflict.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L75
+    title: Waiting under object-independent rivalry
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased and X withdrawn, moving from A to object-independent rivalry reduces mean capped time to first exact agreement by at least two updates.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Mean including ties and an exact fair sign upper tail excluding ties. Misses score zero for selection and 101 for waiting. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      B keeps an unordered pair after an ordinary proposal even if desire or possession ends. Extra proposals still require a prestige gap at most one. A miss scores 101.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G4
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L76
+    title: Waiting under reciprocal escalation
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased and X withdrawn, moving from A to reciprocal escalation reduces mean capped time to first exact agreement by at least two updates.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Mean including ties and an exact fair sign upper tail excluding ties. Misses score zero for selection and 101 for waiting. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      C lets each target propose against each previous public accuser with probability .50 on the next update. A miss scores 101.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G4
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L77
+    title: Waiting under the double bind
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased and X withdrawn, moving from A to the double bind reduces mean capped time to first exact agreement by at least two updates.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Mean including ties and an exact fair sign upper tail excluding ties. Misses score zero for selection and 101 for waiting. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      D adds invitation and adoption, then a possible sanction from that same teacher if the pupil matches or exceeds the teacher in prestige. This is a stipulated incentive conflict. A miss scores 101.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G4
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L78
+    title: Switches attributable to the sanction
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased and X withdrawn, adding the threatened teacher's sanction to invitations switches the first exact target on more than five percent of usable seeds.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Switches require two hits on distinct IDs. All other pairs score zero. Exact binomial upper tail at the stated nonzero floor. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      I matches D without sanctions. Both make identical invitations. Equal or greater pupil prestige is a lab proxy for a threat.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L79
+    title: Switches attributable to X memory
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased and X withdrawn, preserving X history under B compared with K switches the first exact target on more than one percent of usable seeds.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Switches require two hits on distinct IDs. All other pairs score zero. Exact binomial upper tail at the stated nonzero floor. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      K clears just the X history at withdrawal. Ordinary votes and other recorded contests survive.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L80
+    title: Selection after loss of X under A
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased, retaining X under A increases first exact selection of its original holder by at least five percentage points over withdrawal.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Mean including ties and an exact fair sign upper tail excluding ties. Misses score zero for selection and 101 for waiting. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      X becomes unheld after five updates. The prestige bonus and copyable desire remain.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
+  - id: L81
+    title: Does independent rivalry cushion withdrawal?
+    priority: P0
+    milestone: E3h-switching
+    kind: model
+    statement: >
+      With the vote erased, the increase in original holder selection from retaining X over withdrawing it is at least two percentage points smaller under B than A.
+    source:
+      - "Registration eval/models/e3h-design.md. The E3g exploratory replays in eval/models/e3g.md motivate the question."
+    assumptions:
+      - "Synchronous H3, squared copying. N = 40, seeds 23000 through 26199. Possession until the first adaptive trigger by 600. Remove once with a competing vote."
+      - "E3e selection and original ownership. A is object-dependent E3g R. Withdrawal makes X unheld before +6 at fixed bonus. Share indexed draws across paths."
+      - "First exact agreement by +100. Use every eligible seed once. At least 40 seeds or remain stated. Mean including ties and an exact fair sign upper tail excluding ties. Misses score zero for selection and 101 for waiting. Require the registered size and p at most 1/320."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: assumed-not-tested
+        note: "Rivalry probabilities and shared-desire requirements for ordinary proposals are imposed."
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Hostility spreads under H3. X can become unavailable while its label remains desirable."
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "First agreement is a model outcome without a guilt variable."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: paired-intervention
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage the registered size or direction criterion fails.
+    formalization_delta: >
+      Subtract the paired retention contrast for B from that for A. Historical pairs can renew rivalry even when X has no holder.
+      The contrast is conditional on common entry and matched draws.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. Only the stated contrast determines this ID. No pooling across ballot contexts or selection by a hit."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -4401,3 +5065,4 @@ changelog:
   - "2026-12-25 v0.2.23 registers E3g and L51 to L65 before implementation or trials. All previous claims unchanged."
   - "2026-12-25 v0.2.23 records 1361 usable E3g starts and 108880 paths. L51 to L65 refuted under the two-context requirement. Twelve comparisons passed with the accusation erased. Earlier claims and contract verdicts unchanged."
   - "2026-12-26 v0.2.23 review clarifies O, R and D. Two exploratory E3g follow-ups compare individual targets and remembered rivalry. All 30 decisions unchanged."
+  - "2026-12-26 v0.2.24 registers E3h and L66 to L81 before implementation or trials. All previous claims unchanged."
