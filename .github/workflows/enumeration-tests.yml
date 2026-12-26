@@ -239,3 +239,4 @@ jobs:
       - run: python -m pip install -r eval/e2/requirements.txt
       - run: python -m unittest eval.c3.test_c3 -v
       - run: python -m eval.c3 --replay
+      - run: python -m eval.c3.audit

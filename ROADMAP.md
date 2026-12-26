@@ -47,7 +47,9 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 **Next milestone · [C3, Blinded Mechanism Recovery](https://github.com/weklund/mimetic-lab/milestone/19)**
 
-The [registration](eval/models/c3-design.md) asks what an observer can infer about a hidden generating rule from counts, ordered votes, private reports and assigned changes to the situation. Freeze predictions before revealing labels. Keep the empirical and general identification questions in #67 and #68.
+The [registration](eval/models/c3-design.md) asks what an observer can infer about a hidden generating rule from counts, ordered votes, private reports and assigned changes to the situation. The [predictions](https://github.com/weklund/mimetic-lab/commit/97ae1cf7d39ca70ba17af3d51b3ddbd1d9db3a0d) were published before opening the key. [Results](eval/models/c3.md) show 52.67% recovery overall and 12.30% for M on the full reference design. Low false attribution coexists with frequent unresolved decisions.
+
+The comparison in [#66](https://github.com/weklund/mimetic-lab/issues/66) now covers initiation, spread and blinded recovery. The next empirical question in [#67](https://github.com/weklund/mimetic-lab/issues/67) is whether private judgments and public decisions respond differently to seeing an accusation. The general conditions for identification remain with [#68](https://github.com/weklund/mimetic-lab/issues/68).
 
 **[C2, Why Bystanders Join](https://github.com/weklund/mimetic-lab/milestone/18)**
 
@@ -90,7 +92,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | R1-robustness | Which five findings survive replication and changes in assumptions? | Check a second implementation, report six primary cells and every stress. | No retuning or replacing sparse cases. | [Registration](eval/models/r1-design.md) and [report](eval/models/r1.md). L82, L83, L84 and L86 reproduced. L85 stays stated. Merged in [PR #69](https://github.com/weklund/mimetic-lab/pull/69). |
 | C1-model-obstacle | Does it matter who transmitted a desire when access is blocked? | Prove the source-blind control and report all six comparisons and sensitivities. | Keep the held-out cases and predictions fixed. | [Registration](eval/models/c1-design.md) and [report](eval/models/c1.md). L87 proved in Lean. L88 to L91 reproduced. |
 | C2-bystanders | What makes bystanders join the same accusation? | Score L92 to L100, verify information updates and replay every world. | Stop before mechanism recovery or human inference. | [Registration](eval/models/c2-design.md) after [PR #75](https://github.com/weklund/mimetic-lab/pull/75). [Results](eval/models/c2.md) reproduce L93 to L98 and refute L92, L99 and L100. |
-| C3-recovery | What can a blinded observer infer? | Publish the freeze, L101 to L108 decisions and replay on both held-out graphs. | No tuning after opening the key. | [Registration](eval/models/c3-design.md) after [PR #76](https://github.com/weklund/mimetic-lab/pull/76). |
+| C3-recovery | What can a blinded observer infer? | Publish the freeze, L101 to L108 decisions and replay on both held-out graphs. | No tuning after opening the key. | [Registration](eval/models/c3-design.md) after [PR #76](https://github.com/weklund/mimetic-lab/pull/76). [Results](eval/models/c3.md) reproduce L101, L102, L107 and L108 and refute L103 to L106. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L108 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -119,8 +121,9 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
-- 2026-12-26 v0.19 registers C3, the third part of #66, after merging C2.
+- 2026-12-26 v0.19 reports C3, the blinded prediction freeze and all 19 decisions across eight claims.
 
+- 2026-12-26 v0.19 registers C3, the third part of #66, after merging C2.
 - 2026-12-26 v0.18 reports C2 and the original calibration exception. C3 remains open.
 - 2026-12-26 v0.18 registers C2, the second part of #66, after merging C1.
 - 2026-12-26 clarifies that C1 ends before a public accusation. Its attention rules cover only part of model-obstacle rivalry.

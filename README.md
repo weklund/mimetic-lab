@@ -20,7 +20,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [C3, Blinded Mechanism Recovery](eval/models/c3-design.md)** How often does an observer mistake another rule for mimetic hostility? [Milestone #19](https://github.com/weklund/mimetic-lab/milestone/19)
+**Next milestone · [C3, Blinded Mechanism Recovery](eval/models/c3.md)** Noisy private reports increased recovery by 13.02 points. The full design recognized the mimetic hostility rule in 126 of 1,024 cases and left 860 unresolved. [Registration](eval/models/c3-design.md) · [Frozen predictions](https://github.com/weklund/mimetic-lab/commit/97ae1cf7d39ca70ba17af3d51b3ddbd1d9db3a0d) · [Milestone #19](https://github.com/weklund/mimetic-lab/milestone/19)
 
 **[C2, Why Bystanders Join](eval/models/c2.md)** Hostility and conformity gave identical probabilities to all 81 public sequences in the default scene. Private inclination differed by 17.48 points. Six of nine [registered predictions](eval/models/c2-design.md) reproduced. See the [calibration exception](eval/models/c2.md#calibration-exception). [Milestone #18](https://github.com/weklund/mimetic-lab/milestone/18)
 

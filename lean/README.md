@@ -129,6 +129,8 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 [C2](../eval/models/c2-design.md) changes the setting after a possible first nomination. A public path can agree across rules even when private inclinations differ. The finite comparison uses four bystanders and checks individual path probabilities. L87 concerns equal effective states under a shared transition and readout. It does not certify the C2 Python policies or establish that their private states agree.
 
+[C3](../eval/models/c3-design.md) adds a blinded prediction task. The base cases give M and F identical likelihoods because the two policies only differ after an unrelated lesson. This is a check on the observation model. Low recovery on the probes is a result about the classifier and measurement budget. It provides no general impossibility theorem.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
