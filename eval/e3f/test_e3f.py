@@ -200,3 +200,13 @@ class Decisions(unittest.TestCase):
                 self.assertLessEqual(e["proposed"], e["opportunity"])
                 self.assertLessEqual(e["exposed_i"], e["opportunity"])
                 self.assertLessEqual(e["opportunity"], 2*n)
+
+
+class FollowUp(unittest.TestCase):
+    def test_desire_sources_and_first_accusations(self):
+        from .followup import analyze
+        report = analyze()
+        self.assertEqual(report["early"], dict(pairs=2291, mutual=731, holder=997,
+                                               other=1196, initial=98))
+        self.assertEqual(report["selected"], dict(over_X=576, other_object=22))
+        self.assertEqual(report["no_early_opportunity"], dict(over_X=324, other_object=20))

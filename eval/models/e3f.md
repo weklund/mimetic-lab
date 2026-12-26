@@ -97,7 +97,35 @@ For example, under M with the vote erased, (598 − 35) / 2,826 gives the 19.92-
 
 All tests have 1,413 starts, above the minimum of 40. The mean includes ties. Exclude ties for the inclusive one-sided sign tail under a fair binomial. Require both the observed mean margin and p at most 1/320, using exact integer comparisons before rounding. Each claim needs both contexts. Refuted means the registered requirement failed on this grid.
 
+## Who transmitted the current desire?
+
+This exploratory replay follows each person's desire from initialization. When the desired object changes, record the model copied on that update. A later copy of the same object leaves that source intact. Reacquisition starts a new spell. The source is the immediate transmitter at adoption, even if that person has since left. We do not infer a chain back to the first person ever to want X.
+
+Count eligible M pairs over X before each of the first five updates, once per assignment across both contexts. Repeated observations of a pair can contribute more than once.
+
+| Source of the current desire | Pair-updates | Share |
+| --- | ---: | ---: |
+| Current X holder | 997 | 43.5% |
+| Someone else | 1,196 | 52.2% |
+| Unchanged from initialization | 98 | 4.3% |
+| Total | 2,291 | 100% |
+
+In 731 of the 2,291 pair-updates the holder also named the desirer as a model. This overlaps the three rows. Mutual links can occur under ordinary model choice. M checks the desirer-to-holder link and allows proposals both ways. It gives no extra weight to a reverse link or previous transmitter.
+
+## Where did the first accusation come from?
+
+For the erased-vote M base paths where the X holder became the first exact target, replay until the first ballot naming the holder. With no prior ballot against that person, copying alone cannot introduce the name. Trace the directed proposal against the holder using the old state and the original draws. The two routes are a seeker accusing X's holder and someone accusing that holder in return while the holder seeks a different object.
+
+| Selected X holders | First accused over X | First accused as seeker of another object | Total |
+| --- | ---: | ---: | ---: |
+| All erased M base selections of i | 576 | 22 | 598 |
+| Subset with no eligible X pair at +1 to +5 | 324 | 20 | 344 |
+
+In the subset, 324/344 (94.2%) first drew an accusation over X after +5. The other 20 first drew one over a different object. This identifies how a name entered the ballot among eventual selections. It cannot tell us how often suppressing later proposals would change the winner. That requires a separate intervention. Both tables are exploratory and leave the 16 registered decisions unchanged.
+
 ## Interpretation
+
+Girard's discussion of the master and pupil and of reciprocal imitation in *The Scapegoat* (CBC, 2001) motivates two distinctions. A rival can be the person who originally encouraged imitation, even after the model link changes. Under double mediation the person being copied can in turn imitate the imitator and renew their desire. M uses a current link. It has no special memory of who transmitted a desire and no mechanism that reinforces desire in response to being imitated. Existing accusations can still circulate when a link ends. The observed holding effect is a simulation result. These examples supply no quantitative prediction for it.
 
 The common entry isolates a post-removal rule change. It leaves open how often each rule would generate a crisis from the start. The three rules change competition across all objects, so a lower holding effect can reflect fewer chances to propose as well as different competing votes. A shared object and a current model link cannot show that the desirer copied that object from the holder. Rivalry probabilities and copying are model assumptions. The experiment studies a pathway from G3 through G4 into target selection. It identifies no victim mark, intent or guilt. [G5](../../claims/claims.yaml) remains open.
 
@@ -109,10 +137,11 @@ Use Python 3.12 from the repository root.
 python -m pip install -r eval/e2/requirements.txt
 python -m eval.e3f
 python -m eval.e3f --replay
+python -m eval.e3f.followup
 python -m eval.e3f --case 40 possession_2 15006
 python -m unittest eval.e3f.test_e3f -v
 ```
 
-The [simulator](../e3f/model.py) generated 33,912 paths and 947,790 follow-up updates. The [archive](../e3f/trials.jsonl.gz) includes input states, entry ballots, repairs, plans and path ballots. The [scorer](../e3f/score.py) reconstructs the [ledger](../e3f/outcomes.csv) and [results](../e3f/results.json), including the first five opportunity rounds. [Archive checks](../paired_archive.py) compare the digest and both outputs. Replay regenerates each trajectory. Only `--write` replaces the evidence after replay. See the [tests](../e3f/test_e3f.py).
+The [simulator](../e3f/model.py) generated 33,912 paths and 947,790 follow-up updates. The [archive](../e3f/trials.jsonl.gz) includes input states, entry ballots, repairs, plans and path ballots. The [scorer](../e3f/score.py) reconstructs the [ledger](../e3f/outcomes.csv) and [results](../e3f/results.json), including the first five opportunity rounds. [Archive checks](../paired_archive.py) compare the digest and both outputs. Replay regenerates each trajectory. Only `--write` replaces the evidence after replay. The [follow-up](../e3f/followup.py) replays desire sources and first accusations. See the [tests](../e3f/test_e3f.py).
 
 IDs start at zero. Time zero is the intervention. The ledger names paths by context, assignment, rule and variant. A blank target and hit on a run path indicate a miss. The L columns are fractions before conversion to points. The assignment and rule columns ending in `all` and `x` count eligible pair-updates, `proposals` counts directed X proposals, and `changed` records any early ballot difference for that context. The archive uses -1 for abstention or a vacant slot.

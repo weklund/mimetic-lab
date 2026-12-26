@@ -3329,6 +3329,7 @@ claims:
     formalization_delta: >
       P requires a distinct living holder close in prestige. Swap holdings at fixed bonuses. The number of external desirers may change by one.
       This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
@@ -3373,6 +3374,7 @@ claims:
     formalization_delta: >
       S additionally requires that the holder wants the same object. Swap holdings at fixed bonuses. The number of external desirers may change by one.
       This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
@@ -3417,6 +3419,7 @@ claims:
     formalization_delta: >
       M requires shared desire and a current model link from desirer to holder. It does not establish the origin of desire. Swap holdings at fixed bonuses. The number of external desirers may change by one.
       This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
@@ -3461,6 +3464,7 @@ claims:
     formalization_delta: >
       P requires a distinct living holder close in prestige. Compare with suppressing both proposal directions for X only in those updates.
       This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
@@ -3505,6 +3509,7 @@ claims:
     formalization_delta: >
       S additionally requires that the holder wants the same object. Compare with suppressing both proposal directions for X only in those updates.
       This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
@@ -3549,6 +3554,7 @@ claims:
     formalization_delta: >
       M requires shared desire and a current model link from desirer to holder. It does not establish the origin of desire. Compare with suppressing both proposal directions for X only in those updates.
       This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
@@ -3593,6 +3599,7 @@ claims:
     formalization_delta: >
       P requires a distinct living holder close in prestige. S additionally requires that the holder wants the same object. Subtract the two within-seed holding contrasts. The rule changes for all objects.
       This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
@@ -3637,6 +3644,7 @@ claims:
     formalization_delta: >
       S additionally requires that the holder wants the same object. M requires shared desire and a current model link from desirer to holder. It does not establish the origin of desire. Subtract the two within-seed holding contrasts. The rule changes for all objects.
       This measures a pathway from object rivalry through hostility copying into selection.
+      In this comparison M checks a current one-way model link. Mutual links can occur, but imitation does not reinforce the model’s desire or give the original transmitter continuing priority.
     stands_in_for: G5
     review_flags:
       - "Common entry under possession. All three rules take effect only after removal. Opportunity counts are descriptive."
@@ -3721,3 +3729,4 @@ changelog:
   - "2026-12-25 v0.2.21 review connects L38 to L40 with G3 and G4, narrows the protection reading of L41 and L42, and adds two exploratory tables to eval/models/e3e.md. Verdicts unchanged."
   - "2026-12-25 v0.2.22 registers E3f and L43 to L50 before implementation or trials. All previous claims unchanged."
   - "2026-12-25 v0.2.22 records 1413 E3f starts with 33912 paths. L43, L46, L47 and L50 reproduced. L44, L45, L48 and L49 refuted on the registered grid. Prior claims and contract verdicts unchanged."
+  - "2026-12-25 v0.2.22 review clarifies the scope of M in L43 to L50. Two exploratory replays in eval/models/e3f.md track desire sources and first accusations. Decisions unchanged."

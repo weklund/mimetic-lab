@@ -107,7 +107,7 @@ The L5 deletion bounds concern directed accusations immediately after one person
 
 [E3e](../eval/models/e3e-design.md) takes the same repaired state after one deletion and varies ownership, demand, proposals and local ties. These dynamics and the temporary refusal rule are outside the L5 proof. The [E3e follow-ups](../eval/models/e3e.md#did-either-holder-want-x) describe simulation paths. No theorem here identifies a victim mark or models active defense.
 
-[E3f](../eval/models/e3f-design.md) varies the conditions for rivalry after deletion. Sharing a desire with a current model is an observed condition in a simulation. Sack's fixed-point theorem does not imply that the model becomes a rival or a target.
+[E3f](../eval/models/e3f-design.md) varies the conditions for rivalry after deletion. Sharing a desire with a current model is an observed condition in a simulation. Sack's fixed-point theorem does not imply that the model becomes a rival or a target. The [E3f follow-up](../eval/models/e3f.md#who-transmitted-the-current-desire) reconstructs paths of transmission. A fixed point alone cannot identify that history.
 
 ## Building
 
