@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.9, 2026-12-25. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.10, 2026-12-25. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,9 +24,9 @@ What the lab can establish, claim by claim:
 
 ## Milestones
 
-**Next milestone · [E3b, The Last Accusation](https://github.com/weklund/mimetic-lab/milestone/9)**
+**Next milestone · [E3c, Who Becomes the Next Target?](https://github.com/weklund/mimetic-lab/milestone/10)**
 
-[E3's exploratory comparison](eval/models/e3.md#exploratory-holdout-analysis) motivated [E3b](eval/models/e3b.md). In both linear settings, removal delayed concentration compared with clearing when the competing vote was erased. Keeping it reversed that comparison. The registered interaction passed twice (L24). Spread to other pairs, faster concentration and more exact agreement each fell short in at least one squared setting (L21 to L23).
+[E3b's identity audit](eval/models/e3b.md#exploratory-target-identity-analysis) found different targets at equal agreement rates. [E3c](eval/models/e3c-design.md) redirects the same vote toward two randomly chosen survivors and tests whether the first exact target follows that choice across differences in prestige, degree and prior hostility.
 
 | ID | Question | Done when | Stop rule | Progress and remaining work |
 |---|---|---|---|---|
@@ -41,13 +41,14 @@ What the lab can establish, claim by claim:
 | E2b-speed | How do the two notions of speed change under a shared-desire control? | Score L13 and L14 independently. Publish the 1,600 histories, paired outcomes, controls and replay. | 600 rounds without removal. No retuning. | [Registered design](eval/models/e2b-design.md) and [results](eval/models/e2b.md). L13 passed four of four. L14 failed four of four. Merged in [PR #55](https://github.com/weklund/mimetic-lab/pull/55). |
 | E2c-victim-selection | Who becomes the first unanimous target and how long does agreement last? | Publish L15 to L17 verdicts, histories, branch replays and all 16 comparisons. | No deletion, fixed entry and follow-up windows, no retuning. | [Registration](eval/models/e2c-design.md) and [results](eval/models/e2c.md). L15 passed 4/4. L16 passed 6/8 and L17 passed 2/4. Both required every comparison. Merged in [PR #56](https://github.com/weklund/mimetic-lab/pull/56). |
 | E3-expulsion-peace | Does peace persist after removal? | Publish L18 to L20, all 24 decisions, survivor pairs, recurrence and fraction removed by size. | One registered grid. Separate the immediate deletion effect, keep recognition for E4. | [Registration](eval/models/e3-design.md) and [results](eval/models/e3.md). L18 passed 8/8, L19 passed 0/8 and L20 passed 2/8. Merged in [PR #57](https://github.com/weklund/mimetic-lab/pull/57). |
-| E3b-last-accusation | What changes when the final competing vote survives? | Publish L21 to L24, four matched branches, denominators and all 14 tests. | First trigger only. No replacement starts. | [Registration](eval/models/e3b-design.md) and [results](eval/models/e3b.md). L21 and L22 passed 3/4 each, L23 passed 2/4 and L24 passed 2/2. |
+| E3b-last-accusation | What changes when the final competing vote survives? | Publish L21 to L24, four matched branches, denominators and all 14 tests. | First trigger only. No replacement starts. | [Registration](eval/models/e3b-design.md) and [results](eval/models/e3b.md). L21 and L22 passed 3/4 each, L23 passed 2/4 and L24 passed 2/2. Merged in [PR #58](https://github.com/weklund/mimetic-lab/pull/58). |
+| E3c-next-target | Who becomes the first exact target after redirection? | Publish L25 to L29, coverage and 32 decisions. | One registered grid, no resampling for hits or attribute differences. | [Registration](eval/models/e3c-design.md) on 4,800 starts. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L24 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L29 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4, E3b follows E3, M6 follows E3b, and M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4, E3c follows E3b, M6 follows E3c, and M7 comes last.
 
 ## Process
 
@@ -70,6 +71,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-25 v0.10 registers E3c and L25 to L29 after PR #58.
 - 2026-12-25 v0.9 records 951 eligible E3b triggers, the linear interaction and three failed grid-wide claims. The G claims are unchanged.
 - 2026-12-25 v0.9 puts E3b after PR #57 and registers L21 to L24.
 - 2026-12-25 v0.8 records all 24 E3 decisions and the scope of the relative delay. G6 remains open.
