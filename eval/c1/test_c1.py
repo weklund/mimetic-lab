@@ -113,3 +113,49 @@ class Controls(unittest.TestCase):
         self.assertEqual(verdicts(cases)["L91"], "stated")
         cases["L91b"]["label"] = "shortfall"
         self.assertEqual(verdicts(cases)["L91"], "refuted")
+
+
+class Evidence(unittest.TestCase):
+    def test_structural_dependence(self):
+        # M and the three L91 differences all reduce to the same paired draw.
+        for seed in range(25):
+            for panel in trial(seed)["traces"].values():
+                cells = unpack(panel)
+                row = contrasts([t[2] == "A" for t in cells])
+                for name in ("L91a", "L91b", "L91c"):
+                    self.assertEqual(row[name], row["L88"])
+
+    def test_exact_identity_for_memory(self):
+        from .exact import integrate
+        for settings in GRID.values():
+            rates = integrate(settings)
+            cells = contrasts([rates[c]["name_A"] for c in CELLS])
+            # Integrate only over A and C status and their ties with B.
+            # With loss, cancel the common factor two to give abstention weight six.
+            delta = Q(0)
+            for x in (Q(1, 2), 1, 1, 2):
+                for y in (Q(1, 2), 1, 1, 2):
+                    boosted = settings.obstacle*x
+                    delta += Q(boosted, 6+boosted+y) - Q(x, 6+x+y)
+            self.assertEqual(cells["L88"], (2*Q(str(settings.focus))-1)*delta/16)
+            for name in ("L91a", "L91b", "L91c"):
+                self.assertEqual(cells[name], cells["L88"])
+
+    def test_saved_reference(self):
+        import json
+        from pathlib import Path
+        r = json.loads(Path(__file__).with_name("results.json").read_text())
+        self.assertEqual(r["blocks"], 12000)
+        self.assertEqual(r["joint_observations_per_setting"], 1296000)
+        self.assertEqual(set(r["panels"]), set(GRID))
+        self.assertEqual(r["verdicts"], verdicts(r["panels"]["reference"]))
+        ref = r["reference"]
+        self.assertEqual(sum(ref["reverse"]["counts"].values()), 12000)
+        for cell in ref["cells"]:
+            y = cell["counts"]
+            self.assertEqual(y["name_A"] + y["name_C"] + y["abstain"], 12000)
+            self.assertLessEqual(y["perceive_A"], y["look_A"])
+        for panel in r["panels"].values():
+            self.assertEqual(set(panel), set(MARGINS))
+            for name in ("L91a", "L91b", "L91c"):
+                self.assertEqual(panel[name], panel["L88"])

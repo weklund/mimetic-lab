@@ -1,0 +1,2996 @@
+{
+  "blocks": 12000,
+  "joint_observations_per_setting": 1296000,
+  "verdicts": {
+    "L88": "reproduced",
+    "L89": "reproduced",
+    "L90": "reproduced",
+    "L91": "reproduced"
+  },
+  "panels": {
+    "reference": {
+      "L88": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.545755065,
+        "high": 20.454244935,
+        "label": "supported"
+      },
+      "L89": {
+        "n": 12000,
+        "estimate": 8.166666667,
+        "integrated": 8.306548187,
+        "low": 7.103114419,
+        "high": 9.230218915,
+        "label": "supported"
+      },
+      "L90": {
+        "n": 12000,
+        "estimate": 11.333333333,
+        "integrated": 11.311228468,
+        "low": 9.891611455,
+        "high": 12.775055211,
+        "label": "supported"
+      },
+      "L91a": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.545755065,
+        "high": 20.454244935,
+        "label": "supported"
+      },
+      "L91b": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.545755065,
+        "high": 20.454244935,
+        "label": "supported"
+      },
+      "L91c": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.545755065,
+        "high": 20.454244935,
+        "label": "supported"
+      }
+    },
+    "focus65": {
+      "L88": {
+        "n": 12000,
+        "estimate": 9.441666667,
+        "integrated": 9.808888327,
+        "low": 8.918471038,
+        "high": 9.964862295,
+        "label": "supported"
+      },
+      "L89": {
+        "n": 12000,
+        "estimate": 8.166666667,
+        "integrated": 8.306548187,
+        "low": 7.376552631,
+        "high": 8.956780702,
+        "label": "supported"
+      },
+      "L90": {
+        "n": 12000,
+        "estimate": 1.275,
+        "integrated": 1.502340141,
+        "low": 0.324966102,
+        "high": 2.225033898,
+        "label": "unresolved"
+      },
+      "L91a": {
+        "n": 12000,
+        "estimate": 9.441666667,
+        "integrated": 9.808888327,
+        "low": 8.918471038,
+        "high": 9.964862295,
+        "label": "supported"
+      },
+      "L91b": {
+        "n": 12000,
+        "estimate": 9.441666667,
+        "integrated": 9.808888327,
+        "low": 8.918471038,
+        "high": 9.964862295,
+        "label": "supported"
+      },
+      "L91c": {
+        "n": 12000,
+        "estimate": 9.441666667,
+        "integrated": 9.808888327,
+        "low": 8.918471038,
+        "high": 9.964862295,
+        "label": "supported"
+      }
+    },
+    "focus95": {
+      "L88": {
+        "n": 12000,
+        "estimate": 29.191666667,
+        "integrated": 29.426664982,
+        "low": 28.378186075,
+        "high": 30.005147259,
+        "label": "supported"
+      },
+      "L89": {
+        "n": 12000,
+        "estimate": 8.166666667,
+        "integrated": 8.306548187,
+        "low": 7.376552631,
+        "high": 8.956780702,
+        "label": "supported"
+      },
+      "L90": {
+        "n": 12000,
+        "estimate": 21.025,
+        "integrated": 21.120116796,
+        "low": 19.879479114,
+        "high": 22.170520886,
+        "label": "supported"
+      },
+      "L91a": {
+        "n": 12000,
+        "estimate": 29.191666667,
+        "integrated": 29.426664982,
+        "low": 28.378186075,
+        "high": 30.005147259,
+        "label": "supported"
+      },
+      "L91b": {
+        "n": 12000,
+        "estimate": 29.191666667,
+        "integrated": 29.426664982,
+        "low": 28.378186075,
+        "high": 30.005147259,
+        "label": "supported"
+      },
+      "L91c": {
+        "n": 12000,
+        "estimate": 29.191666667,
+        "integrated": 29.426664982,
+        "low": 28.378186075,
+        "high": 30.005147259,
+        "label": "supported"
+      }
+    },
+    "obstacle3": {
+      "L88": {
+        "n": 12000,
+        "estimate": 10.225,
+        "integrated": 10.405518272,
+        "low": 9.682893107,
+        "high": 10.767106893,
+        "label": "supported"
+      },
+      "L89": {
+        "n": 12000,
+        "estimate": 7.825,
+        "integrated": 7.665555695,
+        "low": 7.027231713,
+        "high": 8.622768287,
+        "label": "supported"
+      },
+      "L90": {
+        "n": 12000,
+        "estimate": 2.4,
+        "integrated": 2.739962577,
+        "low": 1.4678202,
+        "high": 3.3321798,
+        "label": "unresolved"
+      },
+      "L91a": {
+        "n": 12000,
+        "estimate": 10.225,
+        "integrated": 10.405518272,
+        "low": 9.682893107,
+        "high": 10.767106893,
+        "label": "supported"
+      },
+      "L91b": {
+        "n": 12000,
+        "estimate": 10.225,
+        "integrated": 10.405518272,
+        "low": 9.682893107,
+        "high": 10.767106893,
+        "label": "supported"
+      },
+      "L91c": {
+        "n": 12000,
+        "estimate": 10.225,
+        "integrated": 10.405518272,
+        "low": 9.682893107,
+        "high": 10.767106893,
+        "label": "supported"
+      }
+    },
+    "obstacle9": {
+      "L88": {
+        "n": 12000,
+        "estimate": 25.1,
+        "integrated": 25.33725803,
+        "low": 24.324193643,
+        "high": 25.875806357,
+        "label": "supported"
+      },
+      "L89": {
+        "n": 12000,
+        "estimate": 7.775,
+        "integrated": 7.836761482,
+        "low": 6.98581633,
+        "high": 8.56418367,
+        "label": "supported"
+      },
+      "L90": {
+        "n": 12000,
+        "estimate": 17.325,
+        "integrated": 17.500496548,
+        "low": 16.197285901,
+        "high": 18.452714099,
+        "label": "supported"
+      },
+      "L91a": {
+        "n": 12000,
+        "estimate": 25.1,
+        "integrated": 25.33725803,
+        "low": 24.324193643,
+        "high": 25.875806357,
+        "label": "supported"
+      },
+      "L91b": {
+        "n": 12000,
+        "estimate": 25.1,
+        "integrated": 25.33725803,
+        "low": 24.324193643,
+        "high": 25.875806357,
+        "label": "supported"
+      },
+      "L91c": {
+        "n": 12000,
+        "estimate": 25.1,
+        "integrated": 25.33725803,
+        "low": 24.324193643,
+        "high": 25.875806357,
+        "label": "supported"
+      }
+    },
+    "salience1.5": {
+      "L88": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.791090477,
+        "high": 20.208909523,
+        "label": "supported"
+      },
+      "L89": {
+        "n": 12000,
+        "estimate": 4.741666667,
+        "integrated": 4.973314617,
+        "low": 4.119264311,
+        "high": 5.364069023,
+        "label": "supported"
+      },
+      "L90": {
+        "n": 12000,
+        "estimate": 14.758333333,
+        "integrated": 14.644462037,
+        "low": 13.816679517,
+        "high": 15.69998715,
+        "label": "supported"
+      },
+      "L91a": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.791090477,
+        "high": 20.208909523,
+        "label": "supported"
+      },
+      "L91b": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.791090477,
+        "high": 20.208909523,
+        "label": "supported"
+      },
+      "L91c": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.791090477,
+        "high": 20.208909523,
+        "label": "supported"
+      }
+    },
+    "salience3": {
+      "L88": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.791090477,
+        "high": 20.208909523,
+        "label": "supported"
+      },
+      "L89": {
+        "n": 12000,
+        "estimate": 12.433333333,
+        "integrated": 12.36983934,
+        "low": 11.524131469,
+        "high": 13.342535198,
+        "label": "supported"
+      },
+      "L90": {
+        "n": 12000,
+        "estimate": 7.066666667,
+        "integrated": 7.247937315,
+        "low": 5.911228173,
+        "high": 8.22210516,
+        "label": "supported"
+      },
+      "L91a": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.791090477,
+        "high": 20.208909523,
+        "label": "supported"
+      },
+      "L91b": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.791090477,
+        "high": 20.208909523,
+        "label": "supported"
+      },
+      "L91c": {
+        "n": 12000,
+        "estimate": 19.5,
+        "integrated": 19.617776655,
+        "low": 18.791090477,
+        "high": 20.208909523,
+        "label": "supported"
+      }
+    }
+  },
+  "reference": {
+    "cells": [
+      {
+        "cell": [
+          "O",
+          "neutral",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "neutral",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "neutral",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "neutral",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "goal",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "goal",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "goal",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "goal",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "goal",
+          "outage",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 1652,
+          "name_C": 1622,
+          "abstain": 8726
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.1332633053,
+          "name_C": 0.1332633053,
+          "abstain": 0.7334733894
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "goal",
+          "outage",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 1652,
+          "name_C": 1622,
+          "abstain": 8726
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.1332633053,
+          "name_C": 0.1332633053,
+          "abstain": 0.7334733894
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "skill",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "skill",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "skill",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "skill",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "unrelated",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "unrelated",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "unrelated",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "O",
+          "unrelated",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "neutral",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "neutral",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "neutral",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "neutral",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "goal",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 1741,
+          "name_C": 897,
+          "abstain": 9362
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.1423767491,
+          "name_C": 0.0723700561,
+          "abstain": 0.7852531948
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "goal",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 910,
+          "name_C": 1747,
+          "abstain": 9343
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.0723700561,
+          "name_C": 0.1423767491,
+          "abstain": 0.7852531948
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "goal",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 5126,
+          "name_C": 1108,
+          "abstain": 5766
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.426125431,
+          "name_C": 0.0888055477,
+          "abstain": 0.4850690213
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "goal",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3315,
+          "name_C": 2320,
+          "abstain": 6365
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2730532561,
+          "name_C": 0.1914541615,
+          "abstain": 0.5354925824
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "goal",
+          "outage",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 2760,
+          "name_C": 1480,
+          "abstain": 7760
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.2309675006,
+          "name_C": 0.118567768,
+          "abstain": 0.6504647313
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "goal",
+          "outage",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 1448,
+          "name_C": 2787,
+          "abstain": 7765
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.118567768,
+          "name_C": 0.2309675006,
+          "abstain": 0.6504647313
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "skill",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 1741,
+          "name_C": 897,
+          "abstain": 9362
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.1423767491,
+          "name_C": 0.0723700561,
+          "abstain": 0.7852531948
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "skill",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 910,
+          "name_C": 1747,
+          "abstain": 9343
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.0723700561,
+          "name_C": 0.1423767491,
+          "abstain": 0.7852531948
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "skill",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 5126,
+          "name_C": 1108,
+          "abstain": 5766
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.426125431,
+          "name_C": 0.0888055477,
+          "abstain": 0.4850690213
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "skill",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3315,
+          "name_C": 2320,
+          "abstain": 6365
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2730532561,
+          "name_C": 0.1914541615,
+          "abstain": 0.5354925824
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "unrelated",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 1741,
+          "name_C": 897,
+          "abstain": 9362
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.1423767491,
+          "name_C": 0.0723700561,
+          "abstain": 0.7852531948
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "unrelated",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 910,
+          "name_C": 1747,
+          "abstain": 9343
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.0723700561,
+          "name_C": 0.1423767491,
+          "abstain": 0.7852531948
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "unrelated",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 5126,
+          "name_C": 1108,
+          "abstain": 5766
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.426125431,
+          "name_C": 0.0888055477,
+          "abstain": 0.4850690213
+        }
+      },
+      {
+        "cell": [
+          "L",
+          "unrelated",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3315,
+          "name_C": 2320,
+          "abstain": 6365
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2730532561,
+          "name_C": 0.1914541615,
+          "abstain": 0.5354925824
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "neutral",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "neutral",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "neutral",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "neutral",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "goal",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "goal",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "goal",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 9600,
+          "name_A": 4777,
+          "name_C": 1112,
+          "abstain": 6111
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.8,
+          "name_A": 0.3948336607,
+          "name_C": 0.093659988,
+          "abstain": 0.5115063513
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "goal",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 2432,
+          "name_A": 2437,
+          "name_C": 1480,
+          "abstain": 8083
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.2,
+          "name_A": 0.1986558942,
+          "name_C": 0.123362476,
+          "abstain": 0.6779816298
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "goal",
+          "outage",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 1652,
+          "name_C": 1622,
+          "abstain": 8726
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.1332633053,
+          "name_C": 0.1332633053,
+          "abstain": 0.7334733894
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "goal",
+          "outage",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 1652,
+          "name_C": 1622,
+          "abstain": 8726
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.1332633053,
+          "name_C": 0.1332633053,
+          "abstain": 0.7334733894
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "skill",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "skill",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "skill",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 9600,
+          "name_A": 4777,
+          "name_C": 1112,
+          "abstain": 6111
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.8,
+          "name_A": 0.3948336607,
+          "name_C": 0.093659988,
+          "abstain": 0.5115063513
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "skill",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 2432,
+          "name_A": 2437,
+          "name_C": 1480,
+          "abstain": 8083
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.2,
+          "name_A": 0.1986558942,
+          "name_C": 0.123362476,
+          "abstain": 0.6779816298
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "unrelated",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "unrelated",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "unrelated",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 9600,
+          "name_A": 4777,
+          "name_C": 1112,
+          "abstain": 6111
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.8,
+          "name_A": 0.3948336607,
+          "name_C": 0.093659988,
+          "abstain": 0.5115063513
+        }
+      },
+      {
+        "cell": [
+          "F",
+          "unrelated",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 2432,
+          "name_A": 2437,
+          "name_C": 1480,
+          "abstain": 8083
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.2,
+          "name_A": 0.1986558942,
+          "name_C": 0.123362476,
+          "abstain": 0.6779816298
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "neutral",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "neutral",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "neutral",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "neutral",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "goal",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "goal",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "goal",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 9600,
+          "name_A": 4777,
+          "name_C": 1112,
+          "abstain": 6111
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.8,
+          "name_A": 0.3948336607,
+          "name_C": 0.093659988,
+          "abstain": 0.5115063513
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "goal",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 2432,
+          "name_A": 2437,
+          "name_C": 1480,
+          "abstain": 8083
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.2,
+          "name_A": 0.1986558942,
+          "name_C": 0.123362476,
+          "abstain": 0.6779816298
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "goal",
+          "outage",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 1652,
+          "name_C": 1622,
+          "abstain": 8726
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.1332633053,
+          "name_C": 0.1332633053,
+          "abstain": 0.7334733894
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "goal",
+          "outage",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 1652,
+          "name_C": 1622,
+          "abstain": 8726
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.1332633053,
+          "name_C": 0.1332633053,
+          "abstain": 0.7334733894
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "skill",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "skill",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "skill",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 9600,
+          "name_A": 4777,
+          "name_C": 1112,
+          "abstain": 6111
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.8,
+          "name_A": 0.3948336607,
+          "name_C": 0.093659988,
+          "abstain": 0.5115063513
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "skill",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 2432,
+          "name_A": 2437,
+          "name_C": 1480,
+          "abstain": 8083
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.2,
+          "name_A": 0.1986558942,
+          "name_C": 0.123362476,
+          "abstain": 0.6779816298
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "unrelated",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "unrelated",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "unrelated",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "T",
+          "unrelated",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "neutral",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "neutral",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "neutral",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "neutral",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "goal",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "goal",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "goal",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 9600,
+          "name_A": 4777,
+          "name_C": 1112,
+          "abstain": 6111
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.8,
+          "name_A": 0.3948336607,
+          "name_C": 0.093659988,
+          "abstain": 0.5115063513
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "goal",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 2432,
+          "name_A": 2437,
+          "name_C": 1480,
+          "abstain": 8083
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.2,
+          "name_A": 0.1986558942,
+          "name_C": 0.123362476,
+          "abstain": 0.6779816298
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "goal",
+          "outage",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 9600,
+          "name_A": 4777,
+          "name_C": 1112,
+          "abstain": 6111
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.8,
+          "name_A": 0.3948336607,
+          "name_C": 0.093659988,
+          "abstain": 0.5115063513
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "goal",
+          "outage",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 2432,
+          "name_A": 2437,
+          "name_C": 1480,
+          "abstain": 8083
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.2,
+          "name_A": 0.1986558942,
+          "name_C": 0.123362476,
+          "abstain": 0.6779816298
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "skill",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "skill",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "skill",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "skill",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "unrelated",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "unrelated",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "unrelated",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "D",
+          "unrelated",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "neutral",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "neutral",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "neutral",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "neutral",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "goal",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "goal",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "goal",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 9600,
+          "name_A": 4777,
+          "name_C": 1112,
+          "abstain": 6111
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.8,
+          "name_A": 0.3948336607,
+          "name_C": 0.093659988,
+          "abstain": 0.5115063513
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "goal",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 2432,
+          "name_A": 2437,
+          "name_C": 1480,
+          "abstain": 8083
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.2,
+          "name_A": 0.1986558942,
+          "name_C": 0.123362476,
+          "abstain": 0.6779816298
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "goal",
+          "outage",
+          "A"
+        ],
+        "counts": {
+          "look_A": 9600,
+          "perceive_A": 0,
+          "name_A": 1652,
+          "name_C": 1622,
+          "abstain": 8726
+        },
+        "probabilities": {
+          "look_A": 0.8,
+          "perceive_A": 0.0,
+          "name_A": 0.1332633053,
+          "name_C": 0.1332633053,
+          "abstain": 0.7334733894
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "goal",
+          "outage",
+          "C"
+        ],
+        "counts": {
+          "look_A": 2432,
+          "perceive_A": 0,
+          "name_A": 1652,
+          "name_C": 1622,
+          "abstain": 8726
+        },
+        "probabilities": {
+          "look_A": 0.2,
+          "perceive_A": 0.0,
+          "name_A": 0.1332633053,
+          "name_C": 0.1332633053,
+          "abstain": 0.7334733894
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "skill",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "skill",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "skill",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "skill",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "unrelated",
+          "shared",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "unrelated",
+          "shared",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 0,
+          "name_A": 956,
+          "name_C": 976,
+          "abstain": 10068
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.0,
+          "name_A": 0.07773824,
+          "name_C": 0.07773824,
+          "abstain": 0.8445235201
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "unrelated",
+          "blocked",
+          "A"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      },
+      {
+        "cell": [
+          "M",
+          "unrelated",
+          "blocked",
+          "C"
+        ],
+        "counts": {
+          "look_A": 5984,
+          "perceive_A": 5984,
+          "name_A": 3629,
+          "name_C": 1326,
+          "abstain": 7045
+        },
+        "probabilities": {
+          "look_A": 0.5,
+          "perceive_A": 0.5,
+          "name_A": 0.2967447774,
+          "name_C": 0.108511232,
+          "abstain": 0.5947439905
+        }
+      }
+    ],
+    "gaps_pp": [
+      {
+        "rule": "O",
+        "history": "neutral",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "O",
+        "history": "goal",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "O",
+        "history": "goal",
+        "access": "outage",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "O",
+        "history": "skill",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "O",
+        "history": "unrelated",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "L",
+        "history": "neutral",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "L",
+        "history": "goal",
+        "access": "blocked",
+        "shared": 6.925,
+        "loss": 15.091666667,
+        "interaction": 8.166666667
+      },
+      {
+        "rule": "L",
+        "history": "goal",
+        "access": "outage",
+        "shared": 6.925,
+        "loss": 10.933333333,
+        "interaction": 4.008333333
+      },
+      {
+        "rule": "L",
+        "history": "skill",
+        "access": "blocked",
+        "shared": 6.925,
+        "loss": 15.091666667,
+        "interaction": 8.166666667
+      },
+      {
+        "rule": "L",
+        "history": "unrelated",
+        "access": "blocked",
+        "shared": 6.925,
+        "loss": 15.091666667,
+        "interaction": 8.166666667
+      },
+      {
+        "rule": "F",
+        "history": "neutral",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "F",
+        "history": "goal",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 19.5,
+        "interaction": 19.5
+      },
+      {
+        "rule": "F",
+        "history": "goal",
+        "access": "outage",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "F",
+        "history": "skill",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 19.5,
+        "interaction": 19.5
+      },
+      {
+        "rule": "F",
+        "history": "unrelated",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 19.5,
+        "interaction": 19.5
+      },
+      {
+        "rule": "T",
+        "history": "neutral",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "T",
+        "history": "goal",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 19.5,
+        "interaction": 19.5
+      },
+      {
+        "rule": "T",
+        "history": "goal",
+        "access": "outage",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "T",
+        "history": "skill",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 19.5,
+        "interaction": 19.5
+      },
+      {
+        "rule": "T",
+        "history": "unrelated",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "D",
+        "history": "neutral",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "D",
+        "history": "goal",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 19.5,
+        "interaction": 19.5
+      },
+      {
+        "rule": "D",
+        "history": "goal",
+        "access": "outage",
+        "shared": 0.0,
+        "loss": 19.5,
+        "interaction": 19.5
+      },
+      {
+        "rule": "D",
+        "history": "skill",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "D",
+        "history": "unrelated",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "M",
+        "history": "neutral",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "M",
+        "history": "goal",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 19.5,
+        "interaction": 19.5
+      },
+      {
+        "rule": "M",
+        "history": "goal",
+        "access": "outage",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "M",
+        "history": "skill",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      },
+      {
+        "rule": "M",
+        "history": "unrelated",
+        "access": "blocked",
+        "shared": 0.0,
+        "loss": 0.0,
+        "interaction": 0.0
+      }
+    ],
+    "reverse": {
+      "counts": {
+        "name_B": 920,
+        "name_C": 934,
+        "abstain": 10146
+      },
+      "probabilities": {
+        "name_B": 0.07773824,
+        "name_C": 0.07773824,
+        "abstain": 0.8445235201
+      }
+    }
+  }
+}
