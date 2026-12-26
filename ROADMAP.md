@@ -49,7 +49,7 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [design](eval/models/c3e-design.md) varies how many positions are visible and their combined weight separately. Seeing the newest four provides a recency comparison. Clipping checks whether the same maximum pressure can yield different outcomes.
 
-[Results](eval/models/c3e.md) reproduce the C3d gap at 42.06 points. Switching from the newest four to random sampling at weight four contributes −2.59 points. Averaging over both orders, increasing weight contributes +43.55 points and broader visibility +1.10. This allocation depends on the chosen panels and pressure rules. The five-point visibility band remains unresolved at weight eleven.
+[Results](eval/models/c3e.md) reproduce the C3d gap at 42.06 points. Switching from the newest four to random sampling at weight four contributes −2.59 points. Averaging over both orders, increasing weight contributes +43.55 points and broader visibility +1.10. This allocation depends on the chosen panels and pressure rules. The weight multiplier is fixed within each run. Only the standing positions evolve. Seeing everyone also removes sampling noise. The five-point visibility band remains unresolved at weight eleven.
 
 At weight seven the newest four raised unanimity by 11.94 points over a uniform sample of four. The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is how much comes from seeing the newest vote quickly and how much comes from retaining the same people across visits.
 

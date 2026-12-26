@@ -7127,7 +7127,7 @@ claims:
     counterexample: >
       Any required upper endpoint is below its minimum.
     formalization_delta: >
-      Use both orders of changing the two factors, giving each equal weight. The signed visibility component may cancel across weights. This attribution concerns the chosen factorial grid.
+      Weight is fixed per run. The net support changes. Average both orders of changing visibility and weight. The visibility component includes removal of sampling noise and can cancel across weights. This attribution concerns the chosen grid.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
@@ -7159,7 +7159,7 @@ claims:
     counterexample: >
       Any required interval is wholly above or wholly below the band.
     formalization_delta: >
-      The maximum lead is fixed within weight. A sample is noisier. Similar pooled rates can mask differences within a rule, at the floor or near saturation.
+      At fixed weight all positions and the sample match the expected signed lead on each roster. Showing all removes sampling variance. Similar pooled rates can mask differences within a rule, at the floor or near saturation.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
@@ -7191,7 +7191,7 @@ claims:
     counterexample: >
       Any required upper endpoint is below its minimum.
     formalization_delta: >
-      A middle weight probes a region where neither floor nor ceiling is imposed. It changes the distribution of observed leads.
+      At intermediate weight, broader visibility removes sampling noise. Even at the same expected signed lead this can change mean pressure under nonlinear responses.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
@@ -7223,7 +7223,7 @@ claims:
     counterexample: >
       Any required interval is wholly above or wholly below the band.
     formalization_delta: >
-      An interaction at intermediate weights or within a single rule is outside this endpoint comparison.
+      The endpoint interaction combines changes in breadth and sampling variance. It leaves intermediate weights and individual responses open.
     stands_in_for: G4
     review_flags:
       - "Synthetic comparison. The intervals cover Monte Carlo error under the specified process."
@@ -7498,3 +7498,4 @@ changelog:
   - "2026-12-26 clarifies visibility, available pressure, revision and the lab definition of failed recruitment after C3d review. Registered decisions unchanged."
   - "2026-12-26 v0.2.32 registers C3e and L141 through L152 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.32 reports C3e. L141 to L144, L147 and L149 to L151 reproduced. L146 and L148 refuted. L145 and L152 stay stated. All earlier claims unchanged."
+  - "2026-12-26 clarifies the fixed multiplier, accumulating net support, conditional survival and sampling variance after C3e review. No change to registered decisions."
