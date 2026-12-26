@@ -116,6 +116,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E3g. The Original Model and Double Mediation](e3g.md) Compare the current model with the immediate transmitter of a desire, memory of a rival and feedback on imitation. The [registration](e3g-design.md) also varies the window for rivalry over X. None of L51 to L65 cleared the two-context requirement. L51 to L62 cleared the thresholds with the vote erased. The feedback mechanism combines reciprocal attention and retention. The full double bind remains outside this experiment.
 
+[E3h. When the Object Disappears](e3h.md) Compare object-dependent rivalry, enduring rivalry, retaliation and a rule under which a teacher can sanction a pupil for copying successfully. The [registration](e3h-design.md) distinguishes a change of target from a gain or loss of agreement. After withdrawal, adding sanctions to the same invitations changed the first target in 61.61% of trials with the vote erased and 0.07% with it kept. L68, L70, L77, L78 and L80 passed. Prestige as threat and the sanctions are imposed.
+
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 
 ## 8. Differential predictions
@@ -159,6 +161,7 @@ E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests 
 
 ## Change log
 
+- 2026-12-26 links E3h and the registered victim switching comparisons.
 - 2026-12-25 links E3g and the registered mechanism and timing comparisons.
 - 2026-12-25 links E3f and its paired comparisons of three rivalry rules.
 - 2026-12-25 links E3e and its paired tests of possession, rivalry and vulnerability.

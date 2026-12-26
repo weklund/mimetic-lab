@@ -1,0 +1,1072 @@
+{
+  "trials": 3200,
+  "coverage": {
+    "miss": 6,
+    "exact": 987,
+    "abstention": 775,
+    "accusation": 1432
+  },
+  "selection": {
+    "no_X": 20,
+    "no_Y": 0,
+    "no_c": 0,
+    "usable": 1412
+  },
+  "paths": 31064,
+  "updates": 842530,
+  "branches": {
+    "keep_retain_A": {
+      "paths": 1412,
+      "hits": 1410,
+      "miss": 2,
+      "holder": 2,
+      "capped": 8902,
+      "counts": {
+        "ordinary": 724,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 294,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "keep_retain_B": {
+      "paths": 1412,
+      "hits": 1410,
+      "miss": 2,
+      "holder": 2,
+      "capped": 8902,
+      "counts": {
+        "ordinary": 724,
+        "historical": 106,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 294,
+        "historical": 26,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "keep_retain_C": {
+      "paths": 1412,
+      "hits": 1371,
+      "miss": 41,
+      "holder": 1,
+      "capped": 29725,
+      "counts": {
+        "ordinary": 2753,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 501025,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 572,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 1412,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "keep_retain_D": {
+      "paths": 1412,
+      "hits": 1408,
+      "miss": 4,
+      "holder": 1,
+      "capped": 10461,
+      "counts": {
+        "ordinary": 890,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 18883,
+        "threat": 5166,
+        "sanction": 2222
+      },
+      "active": {
+        "ordinary": 352,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 1364,
+        "threat": 1258,
+        "sanction": 929
+      }
+    },
+    "keep_retain_I": {
+      "paths": 1412,
+      "hits": 1410,
+      "miss": 2,
+      "holder": 2,
+      "capped": 8953,
+      "counts": {
+        "ordinary": 775,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 16883,
+        "threat": 4608,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 315,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 1364,
+        "threat": 1258,
+        "sanction": 0
+      }
+    },
+    "keep_withdraw_A": {
+      "paths": 1412,
+      "hits": 1409,
+      "miss": 3,
+      "holder": 1,
+      "capped": 8971,
+      "counts": {
+        "ordinary": 544,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 276,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "keep_withdraw_B": {
+      "paths": 1412,
+      "hits": 1410,
+      "miss": 2,
+      "holder": 2,
+      "capped": 8907,
+      "counts": {
+        "ordinary": 544,
+        "historical": 182,
+        "x_after": 107,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 276,
+        "historical": 52,
+        "x_after": 36,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "keep_withdraw_C": {
+      "paths": 1412,
+      "hits": 1371,
+      "miss": 41,
+      "holder": 1,
+      "capped": 29699,
+      "counts": {
+        "ordinary": 1371,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 500502,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 427,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 1412,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "keep_withdraw_D": {
+      "paths": 1412,
+      "hits": 1408,
+      "miss": 4,
+      "holder": 1,
+      "capped": 10461,
+      "counts": {
+        "ordinary": 688,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 17501,
+        "threat": 4784,
+        "sanction": 2049
+      },
+      "active": {
+        "ordinary": 327,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 1363,
+        "threat": 1251,
+        "sanction": 919
+      }
+    },
+    "keep_withdraw_I": {
+      "paths": 1412,
+      "hits": 1409,
+      "miss": 3,
+      "holder": 1,
+      "capped": 9022,
+      "counts": {
+        "ordinary": 611,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 16027,
+        "threat": 4374,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 300,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 1363,
+        "threat": 1251,
+        "sanction": 0
+      }
+    },
+    "keep_withdraw_K": {
+      "paths": 1412,
+      "hits": 1409,
+      "miss": 3,
+      "holder": 1,
+      "capped": 8971,
+      "counts": {
+        "ordinary": 544,
+        "historical": 75,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 276,
+        "historical": 17,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "erase_retain_A": {
+      "paths": 1412,
+      "hits": 1203,
+      "miss": 209,
+      "holder": 309,
+      "capped": 61079,
+      "counts": {
+        "ordinary": 3267,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 1249,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "erase_retain_B": {
+      "paths": 1412,
+      "hits": 1203,
+      "miss": 209,
+      "holder": 309,
+      "capped": 61181,
+      "counts": {
+        "ordinary": 3278,
+        "historical": 411,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 1249,
+        "historical": 110,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "erase_retain_C": {
+      "paths": 1412,
+      "hits": 1181,
+      "miss": 231,
+      "holder": 302,
+      "capped": 65971,
+      "counts": {
+        "ordinary": 3984,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 226694,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 1249,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 1242,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "erase_retain_D": {
+      "paths": 1412,
+      "hits": 1398,
+      "miss": 14,
+      "holder": 133,
+      "capped": 24973,
+      "counts": {
+        "ordinary": 2266,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 35174,
+        "threat": 9642,
+        "sanction": 4526
+      },
+      "active": {
+        "ordinary": 639,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 1373,
+        "threat": 1359,
+        "sanction": 1286
+      }
+    },
+    "erase_retain_I": {
+      "paths": 1412,
+      "hits": 1305,
+      "miss": 107,
+      "holder": 319,
+      "capped": 52107,
+      "counts": {
+        "ordinary": 3498,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 59968,
+        "threat": 16463,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 1339,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 1373,
+        "threat": 1359,
+        "sanction": 0
+      }
+    },
+    "erase_withdraw_A": {
+      "paths": 1412,
+      "hits": 874,
+      "miss": 538,
+      "holder": 81,
+      "capped": 84706,
+      "counts": {
+        "ordinary": 2050,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 915,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "erase_withdraw_B": {
+      "paths": 1412,
+      "hits": 876,
+      "miss": 536,
+      "holder": 82,
+      "capped": 84744,
+      "counts": {
+        "ordinary": 2049,
+        "historical": 447,
+        "x_after": 149,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 915,
+        "historical": 137,
+        "x_after": 61,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "erase_withdraw_C": {
+      "paths": 1412,
+      "hits": 854,
+      "miss": 558,
+      "holder": 78,
+      "capped": 88128,
+      "counts": {
+        "ordinary": 2349,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 156384,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 915,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 906,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    },
+    "erase_withdraw_D": {
+      "paths": 1412,
+      "hits": 1350,
+      "miss": 62,
+      "holder": 106,
+      "capped": 28471,
+      "counts": {
+        "ordinary": 1460,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 30094,
+        "threat": 8406,
+        "sanction": 3982
+      },
+      "active": {
+        "ordinary": 498,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 1369,
+        "threat": 1349,
+        "sanction": 1276
+      }
+    },
+    "erase_withdraw_I": {
+      "paths": 1412,
+      "hits": 1163,
+      "miss": 249,
+      "holder": 96,
+      "capped": 66833,
+      "counts": {
+        "ordinary": 2971,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 54245,
+        "threat": 15232,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 1207,
+        "historical": 0,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 1369,
+        "threat": 1349,
+        "sanction": 0
+      }
+    },
+    "erase_withdraw_K": {
+      "paths": 1412,
+      "hits": 875,
+      "miss": 537,
+      "holder": 81,
+      "capped": 84720,
+      "counts": {
+        "ordinary": 2052,
+        "historical": 300,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      },
+      "active": {
+        "ordinary": 915,
+        "historical": 82,
+        "x_after": 0,
+        "retaliation": 0,
+        "invitation": 0,
+        "threat": 0,
+        "sanction": 0
+      }
+    }
+  },
+  "pairs": {
+    "keep_retain_AB": {
+      "same": 1410,
+      "switch": 0,
+      "lost": 0,
+      "gained": 0,
+      "neither": 2,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_retain_AC": {
+      "same": 1257,
+      "switch": 112,
+      "lost": 41,
+      "gained": 2,
+      "neither": 0,
+      "fraction": 0.07932011331444759,
+      "conditional": 0.08181154127100074
+    },
+    "keep_retain_AD": {
+      "same": 1407,
+      "switch": 1,
+      "lost": 2,
+      "gained": 0,
+      "neither": 2,
+      "fraction": 0.000708215297450425,
+      "conditional": 0.0007102272727272727
+    },
+    "keep_retain_AI": {
+      "same": 1410,
+      "switch": 0,
+      "lost": 0,
+      "gained": 0,
+      "neither": 2,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_retain_ID": {
+      "same": 1407,
+      "switch": 1,
+      "lost": 2,
+      "gained": 0,
+      "neither": 2,
+      "fraction": 0.000708215297450425,
+      "conditional": 0.0007102272727272727
+    },
+    "keep_withdraw_AB": {
+      "same": 1409,
+      "switch": 0,
+      "lost": 0,
+      "gained": 1,
+      "neither": 2,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_withdraw_AC": {
+      "same": 1257,
+      "switch": 112,
+      "lost": 40,
+      "gained": 2,
+      "neither": 1,
+      "fraction": 0.07932011331444759,
+      "conditional": 0.08181154127100074
+    },
+    "keep_withdraw_AD": {
+      "same": 1407,
+      "switch": 1,
+      "lost": 1,
+      "gained": 0,
+      "neither": 3,
+      "fraction": 0.000708215297450425,
+      "conditional": 0.0007102272727272727
+    },
+    "keep_withdraw_AI": {
+      "same": 1409,
+      "switch": 0,
+      "lost": 0,
+      "gained": 0,
+      "neither": 3,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_withdraw_ID": {
+      "same": 1407,
+      "switch": 1,
+      "lost": 1,
+      "gained": 0,
+      "neither": 3,
+      "fraction": 0.000708215297450425,
+      "conditional": 0.0007102272727272727
+    },
+    "keep_withdraw_KB": {
+      "same": 1409,
+      "switch": 0,
+      "lost": 0,
+      "gained": 1,
+      "neither": 2,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_loss_A": {
+      "same": 1409,
+      "switch": 0,
+      "lost": 1,
+      "gained": 0,
+      "neither": 2,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_loss_B": {
+      "same": 1410,
+      "switch": 0,
+      "lost": 0,
+      "gained": 0,
+      "neither": 2,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_loss_C": {
+      "same": 1371,
+      "switch": 0,
+      "lost": 0,
+      "gained": 0,
+      "neither": 41,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_loss_D": {
+      "same": 1408,
+      "switch": 0,
+      "lost": 0,
+      "gained": 0,
+      "neither": 4,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "keep_loss_I": {
+      "same": 1409,
+      "switch": 0,
+      "lost": 1,
+      "gained": 0,
+      "neither": 2,
+      "fraction": 0.0,
+      "conditional": 0.0
+    },
+    "erase_retain_AB": {
+      "same": 1202,
+      "switch": 1,
+      "lost": 0,
+      "gained": 0,
+      "neither": 209,
+      "fraction": 0.000708215297450425,
+      "conditional": 0.0008312551953449709
+    },
+    "erase_retain_AC": {
+      "same": 1164,
+      "switch": 12,
+      "lost": 27,
+      "gained": 5,
+      "neither": 204,
+      "fraction": 0.0084985835694051,
+      "conditional": 0.01020408163265306
+    },
+    "erase_retain_AD": {
+      "same": 312,
+      "switch": 881,
+      "lost": 10,
+      "gained": 205,
+      "neither": 4,
+      "fraction": 0.6239376770538244,
+      "conditional": 0.7384744341994971
+    },
+    "erase_retain_AI": {
+      "same": 758,
+      "switch": 392,
+      "lost": 53,
+      "gained": 155,
+      "neither": 54,
+      "fraction": 0.2776203966005666,
+      "conditional": 0.3408695652173913
+    },
+    "erase_retain_ID": {
+      "same": 344,
+      "switch": 951,
+      "lost": 10,
+      "gained": 103,
+      "neither": 4,
+      "fraction": 0.6735127478753541,
+      "conditional": 0.7343629343629343
+    },
+    "erase_withdraw_AB": {
+      "same": 873,
+      "switch": 1,
+      "lost": 0,
+      "gained": 2,
+      "neither": 536,
+      "fraction": 0.000708215297450425,
+      "conditional": 0.0011441647597254005
+    },
+    "erase_withdraw_AC": {
+      "same": 844,
+      "switch": 8,
+      "lost": 22,
+      "gained": 2,
+      "neither": 536,
+      "fraction": 0.0056657223796034,
+      "conditional": 0.009389671361502348
+    },
+    "erase_withdraw_AD": {
+      "same": 248,
+      "switch": 618,
+      "lost": 8,
+      "gained": 484,
+      "neither": 54,
+      "fraction": 0.4376770538243626,
+      "conditional": 0.7136258660508084
+    },
+    "erase_withdraw_AI": {
+      "same": 556,
+      "switch": 284,
+      "lost": 34,
+      "gained": 323,
+      "neither": 215,
+      "fraction": 0.20113314447592068,
+      "conditional": 0.3380952380952381
+    },
+    "erase_withdraw_ID": {
+      "same": 282,
+      "switch": 870,
+      "lost": 11,
+      "gained": 198,
+      "neither": 51,
+      "fraction": 0.6161473087818697,
+      "conditional": 0.7552083333333334
+    },
+    "erase_withdraw_KB": {
+      "same": 874,
+      "switch": 1,
+      "lost": 0,
+      "gained": 1,
+      "neither": 536,
+      "fraction": 0.000708215297450425,
+      "conditional": 0.001142857142857143
+    },
+    "erase_loss_A": {
+      "same": 752,
+      "switch": 118,
+      "lost": 333,
+      "gained": 4,
+      "neither": 205,
+      "fraction": 0.08356940509915015,
+      "conditional": 0.135632183908046
+    },
+    "erase_loss_B": {
+      "same": 754,
+      "switch": 118,
+      "lost": 331,
+      "gained": 4,
+      "neither": 205,
+      "fraction": 0.08356940509915015,
+      "conditional": 0.1353211009174312
+    },
+    "erase_loss_C": {
+      "same": 742,
+      "switch": 106,
+      "lost": 333,
+      "gained": 6,
+      "neither": 225,
+      "fraction": 0.07507082152974505,
+      "conditional": 0.125
+    },
+    "erase_loss_D": {
+      "same": 1243,
+      "switch": 107,
+      "lost": 48,
+      "gained": 0,
+      "neither": 14,
+      "fraction": 0.07577903682719547,
+      "conditional": 0.07925925925925927
+    },
+    "erase_loss_I": {
+      "same": 824,
+      "switch": 301,
+      "lost": 180,
+      "gained": 38,
+      "neither": 69,
+      "fraction": 0.2131728045325779,
+      "conditional": 0.26755555555555555
+    }
+  },
+  "checks": [
+    {
+      "claim": "L66",
+      "test": "switch",
+      "observations": 1412,
+      "positive": 1,
+      "zero": 1411,
+      "negative": 0,
+      "effect": 0.0708215297450425,
+      "threshold": 5,
+      "p": "1.000000000",
+      "passed": false
+    },
+    {
+      "claim": "L67",
+      "test": "switch",
+      "observations": 1412,
+      "positive": 8,
+      "zero": 1404,
+      "negative": 0,
+      "effect": 0.56657223796034,
+      "threshold": 5,
+      "p": "1.000000000",
+      "passed": false
+    },
+    {
+      "claim": "L68",
+      "test": "switch",
+      "observations": 1412,
+      "positive": 618,
+      "zero": 794,
+      "negative": 0,
+      "effect": 43.76770538243626,
+      "threshold": 5,
+      "p": "8.221192182e-404",
+      "passed": true
+    },
+    {
+      "claim": "L69",
+      "test": "switch",
+      "observations": 1412,
+      "positive": 0,
+      "zero": 1412,
+      "negative": 0,
+      "effect": 0.0,
+      "threshold": 5,
+      "p": "1",
+      "passed": false
+    },
+    {
+      "claim": "L70",
+      "test": "switch",
+      "observations": 1412,
+      "positive": 112,
+      "zero": 1300,
+      "negative": 0,
+      "effect": 7.932011331444759,
+      "threshold": 5,
+      "p": "0.000001746514906",
+      "passed": true
+    },
+    {
+      "claim": "L71",
+      "test": "switch",
+      "observations": 1412,
+      "positive": 1,
+      "zero": 1411,
+      "negative": 0,
+      "effect": 0.0708215297450425,
+      "threshold": 5,
+      "p": "1.000000000",
+      "passed": false
+    },
+    {
+      "claim": "L72",
+      "test": "sign",
+      "observations": 1412,
+      "positive": 1,
+      "zero": 1411,
+      "negative": 0,
+      "effect": 0.0708215297450425,
+      "threshold": 2,
+      "p": "0.5",
+      "passed": false
+    },
+    {
+      "claim": "L73",
+      "test": "sign",
+      "observations": 1412,
+      "positive": 3,
+      "zero": 1409,
+      "negative": 0,
+      "effect": 0.21246458923512748,
+      "threshold": 2,
+      "p": "0.125",
+      "passed": false
+    },
+    {
+      "claim": "L74",
+      "test": "sign",
+      "observations": 1412,
+      "positive": 31,
+      "zero": 1325,
+      "negative": 56,
+      "effect": -1.7705382436260624,
+      "threshold": 2,
+      "p": "0.9974932005",
+      "passed": false
+    },
+    {
+      "claim": "L75",
+      "test": "sign",
+      "observations": 1412,
+      "positive": 5,
+      "zero": 1392,
+      "negative": 15,
+      "effect": -0.026912181303116147,
+      "threshold": 2,
+      "p": "0.9940910339",
+      "passed": false
+    },
+    {
+      "claim": "L76",
+      "test": "sign",
+      "observations": 1412,
+      "positive": 50,
+      "zero": 961,
+      "negative": 401,
+      "effect": -2.423512747875354,
+      "threshold": 2,
+      "p": "1.000000000",
+      "passed": false
+    },
+    {
+      "claim": "L77",
+      "test": "sign",
+      "observations": 1412,
+      "positive": 1008,
+      "zero": 255,
+      "negative": 149,
+      "effect": 39.82648725212464,
+      "threshold": 2,
+      "p": "2.019852007e-157",
+      "passed": true
+    },
+    {
+      "claim": "L78",
+      "test": "switch",
+      "observations": 1412,
+      "positive": 870,
+      "zero": 542,
+      "negative": 0,
+      "effect": 61.61473087818697,
+      "threshold": 5,
+      "p": "5.505189155e-738",
+      "passed": true
+    },
+    {
+      "claim": "L79",
+      "test": "switch",
+      "observations": 1412,
+      "positive": 1,
+      "zero": 1411,
+      "negative": 0,
+      "effect": 0.0708215297450425,
+      "threshold": 1,
+      "p": "0.9999993131",
+      "passed": false
+    },
+    {
+      "claim": "L80",
+      "test": "sign",
+      "observations": 1412,
+      "positive": 230,
+      "zero": 1180,
+      "negative": 2,
+      "effect": 16.14730878186969,
+      "threshold": 5,
+      "p": "3.916255197e-66",
+      "passed": true
+    },
+    {
+      "claim": "L81",
+      "test": "sign",
+      "observations": 1412,
+      "positive": 1,
+      "zero": 1411,
+      "negative": 0,
+      "effect": 0.0708215297450425,
+      "threshold": 2,
+      "p": "0.5",
+      "passed": false
+    }
+  ],
+  "verdicts": {
+    "L66": "refuted",
+    "L67": "refuted",
+    "L68": "reproduced",
+    "L69": "refuted",
+    "L70": "reproduced",
+    "L71": "refuted",
+    "L72": "refuted",
+    "L73": "refuted",
+    "L74": "refuted",
+    "L75": "refuted",
+    "L76": "refuted",
+    "L77": "reproduced",
+    "L78": "reproduced",
+    "L79": "refuted",
+    "L80": "reproduced",
+    "L81": "refuted"
+  },
+  "jsonl_sha256": "abe356e7d024d89db7ea7bfdbd6ed42fe5af30225a1373f88e8c501b7dda8f32"
+}
