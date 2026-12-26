@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.25 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.26 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -185,6 +185,14 @@ milestones:
       Check the independent engine against the reference, score all six
       replication cells and publish the robustness map, uncertainty,
       coverage and replay. Success does not require a positive result.
+  C1-model-obstacle:
+    target: L88
+    needs: [L87, L88, L89, L90, L91]
+    next: [G1, G2, G3]
+    done_when: >
+      Prove the negative control, test six registered contrasts across six rules,
+      report counterfactuals and sensitivities, and verify every block by replay.
+      No positive finding is required. The wider comparison in issue 66 stays open.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -5220,6 +5228,155 @@ claims:
       - "264 switches in 447 starts, 59.06 percent (52.83 to 65.01). Two losses and 65 gains are separate. Fixed and combined were sparse."
     status: reproduced
 
+  - id: L87
+    title: Provenance and the negative control
+    priority: P0
+    milestone: C1-model-obstacle
+    kind: theorem
+    statement: >
+      Equal effective states and a common draw stream imply identical effective states and ballots at every time under source-blind dynamics and readout. Hence the paired source by access interaction vanishes.
+    source:
+      - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+    assumptions:
+      - "An arbitrary discrete schedule encoded by shared draws. Require a Lean proof including the zero interaction and an axiom guard."
+    depends_on:
+      - claim: G1
+        origin: girard
+        role: setup
+        note: "Motivation only. The origin of a desire is assigned."
+      - assumption: paired-histories
+        origin: modeling-convenience
+        role: setup
+        note: "Match effective starting conditions and subsequent draws within each source comparison."
+    counterexample: >
+      A source-blind transition and readout satisfying these premises with unequal observed ballots at some step.
+    formalization_delta: >
+      The effective state must retain every input the dynamics and ballot use. The theorem does not require equal hidden records. It gives no guarantee for a rule that reads source history.
+    stands_in_for: G1
+    review_flags:
+      - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
+    status: stated
+
+  - id: L88
+    title: Nomination when the model blocks access
+    priority: P0
+    milestone: C1-model-obstacle
+    kind: model
+    statement: >
+      With M on the goal histories, the source gap in private nominations of A is at least five percentage points larger under blocked than shared access.
+    source:
+      - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+    assumptions:
+      - "Synchronous first private choices before visibility. Seeds 40000 through 51999, all 12000 paired blocks, abstentions included. Six adjusted intervals. Zero variance or an interval crossing the margin leaves the cell unresolved."
+      - "At least five points for the M goal interaction."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: setup
+        note: "Motivation only. The origin of a desire is assigned."
+      - assumption: paired-histories
+        origin: modeling-convenience
+        role: setup
+        note: "Match effective starting conditions and subsequent draws within each source comparison."
+    counterexample: >
+      The adjusted upper bound falls below five points.
+    formalization_delta: >
+      Transmission of a desire determines attention by assumption. The effect on nominations follows from attention, perception and choice. No crowd is observed.
+    stands_in_for: G3
+    review_flags:
+      - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
+    status: stated
+
+  - id: L89
+    title: Salience without a joint term
+    priority: P0
+    milestone: C1-model-obstacle
+    kind: model
+    statement: >
+      L produces a goal interaction of at least two percentage points despite separable source and obstacle multipliers on odds against abstention conditional on the look.
+    source:
+      - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+    assumptions:
+      - "Synchronous first private choices before visibility. Seeds 40000 through 51999, all 12000 paired blocks, abstentions included. Six adjusted intervals. Zero variance or an interval crossing the margin leaves the cell unresolved."
+      - "At least two points for the L goal interaction."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: setup
+        note: "Motivation only. The origin of a desire is assigned."
+      - assumption: paired-histories
+        origin: modeling-convenience
+        role: setup
+        note: "Match effective starting conditions and subsequent draws within each source comparison."
+    counterexample: >
+      The adjusted upper bound falls below two points.
+    formalization_delta: >
+      A generic guide multiplier competes with source-specific attention. Normalization can change differences on the probability scale.
+    stands_in_for: G3
+    review_flags:
+      - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
+    status: stated
+
+  - id: L90
+    title: Excess over simple salience
+    priority: P0
+    milestone: C1-model-obstacle
+    kind: model
+    statement: >
+      On goal histories the interaction for M exceeds that for L by at least two percentage points.
+    source:
+      - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+    assumptions:
+      - "Synchronous first private choices before visibility. Seeds 40000 through 51999, all 12000 paired blocks, abstentions included. Six adjusted intervals. Zero variance or an interval crossing the margin leaves the cell unresolved."
+      - "At least two points for the paired M minus L goal interactions."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: setup
+        note: "Motivation only. The origin of a desire is assigned."
+      - assumption: paired-histories
+        origin: modeling-convenience
+        role: setup
+        note: "Match effective starting conditions and subsequent draws within each source comparison."
+    counterexample: >
+      The adjusted upper bound falls below two points.
+    formalization_delta: >
+      A difference in a single effect compares these parameter settings only. It does not rank the theories or rule out nonlinear alternatives.
+    stands_in_for: G3
+    review_flags:
+      - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
+    status: stated
+
+  - id: L91
+    title: Can the diagnostic histories separate attention rules?
+    priority: P0
+    milestone: C1-model-obstacle
+    kind: model
+    statement: >
+      Each diagnostic interaction difference reaches five percentage points. Compare F minus T for unrelated mentorship, T minus M for skill and D minus M for goal under outage versus shared access.
+    source:
+      - "Preregistration eval/models/c1-design.md. Lab proposal in issue 66 following E3f and R1."
+    assumptions:
+      - "Synchronous first private choices before visibility. Seeds 40000 through 51999, all 12000 paired blocks, abstentions included. Six adjusted intervals. Zero variance or an interval crossing the margin leaves the cell unresolved."
+      - "Require all three lower bounds to reach five points. One shortfall suffices to refute the conjunction."
+    depends_on:
+      - claim: G3
+        origin: girard
+        role: setup
+        note: "Motivation only. The origin of a desire is assigned."
+      - assumption: paired-histories
+        origin: modeling-convenience
+        role: setup
+        note: "Match effective starting conditions and subsequent draws within each source comparison."
+    counterexample: >
+      At least one adjusted upper bound falls below five points.
+    formalization_delta: >
+      F, T, D and M coincide by construction on the main histories. These contrasts probe specific restrictions on memory and attribution. Other accounts can match them.
+    stands_in_for: G3
+    review_flags:
+      - "C1 is a conditional model comparison. Keep the theoretical and behavioral questions in issues 66 to 68 open."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -5308,3 +5465,4 @@ changelog:
   - "2026-12-26 v0.2.25 registers R1 and L82 to L86 before implementation and trials. Earlier claims unchanged."
   - "2026-12-26 v0.2.25 reports R1. L82, L83, L84 and L86 reproduced. L85 stays stated. No G claim changes."
   - "2026-12-26 clarifies L83 and L85 and records three exploratory follow-ups. All registered decisions stand."
+  - "2026-12-26 v0.2.26 registers C1 and L87 to L91 before implementation or trials. All earlier claims stand."
