@@ -3054,6 +3054,7 @@ claims:
       Require this margin and the direction test in both contexts.
     source:
       - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
@@ -3075,7 +3076,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
-    status: stated
+      - "Kept +0.0911 and erased +0.2004 percentage points over 1372 starts per context. An undesired holding with its bonus had gains below one point. Both effect and direction criteria failed in both contexts."
+    status: refuted
 
   - id: L38
     title: Possession of the sought object
@@ -3087,6 +3089,7 @@ claims:
       Require this margin and the direction test in both contexts.
     source:
       - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
@@ -3108,7 +3111,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
-    status: stated
+      - "Kept +11.8805 and erased +30.8309 percentage points over 1372 starts per context. Selection followed the sought holding at fixed bonuses. Whether either holder wants X can also affect the number of external desirers."
+    status: reproduced
 
   - id: L39
     title: Redirected desire
@@ -3120,6 +3124,7 @@ claims:
       Require this margin and the direction test in both contexts.
     source:
       - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
@@ -3141,7 +3146,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
-    status: stated
+      - "Kept +9.8397 and erased +28.1341 percentage points over 1372 starts per context. The remaining advantage after the demand split was 2.04 and 2.70 points respectively."
+    status: reproduced
 
   - id: L40
     title: Early rivalry
@@ -3153,6 +3159,7 @@ claims:
       Require this margin and the direction test in both contexts.
     source:
       - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
@@ -3174,7 +3181,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
-    status: stated
+      - "Kept +11.9898 and erased +27.7332 percentage points over 1372 starts per context. Pausing only the first five rounds of proposals about X reduced the number of first exact hits on its holder from 334 to 5 and from 865 to 104 across assignments."
+    status: reproduced
 
   - id: L41
     title: Fewer connections
@@ -3186,6 +3194,7 @@ claims:
       Require this margin and the direction test in both contexts.
     source:
       - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
@@ -3207,7 +3216,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
-    status: stated
+      - "Kept +4.5977 and erased +13.0858 percentage points over 1131 starts per context. Only 1,131 usable starts admitted both transfers. The comparison jointly changes exposure at both holders."
+    status: reproduced
 
   - id: L42
     title: Lack of temporary protection
@@ -3219,6 +3229,7 @@ claims:
       Require this margin and the direction test in both contexts.
     source:
       - "Registration eval/models/e3e-design.md. Motivated by the exploratory E3d demand comparison in eval/models/e3d.md."
+      - "Preregistration 2bab4d9. Report eval/models/e3e.md. See eval/e3e/ for model.py, score.py, trials.jsonl.gz, outcomes.csv, results.json and replay tests."
     assumptions:
       - "Synchronous H3, possession rivalry with squared copying. N = 40, seeds 11000 through 14199. First adaptive trigger by 600 with one competing vote. Remove once."
       - "After repair select two holders and a nonholder before following any paths. X has at least three desirers and Y has none. Keep the residual accusation and erase it in separate contexts. Share future draws and average over both assignments in each seed."
@@ -3240,7 +3251,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preregistered. No resampling or selection by agreement. All changes to the model are lab interventions."
-    status: stated
+      - "Kept +1.2391 and erased +1.8950 percentage points over 1372 starts per context. Both direction tests passed but both effects missed the two-point minimum. At +20 the mean vote-share gaps were 1.13 and 1.85 points, descriptive only."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -3316,3 +3328,4 @@ changelog:
   - "2026-12-25 v0.2.20 records E3d, 4,400 starts and 73,593 paths. L31 to L33 reproduced. L30 and L34 to L36 refuted on the registered grid. The tie audit is exploratory. No earlier claim or contract verdict changes."
   - "2026-12-25 v0.2.20 review clarifies what L31 to L35 can predict and adds exploratory demand and tie analyses to eval/models/e3d.md. No verdict changes."
   - "2026-12-25 v0.2.21 registers E3e and L37 to L42 before implementation and trials. No prior claim changes."
+  - "2026-12-25 v0.2.21 records E3e, 1,372 usable starts and 36,488 paths. L38 to L41 reproduced. L37 and L42 refuted on the registered grid. All earlier claims and contract verdicts unchanged."
