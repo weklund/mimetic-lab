@@ -5048,6 +5048,7 @@ claims:
       In the R1 synchronous reference with 40 people and possession entry, squared copying reduces the mean capped wait to exact unanimity by at least 20 percent relative to linear copying.
     source:
       - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L13."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
     assumptions:
       - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
       - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
@@ -5070,7 +5071,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
-    status: stated
+      - "1,024 starts. Wait fell 88.09 percent (87.05 to 89.13). All 14 stresses cleared 20 percent for exact agreement."
+    status: reproduced
 
   - id: L83
     title: Respite after removing the leading target
@@ -5081,6 +5083,7 @@ claims:
       In the R1 synchronous reference with 40 people and possession entry, selected removal delays single-target concentration by at least five updates compared with uniform removal.
     source:
       - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L18."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
     assumptions:
       - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
       - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
@@ -5103,7 +5106,8 @@ claims:
     stands_in_for: G6
     review_flags:
       - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
-    status: stated
+      - "1,023 triggers. Delay was 24.23 updates (22.15 to 26.31) against random removal and -0.57 against clearing votes. This leaves peace open."
+    status: reproduced
 
   - id: L84
     title: Redirection by one surviving accusation
@@ -5114,6 +5118,7 @@ claims:
       In the R1 synchronous reference with 40 people and possession entry, the average advantage of being named on the surviving ballot is at least 20 percentage points for the two alternative recipients.
     source:
       - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L25."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
     assumptions:
       - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
       - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
@@ -5136,7 +5141,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
-    status: stated
+      - "451 starts with one competing vote. Naming advantage 60.09 points (54.81 to 65.36). On the ring the interval fell below 20 points."
+    status: reproduced
 
   - id: L85
     title: Selection of the sought object's holder
@@ -5147,6 +5153,7 @@ claims:
       In the R1 synchronous reference with 40 people and possession entry, holding the sought object increases first selection by at least ten percentage points both with the residual accusation kept and with it erased.
     source:
       - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L38."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
     assumptions:
       - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
       - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
@@ -5169,6 +5176,7 @@ claims:
     stands_in_for: G3
     review_flags:
       - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
+      - "447 starts. Kept 13.42 points (9.81 to 17.04), erased 35.12 (30.06 to 40.18). Both must clear ten. The kept interval crosses ten, leaving L85 unresolved."
     status: stated
 
   - id: L86
@@ -5180,6 +5188,7 @@ claims:
       In the R1 synchronous reference with 40 people and possession entry, given identical invitations, adding the teacher's sanction switches the first exact target on more than five percent of eligible seeds after erasure with withdrawal scheduled.
     source:
       - "Registration eval/models/r1-design.md. Fresh replication of a specified comparison from L78."
+      - "Results eval/models/r1.md. Engine, reference comparison, trials, ledger and intervals in eval/r1/."
     assumptions:
       - "Seeds 30000 through 31023. One observation per eligible start. Shared indexed draws and post-decay ballots. A miss stays in the denominator."
       - "At least 60 eligible starts per cell. Apply the six-cell interval rule. Inconclusive results stay stated. Stress tests are descriptive."
@@ -5202,7 +5211,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Preserve the original finding and distinguish a fixed-grid result from uncertainty across fresh starts."
-    status: stated
+      - "264 switches in 447 starts, 59.06 percent (52.83 to 65.01). Two losses and 65 gains are separate. Fixed and combined were sparse."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -5290,3 +5300,4 @@ changelog:
   - "2026-12-26 v0.2.24 records 1412 usable E3h starts and 31064 paths. L68, L70, L77, L78 and L80 reproduced. The remaining 11 E3h claims were refuted on the registered grid. All previous claims unchanged."
   - "2026-12-26 v0.2.24 review clarifies withdrawal, remembered rivalry, direct retaliation and invitation followed by possible sanction. Three exploratory E3h analyses leave the registration and all 16 decisions intact."
   - "2026-12-26 v0.2.25 registers R1 and L82 to L86 before implementation and trials. Earlier claims unchanged."
+  - "2026-12-26 v0.2.25 reports R1. L82, L83, L84 and L86 reproduced. L85 stays stated. No G claim changes."
