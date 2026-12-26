@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.13, 2026-12-25. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.14, 2026-12-25. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,11 +24,9 @@ What the lab can establish, claim by claim:
 
 ## Milestones
 
-**Next milestone · [E3f, The Model Becomes the Obstacle](https://github.com/weklund/mimetic-lab/milestone/13)**
+**Next milestone · [E3g, The Original Model and the Double Bind](https://github.com/weklund/mimetic-lab/milestone/14)**
 
-[The E3e follow-up](eval/models/e3e.md#did-either-holder-want-x) found that early rivalry steered selection even when neither prospective holder wanted X in the first five proposal rounds. [E3f](eval/models/e3f-design.md) tests whether that mechanism survives requiring shared desire and then a direct model link. It compares the three rules after the same removal and counts how often each can operate.
-
-[Results](eval/models/e3f.md) · On 1,413 matched starts, adding a direct model link to the shared-desire requirement reduced the holding effect by 6.48 points with the vote kept and 10.33 erased. Shared desire alone reduced it only with the vote kept. Under the strict rule the holding effect reached 19.92 points with the vote erased even though the early proposal effect reached only 1.56 points.
+[The E3f follow-ups](eval/models/e3f.md#who-transmitted-the-current-desire) separate the current model from the person who supplied the desire and trace late accusations. [E3g](eval/models/e3g-design.md) compares the current model, the original designator, persistence after a proposal and reciprocal feedback. It also varies when rivalry over X is possible.
 
 | ID | Question | Done when | Stop rule | Progress and remaining work |
 |---|---|---|---|---|
@@ -47,13 +45,14 @@ What the lab can establish, claim by claim:
 | E3c-next-target | Who becomes the first exact target after redirection? | Publish L25 to L29, coverage and 32 decisions. | One registered grid, no resampling for hits or attribute differences. | [Registration](eval/models/e3c-design.md) and [results](eval/models/e3c.md). L25 passed 4/4, L26 passed 3/4, L27 and L28 passed 8/8 each. L29 had six passes and two inconclusive comparisons. Merged in [PR #59](https://github.com/weklund/mimetic-lab/pull/59). |
 | E3d-marks | Can we predict a common target across all 39 choices? | Publish L30 to L36, all ballots through first agreement or +100 and seven decisions. | Fixed seeds, forecasts before redirection and a repeat under new draws. | [Registration](eval/models/e3d-design.md) and [results](eval/models/e3d.md) on 4,400 starts. L31 to L33 passed. L30 and L34 to L36 failed. Merged in [PR #60](https://github.com/weklund/mimetic-lab/pull/60). |
 | E3e-object | Does hostility follow an object, a contest or a vulnerable position? | Publish L37 to L42 with all 12 decisions, exclusions and label controls. | Fixed grid, preselected focal people and paired ownership assignments. | [Registration](eval/models/e3e-design.md) and [results](eval/models/e3e.md) on 3,200 starts. L38 to L41 passed. L37 and L42 fell short. Merged in [PR #61](https://github.com/weklund/mimetic-lab/pull/61). |
-| E3f-rivalry | Does the sought holding still steer selection when its holder must want it and be the desirer's model? | Publish L43 to L50 with 16 decisions and opportunity counts. | Fixed entry, 24 continuations per usable seed, no selection by agreement. | [Registration](eval/models/e3f-design.md) and [results](eval/models/e3f.md) on 3,200 starts. L43, L46, L47 and L50 passed. L44, L45, L48 and L49 fell short. |
+| E3f-rivalry | Does the sought holding still steer selection when its holder must want it and be the desirer's model? | Publish L43 to L50 with 16 decisions and opportunity counts. | Fixed entry, 24 continuations per usable seed, no selection by agreement. | [Registration](eval/models/e3f-design.md) and [results](eval/models/e3f.md) on 3,200 starts. L43, L46, L47 and L50 passed. L44, L45, L48 and L49 fell short. Merged in [PR #62](https://github.com/weklund/mimetic-lab/pull/62). |
+| E3g-timing | Who becomes a rival, and when does rivalry steer selection? | Publish L51 to L65 with all 30 decisions and onset counts. | Fixed entry, 80 paths per usable seed, no selection by outcome. | [Registration](eval/models/e3g-design.md) on 3,200 starts. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L50 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L65 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4, E3f follows E3e, M6 follows E3f, and M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4, E3g follows E3f, M6 follows E3g, and M7 comes last.
 
 ## Process
 
@@ -76,6 +75,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-25 v0.14 registers E3g and L51 to L65 after PR #62.
 - 2026-12-25 v0.13 records all 16 E3f decisions and opportunity counts. G3, G4 and G5 remain open.
 - 2026-12-25 v0.13 registers E3f and L43 to L50 after PR #61.
 - 2026-12-25 v0.12 records all 12 E3e decisions. The diagnostic at update 20 has no pass criterion. G5 remains open.

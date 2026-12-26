@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [E3f, The Model Becomes the Obstacle](eval/models/e3f.md)** Adding a direct model link to the shared-desire requirement reduced the effect of holding the sought object on unanimous selection by 6.48 percentage points with a surviving accusation and 10.33 without it. Requiring shared desire alone reduced it only with the accusation kept. [Registration](eval/models/e3f-design.md) · [Milestone #13](https://github.com/weklund/mimetic-lab/milestone/13)
+**Next milestone · [E3g, The Original Model and the Double Bind](eval/models/e3g-design.md)** [Milestone #14](https://github.com/weklund/mimetic-lab/milestone/14) tests the source of desire, persistence, reciprocal feedback and the timing of rivalry.
+
+**[E3f, The Model Becomes the Obstacle](eval/models/e3f.md)** Adding a direct model link to the shared-desire requirement reduced the effect of holding the sought object on unanimous selection by 6.48 percentage points with a surviving accusation and 10.33 without it. Requiring shared desire alone reduced it only with the accusation kept. [Registration](eval/models/e3f-design.md) · [Milestone #13](https://github.com/weklund/mimetic-lab/milestone/13)
 
 **[E3e, The Object of Desire](eval/models/e3e.md)** In 1,372 matched starts, acquiring the sought object increased the chance of becoming the first unanimous target by 11.88 percentage points with the competing accusation kept and 30.83 points with it erased. Receiving an unwanted object changed selection by less than a quarter of a point. The network transfer passed both tests. Temporary protection fell short of the two-point minimum. [Preregistration](eval/models/e3e-design.md) · [Milestone #12](https://github.com/weklund/mimetic-lab/milestone/12) · [Replay](eval/models/e3e.md#reproduction).
 
