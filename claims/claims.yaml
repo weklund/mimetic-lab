@@ -5423,7 +5423,7 @@ claims:
     counterexample: >
       Either rule falls below five points.
     formalization_delta: >
-      F can reproduce the blocked goal response through attention alone. The comparison asks whether the same diagnostic survives both rules.
+      F can reproduce the blocked goal response through attention alone. Using the bystander's own obstructed desire to weight the spread of hostility joins elements of G3 and G4 by lab assumption. The comparison asks whether the same diagnostic survives both rules.
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
@@ -5455,7 +5455,7 @@ claims:
     counterexample: >
       A larger discrepancy or a private gap below ten points.
     formalization_delta: >
-      The equations can put the same pressure in private or public choice. A private measure is available to the simulator.
+      The equations can put the same pressure in private or public choice. Private inclination does not establish conviction of guilt, misrecognition or peace. A private measure is available to the simulator.
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
@@ -5679,7 +5679,7 @@ claims:
     counterexample: >
       The unconditional bridge difference falls below five points.
     formalization_delta: >
-      Transmission passes only through the published choice. Publication is assumed even though C1 measured private nominations. Keep all silences.
+      Transmission passes only through the published choice. Only Blair has a guide here. The G3-inspired initiator and G4-inspired observers are distinct. Observers need no prior rivalry. Publication is assumed even though C1 measured private nominations. Keep all silences.
     stands_in_for: G4
     review_flags:
       - "Finite model comparison only. Recovery, behavioral evidence and formal identification remain open."
@@ -5779,3 +5779,4 @@ changelog:
   - "2026-12-26 clarifies the private outcome and the limits of the attention rules. All C1 decisions stand."
   - "2026-12-26 v0.2.27 registers C2 and L92 to L100 before implementation or trials. All prior claims stand."
   - "2026-12-26 v0.2.27 reports C2. L93 to L98 reproduced. L92, L99 and L100 refuted. Calibration exception for S retained. G claims unchanged."
+  - "2026-12-26 separates G3 and G4 assumptions in C2 and adds two exploratory comparisons. Registered decisions unchanged."

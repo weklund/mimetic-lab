@@ -47,7 +47,7 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 **Next milestone · [C2, Why Bystanders Join](https://github.com/weklund/mimetic-lab/milestone/18)**
 
-The [registration](eval/models/c2-design.md) compares private judgments and public actions after the same accusation, then separately allows Blair to publish the private choice studied in C1. The [report](eval/models/c2.md) finds identical probabilities for every public sequence under hostility and conformity in the default scene, with a 17.48 point difference in mean private inclination. The separate status [calibration check](eval/models/c2.md#calibration-exception) failed.
+The [registration](eval/models/c2-design.md) compares private judgments and public actions after the same accusation, then separately allows Blair to publish the private choice studied in C1. The [report](eval/models/c2.md) finds identical probabilities for every public sequence under hostility and conformity in the default scene, with a 17.48 point difference in mean private inclination. The [exploratory comparisons](eval/models/c2.md#two-exploratory-comparisons-after-review) find matching M and K path distributions in 27 of 37 worlds and equal transmission of Blair’s source effect. The separate status [calibration check](eval/models/c2.md#calibration-exception) failed.
 
 **Beyond C2.** C3 in [#66](https://github.com/weklund/mimetic-lab/issues/66) asks how well an observer can recover a hidden rule from withheld cases. Include ambiguous histories, mixtures and an unresolved option. Leave behavioral tests and a general identification result to #67 and #68.
 

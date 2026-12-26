@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from .__main__ import ARCHIVE, ROOT, records
+from .followups import followups
 from .model import (BALLOTS, GAINS, RULES, SCHEDULES, WORLDS, World, bridge,
                     enumerate_world, grid, shifts, tree)
 from .score import PRIMARY, decide, summarize, target
@@ -160,6 +161,13 @@ class ControlTests(unittest.TestCase):
                 self.assertEqual(target(path), name + str(positions[2]))
 
 class EvidenceTests(unittest.TestCase):
+    def test_exploratory_comparisons_from_leaves(self):
+        result = followups()
+        self.assertEqual(result, json.loads((ROOT / "followups.json").read_text()))
+        self.assertEqual(result["matched"], 27)
+        self.assertEqual(result["bridge_points"]["M"], result["bridge_points"]["K"])
+        self.assertEqual(result["bridge_points"]["I"], 0)
+
     def test_archive_coverage_and_denominators(self):
         for row in records(ROOT, False):
             values, leaves = summarize(row)
