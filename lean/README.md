@@ -101,6 +101,8 @@ The L5 deletion bounds concern directed accusations immediately after one person
 
 [E3b](../eval/models/e3b-design.md) studies the case with one holdout. L5 allows at most one residual accusation. A vote against a different survivor reaches that bound, while abstaining leaves zero. E3b tests what that single vote changes over time. The [paired changes in target identity](../eval/models/e3b.md#exploratory-target-identity-analysis) are observations. L5 places no bound on who is named later.
 
+[E3c](../eval/models/e3c-design.md) holds the residual count at one while changing the recipient of the surviving vote. This isolates recipient identity within a fixed post-removal population. The pairing and statistical decisions are simulation checks outside the L5 proof. The [four-branch recount](../eval/models/e3c.md#exploratory-four-branch-analysis) observes agreement in four specific futures. L5 makes no claim about their eventual target.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

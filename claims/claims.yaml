@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.18 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.19 (2026-12-25). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -129,6 +129,14 @@ milestones:
       Preregister the intervention on the last competing vote and
       replay 2,400 starts. Report eligibility, all four branches,
       14 decisions and the post-deletion identity check.
+  E3c-next-target:
+    target: L25
+    needs: [L25, L26, L27, L28, L29]
+    next: [G4, G5]
+    done_when: >
+      Preregister randomized redirections and replay 4,800 starts.
+      Report all four branches, eligibility, paired identities,
+      attribute ties and 32 decisions on first exact targets.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -278,7 +286,10 @@ claims:
       The victim's selection is not explained by guilt; Girard also holds that
       victims tend to bear "signs" (marginality, abnormality) that attract selection.
     source:
-      - "Girard, The Scapegoat (JHU 1986), ch. 2 'Stereotypes of Persecution', pp. 12-23 (third stereotype: victim-selection signs). Page range from search snippet only."
+      - "Girard, The Scapegoat, trans. Yvonne Freccero (Johns Hopkins, 1986), ch. 2, Stereotypes of Persecution, pp. 17 to 19. Selection may occur by chance or reflect susceptibility to persecution, including conspicuous extremes of position. A real offense need not explain selection."
+      - "Girard, Violence and the Sacred, trans. Patrick Gregory (Johns Hopkins, 1977), Sacrificial Substitution, p. 257. Girard describes the arbitrary choice of the surrogate victim in the context of reconciliation."
+    review_flags:
+      - "Primary passages checked by Codex during PR #59. Human locator and interpretation review pending. G5 stays open. These passages supply no uniform sampling law."
     locator: incomplete
     assumptions: [Arbitrary means not caused by guilt, not necessarily random.]
     counterexample: Collective violence where selection is reliably explained by victim's prior conduct.
@@ -288,7 +299,7 @@ claims:
         clustering between victims and others (AC, n=288, s3.7). In RA, victims'
         lower status is produced by targeting, so "signs" are endogenous. This
         tests a structural reading, not Girard's "signs" as pre-existing marks.
-    tension: Girard's arbitrariness and his signs-of-the-victim stereotype pull in different directions; the lab must pick one reading per test.
+    tension: Selection can be biased by signs even if guilt does not explain it. Separate the distribution of nominations from the effect of a nomination.
     status: locator-incomplete
 
   - id: G6
@@ -2564,6 +2575,214 @@ claims:
       - "Both linear tests passed. The interaction was 36.71 rounds for possession and 22.01 for shared desire. In each, removal delayed concentration with the competing vote erased and hastened it with that vote kept. The reversal is descriptive."
     status: reproduced
 
+  - id: L25
+    title: Naming a survivor raises the chance of exact selection
+    priority: P0
+    milestone: E3c-next-target
+    kind: model
+    statement: >
+      In each of four cells the mean paired gain in becoming the first
+      exact target when named instead of the other candidate reaches
+      at least 20 percentage points, averaging both gains within seed.
+      Every required comparison must also pass its directional test.
+    source:
+      - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
+    assumptions:
+      - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
+      - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
+      - "At least 40 observations per required comparison or remain stated. Require the registered effect threshold and exact one-sided tail at most 1/640 in each comparison."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Identity motivates the question. Votes contain no guilt or moral assessment."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: randomized-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, a required comparison falls short on effect or direction.
+    formalization_delta: >
+      Two candidates are drawn from survivors other than the accuser
+      and the original competing target. Count exact agreement only.
+      A miss contributes zero to each indicator.
+      Uniform assignment is a lab control. The signs described in G5
+      could affect who attracts an accusation in the first place.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
+      - "Four of four passed. Average naming gains ranged from 41.43 to 91.24 percentage points across 314 to 607 eligible starts per setting, including missed hits."
+    status: reproduced
+
+  - id: L26
+    title: Both first exact targets follow the two nominations
+    priority: P0
+    milestone: E3c-next-target
+    kind: model
+    statement: >
+      In each of four cells, among starts reaching exact agreement
+      in both redirected branches, a strict majority select the named
+      person in both branches.
+      Every required comparison must also pass its directional test.
+    source:
+      - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
+    assumptions:
+      - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
+      - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
+      - "At least 40 observations per required comparison or remain stated. Require the registered effect threshold and exact one-sided tail at most 1/640 in each comparison."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Identity motivates the question. Votes contain no guilt or moral assessment."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: randomized-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, a required comparison falls short on effect or direction.
+    formalization_delta: >
+      Condition on both hits. Every other paired hit is a loss, even
+      when the target changes. This is a conditional test of identity
+      and says nothing about how often a pair of hits is available.
+      The two nominations are in separate futures of one removal.
+      The next target is a vote outcome. There is no ritual substitute.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
+      - "Three of four passed. With squared possession rivalry 232 of 428 paired hits followed both nominations. The 54.21 percent majority missed the 1/640 sign criterion."
+    status: refuted
+
+  - id: L27
+    title: The naming advantage persists across prestige ranks
+    priority: P0
+    milestone: E3c-next-target
+    kind: model
+    statement: >
+      For candidates with unequal prestige, naming each
+      candidate instead of the other raises that person's first exact
+      selection rate by at least ten percentage points at each rank
+      separately in all four cells.
+      Every required comparison must also pass its directional test.
+    source:
+      - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
+    assumptions:
+      - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
+      - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
+      - "At least 40 observations per required comparison or remain stated. Require the registered effect threshold and exact one-sided tail at most 1/640 in each comparison."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Identity motivates the question. Votes contain no guilt or moral assessment."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: randomized-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, a required comparison falls short on effect or direction.
+    formalization_delta: >
+      Prestige counts living followers plus a holding bonus after repair.
+      This lab score cannot identify social marginality. Both high and
+      low positions may be conspicuous.
+      Exclude attribute ties. Test both ranks separately, including
+      missed hits. This does not isolate an effect of the attribute.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
+      - "Eight of eight passed. The naming gain exceeded ten points for each prestige rank. The comparison does not establish equal effects or a causal role for prestige."
+    status: reproduced
+
+  - id: L28
+    title: The naming advantage persists across network degrees
+    priority: P0
+    milestone: E3c-next-target
+    kind: model
+    statement: >
+      For candidates with unequal degree, naming each
+      candidate instead of the other raises that person's first exact
+      selection rate by at least ten percentage points at each rank
+      separately in all four cells.
+      Every required comparison must also pass its directional test.
+    source:
+      - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
+    assumptions:
+      - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
+      - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
+      - "At least 40 observations per required comparison or remain stated. Require the registered effect threshold and exact one-sided tail at most 1/640 in each comparison."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Identity motivates the question. Votes contain no guilt or moral assessment."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: randomized-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, a required comparison falls short on effect or direction.
+    formalization_delta: >
+      Degree counts living neighbors after removal.
+      The model has no protection or retaliation rule. No sampled
+      candidate was isolated (3 to 10 living neighbors).
+      Exclude attribute ties. Test both ranks separately, including
+      missed hits. This does not isolate an effect of the attribute.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
+      - "Eight of eight passed. Gains cleared the threshold separately for both degree ranks. Degree measures living neighbors, only one aspect of network position."
+    status: reproduced
+
+  - id: L29
+    title: The naming advantage persists across prior hostility levels
+    priority: P0
+    milestone: E3c-next-target
+    kind: model
+    statement: >
+      For candidates with unequal prior vote count, naming each
+      candidate instead of the other raises that person's first exact
+      selection rate by at least ten percentage points at each rank
+      separately in all four cells.
+      Every required comparison must also pass its directional test.
+    source:
+      - "Registration eval/models/e3c-design.md. The exploratory paired identity audit in eval/models/e3b.md motivated this test."
+      - "Preregistration 83501d5. Report eval/models/e3c.md. Simulation and scoring in eval/e3c/model.py and eval/e3c/score.py. Evidence eval/e3c/trials.jsonl.gz, eval/e3c/outcomes.csv and eval/e3c/results.json."
+    assumptions:
+      - "Synchronous H3, N = 40, seeds 5000 through 6199. Possession and shared rivalry, gamma 1 and 2."
+      - "First adaptive trigger by round 600 with a surviving accusation. Remove the leading target. Randomly draw two alternative recipients, hold the accuser and draws fixed and observe 100 updates."
+      - "At least 40 observations per required comparison or remain stated. Require the registered effect threshold and exact one-sided tail at most 1/640 in each comparison."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Identity motivates the question. Votes contain no guilt or moral assessment."
+      - assumption: adaptive-trigger
+        origin: black-addition
+        role: setup
+      - assumption: randomized-redirection
+        origin: modeling-convenience
+        role: setup
+    counterexample: With sufficient coverage, a required comparison falls short on effect or direction.
+    formalization_delta: >
+      Prior votes count all incoming accusations before the trigger round.
+      Past exposure as a predictor is a lab hypothesis. The account of
+      spreading conviction supplies no such forecast.
+      Exclude attribute ties. Test both ranks separately, including
+      missed hits. This does not isolate an effect of the attribute.
+    stands_in_for: G5
+    review_flags:
+      - "Preregistered. One observation per paired seed per comparison. No pooling, optional stopping or changes to earlier claims."
+      - "Inconclusive. Six comparisons passed. With squared copying and shared desire 300 of 314 pairs tied on prior votes. Only 14 remained at each rank, below the registered minimum of 40."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -2631,3 +2850,6 @@ changelog:
   - "2026-12-25 v0.2.18 registers E3b and L21 to L24 before any E3b runs. No earlier claim changes."
   - "2026-12-25 v0.2.18 records the E3b replay of 2,400 starts and 951 matched sets of four branches. L21 to L23 refuted on this grid. L24 reproduced under both linear rules. All earlier claims and contract verdicts are unchanged."
   - "2026-12-25 PR #58 review clarifies camps, assent, dissent and the observation window. The exploratory identity audit found 142 changes in 218 paired exact hits under removal with squared possession. No registered decision changed."
+  - "2026-12-25 v0.2.19 registers E3c and L25 to L29 before any E3c trials. No earlier claim changes."
+  - "2026-12-25 v0.2.19 records 4,800 E3c starts and 1,896 matched redirections. L25, L27 and L28 reproduced. L26 refuted on this grid. L29 remains stated for insufficient coverage. Earlier claims and contract verdicts are unchanged."
+  - "2026-12-25 v0.2.19 review adds G5 source locators pending human review, qualifies L25 to L29 and records an exploratory four-branch analysis in eval/models/e3c.md. No verdict changes."
