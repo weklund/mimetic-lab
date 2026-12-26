@@ -49,7 +49,7 @@ A node may be its own mediator (`med n = n`, Sack's self-mediators) and may desi
 `lake build` succeeds even with a `sorry` in a proof; the first CI run of this formalization passed with four. So "proved" is checked mechanically, not asserted here:
 
 - Unproved statements are `proof_wanted` (from Batteries), which nothing can use in a proof.
-- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean), [side-taking](SackTheorem/SideTakingAxiomAudit.lean), [tipping points](SackTheorem/TippingPointAxiomAudit.lean), [the first stone](SackTheorem/FirstStoneAxiomAudit.lean) and [update order](SackTheorem/UpdateOrderAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
+- The audits for [Sack](SackTheorem/AxiomAudit.lean), [binary majority](SackTheorem/MajorityImitationAxiomAudit.lean), [side-taking](SackTheorem/SideTakingAxiomAudit.lean), [tipping points](SackTheorem/TippingPointAxiomAudit.lean), [the first stone](SackTheorem/FirstStoneAxiomAudit.lean), [update order](SackTheorem/UpdateOrderAxiomAudit.lean) and [source control](SackTheorem/SourceControlAxiomAudit.lean) use `#guard_msgs` to pin each proved theorem’s exact axioms. Add a guard to the corresponding audit for each new theorem. An unexpected dependency such as `sorryAx` fails the build.
 - The library builds with `warningAsError = true` (`lakefile.toml`), so "declaration uses `sorry`", or any other warning, fails the build at the source line.
 - CI also rejects any `sorry` or `admit` in the Lean sources.
 
@@ -114,6 +114,16 @@ The L5 deletion bounds concern directed accusations immediately after one person
 [E3h](../eval/models/e3h-design.md) contrasts targets after a holding is withdrawn. L5 concerns votes immediately after a person leaves. It gives no bound on the identity of the eventual target under new rivalry and sanction rules.
 
 [R1](../eval/models/r1.md) estimates timing and selection under stochastic copying. The deterministic schedule results do not supply a probability for these events. L5 concerns votes immediately after removal. The [follow-ups](../eval/models/r1.md#three-exploratory-follow-ups) track the original target one update later and compare waiting times over 100 updates. L5 supplies no bound on those waits.
+
+## The source of a desire
+
+[C1](../eval/models/c1.md) asks whether the identity of a former model affects a private nomination. [L87](SackTheorem/SourceControl.lean) works in `MimeticLab.SourceControl`. A history may include a private record of the source. Project it onto the information relevant to the process. The two premises of `Blind` require that, at equal projections and with a common draw, the next projections agree and so do the ballots.
+
+- `state_agreement` and `ballot_agreement` propagate those local conditions to every update on a shared tape. A draw can encode a schedule.
+- `zero_interaction` gives zero for the difference of within-access source gaps, for any integer score of a ballot. The paired histories must match within access conditions only.
+- `withMemory_blind` constructs a process that can retain auxiliary information safely. `leak_witness` shows why equality of projected states cannot guarantee equality of votes if readout consults hidden memory.
+
+The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Only `zero_interaction` uses an axiom (`propext`). The simulation checks the ordinary rule on the registered blocks. Applying L87 to a particular program at every possible input requires a separate correspondence proof.
 
 ## Building
 
