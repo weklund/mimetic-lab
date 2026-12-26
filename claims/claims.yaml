@@ -2273,7 +2273,7 @@ claims:
     status: refuted
 
   - id: L18
-    title: Expulsion delays crisis relative to random removal
+    title: Expulsion delays single-target concentration relative to random removal
     priority: P0
     milestone: E3-expulsion-peace
     kind: model
@@ -2303,12 +2303,14 @@ claims:
     counterexample: With sufficient coverage, any cell missing the margin or directional criterion.
     formalization_delta: >
       More than 80 percent of other living people targeting one person
-      counts as crisis. An ongoing crisis at the first update scores zero.
-      A longer wait can coexist with diffuse hostility.
+      counts as concentration. The registered label "crisis" refers only
+      to that cutoff. Concentration at the first update scores zero.
+      A longer wait can coexist with diffuse hostility. Exact votes among
+      non-targets do not establish the victim's assent.
     stands_in_for: G6
     review_flags:
       - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
-      - "Eight of eight passed. The mean advantage ranged from 9.7 to 38.3 rounds. Crisis was present at the first update in 1,450 of 1,515 random removals. Only 179 selected removals stayed below or at the crisis threshold for all 100 updates."
+      - "Eight of eight passed. The mean advantage ranged from 9.7 to 38.3 rounds. Concentration was present at the first update in 1,450 of 1,515 random removals. Only 179 selected removals stayed below or at the concentration threshold for all 100 updates."
     status: reproduced
 
   - id: L19
@@ -2344,6 +2346,8 @@ claims:
       Compare two active branches with copies of their deletion ballots
       subject only to the same decay draws. Either direction counts.
       An active difference can reflect reinforcement in the control.
+      Pair counts do not measure reciprocal symmetry, belief in guilt,
+      or whether people credit the victim for peace.
     stands_in_for: G6
     review_flags:
       - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
@@ -2351,7 +2355,7 @@ claims:
     status: refuted
 
   - id: L20
-    title: Departure delays crisis beyond clearing accusations
+    title: Departure delays single-target concentration beyond clearing accusations
     priority: P0
     milestone: E3-expulsion-peace
     kind: model
@@ -2382,7 +2386,9 @@ claims:
     formalization_delta: >
       Use the L18 endpoint. Clearing retains the victim, holdings and
       network. Departure changes all three and the voting denominator.
-      The experiment has no separate public sanction signal.
+      Clearing is an imposed ballot edit and models no reconciliation
+      or renunciation. The experiment has no public sanction signal.
+      The registered crisis-free clock measures absence of concentration.
     stands_in_for: G6
     review_flags:
       - "Preregistered. Retain ties in mean effects and exclude them from the sign test. No pooling or retuning."
@@ -2452,3 +2458,4 @@ changelog:
   - "2026-12-25 PR #56 review clarifies selection and pre-expulsion persistence. Shared forecasts had shorter horizons in 539 of 659 paired comparisons in the descriptive audit. No verdict changes."
   - "2026-12-25 v0.2.17 registers E3 and the L18 to L20 decisions before any trials. Earlier claims are unchanged."
   - "2026-12-25 v0.2.17 records 1,515 eligible E3 triggers in 1,600 starts. L18 reproduced. L19 and L20 refuted on this grid. No earlier claim or contract verdict changed."
+  - "2026-12-25 PR #57 review distinguishes single-target concentration from diffuse crisis. The post hoc E3 holdout audit separates 202 abstentions from 290 other accusations. No registered statement or verdict changed."

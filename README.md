@@ -20,7 +20,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [E3, Does Expulsion Restore Peace?](eval/models/e3.md)** Removing the most accused person delayed crisis compared with random removal in all eight settings (L18). Crisis returned within 100 rounds in 1,336 of 1,515 cases. The tests of later hostility beyond passive decay (L19) and extra delay beyond clearing the same accusations (L20) passed in zero and two settings respectively. [Design](eval/models/e3-design.md) · [Replay](eval/models/e3.md#reproduction).
+**Next milestone · [E3, Does Expulsion Restore Peace?](eval/models/e3.md)** Removing the most accused person delayed single-target concentration compared with random removal in all eight settings (L18). Single-target concentration returned within 100 rounds in 1,336 of 1,515 cases. The tests of later hostility beyond passive decay (L19) and extra delay beyond clearing the same accusations (L20) passed in zero and two settings respectively. [Holdout analysis](eval/models/e3.md#exploratory-holdout-analysis) · [Design](eval/models/e3-design.md) · [Replay](eval/models/e3.md#reproduction).
 
 [E2c, The Search for a Victim](eval/models/e2c.md). Shared desire improved early prediction of the first unanimous target (L15). None of 1,403 hits survived twenty further rounds without a break, yet 1,151 returned to the original person. The tests of decay and replacement (L16 and L17) failed the [registered criteria](eval/models/e2c-design.md) in two comparisons each. [Replay the histories and branches](eval/models/e2c.md#reproduction).
 

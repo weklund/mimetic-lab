@@ -102,7 +102,7 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [E2c. The Search for a Victim](e2c.md). Forecast the first unanimous target from earlier votes (L15). From the same first hit, compare five further rounds with and without decay (L16). Track any replacement by a different unanimous target for 100 rounds (L17). The [registration](e2c-design.md) fixes the entry horizon at 600 and follows every hit for the same duration without expulsion.
 
-[E3. Does expulsion restore peace?](e3.md) Use the [registered branches](e3-design.md) at the first adaptive trigger. Selected removal delayed crisis compared with random removal (L18). Late hostility beyond passive decay (L19) and the extra delay over clearing accusations (L20) failed the all-cell requirement. The [deletion control](side-taking.md#expulsion-control), new and renewed survivor pairs and the separate policy of repeated removal distinguish immediate counts from later outcomes.
+[E3. Does expulsion restore peace?](e3.md) Use the [registered branches](e3-design.md) at the first adaptive trigger. Selected removal delayed single-target concentration compared with random removal (L18). Late hostility beyond passive decay (L19) and the extra delay over clearing accusations (L20) failed the all-cell requirement. The [deletion control](side-taking.md#expulsion-control), new and renewed survivor pairs and the separate policy of repeated removal distinguish immediate counts from later outcomes.
 
 E4. Recognition. Sweep the initial `recog` fraction from 0 to 1 at the E2 settings that produce single victim states. Measure the peace effect of E3 as a function of recognition.
 

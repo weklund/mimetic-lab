@@ -26,7 +26,7 @@ What the lab can establish, claim by claim:
 
 **Next milestone · [E3, Does Expulsion Restore Peace?](https://github.com/weklund/mimetic-lab/milestone/8)**
 
-[L5](eval/models/side-taking.md#expulsion-control) bounds the immediate loss of accusations. [E3](eval/models/e3.md) found a longer respite after selected removal than after random removal in all eight settings. Crisis returned within 100 rounds in 1,336 of 1,515 selected removals. The late hostility and clearance comparisons failed their grid-wide tests. Recognition and any public response to the act remain open.
+[L5](eval/models/side-taking.md#expulsion-control) bounds the immediate loss of accusations. [E3](eval/models/e3.md) found a longer wait for concentration after selected removal than after random removal in all eight settings. Single-target concentration returned within 100 rounds in 1,336 of 1,515 selected removals. The late hostility and clearance comparisons failed their grid-wide tests. Recognition and any public response to the act remain open.
 
 | ID | Question | Done when | Stop rule | Progress and remaining work |
 |---|---|---|---|---|

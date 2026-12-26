@@ -97,7 +97,7 @@ The H1 proofs cover deterministic decisions. [E2](../eval/models/e2.md) tests sy
 
 ## Expulsion and the limits of L5
 
-The L5 deletion bounds concern directed accusations immediately after one person leaves. [E3](../eval/models/e3-design.md) checks both bounds on each triggered state, then starts its clock at the next update. Later crisis times and hostile pairs are simulation endpoints outside the Lean proof.
+The L5 deletion bounds concern directed accusations immediately after one person leaves. [E3](../eval/models/e3-design.md) checks both bounds on each triggered state, then starts its clock at the next update. Later times to single-target concentration and hostile pairs are simulation endpoints outside the Lean proof.
 
 ## Building
 

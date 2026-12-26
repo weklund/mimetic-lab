@@ -1,10 +1,13 @@
 """E3 boundaries, counterfactual coupling, archive integrity and full replay."""
 
+import csv
+from collections import Counter
 from copy import deepcopy
 import unittest
 
 from eval.e2.model import NONE, Rules, State, World, advance, prestige, trigger
-from .__main__ import verify
+from .__main__ import ROOT, verify
+from .followup import category, split
 from .model import ACTIVE, ENTRY, FOLLOW, clear, control_draws, keys, remove, run, start
 from .score import (compare, crisis, effects, measure, observe, pairs, policy_events,
                     summarize, verdict)
@@ -149,6 +152,26 @@ class Evidence(unittest.TestCase):
         b["paths"]["passive_selected"][1] = star(20)
         with self.assertRaises(ValueError):
             measure(record)
+
+    def test_holdout_analysis(self):
+        with (ROOT / "outcomes.csv").open(newline="") as f:
+            rows = list(split(csv.DictReader(f)))
+        counts = Counter()
+        for _, _, entry, m, *_ in rows:
+            counts[entry] += m
+        self.assertEqual(counts, {"exact": 1023, "abstention": 202, "accusation": 290})
+        self.assertEqual([(arm, entry, m, round(c, 2))
+                          for n, arm, entry, m, _, _, c in rows
+                          if n == 40 and arm.endswith("_1")], [
+            ("possession_1", "abstention", 22, 19.73),
+            ("possession_1", "accusation", 100, -17.04),
+            ("possession_1", "exact", 21, 20.05),
+            ("shared_1", "abstention", 57, 18.60),
+            ("shared_1", "accusation", 53, -11.09),
+            ("shared_1", "exact", 67, 7.36),
+        ])
+        with self.assertRaises(ValueError):
+            category({"n": 40, "exact": 1, "selected_votes": 1})
 
     def test_registered_replay(self):
         r = verify(replay=True)
