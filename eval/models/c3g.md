@@ -10,7 +10,7 @@
 
 At turn 30 a voter names Alex. In one schedule the next voter sees the post immediately, followed by voters at turns 35, 36 and 39. Delaying the first display moves only turn 31 to 33. Delaying the repeats instead moves 35, 36 and 39 to 37, 38 and 41. The later voters can change their ballots and in turn influence others.
 
-Four **different** people see the post. Reinforcement here means recirculation across a group. No voter sees the same post twice, remembers earlier displays or assigns it extra weight. The model can circulate a blank or an opposing vote too.
+Four **different** people see the post. Reinforcement here means recirculation across a group. No voter sees the same post twice, remembers earlier displays or assigns it extra weight. The model can circulate a blank or an opposing vote too. This schedule measures when a post reaches different voters. It models neither reciprocal intensification of desire through imitation nor the accumulating weight of a growing crowd.
 
 The [C3f follow-ups](c3f.md#three-exploratory-analyses-after-review) pointed to linear R and convex V. We kept twelve voters, four visible positions, total weight seven and the same signal and ballot laws. We drew new groups and changed when each position appeared. The target event is the first time **all twelve name the same external target** within 240 updates. Everyone continues voting. The primary start has one vote for Alex and eleven blanks. The split start has five votes on each side and two blanks.
 
@@ -49,7 +49,7 @@ While a group is unanimous, every panel shows four matching votes. Conditional o
 
 ## Registered results
 
-**14 reproduced, 6 refuted, 5 unresolved.** L168, L169, L178, L183 and L189 stay stated. All 204 earlier claims and their statuses are unchanged. These are simulation results about assigned schedules. They supply no human evidence for repeated persuasion, rivalry or scapegoating. No Girard claim changes. [L130](../../lean/SackTheorem/AccumulatingCrowd.lean) concerns a different deterministic rule.
+**14 reproduced, 6 refuted, 5 unresolved.** Nine reproductions concern equivalence under U, W and T. Unanimity is rare there and both effects are small on the absolute scale. These nine results provide limited evidence about the relative importance of timing when unanimity is common. L168, L169, L178, L183 and L189 stay stated. All 204 earlier claims and their statuses are unchanged. These are simulation results about assigned schedules. They supply no human evidence for repeated persuasion, rivalry or scapegoating. No Girard claim changes. [L130](../../lean/SackTheorem/AccumulatingCrowd.lean) concerns a different deterministic rule.
 
 Every cell has 16,384 indices. The same index shares signals across schedules and, within a rule, the same ballot draws. The 95% simultaneous Hoeffding intervals cover all 150 comparisons with a Bonferroni correction. Their half-widths are 3.259 points for A, B, D and J, and 6.518 for I. They quantify Monte Carlo uncertainty conditional on this world. A minimum requires the entire interval to reach the mark. Equivalence requires the interval to fit inside [−5, 5]. Calculations use full precision.
 
@@ -131,6 +131,48 @@ The last column uses the claim map vocabulary. A stated result remains unresolve
 
 <!-- End C3g tables -->
 
+## Three exploratory analyses after review
+
+The [recount](../c3g/followups.py) uses only the registered ballots. [Complete results](../c3g/followups.json) include both openings and all five rules. These descriptions add no tests or new verdicts.
+
+### When a small absolute gain doubles a rare event
+
+On P in the primary opening, advancing **all four** appearances (LL to EE) gives the following changes in 16,384 groups per arm. This is J. The nine equivalence claims concern D, the difference between the two interventions.
+
+| Response | Late hits | Early hits | Absolute gain in points | Gain relative to late |
+| --- | ---: | ---: | ---: | ---: |
+| Sign | 112 (0.68%) | 165 (1.01%) | 0.32 | 47.3% |
+| Diminishing | 450 (2.75%) | 850 (5.19%) | 2.44 | 88.9% |
+| Threshold | 211 (1.29%) | 430 (2.62%) | 1.34 | 103.8% |
+
+Small denominators magnify relative gains. Rarity alone does not guarantee equivalence. With a 3.259-point half-width, the absolute estimate of D must be at most 1.741 points to put its interval inside the five-point band. Across those nine claims the largest observed absolute gap was 0.537 points.
+
+### Which groups switch under equal total advancement?
+
+Compare MEL (first early) to MLE (repeats early) with the same private and ballot draws. A gain is a miss that becomes a hit. A loss is the reverse. The percentage changed counts both directions.
+
+| Opening | Rule | Gains | Losses | Changed | Net points |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Primary | R | 1,427 | 1,309 | 16.70% | 0.72 |
+| Primary | V | 2,596 | 2,251 | 29.58% | 2.11 |
+| Split | R | 1,455 | 1,315 | 16.91% | 0.85 |
+| Split | V | 2,572 | 2,263 | 29.51% | 1.89 |
+
+Similar group averages can coexist with many changes. These switch rates depend on the shared draws and describe simulated paths. They cannot estimate a fraction of people affected.
+
+### Other schedules with equal mean age and overlap
+
+Of all pairs among the twelve schedules, exactly two more share both mean age and adjacent overlap. The table shows changes from the first schedule to the second. Each pair shares one post between adjacent panels.
+
+| Pair | Mean age | Rule | Primary net points | Primary changed | Split net points | Split changed |
+| --- | ---: | --- | ---: | ---: | ---: | ---: |
+| PLE → MEE | 5.75 | R | 0.006 | 18.11% | 0.574 | 18.23% |
+| PLE → MEE | 5.75 | V | 0.269 | 21.69% | 0.000 | 21.81% |
+| PLL → MLL | 7.25 | R | 0.806 | 12.55% | 0.922 | 12.49% |
+| PLL → MLL | 7.25 | V | 1.208 | 33.68% | 0.989 | 34.20% |
+
+In the split convex PLE → MEE comparison, 1,787 gains exactly cancel 1,787 losses. All three matched pairs change the first display date. To isolate spacing more closely, hold the first and final displays fixed along with mean age and adjacent overlap.
+
 ## Reproduction
 
 Use Python 3.12 and the [pinned dependencies](../e2/requirements.txt) from the repository root.
@@ -140,6 +182,7 @@ python -m unittest eval.c3g.test_c3g -v
 python -m eval.c3g --replay
 python -m eval.c3g.audit
 python -m eval.c3g.illustrate --check
+python -m eval.c3g.followups --check
 ```
 
 [Primary ballots](../c3g/primary.bin.gz) · [Split ballots](../c3g/split.bin.gz) · [Current and cumulative unanimity](../c3g/trajectories.csv) · [Implementation before sampling](https://github.com/weklund/mimetic-lab/commit/705696fa76fe374ef64f3a4a500b9dbed94d7e0b)

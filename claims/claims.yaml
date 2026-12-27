@@ -7849,6 +7849,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       This changes the first opportunity for a post to affect another choice. Subsequent choices may transmit that effect.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -7882,6 +7883,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       This changes the first opportunity for a post to affect another choice. Subsequent choices may transmit that effect.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -7915,6 +7917,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       This changes the first opportunity for a post to affect another choice. Subsequent choices may transmit that effect.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -7948,6 +7951,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       This changes the first opportunity for a post to affect another choice. Subsequent choices may transmit that effect.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -7981,6 +7985,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       This changes the first opportunity for a post to affect another choice. Subsequent choices may transmit that effect.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8014,6 +8019,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       Repeats circulate a post to three further people. No individual sees the same post twice.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8047,6 +8053,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       Repeats circulate a post to three further people. No individual sees the same post twice.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8080,6 +8087,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       Repeats circulate a post to three further people. No individual sees the same post twice.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8113,6 +8121,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       Repeats circulate a post to three further people. No individual sees the same post twice.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8146,6 +8155,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       Repeats circulate a post to three further people. No individual sees the same post twice.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8179,6 +8189,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       The repeat intervention moves three times as many displays. D is the difference between the two average effects.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8212,6 +8223,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       The repeat intervention moves three times as many displays. D is the difference between the two average effects.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8245,6 +8257,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       The repeat intervention moves three times as many displays. D is the difference between the two average effects.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8278,6 +8291,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       The repeat intervention moves three times as many displays. D is the difference between the two average effects.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8311,6 +8325,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       The repeat intervention moves three times as many displays. D is the difference between the two average effects.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8344,6 +8359,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       A divided start tests whether relative timing effects depend on the initial imbalance.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8377,6 +8393,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       A divided start tests whether relative timing effects depend on the initial imbalance.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8410,6 +8427,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       A divided start tests whether relative timing effects depend on the initial imbalance.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8443,6 +8461,7 @@ claims:
       The upper endpoint falls below five percentage points.
     formalization_delta: >
       A divided start tests whether relative timing effects depend on the initial imbalance.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8476,6 +8495,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       A divided start tests whether relative timing effects depend on the initial imbalance.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8509,6 +8529,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       Equal total advancement matches mean lag in LE and EL. Gaps and recipients can still differ.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8542,6 +8563,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       Equal total advancement matches mean lag in LE and EL. Gaps and recipients can still differ.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8575,6 +8597,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       Equal total advancement matches mean lag in LE and EL. Gaps and recipients can still differ.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8608,6 +8631,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       Equal total advancement matches mean lag in LE and EL. Gaps and recipients can still differ.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8641,6 +8665,7 @@ claims:
       The interval lies wholly outside the closed five-point band around zero.
     formalization_delta: >
       Equal total advancement matches mean lag in LE and EL. Gaps and recipients can still differ.
+      This schedule models displays to different people. Reciprocal reinforcement of desire and the accumulating weight of a growing crowd are outside its scope.
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
@@ -8760,3 +8785,4 @@ changelog:
   - "2026-12-26 v0.2.33 reports C3f. L153, L154, L156, L157, L162 and L163 reproduced. L155 and L161 refuted. L158 to L160 and L164 to L165 stay stated. All earlier claims unchanged."
   - "2026-12-26 v0.2.34 registers C3g and L166 through L190 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.34 reports C3g. Fourteen predictions reproduced. L166, L167, L170, L171, L172 and L175 refuted. L168, L169, L178, L183 and L189 remain stated. All earlier claims unchanged."
+  - "2026-12-26 C3g review clarifies display timing in the L166 through L190 deltas. No decision or forecast changed."

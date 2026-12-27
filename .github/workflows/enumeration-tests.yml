@@ -340,3 +340,4 @@ jobs:
       - run: python -m eval.c3g --replay
       - run: python -m eval.c3g.audit
       - run: python -m eval.c3g.illustrate --check
+      - run: python -m eval.c3g.followups --check

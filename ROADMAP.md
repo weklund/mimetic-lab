@@ -51,6 +51,8 @@ The [design](eval/models/c3g-design.md) moves a post's first display independent
 
 [Results](eval/models/c3g.md) show a repeat advantage of 13.04 percentage points for convex response and 5.38 for linear response. Only the convex advantage clears the five-point minimum on the primary grid. With equal total advancement, the linear effects agree within five points. The convex comparison remains unresolved.
 
+[Three exploratory analyses](eval/models/c3g.md#three-exploratory-analyses-after-review) distinguish relative gains on rare outcomes from absolute gains and show how paired groups can switch even at identical hit rates. Nine of fourteen reproductions concern equivalence under low absolute hit rates.
+
 The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether changing the gaps between displays matters when the first display, mean age, number of repeats and adjacent overlap all stay fixed. C3g varied spacing along with the timing of exposure.
 
 **[C3f, Transmission Speed versus Panel Overlap](https://github.com/weklund/mimetic-lab/milestone/24)**

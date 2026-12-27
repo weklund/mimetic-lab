@@ -163,3 +163,24 @@ class IndependentChecks(TestCase):
             (Path(work)/CENSUS).write_text("\n".join(rows))
             with self.assertRaisesRegex(ValueError, "lags"):
                 schedules(Path(work))
+
+
+class ExploratoryChecks(TestCase):
+    def test_equal_mean_and_overlap(self):
+        from .followups import matched
+        self.assertEqual(matched(), [("PLE", "MEE"), ("PLL", "MLL"), ("MEL", "MLE")])
+
+    def test_cancelled_changes(self):
+        from .followups import paired
+        row = paired(np.array([True, False, False, False]),
+                     np.array([False, True, False, False]))
+        self.assertEqual((row["gained"], row["lost"]), (1, 1))
+        self.assertEqual((row["net_pp"], row["changed_pct"]), (0, 50))
+
+    def test_relative_gain(self):
+        from .followups import scales
+        low = np.arange(100) < 1
+        high = np.arange(100) < 2
+        row = scales(low, high)
+        self.assertEqual((row["gain_pp"], row["relative_gain_pct"]), (1, 100))
+        self.assertIsNone(scales(low & False, high)["relative_gain_pct"])
