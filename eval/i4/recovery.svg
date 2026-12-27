@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1070 496" role="img" aria-labelledby="title desc">
+<title id="title">When does a confident label recover the rule?</title>
+<desc id="desc">Correct selective decision rates by sample size for imitation, learning and coordination. Unresolved trials remain in the denominator. The horizontal guide marks the 80 percent correct goal.</desc>
+<rect width="1070" height="496" fill="#fbfcfd"/>
+<g font-family="system-ui, sans-serif" fill="#182d43">
+<text x="28" y="37" text-anchor="start" font-weight="700" font-size="26">When does a confident label recover the rule?</text>
+<text x="28" y="65" text-anchor="start" font-weight="400" font-size="16">Chance of a correct selective decision across all trials, including those left unresolved</text>
+<path d="M28 97 H72" stroke="#a34819" stroke-width="3" stroke-dasharray="2 4"/>
+<text x="83" y="102" text-anchor="start" font-weight="550" font-size="15">AC · Reliability only</text>
+<path d="M302 97 H346" stroke="#006e68" stroke-width="3" stroke-dasharray="7 3"/>
+<text x="357" y="102" text-anchor="start" font-weight="550" font-size="15">BC · Two contrasting arms</text>
+<path d="M644 97 H688" stroke="#253e80" stroke-width="3" stroke-dasharray="0"/>
+<text x="699" y="102" text-anchor="start" font-weight="550" font-size="15">ABCD · All four arms</text>
+<text x="212" y="146" text-anchor="middle" font-weight="650" font-size="18">Imitation</text>
+<path d="M74 392.0 H349" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<text x="64" y="397.0" text-anchor="end" font-weight="400" font-size="13">0%</text>
+<path d="M74 337.0 H349" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<text x="64" y="342.0" text-anchor="end" font-weight="400" font-size="13">25%</text>
+<path d="M74 282.0 H349" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<text x="64" y="287.0" text-anchor="end" font-weight="400" font-size="13">50%</text>
+<path d="M74 216.0 H349" stroke="#86809c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="64" y="221.0" text-anchor="end" font-weight="400" font-size="13">80%</text>
+<path d="M74 171.99999999999997 H349" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<text x="64" y="176.99999999999997" text-anchor="end" font-weight="400" font-size="13">100%</text>
+<text x="74" y="418" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="129" y="418" text-anchor="middle" font-weight="400" font-size="14">32</text>
+<text x="184" y="418" text-anchor="middle" font-weight="400" font-size="14">64</text>
+<text x="239" y="418" text-anchor="middle" font-weight="400" font-size="14">128</text>
+<text x="294" y="418" text-anchor="middle" font-weight="400" font-size="14">256</text>
+<text x="349" y="418" text-anchor="middle" font-weight="400" font-size="14">512</text>
+<polyline points="74,392.00 129,392.00 184,392.00 239,392.00 294,392.00 349,392.00" stroke="#a34819" stroke-width="2.8" stroke-dasharray="2 4" fill="none"/>
+<circle cx="74" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="129" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="184" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="239" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="294" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="349" cy="392.00" r="3.3" fill="#a34819"/>
+<polyline points="74,392.00 129,384.52 184,315.15 239,225.19 294,178.55 349,172.12" stroke="#006e68" stroke-width="2.8" stroke-dasharray="7 3" fill="none"/>
+<circle cx="74" cy="392.00" r="3.3" fill="#006e68"/>
+<circle cx="129" cy="384.52" r="3.3" fill="#006e68"/>
+<circle cx="184" cy="315.15" r="3.3" fill="#006e68"/>
+<circle cx="239" cy="225.19" r="3.3" fill="#006e68"/>
+<circle cx="294" cy="178.55" r="3.3" fill="#006e68"/>
+<circle cx="349" cy="172.12" r="3.3" fill="#006e68"/>
+<polyline points="74,392.00 129,373.09 184,298.98 239,214.53 294,177.41 349,172.10" stroke="#253e80" stroke-width="2.8" stroke-dasharray="0" fill="none"/>
+<circle cx="74" cy="392.00" r="3.3" fill="#253e80"/>
+<circle cx="129" cy="373.09" r="3.3" fill="#253e80"/>
+<circle cx="184" cy="298.98" r="3.3" fill="#253e80"/>
+<circle cx="239" cy="214.53" r="3.3" fill="#253e80"/>
+<circle cx="294" cy="177.41" r="3.3" fill="#253e80"/>
+<circle cx="349" cy="172.10" r="3.3" fill="#253e80"/>
+<text x="547" y="146" text-anchor="middle" font-weight="650" font-size="18">Learning</text>
+<path d="M409 392.0 H684" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<path d="M409 337.0 H684" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<path d="M409 282.0 H684" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<path d="M409 216.0 H684" stroke="#86809c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M409 171.99999999999997 H684" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<text x="409" y="418" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="464" y="418" text-anchor="middle" font-weight="400" font-size="14">32</text>
+<text x="519" y="418" text-anchor="middle" font-weight="400" font-size="14">64</text>
+<text x="574" y="418" text-anchor="middle" font-weight="400" font-size="14">128</text>
+<text x="629" y="418" text-anchor="middle" font-weight="400" font-size="14">256</text>
+<text x="684" y="418" text-anchor="middle" font-weight="400" font-size="14">512</text>
+<polyline points="409,384.27 464,342.01 519,266.61 574,200.65 629,176.58 684,172.06" stroke="#a34819" stroke-width="2.8" stroke-dasharray="2 4" fill="none"/>
+<circle cx="409" cy="384.27" r="3.3" fill="#a34819"/>
+<circle cx="464" cy="342.01" r="3.3" fill="#a34819"/>
+<circle cx="519" cy="266.61" r="3.3" fill="#a34819"/>
+<circle cx="574" cy="200.65" r="3.3" fill="#a34819"/>
+<circle cx="629" cy="176.58" r="3.3" fill="#a34819"/>
+<circle cx="684" cy="172.06" r="3.3" fill="#a34819"/>
+<polyline points="409,382.66 464,329.04 519,257.20 574,201.40 629,174.96 684,172.04" stroke="#006e68" stroke-width="2.8" stroke-dasharray="7 3" fill="none"/>
+<circle cx="409" cy="382.66" r="3.3" fill="#006e68"/>
+<circle cx="464" cy="329.04" r="3.3" fill="#006e68"/>
+<circle cx="519" cy="257.20" r="3.3" fill="#006e68"/>
+<circle cx="574" cy="201.40" r="3.3" fill="#006e68"/>
+<circle cx="629" cy="174.96" r="3.3" fill="#006e68"/>
+<circle cx="684" cy="172.04" r="3.3" fill="#006e68"/>
+<polyline points="409,390.64 464,367.48 519,297.41 574,217.40 629,177.95 684,172.12" stroke="#253e80" stroke-width="2.8" stroke-dasharray="0" fill="none"/>
+<circle cx="409" cy="390.64" r="3.3" fill="#253e80"/>
+<circle cx="464" cy="367.48" r="3.3" fill="#253e80"/>
+<circle cx="519" cy="297.41" r="3.3" fill="#253e80"/>
+<circle cx="574" cy="217.40" r="3.3" fill="#253e80"/>
+<circle cx="629" cy="177.95" r="3.3" fill="#253e80"/>
+<circle cx="684" cy="172.12" r="3.3" fill="#253e80"/>
+<text x="882" y="146" text-anchor="middle" font-weight="650" font-size="18">Coordination</text>
+<path d="M744 392.0 H1019" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<path d="M744 337.0 H1019" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<path d="M744 282.0 H1019" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<path d="M744 216.0 H1019" stroke="#86809c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M744 171.99999999999997 H1019" stroke="#d6dce4" stroke-width="1" stroke-dasharray="0"/>
+<text x="744" y="418" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="799" y="418" text-anchor="middle" font-weight="400" font-size="14">32</text>
+<text x="854" y="418" text-anchor="middle" font-weight="400" font-size="14">64</text>
+<text x="909" y="418" text-anchor="middle" font-weight="400" font-size="14">128</text>
+<text x="964" y="418" text-anchor="middle" font-weight="400" font-size="14">256</text>
+<text x="1019" y="418" text-anchor="middle" font-weight="400" font-size="14">512</text>
+<polyline points="744,392.00 799,392.00 854,392.00 909,392.00 964,392.00 1019,392.00" stroke="#a34819" stroke-width="2.8" stroke-dasharray="2 4" fill="none"/>
+<circle cx="744" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="799" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="854" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="909" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="964" cy="392.00" r="3.3" fill="#a34819"/>
+<circle cx="1019" cy="392.00" r="3.3" fill="#a34819"/>
+<polyline points="744,381.29 799,331.58 854,266.96 909,199.32 964,175.71 1019,172.08" stroke="#006e68" stroke-width="2.8" stroke-dasharray="7 3" fill="none"/>
+<circle cx="744" cy="381.29" r="3.3" fill="#006e68"/>
+<circle cx="799" cy="331.58" r="3.3" fill="#006e68"/>
+<circle cx="854" cy="266.96" r="3.3" fill="#006e68"/>
+<circle cx="909" cy="199.32" r="3.3" fill="#006e68"/>
+<circle cx="964" cy="175.71" r="3.3" fill="#006e68"/>
+<circle cx="1019" cy="172.08" r="3.3" fill="#006e68"/>
+<polyline points="744,391.04 799,369.96 854,292.97 909,220.85 964,178.27 1019,172.12" stroke="#253e80" stroke-width="2.8" stroke-dasharray="0" fill="none"/>
+<circle cx="744" cy="391.04" r="3.3" fill="#253e80"/>
+<circle cx="799" cy="369.96" r="3.3" fill="#253e80"/>
+<circle cx="854" cy="292.97" r="3.3" fill="#253e80"/>
+<circle cx="909" cy="220.85" r="3.3" fill="#253e80"/>
+<circle cx="964" cy="178.27" r="3.3" fill="#253e80"/>
+<circle cx="1019" cy="172.12" r="3.3" fill="#253e80"/>
+<text x="535" y="452" text-anchor="middle" font-weight="550" font-size="16">Independent groups per trial, split equally across the included arms</text>
+<text x="535" y="480" text-anchor="middle" font-weight="400" font-size="14">The dashed guide marks 80% correct. The separate 5% ceiling on wrong calls is checked in the tables.</text>
+</g></svg>

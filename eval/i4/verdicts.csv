@@ -1,0 +1,24 @@
+claim,test,witness,value,minimum,status
+L687,matched revelation,,1.0000000000,1.0000000000,reproduced
+L688,pay only,,1.0000000000,1.0000000000,reproduced
+L689,reliability only,,1.0000000000,1.0000000000,reproduced
+L690,joint switch,,1.0000000000,1.0000000000,reproduced
+L691,separate switches,,1.0000000000,1.0000000000,reproduced
+L692,forced AC 512,I,0.5458313997,0.8000000000,refuted
+L693,forced BC 128,I,0.9485070677,0.8000000000,reproduced
+L694,forced ABCD 128,S,0.9441037986,0.8000000000,reproduced
+L695,selective margin AC 512,I correct,-0.8000000000,0.0000000000,refuted
+L696,selective margin BC 256,I wrong,0.0490389590,0.0000000000,reproduced
+L697,selective margin ABCD 256,S wrong,0.0488679580,0.0000000000,reproduced
+L698,BC minus ABCD 128 I,,-0.0484242632,0.0500000000,refuted
+L699,BC minus ABCD 128 L,,0.0727069242,0.0500000000,reproduced
+L700,BC minus ABCD 128 S,,0.0978447426,0.0500000000,reproduced
+L701,half strength margin I,I correct,-0.6825629329,0.0000000000,refuted
+L702,half strength margin L,L correct,-0.0182759078,0.0000000000,refuted
+L703,half strength margin S,S correct,-0.0378573121,0.0000000000,refuted
+L704,L versus GL,,1.0000000000,1.0000000000,reproduced
+L705,S versus GS,,1.0000000000,1.0000000000,reproduced
+L706,L versus GL B plus state,,0.5820738486,0.8000000000,refuted
+L707,L versus GL B plus cue,,0.7743409538,0.8000000000,refuted
+L708,S versus GS C plus state,,0.5909931150,0.8000000000,refuted
+L709,S versus GS C plus cue,,0.7689251381,0.8000000000,refuted

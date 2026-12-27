@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.46 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.47 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -353,6 +353,14 @@ milestones:
       Register the policies before implementation. Test partial offers, history
       selection, dilution, delivery failures and natural sampling. Release the
       full curves, all 25 decisions and a replay with independent checks.
+  I4-motives:
+    target: L691
+    needs: [L687, L688, L689, L690, L691, L692, L693, L694, L695, L696, L697, L698, L699, L700, L701, L702, L703, L704, L705, L706, L707, L708, L709]
+    next: [G4]
+    done_when: >
+      Register the three rules and two selective imitators before implementation.
+      Compare visibility, source reliability and incentives, measure finite
+      recovery and audit added state or cue records. Release every decision.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -26374,6 +26382,765 @@ claims:
       - "double T. Least favorable value 0.7526338709 against minimum 0.8000000000 at 1100 PAR, natural, 0 percent offers. Compare before rounding."
     status: refuted
 
+  - id: L687
+    title: Matched randomized revelation
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      In arm A the three public laws coincide under revelation and concealment. Showing the target increases alignment for each rule.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Exact public record by arm and visibility, including the partner choice if concealed. Compare laws after marginalizing state and cue."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any unequal public law or any nonpositive increase.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
+      - "matched revelation. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
+
+  - id: L688
+    title: Pay changes alone
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With A and B the public laws of I and L coincide and S differs from both.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Exact public record by arm and visibility, including the partner choice if concealed. Compare laws after marginalizing state and cue."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      A distinction between I and L or equality with S.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
+      - "pay only. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
+
+  - id: L689
+    title: Reliability changes alone
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With A and C all three public laws differ. In C the total variation distance between I and S is positive and below 0.01.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Exact public record by arm and visibility, including the partner choice if concealed. Compare laws after marginalizing state and cue."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any equality or an I versus S distance in C of at least 0.01.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
+      - "reliability only. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
+
+  - id: L690
+    title: Changing both features together
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With A and D the public laws of L and S coincide and I differs from both.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Exact public record by arm and visibility, including the partner choice if concealed. Compare laws after marginalizing state and cue."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      A distinction between L and S or equality with I.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
+      - "joint switch. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
+
+  - id: L691
+    title: Separating the two switches
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With B and C all three public laws differ pairwise, as they do with all four arms.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Exact public record by arm and visibility, including the partner choice if concealed. Compare laws after marginalizing state and cue."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any equal pair in either experiment.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
+      - "separate switches. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
+
+  - id: L692
+    title: Forced recovery in AC at 512
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With AC at 512 independent groups, forced accuracy is at least 80 percent under each candidate.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any candidate with forced accuracy below 80 percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent forced accuracy per rule. Compare before rounding. Simulations check implementation only."
+      - "forced AC 512. Value 0.5458313997 against minimum 0.8000000000. Limiting comparison I."
+    status: refuted
+
+  - id: L693
+    title: Forced recovery in BC at 128
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With BC at 128 independent groups, forced accuracy is at least 80 percent under each candidate.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any candidate with forced accuracy below 80 percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent forced accuracy per rule. Compare before rounding. Simulations check implementation only."
+      - "forced BC 128. Value 0.9485070677 against minimum 0.8000000000. Limiting comparison I."
+    status: reproduced
+
+  - id: L694
+    title: Forced recovery in ABCD at 128
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With ABCD at 128 independent groups, forced accuracy is at least 80 percent under each candidate.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any candidate with forced accuracy below 80 percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent forced accuracy per rule. Compare before rounding. Simulations check implementation only."
+      - "forced ABCD 128. Value 0.9441037986 against minimum 0.8000000000. Limiting comparison S."
+    status: reproduced
+
+  - id: L695
+    title: Selective recovery in AC at 512
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With AC at 512 independent groups, selective correct probability reaches 80 percent and wrong probability is at most five percent under each candidate.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any candidate below the correct floor or above the wrong ceiling.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
+      - "selective margin AC 512. Value -0.8000000000 against minimum 0.0000000000. Limiting comparison I correct. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: refuted
+
+  - id: L696
+    title: Selective recovery in BC at 256
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With BC at 256 independent groups, selective correct probability reaches 80 percent and wrong probability is at most five percent under each candidate.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any candidate below the correct floor or above the wrong ceiling.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
+      - "selective margin BC 256. Value 0.0490389590 against minimum 0.0000000000. Limiting comparison I wrong. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: reproduced
+
+  - id: L697
+    title: Selective recovery in ABCD at 256
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With ABCD at 256 independent groups, selective correct probability reaches 80 percent and wrong probability is at most five percent under each candidate.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any candidate below the correct floor or above the wrong ceiling.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
+      - "selective margin ABCD 256. Value 0.0488679580 against minimum 0.0000000000. Limiting comparison S wrong. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: reproduced
+
+  - id: L698
+    title: Concentrating observations under I
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 128 independent groups generated by I, selective correct probability under BC exceeds that under ABCD by at least five percentage points.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      An advantage below five percentage points.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least five percentage points of selective advantage. Compare before rounding. Simulations check implementation only."
+      - "BC minus ABCD 128 I. Value -0.0484242632 against minimum 0.0500000000."
+    status: refuted
+
+  - id: L699
+    title: Concentrating observations under L
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 128 independent groups generated by L, selective correct probability under BC exceeds that under ABCD by at least five percentage points.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      An advantage below five percentage points.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least five percentage points of selective advantage. Compare before rounding. Simulations check implementation only."
+      - "BC minus ABCD 128 L. Value 0.0727069242 against minimum 0.0500000000."
+    status: reproduced
+
+  - id: L700
+    title: Concentrating observations under S
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 128 independent groups generated by S, selective correct probability under BC exceeds that under ABCD by at least five percentage points.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      An advantage below five percentage points.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least five percentage points of selective advantage. Compare before rounding. Simulations check implementation only."
+      - "BC minus ABCD 128 S. Value 0.0978447426 against minimum 0.0500000000."
+    status: reproduced
+
+  - id: L701
+    title: Half-strength recovery under I
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 256 independent groups in ABCD from half-strength I, the locked selective rule labels at least 80 percent as I and at most five percent as another family.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count. Half-strength uses a fresh fair mixture with private fallback in each group. Classifier unchanged."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      A correct family rate below 80 percent or wrong rate above five percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
+      - "half strength margin I. Value -0.6825629329 against minimum 0.0000000000. Limiting comparison I correct. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: refuted
+
+  - id: L702
+    title: Half-strength recovery under L
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 256 independent groups in ABCD from half-strength L, the locked selective rule labels at least 80 percent as L and at most five percent as another family.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count. Half-strength uses a fresh fair mixture with private fallback in each group. Classifier unchanged."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      A correct family rate below 80 percent or wrong rate above five percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
+      - "half strength margin L. Value -0.0182759078 against minimum 0.0000000000. Limiting comparison L correct. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: refuted
+
+  - id: L703
+    title: Half-strength recovery under S
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 256 independent groups in ABCD from half-strength S, the locked selective rule labels at least 80 percent as S and at most five percent as another family.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal per-arm counts and prior odds. Split forced ties uniformly. Select at posterior at least 95 percent. All trials count. Half-strength uses a fresh fair mixture with private fallback in each group. Classifier unchanged."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      A correct family rate below 80 percent or wrong rate above five percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
+      - "half strength margin S. Value -0.0378573121 against minimum 0.0000000000. Limiting comparison S correct. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: refuted
+
+  - id: L704
+    title: Selective imitation matching L
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      GL matches the public law of L in every arm including concealment. Observing the state or the private cue separately breaks equality in arm B.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "GL copies only for reliable displays and GS only when paid. Compare public laws and each augmented view separately."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any unequal public law or equality after either specified augmentation.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Exact calibrated law check. Require both conditions of the specified law comparison. Compare before rounding. Simulations check implementation only."
+      - "L versus GL. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
+
+  - id: L705
+    title: Selective imitation matching S
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      GS matches the public law of S in every arm including concealment. Observing the state or the private cue separately breaks equality in arm C.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "GL copies only for reliable displays and GS only when paid. Compare public laws and each augmented view separately."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Any unequal public law or equality after either specified augmentation.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Exact calibrated law check. Require both conditions of the specified law comparison. Compare before rounding. Simulations check implementation only."
+      - "S versus GS. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
+
+  - id: L706
+    title: Revealing the state against GL
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 256 independent groups in arm B, adding the state to the public record gives at least 80 percent optimal balanced forced accuracy for L versus GL.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal priors on the designated pair. Each group has one shown choice. Perfect state or pre-display cue measurement does not affect behavior."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent balanced pairwise accuracy. Compare before rounding. Simulations check implementation only."
+      - "L versus GL B plus state. Value 0.5820738486 against minimum 0.8000000000."
+    status: refuted
+
+  - id: L707
+    title: Revealing the private cue against GL
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 256 independent groups in arm B, adding the private cue to the public record gives at least 80 percent optimal balanced forced accuracy for L versus GL.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal priors on the designated pair. Each group has one shown choice. Perfect state or pre-display cue measurement does not affect behavior."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent balanced pairwise accuracy. Compare before rounding. Simulations check implementation only."
+      - "L versus GL B plus cue. Value 0.7743409538 against minimum 0.8000000000."
+    status: refuted
+
+  - id: L708
+    title: Revealing the state against GS
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 256 independent groups in arm C, adding the state to the public record gives at least 80 percent optimal balanced forced accuracy for S versus GS.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal priors on the designated pair. Each group has one shown choice. Perfect state or pre-display cue measurement does not affect behavior."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent balanced pairwise accuracy. Compare before rounding. Simulations check implementation only."
+      - "S versus GS C plus state. Value 0.5909931150 against minimum 0.8000000000."
+    status: refuted
+
+  - id: L709
+    title: Revealing the private cue against GS
+    priority: P0
+    milestone: I4-motives
+    kind: model
+    statement: >
+      With 256 independent groups in arm C, adding the private cue to the public record gives at least 80 percent optimal balanced forced accuracy for S versus GS.
+    source:
+      - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
+    assumptions:
+      - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
+      - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
+      - "Equal priors on the designated pair. Each group has one shown choice. Perfect state or pre-display cue measurement does not affect behavior."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. This model does not test G4."
+      - assumption: specified-response-rules
+        origin: modeling-convenience
+        role: setup
+        note: "Source use and the response to incentives are fixed by the registered rule."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      Comparisons concern specified response distributions. A label cannot establish a psychological motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite budget prediction. Require at least 80 percent balanced pairwise accuracy. Compare before rounding. Simulations check implementation only."
+      - "S versus GS C plus cue. Value 0.7689251381 against minimum 0.8000000000."
+    status: refuted
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -26513,3 +27280,5 @@ changelog:
   - "2026-12-27 v0.2.45 reports I2. L642, L643, L645 and L647 through L651 refuted. The other 14 reproduced. All earlier records unchanged."
   - "2026-12-27 v0.2.46 preregisters I3 and L662 through L686 before implementation and evaluation. Earlier claims unchanged."
   - "2026-12-27 v0.2.46 reports I3. Eleven reproduced and 14 refuted. No earlier claim changed."
+  - "2026-12-27 v0.2.47 preregisters I4 and L687 through L709 before implementation. Seven calibration checks and 16 finite sample predictions. Earlier claims unchanged."
+  - "2026-12-27 v0.2.47 reports I4. Seven calibrated checks reproduced. Six of 16 finite sample predictions reproduced and ten were refuted. Earlier claims unchanged."
