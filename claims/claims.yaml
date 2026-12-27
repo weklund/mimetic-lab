@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.36 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.37 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -273,6 +273,14 @@ milestones:
       Compare all sixteen cross-group routings at fixed post ages in two synchronized groups of six.
       Distinguish the number of cross-group displays from who can indirectly reach whom.
       Publish all openings, the C3h clock check, paired effects, uncertainty, replay and audit.
+  C3j-evidence:
+    target: L259
+    needs: [L246, L247, L248, L249, L250, L251, L252, L253, L254, L255, L256, L257, L258, L259, L260, L261, L262, L263, L264, L265, L266, L267, L268, L269, L270, L271, L272, L273, L274, L275, L276, L277, L278, L279, L280, L281, L282, L283, L284, L285, L286, L287, L288, L289, L290, L291, L292, L293, L294, L295]
+    next: [G4]
+    done_when: >
+      Compare shared, independent and opposing latent directions at fixed routings.
+      Publish the full design, event archives, bounds, mixture and control checks,
+      ballot reconstruction, replay and all fifty decisions including unresolved cases.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -10558,6 +10566,1606 @@ claims:
       - "Extra in percentage points with simultaneous intervals. Primary -0.001 [-2.407, 2.406]. Split 0.029 [-2.377, 2.435]. Both intervals lie inside the equivalence band."
     status: reproduced
 
+  - id: L246
+    title: Contact with shared evidence under sign U
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      under shared evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L247
+    title: Contact with shared evidence under diminishing W
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      under shared evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L248
+    title: Contact with shared evidence under linear R
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      under shared evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L249
+    title: Contact with shared evidence under convex V
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      under shared evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L250
+    title: Contact with shared evidence under threshold T
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      under shared evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L251
+    title: Contact with independent evidence under sign U
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      under independent evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L252
+    title: Contact with independent evidence under diminishing W
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      under independent evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L253
+    title: Contact with independent evidence under linear R
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      under independent evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L254
+    title: Contact with independent evidence under convex V
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      under independent evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L255
+    title: Contact with independent evidence under threshold T
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      under independent evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L256
+    title: Contact with opposing evidence under sign U
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L257
+    title: Contact with opposing evidence under diminishing W
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L258
+    title: Contact with opposing evidence under linear R
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L259
+    title: Contact with opposing evidence under convex V
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L260
+    title: Contact with opposing evidence under threshold T
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L261
+    title: Pressure with opposing evidence under sign U
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L262
+    title: Pressure with opposing evidence under diminishing W
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L263
+    title: Pressure with opposing evidence under linear R
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L264
+    title: Pressure with opposing evidence under convex V
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L265
+    title: Pressure with opposing evidence under threshold T
+    priority: P0
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L266
+    title: Sustained agreement under sign U
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L267
+    title: Sustained agreement under diminishing W
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L268
+    title: Sustained agreement under linear R
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L269
+    title: Sustained agreement under convex V
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L270
+    title: Sustained agreement under threshold T
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L271
+    title: Named opposition under sign U
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L272
+    title: Named opposition under diminishing W
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L273
+    title: Named opposition under linear R
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L274
+    title: Named opposition under convex V
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L275
+    title: Named opposition under threshold T
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L276
+    title: Disconnected mixed groups under sign U
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L277
+    title: Disconnected mixed groups under diminishing W
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L278
+    title: Disconnected mixed groups under linear R
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L279
+    title: Disconnected mixed groups under convex V
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L280
+    title: Disconnected mixed groups under threshold T
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L281
+    title: Reach with opposing evidence under sign U
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L282
+    title: Reach with opposing evidence under diminishing W
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L283
+    title: Reach with opposing evidence under linear R
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L284
+    title: Reach with opposing evidence under convex V
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L285
+    title: Reach with opposing evidence under threshold T
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L286
+    title: Dependence on shared direction under sign U
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L287
+    title: Dependence on shared direction under diminishing W
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L288
+    title: Dependence on shared direction under linear R
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L289
+    title: Dependence on shared direction under convex V
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L290
+    title: Dependence on shared direction under threshold T
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L291
+    title: Interaction between contact and evidence under sign U
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with sign U response, separately in primary and split,
+      the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L292
+    title: Interaction between contact and evidence under diminishing W
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with diminishing W response, separately in primary and split,
+      the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L293
+    title: Interaction between contact and evidence under linear R
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with linear R response, separately in primary and split,
+      the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L294
+    title: Interaction between contact and evidence under convex V
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with convex V response, separately in primary and split,
+      the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
+  - id: L295
+    title: Interaction between contact and evidence under threshold T
+    priority: P1
+    milestone: C3j-evidence
+    kind: model
+    statement: >
+      In C3j with threshold T response, separately in primary and split,
+      the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+    assumptions:
+      - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
+      - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of transmission motivates the model. The directions and signal probabilities are assigned."
+      - assumption: group-directions
+        origin: modeling-convenience
+        role: setup
+        note: "A new sign follows the group direction with probability two thirds. Group directions are equal, independent or opposite for the entire run."
+    counterexample: >
+      Either upper limit falls below five percentage points.
+    formalization_delta: >
+      Fixed responses to four recent votes represent social influence.
+      No growing crowd weight or reciprocal escalation of desire is modeled.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -10676,3 +12284,4 @@ changelog:
   - "2026-12-26 v0.2.35 reports C3h. Twenty reproduced. L204 refuted. L203, L208, L209 and L212 remain stated. All earlier records unchanged."
   - "2026-12-26 v0.2.36 registers C3i and L216 through L245 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.36 reports C3i. L219, L224, L229, L233, L234, L239 and L241 through L245 reproduced. The other nineteen minimum predictions were refuted. All earlier records unchanged."
+  - "2026-12-26 v0.2.37 registers C3j and L246 through L295 before implementation or trials. All earlier claims unchanged."

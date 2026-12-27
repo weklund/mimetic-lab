@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.27, 2026-12-26. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.28, 2026-12-26. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ What the lab can establish, claim by claim:
 
 ## Research priorities
 
-The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h and C3i address initiation, spread and recovery under the second.
+The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i and C3j address initiation, spread and recovery under the second.
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
@@ -45,13 +45,17 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 ## Milestones
 
-**Next milestone · [C3i, The Divided Crowd](https://github.com/weklund/mimetic-lab/milestone/27)**
+**Next milestone · [C3j, Competing Realities](https://github.com/weklund/mimetic-lab/milestone/28)**
+
+The [preregistration](eval/models/c3j-design.md) asks whether voters can agree when each group receives evidence favoring a different target. Compare shared, independent and opposing directions at fixed routes, signal reliability and exposure times. Measure agreement, persistence and opposition against local voting and check agreement against a private-only control.
+
+**[C3i, The Divided Crowd](https://github.com/weklund/mimetic-lab/milestone/27)**
 
 The [design](eval/models/c3i-design.md) assigns one voter per group to update simultaneously. Vary which group supplies each of four posts while keeping their ages fixed. Compare disconnected and connected routes, and track both collective agreement and opposition.
 
 [Results](eval/models/c3i.md) show a convex gain of 12.29 points in primary and 12.77 in split when two-cross routes connected all twelve voters instead of forming two disconnected sets. Under linear response, contact reduced opposition by more than seven points while raising unanimity by less than two in the matched comparison. Eleven predictions reproduced and nineteen were refuted.
 
-The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is how far these results depend on the two groups sharing a latent signal direction. Compare shared, independent and opposing private evidence at the same exposure ages and routes. Track agreement, opposition and persistence separately.
+C3i gave both groups a common latent signal. [C3j](eval/models/c3j-design.md) varies this assumption while keeping exposure ages and routes fixed.
 
 **[C3h, The Spacing of Influence](https://github.com/weklund/mimetic-lab/milestone/26)**
 
@@ -171,12 +175,13 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3g-reinforcement | Does a new vote matter most on first display or through later displays? | Test L166 through L190 separately by response family. | Audit all three grids, both openings, paired decisions and complete paths. | [Registration](eval/models/c3g-design.md) after [PR #82](https://github.com/weklund/mimetic-lab/pull/82). [Results](eval/models/c3g.md) reproduce 14, refute six and leave L168, L169, L178, L183 and L189 open. |
 | C3h-spacing | Do gaps between displays matter under each response rule? | Test L191 through L215 on all 60 matched pairs. | Check every cell and both openings, the residue sensitivity, the switch rates and the 1,240 intervals. | [Registration](eval/models/c3h-design.md) after [PR #83](https://github.com/weklund/mimetic-lab/pull/83). [Results](eval/models/c3h.md) reproduce 20, refute L204 and leave L203, L208, L209 and L212 open. |
 | C3i-connectivity | What changes when votes can cross between groups at fixed display times? | Test L216 through L245 across all sixteen routes. | Verify both graphs and outcomes, three openings, the C3h clock comparison and all 330 intervals. | [Registration](eval/models/c3i-design.md) after [PR #84](https://github.com/weklund/mimetic-lab/pull/84). [Results](eval/models/c3i.md) reproduce eleven and refute nineteen predictions. |
+| C3j-evidence | Can voters converge under opposing private evidence? | Test L246 through L295 with the same routing in all three environments. | Verify all ballots, mixture identities, paired controls, 405 intervals and fifty decisions. | [Registration](eval/models/c3j-design.md) after [PR #85](https://github.com/weklund/mimetic-lab/pull/85). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L245 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L295 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. The remaining comparisons and empirical questions stay open. M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. The remaining comparisons and empirical questions stay open. M7 comes last.
 
 ## Process
 
@@ -198,6 +203,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.28 registers C3j to test the shared evidence assumption in C3i.
 
 - 2026-12-26 v0.27 records C3i results on cross-group information at fixed ages.
 
