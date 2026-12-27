@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**Next milestone · [C3o, The Memory of the Crowd](eval/models/c3o-design.md)** How much of the public record has to match before earlier differences cease to matter? [Milestone 33](https://github.com/weklund/mimetic-lab/milestone/33)
+
 **[C3n, The Persistence of Target Identity](eval/models/c3n.md)** Under convex response, four reversals instead of one equally recent reversal shifted unanimous time toward the alternative by 1.45–1.62 points at ticks 109–120. Division differed by less than 0.01 points. At ticks 229–240 both target differences were within one point. [Preregistration](eval/models/c3n-design.md) · [Milestone 32](https://github.com/weklund/mimetic-lab/milestone/32)
 
 **[C3m, The Persistence of Dissent](eval/models/c3m.md)** In the convex model, one reversal instead of a blank raised early division by about 15 points. The difference fell below one point in the last 12 ticks. Repeated withdrawal reduced agreement on the original target and increased support for the alternative. [Preregistration](eval/models/c3m-design.md) · [Milestone 31](https://github.com/weklund/mimetic-lab/milestone/31)

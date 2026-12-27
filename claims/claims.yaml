@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.41 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.42 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -313,6 +313,14 @@ milestones:
       Test target displacement, persistence with similar division, convergence at
       twice the horizon and recurrence in the same world. Archive 330 intervals,
       joint tables, reconstructions, probability checks and all 65 decisions.
+  C3o-memory:
+    target: L482
+    needs: [L482, L483, L484, L485, L486, L487, L488, L489, L490, L491, L492, L493, L494, L495, L496, L497, L498, L499, L500, L501, L502, L503, L504, L505, L506, L507, L508, L509, L510, L511, L512, L513, L514, L515, L516, L517, L518, L519, L520, L521, L522, L523, L524, L525, L526, L527, L528, L529, L530, L531, L532, L533, L534, L535, L536, L537, L538, L539, L540, L541, L542, L543, L544, L545, L546, L547, L548, L549, L550, L551, L552, L553, L554, L555, L556, L557]
+    next: [G4]
+    done_when: >
+      Prove the five-pair result and test progressive matching and hidden positions.
+      Publish the exact controls, 1110 paired intervals, all decisions, independent
+      reconstruction and numerical checks including hybrid starting states.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -19061,6 +19069,2592 @@ claims:
       - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
     status: stated
 
+  - id: L482
+    title: Five pairs determine subsequent ballots under shared inputs
+    priority: P0
+    milestone: C3o-memory
+    kind: theorem
+    statement: >
+      Given the same time-indexed update functions reading ages 1, 2, 4 and 5,
+      two C3o rosters matching at ages 1 through 5 have identical full rosters
+      after every positive number of steps. Matching the four visible pairs suffices
+      for the next pair alone. There exist two equal-total, equal-panel rosters
+      and a common update rule in this class that separate at the second vote.
+    source:
+      - "Preregistration eval/models/c3o-design.md. The five-pair transition law in C3k."
+    assumptions:
+      - "A step appends a simultaneous pair and discards the oldest of six. Both runs share every future input and the same clock."
+      - "The response can depend on the four visible ages and the common inputs alone."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The window is imposed."
+      - assumption: finite-roster
+        origin: modeling-convenience
+        role: setup
+        note: "There is no other persistent agent state."
+    counterexample: >
+      Two permitted rosters with identical five newest pairs and a shared update
+      sequence giving different post-update rosters, or failure of the stated witness.
+    formalization_delta: >
+      Structural statement for an abstract shift and read rule. The witness
+      need not use any of the five sampled response functions.
+    stands_in_for: G4
+    review_flags:
+      - "Require Lean proof and axiom guards. The sampled implementation requires separate replay."
+    status: stated
+
+  - id: L483
+    title: Natural early balance under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 53 to 64
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L484
+    title: Natural early balance under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 53 to 64
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L485
+    title: Natural early balance under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 53 to 64
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L486
+    title: Natural early balance under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 53 to 64
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L487
+    title: Natural early balance under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 53 to 64
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L488
+    title: Natural late balance under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L489
+    title: Natural late balance under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L490
+    title: Natural late balance under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L491
+    title: Natural late balance under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L492
+    title: Natural late balance under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P minus L) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L493
+    title: Natural late division under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in division at ticks 109 to 120
+      (P minus L) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L494
+    title: Natural late division under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in division at ticks 109 to 120
+      (P minus L) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L495
+    title: Natural late division under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in division at ticks 109 to 120
+      (P minus L) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L496
+    title: Natural late division under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in division at ticks 109 to 120
+      (P minus L) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L497
+    title: Natural late division under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in division at ticks 109 to 120
+      (P minus L) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L498
+    title: Late balance minimum at matched depth 1 under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L499
+    title: Late balance minimum at matched depth 1 under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L500
+    title: Late balance minimum at matched depth 1 under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L501
+    title: Late balance minimum at matched depth 1 under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L502
+    title: Late balance minimum at matched depth 1 under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L503
+    title: Late balance minimum at matched depth 2 under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L504
+    title: Late balance minimum at matched depth 2 under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L505
+    title: Late balance minimum at matched depth 2 under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L506
+    title: Late balance minimum at matched depth 2 under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L507
+    title: Late balance minimum at matched depth 2 under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L508
+    title: Late balance minimum at matched depth 3 under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L509
+    title: Late balance minimum at matched depth 3 under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L510
+    title: Late balance minimum at matched depth 3 under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L511
+    title: Late balance minimum at matched depth 3 under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L512
+    title: Late balance minimum at matched depth 3 under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L513
+    title: Late balance minimum at matched depth 4 under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L514
+    title: Late balance minimum at matched depth 4 under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L515
+    title: Late balance minimum at matched depth 4 under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L516
+    title: Late balance minimum at matched depth 4 under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L517
+    title: Late balance minimum at matched depth 4 under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L518
+    title: Late balance equivalence at matched depth 1 under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L519
+    title: Late balance equivalence at matched depth 1 under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L520
+    title: Late balance equivalence at matched depth 1 under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L521
+    title: Late balance equivalence at matched depth 1 under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L522
+    title: Late balance equivalence at matched depth 1 under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P1 minus L and P minus L1 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L523
+    title: Late balance equivalence at matched depth 2 under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L524
+    title: Late balance equivalence at matched depth 2 under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L525
+    title: Late balance equivalence at matched depth 2 under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L526
+    title: Late balance equivalence at matched depth 2 under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L527
+    title: Late balance equivalence at matched depth 2 under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P2 minus L and P minus L2 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L528
+    title: Late balance equivalence at matched depth 3 under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L529
+    title: Late balance equivalence at matched depth 3 under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L530
+    title: Late balance equivalence at matched depth 3 under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L531
+    title: Late balance equivalence at matched depth 3 under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L532
+    title: Late balance equivalence at matched depth 3 under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P3 minus L and P minus L3 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L533
+    title: Late balance equivalence at matched depth 4 under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L534
+    title: Late balance equivalence at matched depth 4 under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L535
+    title: Late balance equivalence at matched depth 4 under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L536
+    title: Late balance equivalence at matched depth 4 under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L537
+    title: Late balance equivalence at matched depth 4 under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (P4 minus L and P minus L4 separately) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L538
+    title: Hidden pair and first exposure under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in alternative share of the two new ballots at tick 49
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L539
+    title: Hidden pair and first exposure under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in alternative share of the two new ballots at tick 49
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L540
+    title: Hidden pair and first exposure under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in alternative share of the two new ballots at tick 49
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L541
+    title: Hidden pair and first exposure under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in alternative share of the two new ballots at tick 49
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L542
+    title: Hidden pair and first exposure under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in alternative share of the two new ballots at tick 49
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L543
+    title: Hidden pair and early balance under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 53 to 64
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L544
+    title: Hidden pair and early balance under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 53 to 64
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L545
+    title: Hidden pair and early balance under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 53 to 64
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L546
+    title: Hidden pair and early balance under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 53 to 64
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L547
+    title: Hidden pair and early balance under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 53 to 64
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L548
+    title: Hidden pair and late balance under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in target balance at ticks 109 to 120
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L549
+    title: Hidden pair and late balance under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in target balance at ticks 109 to 120
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L550
+    title: Hidden pair and late balance under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in target balance at ticks 109 to 120
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L551
+    title: Hidden pair and late balance under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in target balance at ticks 109 to 120
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L552
+    title: Hidden pair and late balance under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in target balance at ticks 109 to 120
+      (HA minus HO) is at least one percentage point. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: minimum of one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L553
+    title: Hidden pair and late division under sign U
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with sign U response, the mean difference in division at ticks 109 to 120
+      (HA minus HO) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L554
+    title: Hidden pair and late division under diminishing W
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with diminishing W response, the mean difference in division at ticks 109 to 120
+      (HA minus HO) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L555
+    title: Hidden pair and late division under linear R
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with linear R response, the mean difference in division at ticks 109 to 120
+      (HA minus HO) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L556
+    title: Hidden pair and late division under convex V
+    priority: P0
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with convex V response, the mean difference in division at ticks 109 to 120
+      (HA minus HO) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
+  - id: L557
+    title: Hidden pair and late division under threshold T
+    priority: P1
+    milestone: C3o-memory
+    kind: model
+    statement: >
+      In C3o with threshold T response, the mean difference in division at ticks 109 to 120
+      (HA minus HO) lies within one percentage point of zero, inclusive. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3o-design.md. Motivated by C3n recurrence and issue 66."
+    assumptions:
+      - "The oldest pair updates simultaneously. After tick 47 all branches use the same future inputs. Both endpoints of each window count."
+      - "P has four assigned reversals, L one at 30. A suffix k copies the newest k pairs from the other schedule. HA and HO exchange opposing pairs at ages 3 and 6 on L."
+      - "Balance is half the difference between alternative and original unanimous time. Division includes any blank. Use 262144 paired worlds and 1110 simultaneous intervals."
+      - "Registered region for every required contrast: closed equivalence band of plus or minus one point."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. The predictions concern an imposed intervention."
+      - assumption: shared-future
+        origin: modeling-convenience
+        role: setup
+        note: "Histories are coupled by common private signals and ballot draws. Only the public roster carries state."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      The ordered pairs are edited directly. No claim about motives or individual
+      memory, and no assumption that the hybrid state was observed naturally.
+    stands_in_for: G4
+    review_flags:
+      - "All worlds count regardless of early unanimity. The mechanism is fixed and the two histories are paired."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -19189,3 +21783,4 @@ changelog:
   - "2026-12-26 v0.2.40 reports C3m. Twenty-one predictions reproduced, 33 refuted and L375 remains stated. All earlier records unchanged."
   - "2026-12-27 v0.2.41 registers C3n and L417 through L481 before implementation or trials. All earlier claims unchanged."
   - "2026-12-27 v0.2.41 reports C3n. 30 reproduced, 27 refuted and eight recurrence predictions stated. Explicitly cross-referenced the registered simultaneous pair schedule in assumptions. All earlier records unchanged."
+  - "2026-12-27 v0.2.42 registers C3o and L482 through L557 before implementation or trials. All earlier claims unchanged."
