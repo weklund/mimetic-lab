@@ -35,6 +35,8 @@ on:
       - 'eval/c3n/**'
       - 'eval/c3o/**'
       - 'eval/c3p/**'
+      - 'eval/i1/**'
+      - 'eval/models/i1*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -79,6 +81,8 @@ on:
       - 'eval/c3n/**'
       - 'eval/c3o/**'
       - 'eval/c3p/**'
+      - 'eval/i1/**'
+      - 'eval/models/i1*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -559,3 +563,14 @@ jobs:
       - run: python -m eval.c3p --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3p.audit --rule ${{ matrix.rule }}
       - run: python -m eval.c3p.benchmark --rule ${{ matrix.rule }} --check
+
+  i1:
+    name: I1 exact ordered histories and visibility schedules
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m unittest eval.i1.test_i1 -v
+      - run: python -m eval.i1 --check

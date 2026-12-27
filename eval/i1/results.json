@@ -1,0 +1,120 @@
+{
+  "chain": {
+    "paths": {
+      "000": {
+        "copy": "2/9",
+        "fixed": "2/9",
+        "shared": "2/9",
+        "shuffled": "2/9"
+      },
+      "001": {
+        "copy": "1/9",
+        "fixed": "1/9",
+        "shared": "5/54",
+        "shuffled": "5/54"
+      },
+      "010": {
+        "copy": "1/18",
+        "fixed": "1/18",
+        "shared": "5/54",
+        "shuffled": "5/54"
+      },
+      "011": {
+        "copy": "1/9",
+        "fixed": "1/9",
+        "shared": "5/54",
+        "shuffled": "5/54"
+      },
+      "100": {
+        "copy": "1/9",
+        "fixed": "1/9",
+        "shared": "5/54",
+        "shuffled": "5/54"
+      },
+      "101": {
+        "copy": "1/18",
+        "fixed": "1/18",
+        "shared": "5/54",
+        "shuffled": "5/54"
+      },
+      "110": {
+        "copy": "1/9",
+        "fixed": "1/9",
+        "shared": "5/54",
+        "shuffled": "5/54"
+      },
+      "111": {
+        "copy": "2/9",
+        "fixed": "2/9",
+        "shared": "2/9",
+        "shuffled": "2/9"
+      }
+    },
+    "tally": [
+      "2/9",
+      "5/18",
+      "5/18",
+      "2/9"
+    ]
+  },
+  "disclosure": {
+    "hidden": {
+      "agreement": "1/2",
+      "second_positive": "1/2"
+    },
+    "shared_both_arms": {
+      "agreement": "2/3",
+      "second_positive": "1/2"
+    },
+    "shown": {
+      "agreement": "2/3",
+      "second_positive": "1/2"
+    }
+  },
+  "endpoints": {
+    "histories_per_endpoint": 8190,
+    "max_voters": 12
+  },
+  "schedules": [
+    {
+      "endpoints": 2,
+      "mixed": 0,
+      "pair_checks": 2,
+      "path_checks": 8,
+      "schedules": 2,
+      "voters": 2
+    },
+    {
+      "endpoints": 2,
+      "mixed": 6,
+      "pair_checks": 24,
+      "path_checks": 64,
+      "schedules": 8,
+      "voters": 3
+    },
+    {
+      "endpoints": 2,
+      "mixed": 62,
+      "pair_checks": 384,
+      "path_checks": 1024,
+      "schedules": 64,
+      "voters": 4
+    },
+    {
+      "endpoints": 2,
+      "mixed": 1022,
+      "pair_checks": 10240,
+      "path_checks": 32768,
+      "schedules": 1024,
+      "voters": 5
+    },
+    {
+      "endpoints": 2,
+      "mixed": 32766,
+      "pair_checks": 491520,
+      "path_checks": 2097152,
+      "schedules": 32768,
+      "voters": 6
+    }
+  ]
+}
