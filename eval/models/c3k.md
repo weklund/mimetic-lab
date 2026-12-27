@@ -2,7 +2,7 @@
 
 [Milestone 29](https://github.com/weklund/mimetic-lab/milestone/29) · [Published preregistration](https://github.com/weklund/mimetic-lab/commit/ed1bf9b0d191c28289224d9d8dc402371a3da939) · [Design](c3k-design.md) · [Claim map](../../claims/claims.yaml) · [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66)
 
-**Unanimity broke quickly, yet the first target usually won again.** Under opposing private evidence and convex response, the first unanimous spell lasted a median of seven ticks. Within 60 ticks of a break, 68.40–71.00% of worlds reached unanimity again. Among those returns, 92.62–92.76% named the original target.
+**Unanimity broke quickly. When it returned, the crowd usually named the original target.** Under opposing private evidence and convex response, the first unanimous spell lasted a median of seven ticks. Within 60 ticks of a break, 68.40–71.00% of worlds reached unanimity again. Among those returns, 92.62–92.76% named the original target.
 
 These ranges span the primary and split openings on routes 1100 and 0011. Both connect the same twelve voters in two groups of six. At every tick one voter in each group updates simultaneously. Each reads four votes aged 1, 2, 4 and 5 ticks. Route 1100 brings the two newest votes across groups. Route 0011 brings the two oldest. The groups have opposite underlying directions, and each private sign independently follows its own group direction with probability two thirds. A vote can name Alex, name Casey or be blank.
 
@@ -92,6 +92,47 @@ Percentages under opposing directions. The first three probabilities are route i
 
 <!-- End C3k tables -->
 
+## Exploratory checks after review
+
+These [recounts](../c3k/followups.py) use only the existing first returns and numerical benchmarks. The time bands were chosen after looking at the data. [Results for every rule](../c3k/followups.json) leave all registered verdicts intact.
+
+### Target identity depends on when we observe the first return
+
+Under convex response and opposing evidence, the share naming the original target among **first returns in each band** varied across the four main cells as follows.
+
+| Ticks after the first break | Original target among returns in that band |
+| --- | ---: |
+| 1–12 | 99.97–99.99% |
+| 13–30 | 95.37–95.82% |
+| 31–60 | 65.74–67.63% |
+| 49–60, a subset of the previous row | 55.74–58.12% |
+
+Among observed first returns, the median wait was 10–11 ticks for the original target and 44–45 for the alternative. Early returns dominate the overall 93% share. The later bands contain worlds that had yet to agree again. These conditional differences cannot establish that waiting caused the change.
+
+### Outcomes per break
+
+The finite-state calculation for convex response under opposing directions gives these percentages over **all first breaks**, including breaks with no observed return.
+
+| Route | Original target by 60 | Alternative by 60 | No return by 60 |
+| --- | ---: | ---: | ---: |
+| Local 0000 | 58.96% | 2.62% | 38.42% |
+| Connected 1100 | 65.44% | 5.18% | 29.39% |
+| Connected 0011 | 63.36% | 5.14% | 31.50% |
+
+Each connected route raises the probability of returning to the first target and nearly doubles the probability of reaching the alternative. Conditioning on a return hides part of that change. Columns are rounded independently.
+
+### Numerical predictions and simulation verdicts
+
+For each claim, compare its minimum with the smaller of the two connected-route numerical probabilities. These probabilities apply to either opening under opposing evidence because the unanimous roster fixes the starting state up to symmetry.
+
+| Registered decision | Claims | Numerical values reaching the minimum on both routes |
+| --- | ---: | ---: |
+| Reproduced | 3 | 3 |
+| Refuted | 8 | 0 |
+| Unresolved | 14 | 14 |
+
+For example, the calculated conflicting share of solo departures under convex response clears the 55% mark by just 0.66 percentage points. Other estimates have very small denominators. The deterministic calculation helps explain uncertainty in the sampled decisions. It cannot replace the four required simultaneous lower limits or establish a formal proof.
+
 ## Reproduction and archives
 
 [Implementation before full trials](https://github.com/weklund/mimetic-lab/commit/085b04938ab85a224b5418168ba82fd7f7c0dfc6) · [Archived evidence](https://github.com/weklund/mimetic-lab/commit/272a5f62a2240d3398015fb7f297b6a38df36a27) · [Independent reconstruction](../c3k/audit.py)
@@ -107,6 +148,7 @@ do
   python -m eval.c3k.benchmark --rule "$rule" --check
 done
 python -m eval.c3k.report --check
+python -m eval.c3k.followups --check
 ```
 
 The audit reconstructed **2,123,366,400 ballots in 4,423,680 histories** from the tick schedule, directed voter graph and scalar probability cutoffs. It compared each ballot hash, world event, timing curve, binomial tail and decision. No registered endpoint, sample size or threshold changed.

@@ -434,6 +434,7 @@ jobs:
         run: |
           python -m unittest eval.c3k.test_c3k -v
           python -m eval.c3k.report --check
+          python -m eval.c3k.followups --check
       - run: python -m eval.c3k --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3k.audit --rule ${{ matrix.rule }}
       - run: python -m eval.c3k.benchmark --rule ${{ matrix.rule }} --check
