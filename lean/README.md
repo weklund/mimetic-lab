@@ -157,6 +157,12 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 All 14 [axiom guards](SackTheorem/FirstBreakAxiomAudit.lean) pin the same three standard axioms as L130. [C3l](../eval/models/c3l-design.md) uses the law to weight eight possible breaks. Calibration, the simulation and the dynamics following a break are outside the proof.
 
+## C3o · The memory of the crowd
+
+[L482](SackTheorem/CrowdMemory.lean) represents the public record by six pairs, newest first. The shared time-indexed response can read ages 1, 2, 4 and 5. It can incorporate the fixed route and shared future draws. If the five newest pairs match, `same_step` makes the complete next rosters equal and `same_future` propagates equality for every positive number of steps.
+
+Matching only the four visible pairs fixes the next pair (`same_next_pair`). In `hidden_witness` both groups have equal counts across rosters, but a pair at age three is exchanged with the outgoing sixth pair. An update that copies age four distinguishes them at the second step. This witness shows what the class permits. The [C3o study](../eval/models/c3o.md) separately tests all five probabilistic responses. The proof assumes no further state and leaves the Python implementation outside its scope. All four [axiom guards](SackTheorem/CrowdMemoryAxiomAudit.lean) require no axioms.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
@@ -181,6 +187,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/FirstStone.lean` and `SackTheorem/FirstStoneAxiomAudit.lean` contain L8 and L9 and their axiom guards
 - `SackTheorem/UpdateOrder.lean` and `SackTheorem/UpdateOrderAxiomAudit.lean` contain L10 to L12, their axiom guards and executable checks
 - `SackTheorem/FirstBreak.lean` and `SackTheorem/FirstBreakAxiomAudit.lean` contain L321 and its axiom guards
+- `SackTheorem/CrowdMemory.lean` and `SackTheorem/CrowdMemoryAxiomAudit.lean` contain L482 and its four guards
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
 ## License

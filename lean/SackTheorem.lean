@@ -20,3 +20,5 @@ public import SackTheorem.AccumulatingCrowd
 public import SackTheorem.AccumulatingCrowdAxiomAudit
 public import SackTheorem.FirstBreak
 public import SackTheorem.FirstBreakAxiomAudit
+public import SackTheorem.CrowdMemory
+public import SackTheorem.CrowdMemoryAxiomAudit

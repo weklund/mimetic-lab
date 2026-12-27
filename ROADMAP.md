@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.32, 2026-12-27. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.33, 2026-12-27. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ What the lab can establish, claim by claim:
 
 ## Research priorities
 
-The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i, C3j, C3k, C3l, C3m and C3n address initiation, spread and recovery under the second.
+The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i, C3j, C3k, C3l, C3m, C3n and C3o address initiation, spread and recovery under the second.
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
@@ -49,6 +49,16 @@ V0a takes a single decision from V0 and asks whether different social histories 
 | [V4 · Cross-population replication](https://github.com/weklund/mimetic-lab/issues/74) | Do comparable predictions survive across mathematical agents, generative agents and people? |
 
 ## Milestones
+
+**[C3o, The Memory of the Crowd](https://github.com/weklund/mimetic-lab/milestone/33)**
+
+The [preregistration](eval/models/c3o-design.md) asks how much of two public histories must agree before their futures coincide. Match progressively more recent pairs after tick 47. Separately hold current totals and the next visible posts fixed while changing the position of two hidden pairs.
+
+[L482](lean/SackTheorem/CrowdMemory.lean) proves that matching the newest five pairs guarantees identical future rosters under shared inputs. The [experiments](eval/models/c3o.md) found that two matched pairs sufficed for late target balance within one point under convex response. One pair remains unresolved. Swapping the hidden third and sixth pairs left the next ballots unchanged but shifted the following vote in all five models. Only the convex rule retained a one-point target shift at ticks 109–120.
+
+[Exploratory replay](eval/models/c3o.md#exploratory-analyses-of-public-history) found that after matching two pairs, 3.81–4.04% of paired rosters under convex response on connected routes still differed at tick 120. When we matched pairs from newest to oldest, adding the fourth pair reduced the late gap more than adding the third in every such comparison. Whether earlier exposure explains this difference remains open.
+
+The proof assumes the public record is the only state. A rule that also carries private histories would need its own test of how much matching suffices. The existing verdicts concern the public model alone.
 
 **[C3n, The Persistence of Target Identity](https://github.com/weklund/mimetic-lab/milestone/32)**
 
@@ -221,12 +231,13 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3l-dissent | Can one reversal redirect agreement? | Prove L321 and test L322 through L361 across nine interventions. | Audit the Lean proof, paired ballots, 225 simultaneous intervals and finite-state predictions. | [Registration](eval/models/c3l-design.md) after [PR #87](https://github.com/weklund/mimetic-lab/pull/87). [Proof](lean/SackTheorem/FirstBreak.lean) and [results](eval/models/c3l.md) leave L335, L350 and L355 open. |
 | C3m-persistence | What remains after a dissenting vote leaves the roster? | Test L362 through L416 on duration, repetition, coordination and withdrawal. | Audit the schedules, free windows, 390 paired intervals, numerical propagation and decisions. | [Registration](eval/models/c3m-design.md) based on [PR #88](https://github.com/weklund/mimetic-lab/pull/88). [Results](eval/models/c3m.md) leave L375 open. |
 | C3n-identity | Does the effect on the target outlast the effect on division? | Test L417 through L481 with fresh paired worlds and twice the C3m horizon. | Audit the first targets, 330 simultaneous intervals, joint probabilities and decisions. | [Registration](eval/models/c3n-design.md) after [PR #89](https://github.com/weklund/mimetic-lab/pull/89). [Results](eval/models/c3n.md) leave eight recurrence claims open. |
+| C3o-memory | Which earlier ballots can still affect the future? | Prove L482 and test L483 through L557 with matched histories and a hidden-position comparison. | Require proof guards, exact replay, independent reconstruction and 1110 numerical comparisons. | [Registration](eval/models/c3o-design.md) after [PR #92](https://github.com/weklund/mimetic-lab/pull/92). [Results](eval/models/c3o.md) leave L521 open. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L481 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L557 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. C3n separates the target of agreement from its frequency. The remaining comparisons and empirical questions stay open. M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. C3n separates the target of agreement from its frequency. C3o changes the recent record while holding future inputs fixed. The remaining comparisons and empirical questions stay open. M7 comes last.
 
 ## Process
 
@@ -248,6 +259,10 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.33 reports C3o, the five-pair proof and the two matching experiments.
+
+- 2026-12-27 v0.33 registers C3o after C3n and its exploratory recurrence analysis.
 
 - 2026-12-27 v0.32 reports C3n, the doubled horizon and joint first-target probabilities.
 
