@@ -143,3 +143,45 @@ class Decisions(TestCase):
                 (Path(folder)/"U.bin.gz").write_bytes(gzip.compress(data))
             with self.assertRaisesRegex(ValueError, "U.bin.gz"):
                 compare("U", Path(a), Path(b))
+
+
+class IndependentChecks(TestCase):
+    def test_damaged_census(self):
+        from .audit import graphs
+        from .routes import HERE
+        with TemporaryDirectory() as d:
+            text = (HERE/"routes.csv").read_text()
+            (Path(d)/"routes.csv").write_text(text.replace("1001,2,2,", "1001,2,1,"))
+            with self.assertRaisesRegex(ValueError, "census"):
+                graphs(Path(d))
+
+    def test_rebuilt_records(self):
+        from .audit import graph, rebuild
+        for mask in (0, 3, 9, 15):
+            u = np.tile([.2, .4, .6], (240, 1))
+            h = np.array([1, -1, 1])
+            start = np.zeros((3, 12), dtype=np.int8)
+            idx = np.full(u.shape, 4, dtype=np.int8)
+            limits = np.array([[.3]*18, [.5]*18])
+            record, totals, _, _ = rebuild(graph(mask), start, h, idx, limits, u)
+            tape = np.hstack((start, np.tile([[1], [-1], [0]], (1, 240))))
+            encoded, counts, _ = events(tape, h, f"{mask:04b}")
+            self.assertEqual(record, encoded.tobytes())
+            del totals["sha256"]
+            self.assertEqual(totals, counts)
+
+    def test_claim_and_interval_damage(self):
+        import json
+        from .audit import verify_scores
+        from .routes import HERE
+        report = json.loads((HERE/"V.json").read_text())
+        means = {o: {k: v["estimate"] for k, v in table.items()}
+                 for o, table in report["effects"].items()}
+        verify_scores("V", report, means)
+        means["primary"]["Reach"] += .01
+        with self.assertRaisesRegex(ValueError, "Reach"):
+            verify_scores("V", report, means)
+        means["primary"]["Reach"] = report["effects"]["primary"]["Reach"]["estimate"]
+        del report["claims"]["L229"]
+        with self.assertRaisesRegex(ValueError, "claim decisions"):
+            verify_scores("V", report, means)
