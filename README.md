@@ -20,7 +20,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**[C3p, The Timing of Influence](eval/models/c3p.md)** Under all five rules an initial lead reversed on the last display. Early and late target balance stayed within one point. In the convex model the ranking of ages 3 and 4 reversed when we changed the matching order. [Negative control in Lean](lean/SackTheorem/Timing.lean) · [Preregistration](eval/models/c3p-design.md) · [Milestone 34](https://github.com/weklund/mimetic-lab/milestone/34)
+**[C3p, The Timing of Influence](eval/models/c3p.md)** Under all five rules an initial lead reversed on the last display. Early and late target balance stayed within one point. In the convex model the ranking of ages 3 and 4 reversed when we changed the matching order. [Timing theorem in Lean](lean/SackTheorem/Timing.lean) · [Preregistration](eval/models/c3p-design.md) · [Milestone 34](https://github.com/weklund/mimetic-lab/milestone/34)
 
 **[C3o, The Memory of the Crowd](eval/models/c3o.md)** Matching the newest five pairs of votes guarantees identical futures under common inputs ([Lean proof](lean/SackTheorem/CrowdMemory.lean)). Under convex response, two pairs sufficed to bring late target balance within one percentage point. The one-pair result remains open. [Exploratory replay](eval/models/c3o.md#exploratory-analyses-of-public-history) · [Preregistration](eval/models/c3o-design.md) · [Milestone 33](https://github.com/weklund/mimetic-lab/milestone/33)
 
