@@ -20,7 +20,9 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [C3k, The Fragility of Consensus](eval/models/c3k.md)** With opposing evidence and convex response, the first agreement lasted a median of seven ticks. After a break, 68.40–71.00% reached unanimity again within 60 ticks. More than 92% of those returns named the original target. [Preregistration](eval/models/c3k-design.md) · [Milestone 29](https://github.com/weklund/mimetic-lab/milestone/29)
+**Next milestone · [C3l, The Power of Dissent](eval/models/c3l-design.md)** Can one reversal change the next unanimous target? [Milestone 30](https://github.com/weklund/mimetic-lab/milestone/30)
+
+**[C3k, The Fragility of Consensus](eval/models/c3k.md)** With opposing evidence and convex response, the first agreement lasted a median of seven ticks. After a break, 68.40–71.00% reached unanimity again within 60 ticks. More than 92% of those returns named the original target. [Preregistration](eval/models/c3k-design.md) · [Milestone 29](https://github.com/weklund/mimetic-lab/milestone/29)
 
 **[C3j, Competing Realities](eval/models/c3j.md)** Even when private evidence favored opposite targets, the two matched cross-group routes raised unanimity over local voting by 19.98 points in primary and 19.81 in split under convex response. Only 14.05% and 13.81% were unanimous at the final tick. [Preregistration](eval/models/c3j-design.md) · [Milestone 28](https://github.com/weklund/mimetic-lab/milestone/28)
 
