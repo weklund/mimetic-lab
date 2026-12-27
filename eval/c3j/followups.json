@@ -1,0 +1,462 @@
+{
+  "R": {
+    "primary": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.020172119140625,
+        "0010": 0.021392822265625,
+        "0011": 0.019287109375,
+        "0100": 0.012603759765625,
+        "0101": 0.02392578125,
+        "0110": 0.0238037109375,
+        "0111": 0.017181396484375,
+        "1000": 0.01971435546875,
+        "1010": 0.017059326171875,
+        "1011": 0.024627685546875,
+        "1100": 0.0233154296875,
+        "1101": 0.018280029296875,
+        "1110": 0.0203857421875,
+        "1111": 0.022308349609375
+      },
+      "local_misses": 30284,
+      "opposed_misses": 4168,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 1198,
+          "changed_target": 277,
+          "gained": 2266,
+          "gained_from_opposed": 704,
+          "lost": 1634
+        },
+        "1100": {
+          "both_environments_hit": 1333,
+          "changed_target": 316,
+          "gained": 2115,
+          "gained_from_opposed": 739,
+          "lost": 1351
+        }
+      },
+      "totals": {
+        "both_environments_hit": 2531,
+        "changed_target": 593,
+        "gained": 4381,
+        "gained_from_opposed": 1443,
+        "lost": 2985
+      },
+      "worlds": 32768
+    },
+    "split": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.0166015625,
+        "0010": 0.020294189453125,
+        "0011": 0.016693115234375,
+        "0100": 0.013916015625,
+        "0101": 0.021209716796875,
+        "0110": 0.022186279296875,
+        "0111": 0.017852783203125,
+        "1000": 0.01715087890625,
+        "1010": 0.01348876953125,
+        "1011": 0.02197265625,
+        "1100": 0.021575927734375,
+        "1101": 0.01495361328125,
+        "1110": 0.0159912109375,
+        "1111": 0.023651123046875
+      },
+      "local_misses": 30249,
+      "opposed_misses": 4254,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 1159,
+          "changed_target": 256,
+          "gained": 2234,
+          "gained_from_opposed": 688,
+          "lost": 1687
+        },
+        "1100": {
+          "both_environments_hit": 1326,
+          "changed_target": 307,
+          "gained": 2089,
+          "gained_from_opposed": 736,
+          "lost": 1382
+        }
+      },
+      "totals": {
+        "both_environments_hit": 2485,
+        "changed_target": 563,
+        "gained": 4323,
+        "gained_from_opposed": 1424,
+        "lost": 3069
+      },
+      "worlds": 32768
+    }
+  },
+  "T": {
+    "primary": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.00079345703125,
+        "0010": 0.00103759765625,
+        "0011": 0.000152587890625,
+        "0100": 0.0003662109375,
+        "0101": 0.001251220703125,
+        "0110": 0.001251220703125,
+        "0111": 0.0008544921875,
+        "1000": 0.00128173828125,
+        "1010": -0.00018310546875,
+        "1011": 0.001251220703125,
+        "1100": 0.00067138671875,
+        "1101": 0.000244140625,
+        "1110": 0.00018310546875,
+        "1111": 0.001434326171875
+      },
+      "local_misses": 32484,
+      "opposed_misses": 536,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 74,
+          "changed_target": 6,
+          "gained": 176,
+          "gained_from_opposed": 26,
+          "lost": 171
+        },
+        "1100": {
+          "both_environments_hit": 75,
+          "changed_target": 8,
+          "gained": 169,
+          "gained_from_opposed": 31,
+          "lost": 147
+        }
+      },
+      "totals": {
+        "both_environments_hit": 149,
+        "changed_target": 14,
+        "gained": 345,
+        "gained_from_opposed": 57,
+        "lost": 318
+      },
+      "worlds": 32768
+    },
+    "split": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.00054931640625,
+        "0010": 0.000946044921875,
+        "0011": -0.00048828125,
+        "0100": -0.000335693359375,
+        "0101": -0.000701904296875,
+        "0110": 0.0003662109375,
+        "0111": -0.00054931640625,
+        "1000": -0.000274658203125,
+        "1010": -0.000244140625,
+        "1011": 0.00018310546875,
+        "1100": -3.0517578125e-05,
+        "1101": -0.00140380859375,
+        "1110": -0.0003662109375,
+        "1111": -3.0517578125e-05
+      },
+      "local_misses": 32458,
+      "opposed_misses": 499,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 79,
+          "changed_target": 4,
+          "gained": 171,
+          "gained_from_opposed": 22,
+          "lost": 187
+        },
+        "1100": {
+          "both_environments_hit": 78,
+          "changed_target": 5,
+          "gained": 168,
+          "gained_from_opposed": 19,
+          "lost": 169
+        }
+      },
+      "totals": {
+        "both_environments_hit": 157,
+        "changed_target": 9,
+        "gained": 339,
+        "gained_from_opposed": 41,
+        "lost": 356
+      },
+      "worlds": 32768
+    }
+  },
+  "U": {
+    "primary": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.0006103515625,
+        "0010": 0.000396728515625,
+        "0011": 0.000335693359375,
+        "0100": -0.0001220703125,
+        "0101": 0.0003662109375,
+        "0110": 0.00042724609375,
+        "0111": 0.0003662109375,
+        "1000": 0.000396728515625,
+        "1010": 3.0517578125e-05,
+        "1011": 0.00048828125,
+        "1100": 9.1552734375e-05,
+        "1101": -0.000213623046875,
+        "1110": 0.00030517578125,
+        "1111": 0.000244140625
+      },
+      "local_misses": 32653,
+      "opposed_misses": 193,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 24,
+          "changed_target": 1,
+          "gained": 59,
+          "gained_from_opposed": 7,
+          "lost": 48
+        },
+        "1100": {
+          "both_environments_hit": 21,
+          "changed_target": 2,
+          "gained": 52,
+          "gained_from_opposed": 9,
+          "lost": 49
+        }
+      },
+      "totals": {
+        "both_environments_hit": 45,
+        "changed_target": 3,
+        "gained": 111,
+        "gained_from_opposed": 16,
+        "lost": 97
+      },
+      "worlds": 32768
+    },
+    "split": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.000213623046875,
+        "0010": 0.00067138671875,
+        "0011": -0.000335693359375,
+        "0100": 0.0,
+        "0101": -0.000274658203125,
+        "0110": 0.0003662109375,
+        "0111": -0.000274658203125,
+        "1000": -0.000244140625,
+        "1010": 0.000244140625,
+        "1011": 0.0001220703125,
+        "1100": 0.0,
+        "1101": -0.000244140625,
+        "1110": -0.0003662109375,
+        "1111": 0.0001220703125
+      },
+      "local_misses": 32651,
+      "opposed_misses": 170,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 22,
+          "changed_target": 0,
+          "gained": 48,
+          "gained_from_opposed": 8,
+          "lost": 59
+        },
+        "1100": {
+          "both_environments_hit": 17,
+          "changed_target": 0,
+          "gained": 51,
+          "gained_from_opposed": 9,
+          "lost": 51
+        }
+      },
+      "totals": {
+        "both_environments_hit": 39,
+        "changed_target": 0,
+        "gained": 99,
+        "gained_from_opposed": 17,
+        "lost": 110
+      },
+      "worlds": 32768
+    }
+  },
+  "V": {
+    "primary": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.2005615234375,
+        "0010": 0.195831298828125,
+        "0011": 0.192138671875,
+        "0100": 0.17755126953125,
+        "0101": 0.21002197265625,
+        "0110": 0.206573486328125,
+        "0111": 0.206329345703125,
+        "1000": 0.195709228515625,
+        "1010": 0.188232421875,
+        "1011": 0.212738037109375,
+        "1100": 0.207366943359375,
+        "1101": 0.1949462890625,
+        "1110": 0.202606201171875,
+        "1111": 0.21673583984375
+      },
+      "local_misses": 16262,
+      "opposed_misses": 14161,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 19045,
+          "changed_target": 6901,
+          "gained": 10770,
+          "gained_from_opposed": 9666,
+          "lost": 4474
+        },
+        "1100": {
+          "both_environments_hit": 19880,
+          "changed_target": 7340,
+          "gained": 10727,
+          "gained_from_opposed": 9711,
+          "lost": 3932
+        }
+      },
+      "totals": {
+        "both_environments_hit": 38925,
+        "changed_target": 14241,
+        "gained": 21497,
+        "gained_from_opposed": 19377,
+        "lost": 8406
+      },
+      "worlds": 32768
+    },
+    "split": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.203643798828125,
+        "0010": 0.200531005859375,
+        "0011": 0.194091796875,
+        "0100": 0.18060302734375,
+        "0101": 0.209716796875,
+        "0110": 0.2132568359375,
+        "0111": 0.20751953125,
+        "1000": 0.191741943359375,
+        "1010": 0.191253662109375,
+        "1011": 0.215179443359375,
+        "1100": 0.202117919921875,
+        "1101": 0.197235107421875,
+        "1110": 0.20654296875,
+        "1111": 0.218841552734375
+      },
+      "local_misses": 16178,
+      "opposed_misses": 14235,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 19264,
+          "changed_target": 7041,
+          "gained": 10790,
+          "gained_from_opposed": 9773,
+          "lost": 4430
+        },
+        "1100": {
+          "both_environments_hit": 19762,
+          "changed_target": 7235,
+          "gained": 10731,
+          "gained_from_opposed": 9800,
+          "lost": 4108
+        }
+      },
+      "totals": {
+        "both_environments_hit": 39026,
+        "changed_target": 14276,
+        "gained": 21521,
+        "gained_from_opposed": 19573,
+        "lost": 8538
+      },
+      "worlds": 32768
+    }
+  },
+  "W": {
+    "primary": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.00408935546875,
+        "0010": 0.003753662109375,
+        "0011": 0.0020751953125,
+        "0100": 0.001800537109375,
+        "0101": 0.00421142578125,
+        "0110": 0.004058837890625,
+        "0111": 0.00311279296875,
+        "1000": 0.00360107421875,
+        "1010": 0.001373291015625,
+        "1011": 0.00439453125,
+        "1100": 0.003662109375,
+        "1101": 0.002471923828125,
+        "1110": 0.004150390625,
+        "1111": 0.00433349609375
+      },
+      "local_misses": 32259,
+      "opposed_misses": 906,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 147,
+          "changed_target": 14,
+          "gained": 375,
+          "gained_from_opposed": 67,
+          "lost": 307
+        },
+        "1100": {
+          "both_environments_hit": 175,
+          "changed_target": 25,
+          "gained": 366,
+          "gained_from_opposed": 82,
+          "lost": 246
+        }
+      },
+      "totals": {
+        "both_environments_hit": 322,
+        "changed_target": 39,
+        "gained": 741,
+        "gained_from_opposed": 149,
+        "lost": 553
+      },
+      "worlds": 32768
+    },
+    "split": {
+      "comparisons": 65536,
+      "connected_gain": {
+        "0001": 0.00396728515625,
+        "0010": 0.002685546875,
+        "0011": 0.0028076171875,
+        "0100": 0.001220703125,
+        "0101": 0.004364013671875,
+        "0110": 0.004058837890625,
+        "0111": 0.00360107421875,
+        "1000": 0.002777099609375,
+        "1010": 0.0018310546875,
+        "1011": 0.00494384765625,
+        "1100": 0.003143310546875,
+        "1101": 0.0030517578125,
+        "1110": 0.002197265625,
+        "1111": 0.004791259765625
+      },
+      "local_misses": 32298,
+      "opposed_misses": 958,
+      "routes": {
+        "0011": {
+          "both_environments_hit": 155,
+          "changed_target": 13,
+          "gained": 380,
+          "gained_from_opposed": 73,
+          "lost": 288
+        },
+        "1100": {
+          "both_environments_hit": 158,
+          "changed_target": 17,
+          "gained": 342,
+          "gained_from_opposed": 81,
+          "lost": 239
+        }
+      },
+      "totals": {
+        "both_environments_hit": 313,
+        "changed_target": 30,
+        "gained": 722,
+        "gained_from_opposed": 154,
+        "lost": 527
+      },
+      "worlds": 32768
+    }
+  }
+}

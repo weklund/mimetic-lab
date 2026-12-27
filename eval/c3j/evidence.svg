@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 564" width="1000" height="564" role="img" aria-labelledby="title desc">
+<title id="title">Convex response and unanimity by evidence environment</title>
+<desc id="desc">The share of worlds ever unanimous falls as evidence diverges. Local voting loses more than the two cross-group routes in both openings.</desc>
+<rect width="1000" height="564" fill="#fff"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="30" y="43" font-size="30" font-weight="700" fill="#152c40" text-anchor="start">How often did all twelve agree?</text>
+<text x="30" y="73" font-size="17" font-weight="400" fill="#607589" text-anchor="start">Convex response  /  At least one unanimous vote by tick 120  /  32,768 worlds per opening</text>
+<rect x="30" y="95" width="16.00" height="16" rx="3" fill="#607589"/>
+<text x="55" y="109" font-size="16" font-weight="400" fill="#152c40" text-anchor="start">Local voting (0000)</text>
+<rect x="256" y="95" width="16.00" height="16" rx="3" fill="#00796d"/>
+<text x="281" y="109" font-size="16" font-weight="400" fill="#152c40" text-anchor="start">Cross-group voting (M, mean of 1100 and 0011)</text>
+<text x="30" y="160" font-size="22" font-weight="700" fill="#152c40" text-anchor="start">Primary opening</text>
+<text x="30" y="199" font-size="17" font-weight="700" fill="#152c40" text-anchor="start">Shared</text>
+<text x="469" y="199" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">+11.97 points</text>
+<rect x="30" y="211" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="30" y="211" width="248.59" height="23" rx="3" fill="#607589"/>
+<text x="469" y="229" font-size="16" font-weight="700" fill="#607589" text-anchor="end">67.92%</text>
+<rect x="30" y="241" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="30" y="241" width="292.41" height="23" rx="3" fill="#00796d"/>
+<text x="469" y="259" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">79.89%</text>
+<text x="30" y="311" font-size="17" font-weight="700" fill="#152c40" text-anchor="start">Independent</text>
+<text x="469" y="311" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">+16.38 points</text>
+<rect x="30" y="323" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="30" y="323" width="215.35" height="23" rx="3" fill="#607589"/>
+<text x="469" y="341" font-size="16" font-weight="700" fill="#607589" text-anchor="end">58.84%</text>
+<rect x="30" y="353" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="30" y="353" width="275.31" height="23" rx="3" fill="#00796d"/>
+<text x="469" y="371" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">75.22%</text>
+<text x="30" y="423" font-size="17" font-weight="700" fill="#152c40" text-anchor="start">Opposing</text>
+<text x="469" y="423" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">+19.98 points</text>
+<rect x="30" y="435" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="30" y="435" width="184.36" height="23" rx="3" fill="#607589"/>
+<text x="469" y="453" font-size="16" font-weight="700" fill="#607589" text-anchor="end">50.37%</text>
+<rect x="30" y="465" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="30" y="465" width="257.47" height="23" rx="3" fill="#00796d"/>
+<text x="469" y="483" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">70.35%</text>
+<text x="520" y="160" font-size="22" font-weight="700" fill="#152c40" text-anchor="start">Split opening</text>
+<text x="520" y="199" font-size="17" font-weight="700" fill="#152c40" text-anchor="start">Shared</text>
+<text x="959" y="199" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">+12.76 points</text>
+<rect x="520" y="211" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="520" y="211" width="246.39" height="23" rx="3" fill="#607589"/>
+<text x="959" y="229" font-size="16" font-weight="700" fill="#607589" text-anchor="end">67.32%</text>
+<rect x="520" y="241" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="520" y="241" width="293.10" height="23" rx="3" fill="#00796d"/>
+<text x="959" y="259" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">80.08%</text>
+<text x="520" y="311" font-size="17" font-weight="700" fill="#152c40" text-anchor="start">Independent</text>
+<text x="959" y="311" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">+16.04 points</text>
+<rect x="520" y="323" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="520" y="323" width="216.83" height="23" rx="3" fill="#607589"/>
+<text x="959" y="341" font-size="16" font-weight="700" fill="#607589" text-anchor="end">59.24%</text>
+<rect x="520" y="353" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="520" y="353" width="275.56" height="23" rx="3" fill="#00796d"/>
+<text x="959" y="371" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">75.29%</text>
+<text x="520" y="423" font-size="17" font-weight="700" fill="#152c40" text-anchor="start">Opposing</text>
+<text x="959" y="423" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">+19.81 points</text>
+<rect x="520" y="435" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="520" y="435" width="185.30" height="23" rx="3" fill="#607589"/>
+<text x="959" y="453" font-size="16" font-weight="700" fill="#607589" text-anchor="end">50.63%</text>
+<rect x="520" y="465" width="366.00" height="23" rx="3" fill="#edf2f5"/>
+<rect x="520" y="465" width="257.81" height="23" rx="3" fill="#00796d"/>
+<text x="959" y="483" font-size="16" font-weight="700" fill="#00796d" text-anchor="end">70.44%</text>
+<text x="30" y="542" font-size="16" font-weight="400" fill="#607589" text-anchor="start">Bars span 0–100%. Gains use unrounded rates. The independent arm mixes the two extremes.</text>
+</g>
+</svg>
