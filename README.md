@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[I1, The Observational Equivalence Theorem](eval/models/i1.md)** With one binary vote per person, copying can give exactly the same ordered records in distribution as independent judgments conditional on a common propensity. This happens precisely when everyone sees every earlier vote or nobody sees any. A three-person example shows why voter assignment and the order of votes matter. [Lean proof](lean/SackTheorem/Identification.lean) · [Exact checks](eval/i1/results.json) · [Milestone 35](https://github.com/weklund/mimetic-lab/milestone/35)
+
 **[C3p, The Timing of Influence](eval/models/c3p.md)** Under all five rules an initial lead reversed on the last display. Early and late target balance stayed within one point. In the convex model the ranking of ages 3 and 4 reversed when we changed the matching order. [Timing theorem in Lean](lean/SackTheorem/Timing.lean) · [Preregistration](eval/models/c3p-design.md) · [Milestone 34](https://github.com/weklund/mimetic-lab/milestone/34)
 
 **[C3o, The Memory of the Crowd](eval/models/c3o.md)** Matching the newest five pairs of votes guarantees identical futures under common inputs ([Lean proof](lean/SackTheorem/CrowdMemory.lean)). Under convex response, two pairs sufficed to bring late target balance within one percentage point. The one-pair result remains open. [Exploratory replay](eval/models/c3o.md#exploratory-analyses-of-public-history) · [Preregistration](eval/models/c3o-design.md) · [Milestone 33](https://github.com/weklund/mimetic-lab/milestone/33)

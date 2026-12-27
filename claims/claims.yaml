@@ -24640,6 +24640,7 @@ claims:
       With every previous vote visible, I1 gives each ordered record with k positive votes mass k! (n-k)! / (n+1)!. Uniform mixing of a common propensity gives the same law. With no visible votes the law is independent fair votes.
     source:
       - "Identification issue 68 and eval/models/i1-design.md. Blackwell and MacQueen (1973), pp. 353-354, finite Pólya scheme."
+      - "Proof and guards in lean/SackTheorem/Identification.lean and IdentificationAxiomAudit.lean. See eval/models/i1.md and eval/i1/results.json."
     assumptions:
       - "I1. Two external targets. Each person votes once in sequence. Fix visibility by position before draws. No revisions or abstentions."
       - "Each ballot has two target tickets plus one ticket per visible earlier vote. The same mixing distribution works for all group sizes."
@@ -24660,7 +24661,8 @@ claims:
     review_flags:
       - "Prove full_mass, full_uniform and hidden_fair. Compare both endpoints on every path through 12 voters."
       - "Require a checked Lean proof with axiom guards and exact enumeration. Prior exploration is disclosed in the design."
-    status: stated
+      - "All 8190 ordered paths through 12 voters matched at each endpoint. Uniform mixing also matched the termwise integral."
+    status: proved-in-lean
 
   - id: L635
     title: Observational equivalence on ordered records
@@ -24671,6 +24673,7 @@ claims:
       The I1 copying law equals a mixture of independent draws with one common propensity if and only if every possible earlier ballot is visible or every such ballot is hidden.
     source:
       - "Identification issue 68 and eval/models/i1-design.md."
+      - "Proof and guards in lean/SackTheorem/Identification.lean and IdentificationAxiomAudit.lean. See eval/models/i1.md and eval/i1/results.json."
     assumptions:
       - "I1. Two external targets. Each person votes once in sequence. Fix visibility by position before draws. No revisions or abstentions."
       - "The group propensity has any fixed probability distribution on [0,1]. All private choices are independent conditional on it, with the same propensity."
@@ -24691,7 +24694,8 @@ claims:
     review_flags:
       - "Prove observational_equivalence from the ticket rule. Exhaust all schedules for two through six voters and check pair probabilities against the recursion."
       - "Require a checked Lean proof with axiom guards and exact enumeration. Prior exploration is disclosed in the design."
-    status: stated
+      - "Exactly ten endpoint schedules had constant pair agreement among 33866 schedules. All 502170 pair checks matched the recurrence."
+    status: proved-in-lean
 
   - id: L636
     title: Random assignment restores separation
@@ -24702,6 +24706,7 @@ claims:
       I1 copying can match a uniformly shuffled law of private votes if and only if visibility is full or empty. Equality here compares records in position order after averaging over assignment.
     source:
       - "Identification issue 68 and eval/models/i1-design.md."
+      - "Proof and guards in lean/SackTheorem/Identification.lean and IdentificationAxiomAudit.lean. See eval/models/i1.md and eval/i1/results.json."
     assumptions:
       - "I1. Two external targets. Each person votes once in sequence. Fix visibility by position before draws. No revisions or abstentions."
       - "Uniformly assign people to positions independently of arbitrary pre-existing votes. Neither assignment nor exposure changes private votes. Displays attach to positions."
@@ -24722,7 +24727,8 @@ claims:
     review_flags:
       - "Prove random_order_iff. Enumerate all six assignments on the three-person counterexample."
       - "Require a checked Lean proof with axiom guards and exact enumeration. Prior exploration is disclosed in the design."
-    status: stated
+      - "The six assignments gave an exchangeable average distinct from the copying chain."
+    status: proved-in-lean
 
   - id: L637
     title: A heterogeneous witness at fixed order
@@ -24733,6 +24739,7 @@ claims:
       The I1 three-position chain has the same ordered law as a fair signal observed perfectly by the middle person and independently followed with probability 2/3 by each endpoint. Uniform reassignment separates them.
     source:
       - "Identification issue 68 and eval/models/i1-design.md."
+      - "Proof and guards in lean/SackTheorem/Identification.lean and IdentificationAxiomAudit.lean. See eval/models/i1.md and eval/i1/results.json."
     assumptions:
       - "I1. Two external targets. Each person votes once in sequence. Fix visibility by position before draws. No revisions or abstentions."
       - "Only the immediate predecessor is shown. In the rival, the reliable observer is a person, not a position. The fixed order puts this person second."
@@ -24753,7 +24760,8 @@ claims:
     review_flags:
       - "Prove chain_expert and shuffled_chain_ne. Check all eight paths at fixed order and after shuffling."
       - "Require a checked Lean proof with axiom guards and exact enumeration. Prior exploration is disclosed in the design."
-    status: stated
+      - "All eight path probabilities agreed at fixed order. ABA changed from 1/18 to 5/54 after random assignment under the signal account."
+    status: proved-in-lean
 
   - id: L638
     title: A tally can conceal a difference
@@ -24764,6 +24772,7 @@ claims:
       The I1 chain and a shared-propensity mixture with weight 7/9 on uniform and 2/9 on a fair coin give the same tally law but distinct ordered laws.
     source:
       - "Identification issue 68 and eval/models/i1-design.md."
+      - "Proof and guards in lean/SackTheorem/Identification.lean and IdentificationAxiomAudit.lean. See eval/models/i1.md and eval/i1/results.json."
     assumptions:
       - "I1. Two external targets. Each person votes once in sequence. Fix visibility by position before draws. No revisions or abstentions."
       - "Retain only the number choosing the first target. Choose the mixing distribution once before the group's votes."
@@ -24784,7 +24793,8 @@ claims:
     review_flags:
       - "Prove tally_exception. Compare the four tally masses and all eight ordered masses."
       - "Require a checked Lean proof with axiom guards and exact enumeration. Prior exploration is disclosed in the design."
-    status: stated
+      - "Tally masses were 2/9, 5/18, 5/18, 2/9. ABA had mass 1/18 in the chain and 5/54 in the mixture."
+    status: proved-in-lean
 
   - id: L639
     title: A visibility intervention separates two laws
@@ -24795,6 +24805,7 @@ claims:
       In a two-person I1 group, revealing the first vote to the second raises agreement by 1/6 compared with concealment. A fixed visibility-invariant law gives zero change. The second marginal stays fair in both copying arms.
     source:
       - "Identification issue 68 and eval/models/i1-design.md."
+      - "Proof and guards in lean/SackTheorem/Identification.lean and IdentificationAxiomAudit.lean. See eval/models/i1.md and eval/i1/results.json."
     assumptions:
       - "I1. Two external targets. Each person votes once in sequence. Fix visibility by position before draws. No revisions or abstentions."
       - "Record both votes. Randomize disclosure after the first vote independently of the votes and other inputs. Under concealment only target tickets remain."
@@ -24815,7 +24826,8 @@ claims:
     review_flags:
       - "Prove visibility_contrast. Enumerate both arms with a common rival and keep the first ballot in the observer's record."
       - "Require a checked Lean proof with axiom guards and exact enumeration. Prior exploration is disclosed in the design."
-    status: stated
+      - "Agreement was 2/3 shown and 1/2 hidden. Second-voter marginals were both 1/2. Uniform shared judgment gave 2/3 in both arms."
+    status: proved-in-lean
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -24950,3 +24962,4 @@ changelog:
   - "2026-12-27 v0.2.43 registers C3p and L558 through L633 before implementation or trials. All earlier records unchanged."
   - "2026-12-27 v0.2.43 reports C3p. Lean proves L558. Of 75 simulation predictions, 36 reproduced, 14 were refuted and 25 remain stated. All earlier records unchanged."
   - "2026-12-27 v0.2.44 sets verification criteria for I1, L634 through L639, after preliminary exploration and local proof work. Earlier records unchanged."
+  - "2026-12-27 v0.2.44 records L634 through L639 proved in Lean with 23 axiom guards and exact enumeration. All earlier records unchanged."

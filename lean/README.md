@@ -171,6 +171,12 @@ Publish the same pair in both histories at 48 and again at 50. These two overrid
 
 All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. The result assumes common time-indexed inputs and no state beyond the roster. The [C3p simulation](../eval/models/c3p.md) tests the case of two blank overrides and separately measures what happens without them.
 
+## I1 · The Observational Equivalence Theorem
+
+[L634–L639](SackTheorem/Identification.lean) define the law of ordered binary votes, newest first. The ticket probabilities determine all path masses. `observational_equivalence` characterizes representability by a mixture over a single common propensity. `full_uniform` evaluates the integral via the beta function. `random_order_iff` extends the classification to arbitrary pre-existing private votes under independent uniform assignment to positions.
+
+The [three-person examples and disclosure test](../eval/models/i1.md) specify where the conclusions change. The [23 guards](SackTheorem/IdentificationAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`. The [Python check](../eval/i1/exact.py) independently enumerates fixed schedules through six voters. It stores the earliest vote in the least significant bit.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
@@ -197,6 +203,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/FirstBreak.lean` and `SackTheorem/FirstBreakAxiomAudit.lean` contain L321 and its axiom guards
 - `SackTheorem/CrowdMemory.lean` and `SackTheorem/CrowdMemoryAxiomAudit.lean` contain L482 and its four guards
 - `SackTheorem/Timing.lean` and `SackTheorem/TimingAxiomAudit.lean` contain L558 and its five guards
+- `SackTheorem/Identification.lean` and `SackTheorem/IdentificationAxiomAudit.lean` contain L634 to L639 and their axiom guards
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
 ## License
