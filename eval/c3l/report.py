@@ -115,7 +115,7 @@ def diagram(doc):
         deck.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}"/>')
 
     label(36, 39, "C3l    /    CONVEX RESPONSE     •     FIRST UNANIMOUS TARGET BY TICK 60", 15, 700)
-    label(36, 85, "Fewer crowds agree again after a reversal", 36, 700)
+    label(36, 85, "Fewer worlds regain unanimity after a reversal", 36, 700)
     label(36, 119, "Compared with one blank, a reversal adds about 16–17 points to no return and 4 to the alternative.", 20)
     palette = ("#14675e", "#b04a29", "#dce3e5")
     for x, color, key in zip((245, 535, 841), palette,

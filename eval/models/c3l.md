@@ -8,6 +8,8 @@
 
 These ranges span two voters on two connected routes. For example, on route 1100 when B abstained, 65.92% returned first to the original, 5.07% switched first and 29.01% remained without a return. When B reversed, those figures were 44.87%, 9.41% and 45.73%. For every paired world, the loss in the original-first indicator equals the gains in the other two indicators. The identity holds exactly before rounding. Dividing the net increase in no return by the net loss of original returns gives **79.4–80.3%** across the four comparisons. That ratio is descriptive. It does not classify individual paths or establish permanent disagreement.
 
+As in [L9](first-stone.md), dissent here means an assigned change in a public vote. A reversal redirects the accusation to another target. It tells us nothing about innocence, a defense of the accused or a willingness to face retaliation. The model gives the crowd no way to punish a dissenter.
+
 ## What changed since C3k?
 
 [C3k](c3k.md) observed spontaneous departures. A reversal was rare. The group whose evidence opposed the target supplied more of the departures. Comparing observed reversals with observed blanks could mix the effect of changing the vote with who made the change.
@@ -105,6 +107,46 @@ Ranges across the four required comparisons, in points. The model calculation us
 
 For L335 all four calculated effects are below five. For L350 all are above five. For L355 the smallest is about 4.98 points. Only the registered sampling intervals determine the verdicts. None of the 225 numerical contrasts fell outside its interval.
 
+## Exploratory analyses after review
+
+The [recount](../c3l/followups.py) uses the same archived worlds. The time bands and transition summaries were chosen after seeing the results. [Counts for every rule and route](../c3l/followups.json) include the three-by-three transition matrices at tick 60. Rows follow the blank outcome and columns the reversal outcome, each in original, alternative, neither order. These descriptions leave all registered decisions intact.
+
+<!-- C3l followups -->
+
+### When did the difference emerge?
+
+Ranges in percentage points across both voters and both connected routes under convex response. Each comparison replaces a blank with a reversal.
+
+| Tick | Drop in original first | Gain in alternative first | Gain in no return |
+| ---: | ---: | ---: | ---: |
+| 6 | 18.59–18.76 | 0.00–0.00 | 18.59–18.76 |
+| 12 | 24.95–25.33 | 0.00–0.02 | 24.94–25.32 |
+| 24 | 24.72–25.67 | 0.50–0.55 | 24.21–25.12 |
+| 36 | 22.90–24.07 | 1.60–1.79 | 21.30–22.28 |
+| 48 | 21.48–22.56 | 2.79–3.09 | 18.69–19.49 |
+| 60 | 20.16–21.29 | 3.98–4.34 | 16.18–16.97 |
+
+The gap in returns was already large at tick six. The alternative gained most of its ground later. These windows do not establish what happens after tick 60.
+
+### Had the crowd ever agreed again, and did it agree at the end?
+
+A reversal raised the probability of **no return through tick 60** by 16.18–16.97 points. It raised the probability of **no unanimity at tick 60** by only 1.07–1.23 points. A crowd can agree again and subsequently break apart. The history of agreement retains a larger effect than the final snapshot.
+
+### Where did the lost original returns go?
+
+Restrict attention to paired worlds where the original came first under a blank and did not come first under reversal. The last column counts the reverse flow, where the original came first only under reversal.
+
+| Route | Reversal | Lost original | To alternative | To neither | Neither share | Gained original |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 1100 | RK | 14,532 | 2,579 | 11,953 | 82.25% | 582 |
+| 1100 | KR | 14,392 | 2,614 | 11,778 | 81.84% | 594 |
+| 0011 | RK | 13,734 | 2,328 | 11,406 | 83.05% | 519 |
+| 0011 | KR | 14,130 | 2,353 | 11,777 | 83.35% | 529 |
+
+Among these losses, **81.84–83.35%** went to neither and **16.65–18.16%** went to the alternative. The earlier 79.4–80.3% divides two net changes. This table tracks individual transitions under the chosen shared draws. Other ways of pairing the same marginal laws could give different transitions.
+
+<!-- End C3l followups -->
+
 ## L321 · Where the first break comes from
 
 The [Lean proof](../../lean/SackTheorem/FirstBreak.lean) concerns an **unforced** unanimous spell. Given the spell is unbroken, the two groups independently draw from fixed three-way laws. If they retain the original with probabilities p and q, the chance of surviving d more ticks is (pq)ᵈ. The first break at tick d+1 has mass (pq)ᵈ(1−pq). Survival and cumulative breaks always add to one, including when pq = 1.
@@ -138,6 +180,7 @@ do
   python -m eval.c3l.benchmark --rule "$rule" --check
 done
 python -m eval.c3l.report --check
+python -m eval.c3l.followups --check
 (cd lean && lake exe cache get && lake build)
 ```
 

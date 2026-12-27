@@ -458,6 +458,7 @@ jobs:
         run: |
           python -m unittest eval.c3l.test_c3l -v
           python -m eval.c3l.report --check
+          python -m eval.c3l.followups --check
       - run: python -m eval.c3l --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3l.audit --rule ${{ matrix.rule }}
       - run: python -m eval.c3l.benchmark --rule ${{ matrix.rule }} --check
