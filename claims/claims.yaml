@@ -24846,6 +24846,7 @@ claims:
       Under equal prior odds the locked C versus J classifier on 64 independent ordered triples has balanced forced accuracy at least 80 percent.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. I1 ordered laws in eval/models/i1.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "Each group votes sequentially once per person. Ties use a fair coin."
       - "One generator per bundle. Lock the two candidate laws before observing the votes."
@@ -24865,7 +24866,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Decide using exact probabilities. Simulated checks cannot change a verdict."
-    status: stated
+      - "forced balanced at 64. Least favorable value 0.8177608870 against min 0.8000000000. Compare before rounding."
+    status: reproduced
 
   - id: L641
     title: Selective recovery with 256 groups
@@ -24876,6 +24878,7 @@ claims:
       With 256 ordered triples the locked classifier calls the true candidate at least 80 percent and the wrong one at most 5 percent of the time for C and J separately.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. I1 ordered laws in eval/models/i1.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "Each group votes sequentially once per person. Odds of at least 19 to one are required for a call. Unresolved cases remain in the denominator."
       - "One generator per bundle. Lock the two candidate laws before observing the votes."
@@ -24895,7 +24898,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Decide using exact probabilities. Simulated checks cannot change a verdict."
-    status: stated
+      - "smallest selective margin at 256. Least favorable value 0.0363116871 against min 0.0000000000. Compare before rounding. Margin is the smallest slack across both correct and wrong rates."
+    status: reproduced
 
   - id: L642
     title: Detection of weaker copying
@@ -24906,6 +24910,7 @@ claims:
       With 256 ordered triples and W as truth the selective rule calls C at least 80 percent of the time.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. I1 ordered laws in eval/models/i1.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "In each sequential group W copies with probability 1/6. C and J remain the only labels. Detection concerns direction, not exact rule recovery."
       - "One generator per bundle. Lock the two candidate laws before observing the votes."
@@ -24925,7 +24930,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Decide using exact probabilities. Simulated checks cannot change a verdict."
-    status: stated
+      - "W called C at 256. Least favorable value 0.2285742645 against min 0.8000000000. Compare before rounding."
+    status: refuted
 
   - id: L643
     title: Shared judgment calls under weaker copying
@@ -24936,6 +24942,7 @@ claims:
       With 256 ordered triples and W as truth the selective rule calls J at most 5 percent of the time.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. I1 ordered laws in eval/models/i1.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "In each sequential group W copies with probability 1/6. C and J remain the only labels."
       - "One generator per bundle. Lock the two candidate laws before observing the votes."
@@ -24955,7 +24962,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Decide using exact probabilities. Simulated checks cannot change a verdict."
-    status: stated
+      - "W called J at 256. Least favorable value 0.2279792002 against max 0.0500000000. Compare before rounding."
+    status: refuted
 
   - id: L644
     title: Random display under the chain
@@ -24966,6 +24974,7 @@ claims:
       With 256 independent groups the randomized display test rejects visibility invariance at least 80 percent of the time under C.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. I1 ordered laws in eval/models/i1.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "Three people vote sequentially. After two votes select one source uniformly. The third copies with probability 1/3."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -24985,7 +24994,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Decide using exact probabilities. Simulated checks cannot change a verdict."
-    status: stated
+      - "C probe at 256. Least favorable value 0.9149864149 against min 0.8000000000. Compare before rounding."
+    status: reproduced
 
   - id: L645
     title: Random display under weaker copying
@@ -24996,6 +25006,7 @@ claims:
       With 512 independent groups the randomized display test rejects visibility invariance at least 80 percent of the time under W.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. I1 ordered laws in eval/models/i1.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "Three people vote sequentially. After two votes select one source uniformly. The third copies with probability 1/6."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25015,7 +25026,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Decide using exact probabilities. Simulated checks cannot change a verdict."
-    status: stated
+      - "W probe at 512. Least favorable value 0.7679654924 against min 0.8000000000. Compare before rounding."
+    status: refuted
 
   - id: L646
     title: False alarms under visibility invariance
@@ -25026,6 +25038,7 @@ claims:
       At 32, 64, 128, 256 and 512 groups the randomized display test rejects at most 5 percent of the time for each of J, H, S and D.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. I1 ordered laws in eval/models/i1.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "Three people vote sequentially. After two votes select one source uniformly. The four rivals ignore the random choice."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25045,7 +25058,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Decide using exact probabilities. Simulated checks cannot change a verdict."
-    status: stated
+      - "largest null rate. Least favorable value 0.0430373908 against max 0.0500000000. Compare before rounding."
+    status: reproduced
 
   - id: L647
     title: Natural display under sign response
@@ -25056,6 +25070,7 @@ claims:
       At 512 independent groups under sign U, natural display power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25075,7 +25090,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "natural U. Least favorable value 0.4919263862 against min 0.8000000000. Compare before rounding."
+    status: refuted
 
   - id: L648
     title: Natural display under diminishing response
@@ -25086,6 +25102,7 @@ claims:
       At 512 independent groups under diminishing W, natural display power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25105,7 +25122,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "natural W. Least favorable value 0.5773963294 against min 0.8000000000. Compare before rounding."
+    status: refuted
 
   - id: L649
     title: Natural display under linear response
@@ -25116,6 +25134,7 @@ claims:
       At 512 independent groups under linear R, natural display power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25135,7 +25154,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "natural R. Least favorable value 0.6369554802 against min 0.8000000000. Compare before rounding."
+    status: refuted
 
   - id: L650
     title: Natural display under convex response
@@ -25146,6 +25166,7 @@ claims:
       At 512 independent groups under convex V, natural display power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25165,7 +25186,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "natural V. Least favorable value 0.6068350932 against min 0.8000000000. Compare before rounding."
+    status: refuted
 
   - id: L651
     title: Natural display under threshold response
@@ -25176,6 +25198,7 @@ claims:
       At 512 independent groups under threshold T, natural display power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25195,7 +25218,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "natural T. Least favorable value 0.4736667040 against min 0.8000000000. Compare before rounding."
+    status: refuted
 
   - id: L652
     title: Assigned target under sign response
@@ -25206,6 +25230,7 @@ claims:
       At 512 independent groups under sign U, assigned-target power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25225,7 +25250,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "assigned U. Least favorable value 0.9981950440 against min 0.8000000000. Compare before rounding."
+    status: reproduced
 
   - id: L653
     title: Assigned target under diminishing response
@@ -25236,6 +25262,7 @@ claims:
       At 512 independent groups under diminishing W, assigned-target power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25255,7 +25282,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "assigned W. Least favorable value 0.9998171424 against min 0.8000000000. Compare before rounding."
+    status: reproduced
 
   - id: L654
     title: Assigned target under linear response
@@ -25266,6 +25294,7 @@ claims:
       At 512 independent groups under linear R, assigned-target power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25285,7 +25314,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "assigned R. Least favorable value 0.9999816749 against min 0.8000000000. Compare before rounding."
+    status: reproduced
 
   - id: L655
     title: Assigned target under convex response
@@ -25296,6 +25326,7 @@ claims:
       At 512 independent groups under convex V, assigned-target power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25315,7 +25346,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "assigned V. Least favorable value 0.9999999157 against min 0.8000000000. Compare before rounding."
+    status: reproduced
 
   - id: L656
     title: Assigned target under threshold response
@@ -25326,6 +25358,7 @@ claims:
       At 512 independent groups under threshold T, assigned-target power is at least 80 percent in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25345,7 +25378,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "assigned T. Least favorable value 0.9980489704 against min 0.8000000000. Compare before rounding."
+    status: reproduced
 
   - id: L657
     title: Gain from assigned targets under sign response
@@ -25356,6 +25390,7 @@ claims:
       At 512 independent groups under sign U, assigned-target power exceeds natural display power by at least ten percentage points in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25375,7 +25410,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "gain U. Least favorable value 0.4790826994 against min 0.1000000000. Compare before rounding."
+    status: reproduced
 
   - id: L658
     title: Gain from assigned targets under diminishing response
@@ -25386,6 +25422,7 @@ claims:
       At 512 independent groups under diminishing W, assigned-target power exceeds natural display power by at least ten percentage points in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25405,7 +25442,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "gain W. Least favorable value 0.3885793631 against min 0.1000000000. Compare before rounding."
+    status: reproduced
 
   - id: L659
     title: Gain from assigned targets under linear response
@@ -25416,6 +25454,7 @@ claims:
       At 512 independent groups under linear R, assigned-target power exceeds natural display power by at least ten percentage points in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25435,7 +25474,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "gain R. Least favorable value 0.3191708813 against min 0.1000000000. Compare before rounding."
+    status: reproduced
 
   - id: L660
     title: Gain from assigned targets under convex response
@@ -25446,6 +25486,7 @@ claims:
       At 512 independent groups under convex V, assigned-target power exceeds natural display power by at least ten percentage points in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25465,7 +25506,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "gain V. Least favorable value 0.2866992297 against min 0.1000000000. Compare before rounding."
+    status: reproduced
 
   - id: L661
     title: Gain from assigned targets under threshold response
@@ -25476,6 +25518,7 @@ claims:
       At 512 independent groups under threshold T, assigned-target power exceeds natural display power by at least ten percentage points in every registered route and assignment cell.
     source:
       - "I2 preregistration eval/models/i2-design.md. Issue 68. C3p clock and vote rule in eval/models/c3p-design.md."
+      - "Results in eval/models/i2.md and eval/i2/verdicts.csv. Replay with python -m eval.i2 --check."
     assumptions:
       - "C3p simultaneous pairs through tick 78, no timing edits. Probe B once at 79. Both connected routes and all four P and L assignments."
       - "One-sided exact conditional binomial test at 5 percent. Keep groups with zero information in the budget."
@@ -25495,7 +25538,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Allow 1e-8 per integrated rate and 2e-8 per difference. Require all eight cells. Simulated checks cannot change a verdict."
-    status: stated
+      - "gain T. Least favorable value 0.5065621323 against min 0.1000000000. Compare before rounding."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -25633,3 +25677,4 @@ changelog:
   - "2026-12-27 v0.2.44 records L634 through L639 proved in Lean with 23 axiom guards and exact enumeration. All earlier records unchanged."
   - "2026-12-27 I1 review clarifies the L638 witness and L639 arm assignment. Two supplementary analyses add sharp distance and classification bounds. All six verdicts unchanged."
   - "2026-12-27 v0.2.45 preregisters I2 and L640 through L661 before implementation and evaluation. Earlier claims unchanged."
+  - "2026-12-27 v0.2.45 reports I2. L642, L643, L645 and L647 through L651 refuted. The other 14 reproduced. All earlier records unchanged."

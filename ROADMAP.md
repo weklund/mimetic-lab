@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [I2](eval/models/i2-design.md) asks how many independent groups suffice for a decision and what happens when the true mechanism is absent from the classifier. Randomized displays test sensitivity to visible votes. The transfer check uses repeated voters and blanks under all five C3p responses.
 
+[Results](eval/models/i2.md) put the first fixed budget meeting both selective goals at 231 independent groups when the generator is on the two-model list. A changing external signal exactly mimics the copying chain in the observational study. At 256 groups the randomized display test detected copying influence 91.50% of the time and rejected 3.95% of the time under that external signal. At 512 worlds no C3p rule met the 80% goal with natural opposing ballots. All five did with artificial targets assigned in every world.
+
+[Fourteen of 22 predictions reproduced](eval/i2/verdicts.csv). Eight were refuted. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) remains open for the minimum intervention and the attribution of motives.
+
 **[I1, The Observational Equivalence Theorem](https://github.com/weklund/mimetic-lab/milestone/35)**
 
 [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) asks when a record identifies imitation. [I1](eval/models/i1.md) moves from L4's single snapshot to one law for all ordered histories. With one binary vote per person, uniform ticket copying and some shared-propensity judgment model agree exactly under full visibility or complete concealment. Mixed visibility separates them in distribution. The result concerns a fixed schedule and specified rival classes.
@@ -252,7 +256,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3o-memory | Which earlier ballots can still affect the future? | Prove L482 and test L483 through L557 with matched histories and a hidden-position comparison. | Require proof guards, exact replay, independent reconstruction and 1110 numerical comparisons. | [Registration](eval/models/c3o-design.md) after [PR #92](https://github.com/weklund/mimetic-lab/pull/92). [Results](eval/models/c3o.md) leave L521 open. |
 | C3p-timing | Does one tick of earlier exposure matter? | Swap ages three and four and compare all matching orders under five rules. | Prove L558, replay the control and score L559 through L633 with independent reconstruction and numerical checks. | [Registration](eval/models/c3p-design.md) after [PR #93](https://github.com/weklund/mimetic-lab/pull/93). [Results](eval/models/c3p.md). |
 | I1-identification | Which voting histories distinguish copying from shared judgment? | Prove the binary classification, shuffled comparison, exceptions and disclosure contrast. | Audit L634 through L639 and replay every fixed schedule through six voters. | [Plan](eval/models/i1-design.md) and [proof and evidence](eval/models/i1.md). |
-| I2-recovery | Is the identifying signal strong enough for a decision? | Test L640 through L661 on finite samples, omitted mechanisms and randomized displays. | Audit all budgets and settings and replay fresh draws. | [Preregistration](eval/models/i2-design.md) after [PR #95](https://github.com/weklund/mimetic-lab/pull/95). |
+| I2-recovery | Is the identifying signal strong enough for a decision? | Test L640 through L661 on finite samples, omitted mechanisms and randomized displays. | Audit all budgets and settings and replay fresh draws. | [Preregistration](eval/models/i2-design.md) after [PR #95](https://github.com/weklund/mimetic-lab/pull/95). [Results](eval/models/i2.md). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L661 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -280,6 +284,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.36 reports the finite-sample decisions, randomized probes and C3p transfer across 40 settings.
 
 - 2026-12-27 v0.36 registers I2 before implementation and trials.
 

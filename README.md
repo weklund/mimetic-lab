@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[I2, Practical Mechanism Recovery](eval/models/i2.md)** At 256 independent groups, a classifier called copying in 83.63% of trials under both copying and a changing outside signal. A randomized display detected influence in 91.50% of copying trials and gave 3.95% false alarms under the signal. The experiment tests responsiveness to a visible choice. [Preregistration](eval/models/i2-design.md) · [Decisions](eval/i2/verdicts.csv) · [Milestone 36](https://github.com/weklund/mimetic-lab/milestone/36)
+
 **[I1, The Observational Equivalence Theorem](eval/models/i1.md)** Fix the visibility schedule before each person casts one binary vote. Under I1’s uniform ticket rule, copying matches some shared-propensity model on every ordered history exactly when everyone sees every earlier ballot or nobody sees any. A three-person example shows why voter assignment and the order of votes matter. [Lean proof](lean/SackTheorem/Identification.lean) · [Exact checks](eval/i1/results.json) · [Milestone 35](https://github.com/weklund/mimetic-lab/milestone/35)
 
 **[C3p, The Timing of Influence](eval/models/c3p.md)** Under all five rules an initial lead reversed on the last display. Early and late target balance stayed within one point. In the convex model the ranking of ages 3 and 4 reversed when we changed the matching order. [Timing theorem in Lean](lean/SackTheorem/Timing.lean) · [Preregistration](eval/models/c3p-design.md) · [Milestone 34](https://github.com/weklund/mimetic-lab/milestone/34)
