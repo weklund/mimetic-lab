@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.42 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.43 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -321,6 +321,14 @@ milestones:
       Prove the five-pair result and test progressive matching and hidden positions.
       Publish the exact controls, 1110 paired intervals, all decisions, independent
       reconstruction and numerical checks including hybrid starting states.
+  C3p-timing:
+    target: L558
+    needs: [L558, L559, L560, L561, L562, L563, L564, L565, L566, L567, L568, L569, L570, L571, L572, L573, L574, L575, L576, L577, L578, L579, L580, L581, L582, L583, L584, L585, L586, L587, L588, L589, L590, L591, L592, L593, L594, L595, L596, L597, L598, L599, L600, L601, L602, L603, L604, L605, L606, L607, L608, L609, L610, L611, L612, L613, L614, L615, L616, L617, L618, L619, L620, L621, L622, L623, L624, L625, L626, L627, L628, L629, L630, L631, L632, L633]
+    next: [G4]
+    done_when: >
+      Prove the two-tick negative control. Test timing, matching order,
+      amplification and persistence. Publish all 4050 interval slots, direct
+      numerical checks, reconstruction and decisions under five responses.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -21957,6 +21965,2361 @@ claims:
       - "0011. Voter A HA minus HO 0.000 [-0.020, +0.020]. Voter B HA minus HO 0.000 [-0.020, +0.020]."
     status: reproduced
 
+  - id: L558
+    title: Two common updates remove the timing difference
+    priority: P0
+    milestone: C3p-timing
+    kind: theorem
+    statement: >
+      After exchanging ages 3 and 4 at the end of 47, identical published pairs at 48 and 50 imply identical rosters at 51 and thereafter. The free pairs at 49 agree by symmetry of the routed sum.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "Read ages 1, 2, 4 and 5. At 49 the last two contributions enter with equal routing and weight."
+      - "Every response uses only the routed sum and common time-indexed inputs. A common override can publish any pair."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any unequal roster at or after 51 under these assumptions or failure of the tick 49 identity.
+    formalization_delta: >
+      A property of a shared transition law. Separate simulation checks are required.
+    stands_in_for: G4
+    review_flags:
+      - "Require a Lean proof, axiom guards and exact negative controls in every sampled background."
+    status: stated
+
+  - id: L559
+    title: First alternative display under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean alternative share of new ballots at 48 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L560
+    title: First alternative display under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean alternative share of new ballots at 48 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L561
+    title: First alternative display under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean alternative share of new ballots at 48 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L562
+    title: First alternative display under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean alternative share of new ballots at 48 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L563
+    title: First alternative display under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean alternative share of new ballots at 48 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L564
+    title: Transmission at the shared display under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean alternative share of new ballots at 49 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L565
+    title: Transmission at the shared display under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean alternative share of new ballots at 49 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L566
+    title: Transmission at the shared display under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean alternative share of new ballots at 49 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L567
+    title: Transmission at the shared display under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean alternative share of new ballots at 49 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L568
+    title: Transmission at the shared display under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean alternative share of new ballots at 49 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L569
+    title: Reversal on the last display under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean alternative share of new ballots at 50 is at most minus one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval above minus one point at the lower limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L570
+    title: Reversal on the last display under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean alternative share of new ballots at 50 is at most minus one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval above minus one point at the lower limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L571
+    title: Reversal on the last display under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean alternative share of new ballots at 50 is at most minus one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval above minus one point at the lower limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L572
+    title: Reversal on the last display under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean alternative share of new ballots at 50 is at most minus one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval above minus one point at the lower limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L573
+    title: Reversal on the last display under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean alternative share of new ballots at 50 is at most minus one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval above minus one point at the lower limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L574
+    title: Original matching paths under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12345 and 54321. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L575
+    title: Original matching paths under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12345 and 54321. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L576
+    title: Original matching paths under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12345 and 54321. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L577
+    title: Original matching paths under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12345 and 54321. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L578
+    title: Original matching paths under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12345 and 54321. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L579
+    title: Interchanged matching paths under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12435 and 53421. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L580
+    title: Interchanged matching paths under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12435 and 53421. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L581
+    title: Interchanged matching paths under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12435 and 53421. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L582
+    title: Interchanged matching paths under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12435 and 53421. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L583
+    title: Interchanged matching paths under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for orders 12435 and 53421. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L584
+    title: Mean over matching paths under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for the uniform average over all 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L585
+    title: Mean over matching paths under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for the uniform average over all 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L586
+    title: Mean over matching paths under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for the uniform average over all 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L587
+    title: Mean over matching paths under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for the uniform average over all 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L588
+    title: Mean over matching paths under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for the uniform average over all 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L589
+    title: All matching paths under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for every one of the 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L590
+    title: All matching paths under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for every one of the 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L591
+    title: All matching paths under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for every one of the 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L592
+    title: All matching paths under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for every one of the 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L593
+    title: All matching paths under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the mean contribution of age 4 minus that of age 3 to late target balance is strictly positive for every one of the 120 orders. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "Each order replaces L pairs by P pairs in sequence. Integrate late balance at 109 to 120 over future votes for all 32 subsets of ages 1 to 5."
+      - "Use 1048576 paired histories, within-world contrasts and the registered rounding allowance."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      Incremental allocation among correlated histories depends on the coupling and matching order.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L594
+    title: Positive early shift under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean target balance at 53 to 64 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L595
+    title: Positive early shift under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean target balance at 53 to 64 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L596
+    title: Positive early shift under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean target balance at 53 to 64 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L597
+    title: Positive early shift under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean target balance at 53 to 64 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L598
+    title: Positive early shift under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean target balance at 53 to 64 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L599
+    title: Early shift of one point under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean target balance at 53 to 64 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L600
+    title: Early shift of one point under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean target balance at 53 to 64 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L601
+    title: Early shift of one point under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean target balance at 53 to 64 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L602
+    title: Early shift of one point under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean target balance at 53 to 64 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L603
+    title: Early shift of one point under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean target balance at 53 to 64 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L604
+    title: Early balance equivalence under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean target balance at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L605
+    title: Early balance equivalence under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean target balance at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L606
+    title: Early balance equivalence under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean target balance at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L607
+    title: Early balance equivalence under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean target balance at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L608
+    title: Early balance equivalence under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean target balance at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L609
+    title: Early division equivalence under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean divided time at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L610
+    title: Early division equivalence under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean divided time at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L611
+    title: Early division equivalence under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean divided time at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L612
+    title: Early division equivalence under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean divided time at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L613
+    title: Early division equivalence under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean divided time at 53 to 64 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L614
+    title: Positive late shift under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean target balance at 109 to 120 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L615
+    title: Positive late shift under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean target balance at 109 to 120 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L616
+    title: Positive late shift under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean target balance at 109 to 120 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L617
+    title: Positive late shift under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean target balance at 109 to 120 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L618
+    title: Positive late shift under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean target balance at 109 to 120 is strictly positive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval at most zero at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L619
+    title: Late shift of one point under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean target balance at 109 to 120 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L620
+    title: Late shift of one point under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean target balance at 109 to 120 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L621
+    title: Late shift of one point under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean target balance at 109 to 120 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L622
+    title: Late shift of one point under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean target balance at 109 to 120 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L623
+    title: Late shift of one point under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean target balance at 109 to 120 is at least one percentage point in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval below one point at the upper limit.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L624
+    title: Late balance equivalence under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean target balance at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L625
+    title: Late balance equivalence under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean target balance at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L626
+    title: Late balance equivalence under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean target balance at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L627
+    title: Late balance equivalence under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean target balance at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L628
+    title: Late balance equivalence under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean target balance at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L629
+    title: Late division equivalence under sign U
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under sign U, the F minus S difference in mean divided time at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L630
+    title: Late division equivalence under diminishing W
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under diminishing W, the F minus S difference in mean divided time at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L631
+    title: Late division equivalence under linear R
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under linear R, the F minus S difference in mean divided time at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L632
+    title: Late division equivalence under convex V
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under convex V, the F minus S difference in mean divided time at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
+  - id: L633
+    title: Late division equivalence under threshold T
+    priority: P1
+    milestone: C3p-timing
+    kind: model
+    statement: >
+      In C3p under threshold T, the F minus S difference in mean divided time at 109 to 120 is within one percentage point of zero inclusive in both P and L backgrounds. Require each voter on both 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3p-design.md. C3o exploratory results in eval/models/c3o.md and issue 66."
+    assumptions:
+      - "P assigns four reversals and L only the last at 30. Time windows include both endpoints. All worlds count."
+      - "F puts alternatives at age 4 and originals at 3 after 47. S exchanges these pairs. Use 524288 paired worlds."
+      - "Balance is half the alternative minus original unanimous time. Any blank counts toward division."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the question. All tested rules are imposed."
+      - assumption: public-roster
+        origin: modeling-convenience
+        role: setup
+        note: "Shared inputs and no other persistent state. The two older visible slots use the same routing."
+    counterexample: >
+      Any required simultaneous interval wholly outside the closed one-point band.
+    formalization_delta: >
+      The two unanimous pairs are assigned directly. Exposure timing and the named audience change together.
+    stands_in_for: G4
+    review_flags:
+      - "Simultaneous 95 percent bounds over 4050 slots. Score only the connected routes. Numerical checks cannot change a decision."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -22087,3 +24450,4 @@ changelog:
   - "2026-12-27 v0.2.41 reports C3n. 30 reproduced, 27 refuted and eight recurrence predictions stated. Explicitly cross-referenced the registered simultaneous pair schedule in assumptions. All earlier records unchanged."
   - "2026-12-27 v0.2.42 registers C3o and L482 through L557 before implementation or trials. All earlier claims unchanged."
   - "2026-12-27 v0.2.42 reports C3o. Lean proves L482. Of 75 simulation predictions, 38 reproduced, 36 were refuted and L521 remains stated. All earlier claims unchanged."
+  - "2026-12-27 v0.2.43 registers C3p and L558 through L633 before implementation or trials. All earlier records unchanged."
