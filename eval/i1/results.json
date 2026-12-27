@@ -75,6 +75,12 @@
     "histories_per_endpoint": 8190,
     "max_voters": 12
   },
+  "post_review": {
+    "attained_tv": "2/27",
+    "ordered_accuracy": "29/54",
+    "tally_accuracy": "1/2",
+    "tv_lower_bound": "2/27"
+  },
   "schedules": [
     {
       "endpoints": 2,

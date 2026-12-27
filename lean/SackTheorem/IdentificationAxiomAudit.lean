@@ -85,6 +85,10 @@ meta import SackTheorem.Identification
 #guard_msgs in
 #print axioms MimeticLab.Identification.shuffled_chain_ne
 
+/-- info: 'MimeticLab.Identification.blend_explicit' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms MimeticLab.Identification.blend_explicit
+
 /-- info: 'MimeticLab.Identification.blend_shared' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms MimeticLab.Identification.blend_shared
@@ -96,3 +100,11 @@ meta import SackTheorem.Identification
 /-- info: 'MimeticLab.Identification.visibility_contrast' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms MimeticLab.Identification.visibility_contrast
+
+/-- info: 'MimeticLab.Identification.nearest_blend' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms MimeticLab.Identification.nearest_blend
+
+/-- info: 'MimeticLab.Identification.best_one_record' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms MimeticLab.Identification.best_one_record

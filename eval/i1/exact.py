@@ -146,6 +146,32 @@ def disclosure():
     return dict(shown=shown, hidden=hidden, shared_both_arms=rival)
 
 
+def separation():
+    """Post-review check of the TV certificate and every deterministic decision rule."""
+    paths = three()["paths"]
+    score = {x: (Q(0) if x[0] == x[1] == x[2] else
+                 Q(-2, 3) if x[0] == x[2] else Q(1, 3)) for x in paths}
+    # Within each tally an exchangeable law assigns equal probability to every path.
+    for k in range(4):
+        check(sum(s for x, s in score.items() if x.count("1") == k) == 0, ("score", k))
+    check(max(score.values())-min(score.values()) == 1, "unit range")
+    lower = sum(row["copy"]*score[x] for x, row in paths.items())
+    distance = sum(abs(row["copy"]-row["shared"]) for row in paths.values())/2
+    check(lower == distance == Q(2, 27), "sharp TV bound")
+
+    def best(keys):
+        # Each bit chooses copying or shared judgment for one distinct observation.
+        return max(sum(paths[x]["copy" if mask >> key & 1 else "shared"]
+                       for x, key in keys.items())/2
+                   for mask in range(1 << len(set(keys.values()))))
+
+    ordered = best({x: i for i, x in enumerate(paths)})
+    counts = best({x: x.count("1") for x in paths})
+    check(ordered == (1+distance)/2 == Q(29, 54) and counts == Q(1, 2), "best accuracy")
+    return dict(tv_lower_bound=lower, attained_tv=distance,
+                ordered_accuracy=ordered, tally_accuracy=counts)
+
+
 def report():
     return dict(endpoints=endpoints(), schedules=schedules(), chain=three(),
-                disclosure=disclosure())
+                disclosure=disclosure(), post_review=separation())

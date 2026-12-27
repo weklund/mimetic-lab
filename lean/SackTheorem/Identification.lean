@@ -319,13 +319,28 @@ open scoped ENNReal
 /-- L638. A single, preassigned mix for the tally comparison. -/
 def blend (h : History 3) : ℝ := 7/9 * copy (full 3) h + 2/9 * copy (hidden 3) h
 
+theorem blend_explicit :
+    blend = judges ((7/9 : ℝ≥0∞) • (volume.restrict (Set.Ioc 0 1) : Measure ℝ) +
+      (2/9 : ℝ≥0∞) • Measure.dirac (1/2)) := by
+  let μ : Measure ℝ := volume.restrict (Set.Ioc 0 1)
+  let ν : Measure ℝ := Measure.dirac (1/2)
+  funext h
+  have hμ : Integrable (fun x => iid x h) μ := by
+    have hc : Continuous (fun x => iid x h) := by unfold iid; fun_prop
+    exact (hc.integrableOn_Icc).mono_set Set.Ioc_subset_Icc_self
+  have hν : Integrable (fun x => iid x h) ν := integrable_dirac (by finiteness)
+  rw [blend, full_uniform, hidden_fair, judges, judges, judges,
+    integral_add_measure (hμ.smul_measure (by finiteness)) (hν.smul_measure (by finiteness)),
+    integral_smul_measure, integral_smul_measure]
+  simp [ENNReal.toReal_div, μ, ν]
+
 theorem blend_shared : Shared blend := by
   let μ : Measure ℝ := volume.restrict (Set.Ioc 0 1)
   let ν : Measure ℝ := Measure.dirac (1/2)
   have weights : (7/9 : ℝ≥0∞) + 2/9 = 1 := by
     rw [← ENNReal.toReal_eq_one_iff, ENNReal.toReal_add (by finiteness) (by finiteness)]
     norm_num [ENNReal.toReal_div]
-  refine ⟨(7/9 : ℝ≥0∞) • μ + (2/9 : ℝ≥0∞) • ν, ?_, ?_, ?_⟩
+  refine ⟨(7/9 : ℝ≥0∞) • μ + (2/9 : ℝ≥0∞) • ν, ?_, ?_, blend_explicit⟩
   · simpa [isProbabilityMeasure_iff, Measure.add_apply, Measure.smul_apply, μ, ν,
       Real.volume_Ioc] using weights
   · rw [Measure.add_apply, Measure.smul_apply, Measure.smul_apply]
@@ -336,15 +351,6 @@ theorem blend_shared : Shared blend := by
       simp [Real.volume_Ioc]
     have hv : ν (Set.Icc 0 1) = 1 := by norm_num [ν, Measure.dirac_apply, Set.indicator]
     simpa [hm,hv] using weights
-  · funext h
-    have hμ : Integrable (fun x => iid x h) μ := by
-      have hc : Continuous (fun x => iid x h) := by unfold iid; fun_prop
-      exact (hc.integrableOn_Icc).mono_set Set.Ioc_subset_Icc_self
-    have hν : Integrable (fun x => iid x h) ν := integrable_dirac (by finiteness)
-    rw [blend, full_uniform, hidden_fair, judges, judges, judges,
-      integral_add_measure (hμ.smul_measure (by finiteness)) (hν.smul_measure (by finiteness)),
-      integral_smul_measure, integral_smul_measure]
-    simp [ENNReal.toReal_div, μ, ν]
 
 def tally (w : Law n) (k : ℕ) : ℝ := ∑ h, if count h true = k then w h else 0
 
@@ -374,5 +380,78 @@ theorem visibility_contrast (rival : Bool → Law 2) (fixed : rival true = rival
   simp only [effect, fixed, sub_self, disclosure, pair, second, splitSum,
     Fintype.sum_unique, full, hidden, copy, ticket]
   norm_num [hit]
+
+/-! Post-review analyses of the three-person example. -/
+
+def distance (p q : Law 3) : ℝ := (∑ h, |p h - q h|) / 2
+
+/-- Centering the score puts every value in [-1/2,1/2]. -/
+private def score (h : History 3) : ℝ :=
+  (hit (h 0) (h 1) + hit (h 1) (h 2) - 2 * hit (h 0) (h 2)) / 3 + 1/6
+
+private theorem score_mean (w : Law 3) (hw : SymmetricLaw w) (hn : ∑ h, w h = 1) :
+    ∑ h, w h * score h = 1/6 := by
+  obtain ⟨c, hc⟩ := constant_of_symmetric hw
+  have e : ∑ h, w h * score h =
+      (pair w 0 1 + pair w 1 2 - 2 * pair w 0 2) / 3 + (∑ h, w h) / 6 := by
+    unfold pair
+    rw [Finset.mul_sum, ← Finset.sum_add_distrib, ← Finset.sum_sub_distrib,
+      Finset.sum_div, Finset.sum_div, ← Finset.sum_add_distrib]
+    exact Finset.sum_congr rfl fun h _ => by unfold score; ring
+  rw [e, hn, hc 0 1 (by decide), hc 1 2 (by decide), hc 0 2 (by decide)]
+  ring
+
+/-- The shared mixture attains the lower bound over all exchangeable laws. -/
+theorem nearest_blend :
+    distance (copy chain) blend = 2/27 ∧
+    ∀ w : Law 3, SymmetricLaw w → ∑ h, w h = 1 → 2/27 ≤ distance (copy chain) w := by
+  constructor
+  · simp only [distance, splitSum, Fintype.sum_unique, blend, chain, full, hidden, copy,
+      Fin.tail_cons, Fin.cons_zero, ticket, Finset.sum_singleton, Fin.sum_univ_succ]
+    norm_num [hit, Fin.sum_univ_succ]
+  intro w hw hn
+  have ec : ∑ h, copy chain h * score h = 13/54 := by
+    simp only [splitSum, Fintype.sum_unique, score, chain, full, copy, ticket, Fin.tail_cons,
+      Fin.cons_zero, Finset.sum_singleton, show (2 : Fin 3) = (1 : Fin 2).succ from rfl, Fin.cons_succ]
+    norm_num [hit, Fin.sum_univ_succ]
+  have le (h : History 3) :
+      copy chain h * score h - w h * score h ≤ |copy chain h - w h| / 2 := by
+    have bound : |score h| ≤ 1/2 := by
+      unfold score
+      cases h 0 <;> cases h 1 <;> cases h 2 <;> norm_num [hit]
+    rw [← sub_mul]
+    apply (le_abs_self _).trans
+    rw [abs_mul, div_eq_mul_one_div]
+    exact mul_le_mul_of_nonneg_left bound (abs_nonneg _)
+  have h := Finset.sum_le_sum (s := Finset.univ) fun i _ => le i
+  rw [Finset.sum_sub_distrib, ec, score_mean w hw hn, ← Finset.sum_div] at h
+  unfold distance
+  linarith
+
+/-- Probability of a correct decision under equal prior odds. The classifier
+outputs the probability of choosing copying on seeing each record. -/
+def accuracy (d : History 3 → ℝ) : ℝ :=
+  (∑ h, (copy chain h * d h + blend h * (1-d h))) / 2
+
+theorem best_one_record :
+    IsGreatest {a : ℝ | ∃ d : History 3 → ℝ, (∀ h, d h ∈ Set.Icc (0:ℝ) 1) ∧
+      a = accuracy d} (29/54) := by
+  let best (h : History 3) := if blend h ≤ copy chain h then (1 : ℝ) else 0
+  have value : accuracy best = 29/54 := by
+    simp only [accuracy, best, splitSum, Fintype.sum_unique, blend, chain, full, hidden, copy,
+      Fin.tail_cons, Fin.cons_zero, ticket, Finset.sum_singleton, Fin.sum_univ_succ]
+    norm_num [hit, Fin.sum_univ_succ]
+  refine ⟨⟨best, fun h => ?_, value.symm⟩, ?_⟩
+  · unfold best
+    split <;> norm_num
+  · rintro _ ⟨d, hd, rfl⟩
+    rw [← value]
+    unfold accuracy
+    apply div_le_div_of_nonneg_right _ (by norm_num)
+    refine Finset.sum_le_sum fun h _ => ?_
+    unfold best
+    split
+    next he => nlinarith [(hd h).2]
+    next he => nlinarith [(hd h).1]
 
 end MimeticLab.Identification

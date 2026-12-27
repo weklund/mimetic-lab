@@ -24797,7 +24797,7 @@ claims:
     status: proved-in-lean
 
   - id: L639
-    title: A visibility intervention separates two laws
+    title: Two-voter disclosure distinguishes copying from a fixed visibility-invariant rival
     priority: P0
     milestone: I1-identification
     kind: theorem
@@ -24807,17 +24807,17 @@ claims:
       - "Identification issue 68 and eval/models/i1-design.md."
       - "Proof and guards in lean/SackTheorem/Identification.lean and IdentificationAxiomAudit.lean. See eval/models/i1.md and eval/i1/results.json."
     assumptions:
-      - "I1. Two external targets. Each person votes once in sequence. Fix visibility by position before draws. No revisions or abstentions."
-      - "Record both votes. Randomize disclosure after the first vote independently of the votes and other inputs. Under concealment only target tickets remain."
+      - "I1. Two external targets. Each person votes once in sequence. Define two fixed schedules before voting, shown and hidden. No revisions or abstentions."
+      - "Record both votes. Randomly assign the arm after recording the first ballot, independently of both votes and all other inputs. Under concealment only target tickets remain."
     depends_on:
       - claim: G4
         origin: girard
         role: setup
         note: "Collective accusation motivates the question."
-      - assumption: fixed-visibility-schedule
+      - assumption: fixed-visibility-arms
         origin: modeling-convenience
         role: setup
-        note: "Each visible earlier ballot contributes one ticket alongside the two target tickets."
+        note: "The proof compares two fixed arm laws. The assignment cannot change private evidence."
     counterexample: >
       A different contrast or a change in the second marginal.
     formalization_delta: >
@@ -24963,3 +24963,4 @@ changelog:
   - "2026-12-27 v0.2.43 reports C3p. Lean proves L558. Of 75 simulation predictions, 36 reproduced, 14 were refuted and 25 remain stated. All earlier records unchanged."
   - "2026-12-27 v0.2.44 sets verification criteria for I1, L634 through L639, after preliminary exploration and local proof work. Earlier records unchanged."
   - "2026-12-27 v0.2.44 records L634 through L639 proved in Lean with 23 axiom guards and exact enumeration. All earlier records unchanged."
+  - "2026-12-27 I1 review clarifies the L638 witness and L639 arm assignment. Two supplementary analyses add sharp distance and classification bounds. All six verdicts unchanged."

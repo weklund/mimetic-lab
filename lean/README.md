@@ -175,7 +175,7 @@ All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. 
 
 [L634–L639](SackTheorem/Identification.lean) define the law of ordered binary votes, newest first. The ticket probabilities determine all path masses. `observational_equivalence` characterizes representability by a mixture over a single common propensity. `full_uniform` evaluates the integral via the beta function. `random_order_iff` extends the classification to arbitrary pre-existing private votes under independent uniform assignment to positions.
 
-The [three-person examples and disclosure test](../eval/models/i1.md) specify where the conclusions change. The [23 guards](SackTheorem/IdentificationAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`. The [Python check](../eval/i1/exact.py) independently enumerates fixed schedules through six voters. It stores the earliest vote in the least significant bit.
+The [three-person examples and disclosure test](../eval/models/i1.md) specify where the conclusions change. The L638 witness `blend_explicit` gives the mixing measure. The post-review results `nearest_blend` and `best_one_record` prove minimum total variation and the sharp equal-prior accuracy bound for one group. The [26 guards](SackTheorem/IdentificationAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`. The [Python check](../eval/i1/exact.py) independently enumerates fixed schedules through six voters. It stores the earliest vote in the least significant bit.
 
 ## Building
 

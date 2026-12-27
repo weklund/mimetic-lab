@@ -5,7 +5,7 @@ from fractions import Fraction as Q
 from itertools import product
 from math import prod
 
-from .exact import disclosure, integrated, law, pair_recurrence, shuffle, three, weights
+from .exact import disclosure, integrated, law, pair_recurrence, separation, shuffle, three, weights
 
 
 class IdentificationTests(unittest.TestCase):
@@ -52,6 +52,11 @@ class IdentificationTests(unittest.TestCase):
     def test_shuffle_single_record(self):
         self.assertEqual(shuffle({1: Q(1)}, 3),
                          {x: Q(1, 3) if x in (1, 2, 4) else Q(0) for x in range(8)})
+
+    def test_post_review_bounds(self):
+        self.assertEqual(separation(), {
+            "tv_lower_bound": Q(2, 27), "attained_tv": Q(2, 27),
+            "ordered_accuracy": Q(29, 54), "tally_accuracy": Q(1, 2)})
 
     def test_second_alone_is_uninformative(self):
         arms = disclosure()
