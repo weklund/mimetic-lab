@@ -140,10 +140,11 @@ def diagram(paths, doc):
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="710" '
            'viewBox="0 0 1160 710" role="img" aria-labelledby="title desc">',
            '<title id="title">How long does one reversal matter?</title>',
-           '<desc id="desc">In the convex model the extra division from reversing instead '
-           'of abstaining falls from 14.50 to 14.94 points to less than 0.14. Four reversals '
-           'raise division relative to one early reversal, but the difference is negative '
-           'against one late reversal.</desc>',
+           '<desc id="desc">Under convex response, the estimated division gap between one '
+           'reversal and one blank falls from 14.50–14.94 percentage points early to '
+           '0.03–0.13 points late. Four reversals raise division relative to one early '
+           'reversal. Against one late reversal, all four estimates are negative, but '
+           'two simultaneous intervals include zero.</desc>',
            '<rect width="1160" height="710" fill="#fafaf6"/>',
            '<g font-family="Arial, Helvetica, sans-serif">']
     ink, muted, teal, orange, grid = "#173345", "#455d6b", "#006c67", "#ad462c", "#ced8d7"
