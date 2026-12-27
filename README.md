@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[I4, Why Do People Follow?](eval/models/i4.md)** Varying source reliability and matching incentives separated three specified rules in over 97% of trials at 256 independent groups. Selective imitators could still reproduce the learner's and coordinator's public records exactly. Recording private evidence broke those ties in the model. [Preregistration](eval/models/i4-design.md) · [Decisions](eval/i4/verdicts.csv) · [Milestone 38](https://github.com/weklund/mimetic-lab/milestone/38)
+
 **[I3, Partial Display Control](eval/models/i3.md)** At 512 independent worlds, uniform offers to 21% of worlds without opposing votes gave at least 80% power in all 40 settings with reliable delivery. At half delivery the requirement rose to 94%. An added display can reduce detection when it cannot change the response. [Preregistration](eval/models/i3-design.md) · [Decisions](eval/i3/verdicts.csv) · [Milestone 37](https://github.com/weklund/mimetic-lab/milestone/37)
 
 **[I2, Practical Mechanism Recovery](eval/models/i2.md)** At 256 independent groups, a classifier called copying in 83.63% of trials under both copying and a changing outside signal. A randomized display detected influence in 91.50% of copying trials and gave 3.95% false alarms under the signal. The experiment tests responsiveness to a visible choice. [Preregistration](eval/models/i2-design.md) · [Decisions](eval/i2/verdicts.csv) · [Milestone 36](https://github.com/weklund/mimetic-lab/milestone/36)

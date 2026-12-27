@@ -1,6 +1,6 @@
 # Replaying I4
 
-[Preregistration](../models/i4-design.md) · [Identification](https://github.com/weklund/mimetic-lab/issues/68) · [CI](../../.github/workflows/enumeration-tests.yml)
+[Preregistration](../models/i4-design.md) · [Results](../models/i4.md) · [Identification](https://github.com/weklund/mimetic-lab/issues/68) · [CI](../../.github/workflows/enumeration-tests.yml)
 
 From the repository root, use Python 3.12 with the [pinned dependencies](../e2/requirements.txt).
 

@@ -26391,6 +26391,7 @@ claims:
       In arm A the three public laws coincide under revelation and concealment. Showing the target increases alignment for each rule.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26411,7 +26412,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "matched revelation. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
 
   - id: L688
     title: Pay changes alone
@@ -26422,6 +26424,7 @@ claims:
       With A and B the public laws of I and L coincide and S differs from both.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26442,7 +26445,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "pay only. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
 
   - id: L689
     title: Reliability changes alone
@@ -26453,6 +26457,7 @@ claims:
       With A and C all three public laws differ. In C the total variation distance between I and S is positive and below 0.01.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26473,7 +26478,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "reliability only. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
 
   - id: L690
     title: Changing both features together
@@ -26484,6 +26490,7 @@ claims:
       With A and D the public laws of L and S coincide and I differs from both.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26504,7 +26511,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "joint switch. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
 
   - id: L691
     title: Separating the two switches
@@ -26515,6 +26523,7 @@ claims:
       With B and C all three public laws differ pairwise, as they do with all four arms.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26535,7 +26544,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact calibrated law check. Require the stated law comparison throughout. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "separate switches. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
 
   - id: L692
     title: Forced recovery in AC at 512
@@ -26546,6 +26556,7 @@ claims:
       With AC at 512 independent groups, forced accuracy is at least 80 percent under each candidate.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26566,7 +26577,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent forced accuracy per rule. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "forced AC 512. Value 0.5458313997 against minimum 0.8000000000. Limiting comparison I."
+    status: refuted
 
   - id: L693
     title: Forced recovery in BC at 128
@@ -26577,6 +26589,7 @@ claims:
       With BC at 128 independent groups, forced accuracy is at least 80 percent under each candidate.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26597,7 +26610,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent forced accuracy per rule. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "forced BC 128. Value 0.9485070677 against minimum 0.8000000000. Limiting comparison I."
+    status: reproduced
 
   - id: L694
     title: Forced recovery in ABCD at 128
@@ -26608,6 +26622,7 @@ claims:
       With ABCD at 128 independent groups, forced accuracy is at least 80 percent under each candidate.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26628,7 +26643,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent forced accuracy per rule. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "forced ABCD 128. Value 0.9441037986 against minimum 0.8000000000. Limiting comparison S."
+    status: reproduced
 
   - id: L695
     title: Selective recovery in AC at 512
@@ -26639,6 +26655,7 @@ claims:
       With AC at 512 independent groups, selective correct probability reaches 80 percent and wrong probability is at most five percent under each candidate.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26659,7 +26676,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "selective margin AC 512. Value -0.8000000000 against minimum 0.0000000000. Limiting comparison I correct. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: refuted
 
   - id: L696
     title: Selective recovery in BC at 256
@@ -26670,6 +26688,7 @@ claims:
       With BC at 256 independent groups, selective correct probability reaches 80 percent and wrong probability is at most five percent under each candidate.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26690,7 +26709,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "selective margin BC 256. Value 0.0490389590 against minimum 0.0000000000. Limiting comparison I wrong. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: reproduced
 
   - id: L697
     title: Selective recovery in ABCD at 256
@@ -26701,6 +26721,7 @@ claims:
       With ABCD at 256 independent groups, selective correct probability reaches 80 percent and wrong probability is at most five percent under each candidate.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26721,7 +26742,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "selective margin ABCD 256. Value 0.0488679580 against minimum 0.0000000000. Limiting comparison S wrong. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: reproduced
 
   - id: L698
     title: Concentrating observations under I
@@ -26732,6 +26754,7 @@ claims:
       With 128 independent groups generated by I, selective correct probability under BC exceeds that under ABCD by at least five percentage points.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26752,7 +26775,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least five percentage points of selective advantage. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "BC minus ABCD 128 I. Value -0.0484242632 against minimum 0.0500000000."
+    status: refuted
 
   - id: L699
     title: Concentrating observations under L
@@ -26763,6 +26787,7 @@ claims:
       With 128 independent groups generated by L, selective correct probability under BC exceeds that under ABCD by at least five percentage points.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26783,7 +26808,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least five percentage points of selective advantage. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "BC minus ABCD 128 L. Value 0.0727069242 against minimum 0.0500000000."
+    status: reproduced
 
   - id: L700
     title: Concentrating observations under S
@@ -26794,6 +26820,7 @@ claims:
       With 128 independent groups generated by S, selective correct probability under BC exceeds that under ABCD by at least five percentage points.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26814,7 +26841,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least five percentage points of selective advantage. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "BC minus ABCD 128 S. Value 0.0978447426 against minimum 0.0500000000."
+    status: reproduced
 
   - id: L701
     title: Half-strength recovery under I
@@ -26825,6 +26853,7 @@ claims:
       With 256 independent groups in ABCD from half-strength I, the locked selective rule labels at least 80 percent as I and at most five percent as another family.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26845,7 +26874,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "half strength margin I. Value -0.6825629329 against minimum 0.0000000000. Limiting comparison I correct. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: refuted
 
   - id: L702
     title: Half-strength recovery under L
@@ -26856,6 +26886,7 @@ claims:
       With 256 independent groups in ABCD from half-strength L, the locked selective rule labels at least 80 percent as L and at most five percent as another family.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26876,7 +26907,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "half strength margin L. Value -0.0182759078 against minimum 0.0000000000. Limiting comparison L correct. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: refuted
 
   - id: L703
     title: Half-strength recovery under S
@@ -26887,6 +26919,7 @@ claims:
       With 256 independent groups in ABCD from half-strength S, the locked selective rule labels at least 80 percent as S and at most five percent as another family.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26907,7 +26940,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent correct and at most five percent wrong for each specified family. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "half strength margin S. Value -0.0378573121 against minimum 0.0000000000. Limiting comparison S correct. Use the smaller signed margin above 0.80 correct or below 0.05 wrong."
+    status: refuted
 
   - id: L704
     title: Selective imitation matching L
@@ -26918,6 +26952,7 @@ claims:
       GL matches the public law of L in every arm including concealment. Observing the state or the private cue separately breaks equality in arm B.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26938,7 +26973,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact calibrated law check. Require both conditions of the specified law comparison. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "L versus GL. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
 
   - id: L705
     title: Selective imitation matching S
@@ -26949,6 +26985,7 @@ claims:
       GS matches the public law of S in every arm including concealment. Observing the state or the private cue separately breaks equality in arm C.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -26969,7 +27006,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact calibrated law check. Require both conditions of the specified law comparison. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "S versus GS. Value 1.0000000000 against minimum 1.0000000000."
+    status: reproduced
 
   - id: L706
     title: Revealing the state against GL
@@ -26980,6 +27018,7 @@ claims:
       With 256 independent groups in arm B, adding the state to the public record gives at least 80 percent optimal balanced forced accuracy for L versus GL.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -27000,7 +27039,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent balanced pairwise accuracy. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "L versus GL B plus state. Value 0.5820738486 against minimum 0.8000000000."
+    status: refuted
 
   - id: L707
     title: Revealing the private cue against GL
@@ -27011,6 +27051,7 @@ claims:
       With 256 independent groups in arm B, adding the private cue to the public record gives at least 80 percent optimal balanced forced accuracy for L versus GL.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -27031,7 +27072,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent balanced pairwise accuracy. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "L versus GL B plus cue. Value 0.7743409538 against minimum 0.8000000000."
+    status: refuted
 
   - id: L708
     title: Revealing the state against GS
@@ -27042,6 +27084,7 @@ claims:
       With 256 independent groups in arm C, adding the state to the public record gives at least 80 percent optimal balanced forced accuracy for S versus GS.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -27062,7 +27105,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent balanced pairwise accuracy. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "S versus GS C plus state. Value 0.5909931150 against minimum 0.8000000000."
+    status: refuted
 
   - id: L709
     title: Revealing the private cue against GS
@@ -27073,6 +27117,7 @@ claims:
       With 256 independent groups in arm C, adding the private cue to the public record gives at least 80 percent optimal balanced forced accuracy for S versus GS.
     source:
       - "I4 preregistration eval/models/i4-design.md. Identification issue 68. The display question follows eval/models/i3.md."
+      - "Results in eval/models/i4.md and eval/i4/verdicts.csv. Replay with python -m eval.i4 --check."
     assumptions:
       - "Independent groups. Each partner commits first, then one participant votes once. Private cue accuracy 2/3. No revisions or blanks."
       - "A and B have reliable sources. C and D have coin sources. A and C pay for matching a visible choice. I copies, L samples the posterior, S responds to coordination pay."
@@ -27093,7 +27138,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite budget prediction. Require at least 80 percent balanced pairwise accuracy. Compare before rounding. Simulations check implementation only."
-    status: stated
+      - "S versus GS C plus cue. Value 0.7689251381 against minimum 0.8000000000."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -27235,3 +27281,4 @@ changelog:
   - "2026-12-27 v0.2.46 preregisters I3 and L662 through L686 before implementation and evaluation. Earlier claims unchanged."
   - "2026-12-27 v0.2.46 reports I3. Eleven reproduced and 14 refuted. No earlier claim changed."
   - "2026-12-27 v0.2.47 preregisters I4 and L687 through L709 before implementation. Seven calibration checks and 16 finite sample predictions. Earlier claims unchanged."
+  - "2026-12-27 v0.2.47 reports I4. Seven calibrated checks reproduced. Six of 16 finite sample predictions reproduced and ten were refuted. Earlier claims unchanged."
