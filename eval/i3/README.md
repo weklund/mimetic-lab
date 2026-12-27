@@ -1,6 +1,6 @@
 # Replaying I3
 
-[Preregistration](../models/i3-design.md) · [Identification](https://github.com/weklund/mimetic-lab/issues/68) · [CI](../../.github/workflows/enumeration-tests.yml)
+[Preregistration](../models/i3-design.md) · [Results](../models/i3.md) · [Identification](https://github.com/weklund/mimetic-lab/issues/68) · [CI](../../.github/workflows/enumeration-tests.yml)
 
 From the repository root with Python 3.12 and the [pinned dependencies](../e2/requirements.txt) run
 

@@ -78,7 +78,8 @@ def graphic(data):
                     text(left-9, y+5, f"{pct}%", 12, 400, "end")
             line(left, top, left, top+145, "#abb6bf")
             for p in (0, 50, 100):
-                text(left+p*1.92, top+163, f"{p}%", 12, 400, "middle")
+                anchor = {0: "start", 50: "middle", 100: "end"}[p]
+                text(left+p*1.92, top+163, f"{p}%", 12, 400, anchor)
             for policy, (_, color, dash) in zip(POLICIES, STYLES, strict=True):
                 series = data[rule, policy, delivery]
                 xy = " ".join(f"{left+i*1.92:.2f},{top+145*(1-v):.2f}"

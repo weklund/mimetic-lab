@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[I3, Partial Display Control](eval/models/i3.md)** At 512 independent worlds, uniform offers to 21% of worlds without opposing votes gave at least 80% power in all 40 settings with reliable delivery. At half delivery the requirement rose to 94%. An added display can reduce detection when it cannot change the response. [Preregistration](eval/models/i3-design.md) · [Decisions](eval/i3/verdicts.csv) · [Milestone 37](https://github.com/weklund/mimetic-lab/milestone/37)
+
 **[I2, Practical Mechanism Recovery](eval/models/i2.md)** At 256 independent groups, a classifier called copying in 83.63% of trials under both copying and a changing outside signal. A randomized display detected influence in 91.50% of copying trials and gave 3.95% false alarms under the signal. The experiment tests responsiveness to a visible choice. [Preregistration](eval/models/i2-design.md) · [Decisions](eval/i2/verdicts.csv) · [Milestone 36](https://github.com/weklund/mimetic-lab/milestone/36)
 
 **[I1, The Observational Equivalence Theorem](eval/models/i1.md)** Fix the visibility schedule before each person casts one binary vote. Under I1’s uniform ticket rule, copying matches some shared-propensity model on every ordered history exactly when everyone sees every earlier ballot or nobody sees any. A three-person example shows why voter assignment and the order of votes matter. [Lean proof](lean/SackTheorem/Identification.lean) · [Exact checks](eval/i1/results.json) · [Milestone 35](https://github.com/weklund/mimetic-lab/milestone/35)

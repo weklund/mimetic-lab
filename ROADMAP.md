@@ -54,13 +54,17 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [I3](eval/models/i3-design.md) keeps natural choices between opposing votes. When the latest votes offer no such choice, how often must the experimenter supply a target? Compare uniform offers, priority for close panels and priority for strong leads at the same expected cost. Test dilution, missed deliveries and collecting twice as many worlds without artificial targets.
 
+[Results](eval/models/i3.md) give the first uniform offer rate that reached 80% power across all 40 settings. It was 21% of nonopposing worlds with full delivery and 94% with half delivery. Close-first targeting reduced the full-delivery requirement to 6% for U, W and R but raised it to 47% for T. Extra offers sometimes diluted the signal. Doubling natural sampling met the goal for W, R and V.
+
+[Eleven of 25 predictions reproduced](eval/i3/verdicts.csv). Fourteen were refuted. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) remains open for competing reasons to respond to a display.
+
 **[I2, Practical Mechanism Recovery](https://github.com/weklund/mimetic-lab/milestone/36)**
 
 [I2](eval/models/i2-design.md) asks how many independent groups suffice for a decision and what happens when the true mechanism is absent from the classifier. Randomized displays test sensitivity to visible votes. The transfer check uses repeated voters and blanks under all five C3p responses.
 
 [Results](eval/models/i2.md) put the first fixed budget meeting both selective goals at 231 independent groups when the generator is on the two-model list. A changing external signal exactly mimics the copying chain in the observational study. At 256 groups the randomized display test detected copying influence 91.50% of the time and rejected 3.95% of the time under that external signal. At 512 worlds no C3p rule met the 80% goal with natural opposing ballots. All five did with artificial targets assigned in every world.
 
-[Fourteen of 22 predictions reproduced](eval/i2/verdicts.csv). Eight were refuted. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) remains open for the minimum intervention and the attribution of motives.
+[Fourteen of 22 predictions reproduced](eval/i2/verdicts.csv). Eight were refuted. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) continues in I3 with partial display control. Attribution of motives remains open.
 
 **[I1, The Observational Equivalence Theorem](https://github.com/weklund/mimetic-lab/milestone/35)**
 
@@ -261,7 +265,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3p-timing | Does one tick of earlier exposure matter? | Swap ages three and four and compare all matching orders under five rules. | Prove L558, replay the control and score L559 through L633 with independent reconstruction and numerical checks. | [Registration](eval/models/c3p-design.md) after [PR #93](https://github.com/weklund/mimetic-lab/pull/93). [Results](eval/models/c3p.md). |
 | I1-identification | Which voting histories distinguish copying from shared judgment? | Prove the binary classification, shuffled comparison, exceptions and disclosure contrast. | Audit L634 through L639 and replay every fixed schedule through six voters. | [Plan](eval/models/i1-design.md) and [proof and evidence](eval/models/i1.md). |
 | I2-recovery | Is the identifying signal strong enough for a decision? | Test L640 through L661 on finite samples, omitted mechanisms and randomized displays. | Audit all budgets and settings and replay fresh draws. | [Preregistration](eval/models/i2-design.md) after [PR #95](https://github.com/weklund/mimetic-lab/pull/95). [Results](eval/models/i2.md). |
-| I3-display | How much control suffices when disagreement is rare? | Test L662 through L686 in 40 settings under three policies. | Verify the power curves, I2 endpoints, shams and fresh simulations. | [Preregistration](eval/models/i3-design.md) after [PR #96](https://github.com/weklund/mimetic-lab/pull/96). |
+| I3-display | How much control suffices when disagreement is rare? | Test L662 through L686 in 40 settings under three policies. | Verify the power curves, I2 endpoints, shams and fresh simulations. | [Preregistration](eval/models/i3-design.md) after [PR #96](https://github.com/weklund/mimetic-lab/pull/96). [Results](eval/models/i3.md). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L686 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -289,6 +293,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.37 reports I3 offer thresholds, paired policy comparisons, dilution, delivery failures and natural sampling.
 
 - 2026-12-27 v0.37 registers I3 before implementation and trials.
 

@@ -25558,6 +25558,7 @@ claims:
       Under sign response U, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, uniform offers to ten percent of nonopposing worlds give at least 80 percent power.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25578,7 +25579,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "uniform U. Least favorable value 0.6753607217 against minimum 0.8000000000 at 1100 PAR, uniform, 10 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L663
     title: Uniform display control at ten percent under diminishing response
@@ -25589,6 +25591,7 @@ claims:
       Under diminishing response W, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, uniform offers to ten percent of nonopposing worlds give at least 80 percent power.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25609,7 +25612,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "uniform W. Least favorable value 0.7714256256 against minimum 0.8000000000 at 1100 PAR, uniform, 10 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L664
     title: Uniform display control at ten percent under linear response
@@ -25620,6 +25624,7 @@ claims:
       Under linear response R, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, uniform offers to ten percent of nonopposing worlds give at least 80 percent power.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25640,7 +25645,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "uniform R. Least favorable value 0.8341882913 against minimum 0.8000000000 at 1100 PAR, uniform, 10 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L665
     title: Uniform display control at ten percent under convex response
@@ -25651,6 +25657,7 @@ claims:
       Under convex response V, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, uniform offers to ten percent of nonopposing worlds give at least 80 percent power.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25671,7 +25678,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "uniform V. Least favorable value 0.8789271043 against minimum 0.8000000000 at 1100 PAR, uniform, 10 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L666
     title: Uniform display control at ten percent under threshold response
@@ -25682,6 +25690,7 @@ claims:
       Under threshold response T, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, uniform offers to ten percent of nonopposing worlds give at least 80 percent power.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25702,7 +25711,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "uniform T. Least favorable value 0.6616649597 against minimum 0.8000000000 at 1100 PAR, uniform, 10 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L667
     title: Allocation at equal expected cost under sign response
@@ -25713,6 +25723,7 @@ claims:
       Under sign response U, require the following in every registered route and earlier assignment. At 512 worlds with full delivery and ten percent offers among nonopposing worlds, the power advantage of close first over strong first is at least five percentage points.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25733,7 +25744,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Directional gain at least five percentage points across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "advantage U. Least favorable value 0.5542192985 against minimum 0.0500000000 at 0011 LAR, close-strong, 10 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L668
     title: Allocation at equal expected cost under diminishing response
@@ -25744,6 +25756,7 @@ claims:
       Under diminishing response W, require the following in every registered route and earlier assignment. At 512 worlds with full delivery and ten percent offers among nonopposing worlds, the power advantage of close first over strong first is at least five percentage points.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25764,7 +25777,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Directional gain at least five percentage points across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "advantage W. Least favorable value 0.3311567184 against minimum 0.0500000000 at 0011 LAR, close-strong, 10 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L669
     title: Allocation at equal expected cost under linear response
@@ -25775,6 +25789,7 @@ claims:
       Under linear response R, require the following in every registered route and earlier assignment. At 512 worlds with full delivery and ten percent offers among nonopposing worlds, the power advantage of close first over strong first is at least five percentage points.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25795,7 +25810,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Directional gain at least five percentage points across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "advantage R. Least favorable value 0.1176123606 against minimum 0.0500000000 at 0011 LBR, close-strong, 10 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L670
     title: Allocation at equal expected cost under convex response
@@ -25806,6 +25822,7 @@ claims:
       Under convex response V, require the following in every registered route and earlier assignment. At 512 worlds with full delivery and ten percent offers among nonopposing worlds, the power advantage of strong first over close first is at least five percentage points.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25826,7 +25843,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Directional gain at least five percentage points across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "advantage V. Least favorable value 0.1525905999 against minimum 0.0500000000 at 0011 PAR, strong-close, 10 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L671
     title: Allocation at equal expected cost under threshold response
@@ -25837,6 +25855,7 @@ claims:
       Under threshold response T, require the following in every registered route and earlier assignment. At 512 worlds with full delivery and ten percent offers among nonopposing worlds, the power advantage of close first over strong first is at least five percentage points.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25857,7 +25876,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Directional gain at least five percentage points across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "advantage T. Least favorable value -0.1215074106 against minimum 0.0500000000 at 0011 PAR, close-strong, 10 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L672
     title: Protection against dilution under sign response
@@ -25868,6 +25888,7 @@ claims:
       Under sign response U, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, power stays within one percentage point of natural power or higher for uniform, close first and strong first at every integer offer percentage from 1 to 100 among nonopposing worlds.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25888,7 +25909,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Change from natural power at least minus one percentage point everywhere across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "guard U. Least favorable value -0.2613821531 against minimum -0.0100000000 at 0011 LBR, strong, 32 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L673
     title: Protection against dilution under diminishing response
@@ -25899,6 +25921,7 @@ claims:
       Under diminishing response W, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, power stays within one percentage point of natural power or higher for uniform, close first and strong first at every integer offer percentage from 1 to 100 among nonopposing worlds.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25919,7 +25942,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Change from natural power at least minus one percentage point everywhere across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "guard W. Least favorable value -0.0292398415 against minimum -0.0100000000 at 1100 PAR, strong, 9 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L674
     title: Protection against dilution under linear response
@@ -25930,6 +25954,7 @@ claims:
       Under linear response R, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, power stays within one percentage point of natural power or higher for uniform, close first and strong first at every integer offer percentage from 1 to 100 among nonopposing worlds.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25950,7 +25975,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Change from natural power at least minus one percentage point everywhere across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "guard R. Least favorable value 0.0088791220 against minimum -0.0100000000 at 0011 PAR, strong, 1 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L675
     title: Protection against dilution under convex response
@@ -25961,6 +25987,7 @@ claims:
       Under convex response V, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, power stays within one percentage point of natural power or higher for uniform, close first and strong first at every integer offer percentage from 1 to 100 among nonopposing worlds.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -25981,7 +26008,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Change from natural power at least minus one percentage point everywhere across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "guard V. Least favorable value 0.0032190875 against minimum -0.0100000000 at 0011 LBR, close, 1 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L676
     title: Protection against dilution under threshold response
@@ -25992,6 +26020,7 @@ claims:
       Under threshold response T, require the following in every registered route and earlier assignment. At 512 worlds with full delivery, power stays within one percentage point of natural power or higher for uniform, close first and strong first at every integer offer percentage from 1 to 100 among nonopposing worlds.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26012,7 +26041,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Change from natural power at least minus one percentage point everywhere across all eight settings. Decide before rounding with 2e-8 per difference. Simulation checks cannot change a decision."
-    status: stated
+      - "guard T. Least favorable value -0.2169972118 against minimum -0.0100000000 at 0011 LBR, close, 25 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L677
     title: Half delivery at 25 percent under sign response
@@ -26023,6 +26053,7 @@ claims:
       Under sign response U, require the following in every registered route and earlier assignment. At 512 worlds with half delivery and uniform offers to 25 percent of nonopposing worlds, power against the logged assignment reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26043,7 +26074,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "half U. Least favorable value 0.5733615324 against minimum 0.8000000000 at 1100 PAR, uniform, 25 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L678
     title: Half delivery at 25 percent under diminishing response
@@ -26054,6 +26086,7 @@ claims:
       Under diminishing response W, require the following in every registered route and earlier assignment. At 512 worlds with half delivery and uniform offers to 25 percent of nonopposing worlds, power against the logged assignment reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26074,7 +26107,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "half W. Least favorable value 0.6658806073 against minimum 0.8000000000 at 1100 PAR, uniform, 25 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L679
     title: Half delivery at 25 percent under linear response
@@ -26085,6 +26119,7 @@ claims:
       Under linear response R, require the following in every registered route and earlier assignment. At 512 worlds with half delivery and uniform offers to 25 percent of nonopposing worlds, power against the logged assignment reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26105,7 +26140,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "half R. Least favorable value 0.7310566679 against minimum 0.8000000000 at 1100 PAR, uniform, 25 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L680
     title: Half delivery at 25 percent under convex response
@@ -26116,6 +26152,7 @@ claims:
       Under convex response V, require the following in every registered route and earlier assignment. At 512 worlds with half delivery and uniform offers to 25 percent of nonopposing worlds, power against the logged assignment reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26136,7 +26173,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "half V. Least favorable value 0.7553777448 against minimum 0.8000000000 at 1100 PAR, uniform, 25 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L681
     title: Half delivery at 25 percent under threshold response
@@ -26147,6 +26185,7 @@ claims:
       Under threshold response T, require the following in every registered route and earlier assignment. At 512 worlds with half delivery and uniform offers to 25 percent of nonopposing worlds, power against the logged assignment reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26167,7 +26206,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "half T. Least favorable value 0.5622423287 against minimum 0.8000000000 at 1100 PAR, uniform, 25 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L682
     title: Doubling natural sampling under sign response
@@ -26178,6 +26218,7 @@ claims:
       Under sign response U, require the following in every registered route and earlier assignment. At 1024 worlds with only natural opposing displays, power reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26198,7 +26239,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "double U. Least favorable value 0.7726921725 against minimum 0.8000000000 at 1100 PAR, natural, 0 percent offers. Compare before rounding."
+    status: refuted
 
   - id: L683
     title: Doubling natural sampling under diminishing response
@@ -26209,6 +26251,7 @@ claims:
       Under diminishing response W, require the following in every registered route and earlier assignment. At 1024 worlds with only natural opposing displays, power reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26229,7 +26272,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "double W. Least favorable value 0.8538658064 against minimum 0.8000000000 at 1100 PAR, natural, 0 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L684
     title: Doubling natural sampling under linear response
@@ -26240,6 +26284,7 @@ claims:
       Under linear response R, require the following in every registered route and earlier assignment. At 1024 worlds with only natural opposing displays, power reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26260,7 +26305,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "double R. Least favorable value 0.8985016655 against minimum 0.8000000000 at 1100 PAR, natural, 0 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L685
     title: Doubling natural sampling under convex response
@@ -26271,6 +26317,7 @@ claims:
       Under convex response V, require the following in every registered route and earlier assignment. At 1024 worlds with only natural opposing displays, power reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26291,7 +26338,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "double V. Least favorable value 0.8815155270 against minimum 0.8000000000 at 1100 PAR, natural, 0 percent offers. Compare before rounding."
+    status: reproduced
 
   - id: L686
     title: Doubling natural sampling under threshold response
@@ -26302,6 +26350,7 @@ claims:
       Under threshold response T, require the following in every registered route and earlier assignment. At 1024 worlds with only natural opposing displays, power reaches 80 percent.
     source:
       - "I3 preregistration eval/models/i3-design.md. Issue 68. I2 repeated voting in eval/models/i2-design.md."
+      - "Results in eval/models/i3.md and eval/i3/verdicts.csv. Replay with python -m eval.i3 --check."
     assumptions:
       - "C3p with a simultaneous pair at each tick through 78. Routes 1100 and 0011 with PAR, PBR, LAR and LBR. Score B once at 79 in each independent world."
       - "Randomize between opposing targets whenever available. Include blanks and unselected worlds in the budget. Use the one-sided 5 percent conditional binomial test."
@@ -26322,7 +26371,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Power at least 80 percent across all eight settings. Decide before rounding with 1e-8 per rate. Simulation checks cannot change a decision."
-    status: stated
+      - "double T. Least favorable value 0.7526338709 against minimum 0.8000000000 at 1100 PAR, natural, 0 percent offers. Compare before rounding."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -26462,3 +26512,4 @@ changelog:
   - "2026-12-27 v0.2.45 preregisters I2 and L640 through L661 before implementation and evaluation. Earlier claims unchanged."
   - "2026-12-27 v0.2.45 reports I2. L642, L643, L645 and L647 through L651 refuted. The other 14 reproduced. All earlier records unchanged."
   - "2026-12-27 v0.2.46 preregisters I3 and L662 through L686 before implementation and evaluation. Earlier claims unchanged."
+  - "2026-12-27 v0.2.46 reports I3. Eleven reproduced and 14 refuted. No earlier claim changed."
