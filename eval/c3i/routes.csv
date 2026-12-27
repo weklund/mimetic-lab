@@ -1,0 +1,17 @@
+route,cross,components,shared_per_group,age1,age2,age4,age5
+0000,0,2,2,own,own,own,own
+0001,1,1,1,own,own,own,other
+0010,1,1,1,own,own,other,own
+0011,2,1,2,own,own,other,other
+0100,1,1,1,own,other,own,own
+0101,2,1,0,own,other,own,other
+0110,2,1,0,own,other,other,own
+0111,3,1,1,own,other,other,other
+1000,1,1,1,other,own,own,own
+1001,2,2,0,other,own,own,other
+1010,2,1,0,other,own,other,own
+1011,3,1,1,other,own,other,other
+1100,2,1,2,other,other,own,own
+1101,3,1,1,other,other,own,other
+1110,3,1,1,other,other,other,own
+1111,4,1,2,other,other,other,other

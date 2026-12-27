@@ -1,0 +1,52 @@
+{
+  "primary/R": {
+    "missed": 303,
+    "old": 2457,
+    "paired": 2154
+  },
+  "primary/T": {
+    "missed": 70,
+    "old": 337,
+    "paired": 267
+  },
+  "primary/U": {
+    "missed": 43,
+    "old": 142,
+    "paired": 99
+  },
+  "primary/V": {
+    "missed": 91,
+    "old": 11287,
+    "paired": 11196
+  },
+  "primary/W": {
+    "missed": 134,
+    "old": 620,
+    "paired": 486
+  },
+  "split/R": {
+    "missed": 293,
+    "old": 2564,
+    "paired": 2271
+  },
+  "split/T": {
+    "missed": 79,
+    "old": 323,
+    "paired": 244
+  },
+  "split/U": {
+    "missed": 32,
+    "old": 118,
+    "paired": 86
+  },
+  "split/V": {
+    "missed": 82,
+    "old": 11218,
+    "paired": 11136
+  },
+  "split/W": {
+    "missed": 117,
+    "old": 627,
+    "paired": 510
+  }
+}
