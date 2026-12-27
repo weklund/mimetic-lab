@@ -180,3 +180,30 @@ class ExploratoryParity(TestCase):
         tape[2, 37:49:2] = 1
         self.assertEqual(classify(tape), dict(hit=1, opposed_only=1,
                                                separate_only=1, incomplete=1))
+
+
+class ReviewChecks(TestCase):
+    def test_opposition_and_order(self):
+        from .followups import categories
+        tape = np.zeros((4, 252), dtype=np.int8)
+        tape[[0, 2], 12:24] = [1, -1]*6
+        tape[0, 36:48] = 1
+        tape[1, 12:24] = 1
+        tape[1, 36:48] = [1, -1]*6
+        hit, ever, counts = categories(tape)
+        np.testing.assert_array_equal(hit, [1,1,0,0])
+        np.testing.assert_array_equal(ever, [1,1,1,0])
+        self.assertEqual(counts, dict(ever_opposed=3, opposed_first_then_hit=1,
+                                      hit_first_then_opposed=1, opposed_only=1))
+
+    def test_opposition_among_gains(self):
+        from .followups import transitions
+        wide, narrow, opposed = np.array([[1,0,0,0], [1,1,1,0], [1,1,0,0]], dtype=bool)
+        self.assertEqual(transitions(wide, narrow, opposed)["share"], .5)
+        self.assertIsNone(transitions(wide, wide, opposed)["share"])
+
+    def test_excluded_pairs(self):
+        from .followups import compute
+        rows = compute()["excluded.csv"].splitlines()[1:]
+        self.assertEqual(len(rows), 100)
+        self.assertEqual(len({tuple(row.split(",")[:4]) for row in rows}), 100)

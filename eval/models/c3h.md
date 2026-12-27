@@ -2,7 +2,7 @@
 
 [Milestone 26](https://github.com/weklund/mimetic-lab/milestone/26) · [Published preregistration](https://github.com/weklund/mimetic-lab/commit/53375ba4b53732e4ca63e86a1173410dc636ae09) · [Design](c3h-design.md) · [Claim map](../../claims/claims.yaml) · [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66)
 
-**The average effect of moving the two middle displays closer together stayed within five percentage points for all five responses. One matched pair broke that bound under convex response in both openings.** With the wider gap, the voting order divided the group into two halves that could never see each other's votes. With the narrower gap, each voter saw two votes from each half. The probability of reaching unanimity rose by 11.41 points with a single initial vote and 11.61 with a divided start.
+**The average effect of moving the two middle displays closer together stayed within five percentage points for all five responses. The stronger claim that every pair stays within five points (L204) failed for convex response in both openings.** With the wider gap, the voting order divided the group into two halves that could never see each other's votes. With the narrower gap, each voter saw two votes from each half. The probability of reaching unanimity rose by 11.41 points with a single initial vote and 11.61 with a divided start.
 
 ![The four positions visible to voter 12 under both schedules, with convex unanimity rates and exploratory counts of opposing halves.](../c3h/spacing.svg)
 
@@ -25,20 +25,20 @@ The pair **257A minus 248A** changes the inner gap from four updates to two. Eac
 
 The wide panel has only even ages. In a cycle of twelve, an even-numbered voter sees only even-numbered voters and an odd-numbered voter sees only odd-numbered voters. This is the only tested schedule whose ages share a common factor greater than one with twelve. The halves still share a latent signal direction. Under the narrow panel, ages five and seven carry votes across the divide. The same comparison under linear response yielded 1.77 and 1.02 points.
 
-The registered sensitivity check excluded ten pairs in which at least one panel draws all four positions from one residue class modulo two or three. This broader rule also excludes panels that send every vote across parity. After filtering, the average V effect was 0.21 points in primary and 0.36 in split. Six of the 100 remaining V intervals crossed an equivalence boundary. L209 therefore stays open. The absence of a refuting interval in this subset cannot establish uniform equivalence.
+The registered sensitivity check [excluded ten pairs](../c3h/excluded.csv) in which at least one panel draws all four positions from one residue class modulo two or three. This broader rule also excludes panels that send every vote across parity. The linked table gives every excluded contrast and interval by rule and opening in probability units. After filtering, the average V effect was 0.21 points in primary and 0.36 in split. Six of the 100 remaining V intervals crossed an equivalence boundary. L209 therefore stays open. The absence of a refuting interval in this subset cannot establish uniform equivalence.
 
 ### Exploratory recount of the two halves
 
 After scoring we [reconstructed the four exceptional cells](../c3h/parity.py) and checked their ballot hashes. At each update we examined the six even and six odd positions separately. The [counts](../c3h/parity.json) below partition each set of 16,384 histories. A whole-group hit takes precedence over every other category.
 
-| Opening and schedule | Whole group agreed | Both halves agreed at once, only on opposite sides | Both agreed at separate times only | At least one half never agreed |
+| Opening and schedule | Whole group agreed | Halves opposed at once, whole group never agreed | Both agreed at separate times only | At least one half never agreed |
 | --- | ---: | ---: | ---: | ---: |
 | Primary wide | 11,287 | 4,137 | 739 | 221 |
 | Primary narrow | 13,157 | 0 | 1,029 | 2,198 |
 | Split wide | 11,218 | 4,274 | 693 | 199 |
 | Split narrow | 13,121 | 0 | 1,073 | 2,190 |
 
-The wide schedule frequently produced simultaneous internal agreement with the two halves on opposite sides. Under the narrow schedule, more histories failed even to get both halves internally unanimous at separate points. The observed zeros describe this finite sample. They do not establish impossibility. Timing and who can influence whom change together, so the experiment cannot assign the difference solely to connectivity or solely to spacing.
+The wide schedule frequently produced simultaneous internal agreement with the two halves on opposite sides. Under the narrow schedule, more histories failed even to get both halves internally unanimous at separate points. The zeros count only opposition without a whole-group hit. Three narrow histories reached both states, including one that reached whole-group unanimity first. These halves arise from the model’s schedule. They are not a claim about factions in Girard’s account. Timing and who can influence whom change together, so the experiment cannot assign the difference solely to connectivity or solely to spacing.
 
 ## Interpreting the verdicts
 
@@ -110,6 +110,40 @@ Counts are interval decisions across both openings. Every claim requires all of 
 
 <!-- End C3h tables -->
 
+## Three exploratory analyses after review
+
+The [recount](../c3h/followups.py) uses the C3h trials and the same random draws. [Results by rule and opening](../c3h/followups.json) leave the 25 registered decisions unchanged.
+
+### Removing just the disconnected schedule
+
+Dropping the one comparison involving 248A leaves 57 intact strata and 59 pairs. This check differs from the registered filter, which drops ten pairs. Here are the convex estimates in percentage points.
+
+| Opening | Full mean D | Mean D without 248A | Largest remaining absolute D |
+| --- | ---: | ---: | ---: |
+| Primary | 0.405 | 0.211 | 1.996 |
+| Split | 0.515 | 0.320 | 2.490 |
+
+No other observed gap reaches 2.5 points. This describes the point estimates. The simultaneous intervals still leave some individual comparisons open. We selected this omission after seeing the exception.
+
+### Which paired histories account for the gains?
+
+Of 3,786 primary gains under 257A, **3,190 (84.26%)** were paired with histories under 248A where the halves opposed one another and the whole group never agreed. In split, **3,279 of 3,845 (85.28%)** had this pattern. Each comparison holds the simulated inputs fixed. The percentages describe gains, excluding the losses, and depend on the shared draws. They cannot tell us what would have happened had a connection been added midway through a history.
+
+Counting **any** simultaneous opposition gives a different picture. A history can also reach whole-group unanimity, in either order.
+
+| Opening and schedule | Ever opposed | Opposition first, then a hit | Hit first, then opposition | Opposed without a hit |
+| --- | ---: | ---: | ---: | ---: |
+| Primary wide | 8,296 | 2,255 | 1,904 | 4,137 |
+| Primary narrow | 1 | 1 | 0 | 0 |
+| Split wide | 8,751 | 2,618 | 1,859 | 4,274 |
+| Split narrow | 2 | 1 | 1 | 0 |
+
+### How much do low hit rates explain?
+
+The absolute gap cannot exceed the larger observed hit rate. When that rate plus the 3.633-point half-width is at most five, the equivalence interval fits inside the band on this information alone. This is a sufficient check conditional on the observed rates.
+
+For sign response U, this accounts for 54 of 60 primary comparisons and all 60 split comparisons. It includes the motivating pair. The same check applies to 7 and 6 threshold comparisons respectively and none for W, R or V. For U the weighted sum of the two hit rates is 1.98% primary and 1.62% split. Even adding the 1.816-point switch half-width to those upper bounds on Q leaves both below 5%. Read L191, L196, L201, L206 and L211 in light of these low rates. Six primary U comparisons still need the actual difference to establish equivalence.
+
 ## Reproduction and data
 
 [Implementation before sampling](https://github.com/weklund/mimetic-lab/commit/4aca8cf873702bc0c505b7b3c086b0d49d795970) · [Registered results](https://github.com/weklund/mimetic-lab/commit/bbc51c860c7abb2354af47aec98fa840af676155) · [Independent reconstruction](../c3h/audit.py)
@@ -125,6 +159,7 @@ do
   python -m eval.c3h.audit --rule "$rule"
 done
 python -m eval.c3h.parity --check
+python -m eval.c3h.followups --check
 python -m eval.c3h.illustrate --check
 ```
 

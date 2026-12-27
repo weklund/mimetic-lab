@@ -1,0 +1,162 @@
+{
+  "R": {
+    "primary": {
+      "by_rates": 0,
+      "full_D": -0.0003725249191810345,
+      "kept_by_rates": 0,
+      "largest_abs_D": 0.01593017578125,
+      "largest_pair": "356A-347A",
+      "remaining_D": -0.0006895901864035087,
+      "remaining_Q": 0.1714374029148392,
+      "switch_ceiling": 0.38634397593401315,
+      "weighted_rate_sum": 0.36817949667744254
+    },
+    "split": {
+      "by_rates": 0,
+      "full_D": -0.0008916745240660919,
+      "kept_by_rates": 0,
+      "largest_abs_D": 0.01953125,
+      "largest_pair": "356A-347A",
+      "remaining_D": -0.0010861402366593568,
+      "remaining_Q": 0.17264775504842836,
+      "switch_ceiling": 0.39206304022999017,
+      "weighted_rate_sum": 0.37389856097341956
+    }
+  },
+  "T": {
+    "primary": {
+      "by_rates": 7,
+      "full_D": -0.001012341729525862,
+      "kept_by_rates": 7,
+      "largest_abs_D": 0.00518798828125,
+      "largest_pair": "145A-127A",
+      "remaining_D": -0.001003332305372807,
+      "remaining_Q": 0.021246302197551168,
+      "switch_ceiling": 0.06238760695053615,
+      "weighted_rate_sum": 0.04422312769396552
+    },
+    "split": {
+      "by_rates": 6,
+      "full_D": -0.0010291790140086207,
+      "kept_by_rates": 6,
+      "largest_abs_D": 0.00531005859375,
+      "largest_pair": "145B-127B",
+      "remaining_D": -0.0010536595394736842,
+      "remaining_Q": 0.021063910590277776,
+      "switch_ceiling": 0.06353534850944419,
+      "weighted_rate_sum": 0.045370869252873564
+    }
+  },
+  "U": {
+    "primary": {
+      "by_rates": 54,
+      "full_D": -0.0006969934222341954,
+      "kept_by_rates": 44,
+      "largest_abs_D": 0.00396728515625,
+      "largest_pair": "156B-129B",
+      "remaining_D": -0.0007124337536549707,
+      "remaining_Q": 0.006751701845760234,
+      "switch_ceiling": 0.037987224744178386,
+      "weighted_rate_sum": 0.01982274548760776
+    },
+    "split": {
+      "by_rates": 60,
+      "full_D": -0.0005942158315373564,
+      "kept_by_rates": 50,
+      "largest_abs_D": 0.00286865234375,
+      "largest_pair": "1348-1258",
+      "remaining_D": -0.0005896495796783625,
+      "remaining_Q": 0.005613806652046784,
+      "switch_ceiling": 0.034389307516268904,
+      "weighted_rate_sum": 0.016224828259698277
+    }
+  },
+  "V": {
+    "primary": {
+      "by_rates": 0,
+      "full_D": 0.004046209927262931,
+      "histories": {
+        "248A": {
+          "ever_opposed": 8296,
+          "hit_first_then_opposed": 1904,
+          "opposed_first_then_hit": 2255,
+          "opposed_only": 4137
+        },
+        "257A": {
+          "ever_opposed": 1,
+          "hit_first_then_opposed": 0,
+          "opposed_first_then_hit": 1,
+          "opposed_only": 0
+        }
+      },
+      "kept_by_rates": 0,
+      "largest_abs_D": 0.01995849609375,
+      "largest_pair": "178B-15AB",
+      "remaining_D": 0.002114814624451754,
+      "remaining_Q": 0.22948040878563597,
+      "switch_ceiling": 1,
+      "transitions": {
+        "from_opposed_only": 3190,
+        "gained": 3786,
+        "lost": 1916,
+        "share": 0.8425779186476492
+      },
+      "weighted_rate_sum": 1.5980186023931393
+    },
+    "split": {
+      "by_rates": 0,
+      "full_D": 0.005152209051724138,
+      "histories": {
+        "248A": {
+          "ever_opposed": 8751,
+          "hit_first_then_opposed": 1859,
+          "opposed_first_then_hit": 2618,
+          "opposed_only": 4274
+        },
+        "257A": {
+          "ever_opposed": 2,
+          "hit_first_then_opposed": 1,
+          "opposed_first_then_hit": 1,
+          "opposed_only": 0
+        }
+      },
+      "kept_by_rates": 0,
+      "largest_abs_D": 0.02490234375,
+      "largest_pair": "368B-359B",
+      "remaining_D": 0.003204881099232456,
+      "remaining_Q": 0.23058974952028508,
+      "switch_ceiling": 1,
+      "transitions": {
+        "from_opposed_only": 3279,
+        "gained": 3845,
+        "lost": 1942,
+        "share": 0.8527958387516255
+      },
+      "weighted_rate_sum": 1.5975692573635059
+    }
+  },
+  "W": {
+    "primary": {
+      "by_rates": 0,
+      "full_D": -0.0008225715023347702,
+      "kept_by_rates": 0,
+      "largest_abs_D": 0.00811767578125,
+      "largest_pair": "1347-1257",
+      "remaining_D": -0.0008916129842836257,
+      "remaining_Q": 0.04210069444444445,
+      "switch_ceiling": 0.11001853086845999,
+      "weighted_rate_sum": 0.09185405161188936
+    },
+    "split": {
+      "by_rates": 0,
+      "full_D": -0.001269811871408046,
+      "kept_by_rates": 0,
+      "largest_abs_D": 0.00732421875,
+      "largest_pair": "1348-1258",
+      "remaining_D": -0.0013370625456871346,
+      "remaining_Q": 0.041758040935672515,
+      "switch_ceiling": 0.10875187598789246,
+      "weighted_rate_sum": 0.09058739673132184
+    }
+  }
+}

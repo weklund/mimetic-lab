@@ -51,6 +51,8 @@ The [design](eval/models/c3h-design.md) compares all 60 pairs with matching firs
 
 [Results](eval/models/c3h.md) put every average spacing effect inside five points. L204 failed. For one convex comparison the narrow schedule linked two halves of the group that the wide schedule kept separate, with an 11.41-point gain in the primary opening and 11.61 in split. The filtered convex bound remains unresolved.
 
+[Three exploratory checks](eval/models/c3h.md#three-exploratory-analyses-after-review) locate the largest gap in one comparison, trace paired gains to histories with opposing halves and quantify how rare outcomes affect equivalence.
+
 The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether allowing votes to cross between otherwise disconnected groups changes unanimity when display times stay fixed. Distinguish agreement within each group, opposition between groups and agreement across the entire roster. The C3h exception changes timing and connections together.
 
 **[C3g, First Exposure versus Repeated Reinforcement](https://github.com/weklund/mimetic-lab/milestone/25)**

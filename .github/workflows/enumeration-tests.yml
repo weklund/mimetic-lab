@@ -362,6 +362,7 @@ jobs:
           python -m eval.c3h.schedule
           python -m unittest eval.c3h.test_c3h -v
           python -m eval.c3h.parity --check
+          python -m eval.c3h.followups --check
           python -m eval.c3h.illustrate --check
       - run: python -m eval.c3h --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3h.audit --rule ${{ matrix.rule }}
