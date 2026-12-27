@@ -56,6 +56,8 @@ The [preregistration](eval/models/c3o-design.md) asks how much of two public his
 
 [L482](lean/SackTheorem/CrowdMemory.lean) proves that matching the newest five pairs guarantees identical future rosters under shared inputs. The [experiments](eval/models/c3o.md) found that two matched pairs sufficed for late target balance within one point under convex response. One pair remains unresolved. Swapping the hidden third and sixth pairs left the next ballots unchanged but shifted the following vote in all five models. Only the convex rule retained a one-point target shift at ticks 109–120.
 
+[Exploratory replay](eval/models/c3o.md#exploratory-analyses-of-public-history) found that after matching two pairs, 3.81–4.04% of paired rosters under convex response on connected routes still differed at tick 120. Matching the fourth pair reduced the late gap more than matching the third in every such comparison. The fixed matching order leaves the explanation open.
+
 The proof assumes the public record is the only state. A rule that also carries private histories would need its own test of how much matching suffices. The existing verdicts concern the public model alone.
 
 **[C3n, The Persistence of Target Identity](https://github.com/weklund/mimetic-lab/milestone/32)**

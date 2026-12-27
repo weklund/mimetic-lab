@@ -166,8 +166,9 @@ def diagram(doc):
            '<title id="title">Which past votes can still change the crowd?</title>',
            '<desc id="desc">A swap of the third and sixth pairs preserves visible votes '
            'at tick 48. The third pair becomes visible at 49. In the separate matching '
-           'experiment, two newest pairs suffice for equivalence in late target balance '
-           'under convex response. Five give exactly identical future trajectories.</desc>']
+           'experiment under convex response, matching the two newest pairs brings late '
+           'target balance within one percentage point. Whether one suffices remains open. '
+           'Five give identical future rosters under shared inputs.</desc>']
 
     def box(x, y, w, h, color, radius=0):
         svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{color}"/>')
@@ -203,7 +204,7 @@ def diagram(doc):
         text(cx, 337, label, 16, teal if age == 3 else gray, 700 if hidden else 400, "middle")
     stroke(38, 365, 1122, 365, line)
     text(38, 405, "2    Match the newest pairs between the two reversal schedules", 21, ink, 700)
-    text(38, 436, "Convex response, ticks 109–120. Shading shows the visible part of the ±1 percentage point equivalence band.", 17, gray)
+    text(38, 436, "Convex response, ticks 109–120. Two pairs suffice for the shaded ±1 point band. Whether one suffices is open.", 17, gray)
     text(38, 481, "Pairs matched", 16, gray, 700)
     text(906, 481, "Estimate range (points)", 16, gray, 700)
 

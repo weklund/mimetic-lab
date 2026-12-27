@@ -1,12 +1,14 @@
 # C3o · The Memory of the Crowd
 
+Here **memory** means that earlier public votes can affect later votes in a simulation. The agents store no private history. The study makes no claim about human cognition or the truth of Girard’s theory.
+
 [Milestone 33](https://github.com/weklund/mimetic-lab/milestone/33) · [Preregistration](https://github.com/weklund/mimetic-lab/blob/b7662606dbe826e453bb2029f811a9f307aa6dd3/eval/models/c3o-design.md) · [Implementation before trials](https://github.com/weklund/mimetic-lab/commit/9d7165a6fe86c837b7d85a747d1dd4f7e03dc148) · [Evidence archive](https://github.com/weklund/mimetic-lab/commit/157934826c6cfda7b803a6cdc707f78eb4390471) · [Claims L482–L557](../../claims/claims.yaml)
 
-Two crowds can show voters the same posts, have the same vote totals in each group and cast the same next ballots, yet diverge **one vote later**. One pair of votes is hidden now but will become visible. Another will leave before anyone sees it again. Swapping those pairs changed the next vote that could see the difference under all five rules. Only the convex rule carried a shift of at least one percentage point in target balance through ticks 109–120.
+Two simulated groups can show voters the same posts, have the same vote totals in each group and cast the same next ballots, yet diverge **one vote later**. One pair of votes is hidden now but will become visible. Another will leave before anyone sees it again. Swapping those pairs changed the next vote that could see the difference under all five rules. Only the convex rule carried a shift of at least one percentage point in average target balance over ticks 109–120.
 
 How much history matters depends on what we want to predict. Matching **five** recent pairs guarantees the same entire future under shared inputs. Under convex response, matching **two** brought the average late difference within one point for both routes, both voters and both directions of copying. Whether **one** suffices remains open.
 
-![Two pairs trade places without changing the next visible posts. A second experiment shows how the late difference shrinks as more recent pairs match.](../c3o/memory.svg)
+![Two pairs trade places without changing the next visible posts. Under convex response, matching two pairs suffices for late balance within one point. Whether one suffices is open.](../c3o/memory.svg)
 
 ## What can carry an earlier intervention forward?
 
@@ -26,7 +28,7 @@ History P assigns four reversals to one voter. History L assigns only the last, 
 
 Target balance is half the difference between time unanimous for the alternative and time unanimous for the original. Moving one percentage point from original to alternative raises balance by one point. Time divided, including any blank, can also change. We therefore report both target rates and division. We measure early balance E at ticks 53–64, after every position has voted again, and late balance L and division D at 109–120.
 
-Under V the unedited schedules differed by **4.307–4.699 points early** and **1.445–1.629 late** in favor of the alternative. Late division differed by −0.038 to +0.049 points. The other four rules failed the initial shift requirement, so small differences after matching tell us little about how they lose an effect.
+Under V the unedited schedules differed by **4.307–4.699 points early** and **1.445–1.629 late** toward the alternative. Late division differed by −0.038 to +0.049 points. The other four rules failed the initial shift requirement, so small differences after matching tell us little about how they lose an effect.
 
 - **One pair.** For 0011, voter B, P1 minus L was +0.914 points with bounds [+0.829, +0.998]. This one comparison refutes the prediction that *every* difference reaches one point (L501). The other seven intervals cross one, leaving equivalence (L521) unresolved. For example, 1100, voter A, P minus L1 was +1.060 [+0.971, +1.148].
 - **Two to four pairs.** At two, the largest upper bound was +0.775. All intervals from there onward lay within ±1. Even at four, every connected interval under V was above zero. A small average effect can coexist with real differences in the subsequent votes.
@@ -135,24 +137,88 @@ Percentage points with simultaneous 95% bounds. P1 − L holds the newest pair a
 
 <!-- End C3o results -->
 
+## Exploratory analyses of public history
+
+We chose these analyses after seeing the registered results. They reuse the same draws and leave all 75 decisions unchanged. The simultaneous bounds above apply to the original contrasts. The ranges below describe **point estimates** under convex response on the two connected routes. Each includes both voters, and each positive matching depth includes both directions of copying. We keep every route, rule, voter and direction separate in the files.
+
+[Per-tick profiles](../c3o/profiles.csv) · [Window and convergence summaries](../c3o/windows.csv) · [Changes by age](../c3o/ages.csv) · [Replay](../c3o/convergence.py) · [Calculations](../c3o/followups.py)
+
+![For route 1100 and voter A, both the target balance gap and the fraction of distinct rosters decline. With two pairs matched, 10,454 of 262,144 worlds still differ at tick 120.](../c3o/replay.svg)
+
+**How fast did the gap shrink?** Across the four unedited comparisons, the average late gap was **33.5–34.7%** of its early value. It also shrank across all three windows at depths one through four and after the hidden swap. Individual ticks can move in either direction. These measurements give no decay law beyond tick 120.
+
+**How many still differed?** After two pairs were matched, the late average met the one-point criterion, yet **3.814–4.038%** of all paired rosters still differed at tick 120. In the unedited comparison, that share was **8.310–8.662%** under V and at most **0.051%** under each other rule. Different votes can produce the same target balance. The time to an exact match depends on using the same random draws for both histories.
+
+**Did the newest pair matter most?** Matching it first removed **34.3–36.8%** of the unedited late gap. The drops did not decline steadily with age. Adding age 4 reduced the gap by **0.034–0.073 points more** than adding age 3 across all eight comparisons. The ranking also held within each comparison after dividing by the share of worlds in which the pair differed.
+
+Age 4 is visible at ticks 48 and 49. Age 3 is visible at 49 and 50. Each has two remaining appearances. Earlier exposure could matter, but we always matched newest first. By the time we match age 4, age 3 is already fixed. The order, the contents of the two pairs and their interactions with the rest of the roster can all affect these increments. The conditional columns also select different subsets. A test of timing would need to vary position while controlling those differences.
+
+<!-- C3o followups -->
+
+### 1. How quickly did the target difference shrink?
+
+Mean target balance difference in percentage points. The middle window has the same length and sits halfway between the registered windows.
+
+| Comparison | 53–64 | 81–92 | 109–120 |
+| --- | ---: | ---: | ---: |
+| Unedited | 4.307 to 4.699 | 2.584 to 2.835 | 1.445 to 1.629 |
+| Match 1 | 2.561 to 2.855 | 1.641 to 1.828 | 0.914 to 1.060 |
+| Match 2 | 1.952 to 2.223 | 1.081 to 1.222 | 0.594 to 0.700 |
+| Match 3 | 1.464 to 1.693 | 0.711 to 0.811 | 0.394 to 0.457 |
+| Match 4 | 0.641 to 0.747 | 0.262 to 0.291 | 0.136 to 0.163 |
+| Match 5 | 0.000 | 0.000 | 0.000 |
+| Hidden swap | 4.871 to 5.108 | 2.795 to 2.948 | 1.546 to 1.694 |
+
+### 2. When did the complete rosters first match?
+
+We compare all twelve named votes, including blanks. Once they match, shared future inputs keep them equal. The first two columns use **all** worlds. The last two use only worlds with different rosters immediately after the edits at tick 47. The median is the first tick when at least half of that subset had matched. Worlds still different at 120 stay in the denominator.
+
+| Comparison | Different at 47 (%) | Different at 120 (%) | Median tick among initially different | Still different at 120 among initially different (%) |
+| --- | ---: | ---: | ---: | ---: |
+| Unedited | 44.703 to 47.249 | 8.310 to 8.662 | 73 to 74 | 18.320 to 18.732 |
+| Match 1 | 44.703 to 47.249 | 5.589 to 5.879 | 64 to 65 | 12.356 to 12.706 |
+| Match 2 | 44.242 to 46.783 | 3.814 to 4.038 | 58 to 59 | 8.424 to 8.845 |
+| Match 3 | 42.865 to 45.410 | 2.472 to 2.688 | 54 | 5.701 to 6.111 |
+| Match 4 | 40.506 to 42.965 | 0.878 to 1.057 | 49 | 2.118 to 2.543 |
+| Match 5 | 33.972 to 36.286 | 0.000 | 48 | 0.000 |
+| Hidden swap | 100.000 | 9.373 to 9.549 | 61 to 62 | 9.373 to 9.549 |
+
+### 3. Which additional pair reduced the gap most?
+
+For each age we subtract the balance gap after matching that pair from the gap just before matching it. A positive value means the gap shrank. The five changes sum to the unedited gap within each comparison. The last column divides the late change by the fraction of worlds whose pair actually differed. Unchanged pairs contribute exactly zero.
+
+| Age added | Pair differed (%) | Early drop (points) | Middle drop (points) | Late drop (points) | Late drop when pair differed (points) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | 29.412 to 31.494 | 1.686 to 1.914 | 0.907 to 1.026 | 0.507 to 0.586 | 1.637 to 1.931 |
+| 2 | 30.185 to 32.239 | 0.604 to 0.637 | 0.556 to 0.609 | 0.320 to 0.363 | 0.999 to 1.171 |
+| 3 | 30.897 to 32.840 | 0.487 to 0.530 | 0.368 to 0.418 | 0.199 to 0.243 | 0.628 to 0.783 |
+| 4 | 31.648 to 33.867 | 0.823 to 0.947 | 0.449 to 0.520 | 0.254 to 0.295 | 0.770 to 0.904 |
+| 5 | 32.775 to 35.147 | 0.641 to 0.747 | 0.262 to 0.291 | 0.136 to 0.163 | 0.387 to 0.497 |
+
+<!-- End C3o followups -->
+
 ## Verification and reproduction
 
 The [independent reconstruction](../c3o/audit.py) recovered the clocks, ballots, edited histories, paired counts and all 75 decisions. The [finite-state calculation](../c3o/benchmark.py) averaged over future draws from each sampled distribution of rosters at tick 47. All 1,110 predicted differences fell inside the corresponding intervals. The largest absolute discrepancy was 0.154 points. These calculations share the sampled histories.
 
 For P, L, HA, HO and the two exact matches, a second calculation also averaged over histories and intervention dates from the beginning. All 390 resulting comparisons fell within bounds. The unedited late rates matched the [C3n calculation](../c3n/) within 10⁻¹¹. Matching one to four pairs depends on the joint distribution of the coupled histories. Multiplying separate distributions would lose that dependence. Neither numerical check changes a verdict.
 
+The exploratory replay loads the archived cut states, recreates the future votes and checks all 420 branch hashes. The last differing pair cast at tick *t* leaves the roster at *t* + 6. The replay checks that no path separates after five consecutive matching pairs. It records a match at 47 if all six starting pairs agree. It treats rosters still different at 120 as right-censored. Each rule’s `*-meetings.csv` gives counts by first match tick and a final count still distinct. The [profiles](../c3o/profiles.csv) give one row per comparison per tick from 48 to 120. In [ages.csv](../c3o/ages.csv), `held_at` names the history supplying the matched pairs. Rates in all three exploratory tables on disk are fractions. An empty conditional field indicates no eligible worlds or a median beyond observation.
+
 Use Python 3.12 with the [pinned dependencies](../e2/requirements.txt) and the repository's Lean toolchain. From the root run the following commands.
 
 ```sh
 set -e
-python -m unittest eval.c3o.test_c3o -v
+python -m unittest eval.c3o.test_c3o eval.c3o.test_followups -v
 for rule in U W R V T
 do
   python -m eval.c3o --replay --rule "$rule"
   python -m eval.c3o.audit --rule "$rule"
+  python -m eval.c3o.convergence --rule "$rule" --check
   python -m eval.c3o.benchmark --rule "$rule" --check
 done
 python -m eval.c3o.report --check
+python -m eval.c3o.followups --check
 (cd lean && lake build)
 ```
 
