@@ -167,3 +167,16 @@ class AuditTests(TestCase):
         both = {o: effects for o in OPENINGS}
         for rule in RULES:
             self.assertEqual(score(rule, both), audit_claims(rule, pairs, both))
+
+
+class ExploratoryParity(TestCase):
+    def test_exclusive_categories(self):
+        from .parity import classify
+        tape = np.zeros((4, 252), dtype=np.int8)
+        tape[0, 12:24] = 1
+        tape[1, 12:24:2] = 1
+        tape[1, 13:24:2] = -1
+        tape[2, 12:24:2] = 1
+        tape[2, 37:49:2] = 1
+        self.assertEqual(classify(tape), dict(hit=1, opposed_only=1,
+                                               separate_only=1, incomplete=1))

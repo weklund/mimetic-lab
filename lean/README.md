@@ -147,6 +147,8 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 [C3g](../eval/models/c3g.md) varies the timing of first and repeated displays. It retains C3f’s survival control. The 25 decisions describe simulations with stochastic ballots and leave the deterministic scope of L130 unchanged.
 
+[C3h](../eval/models/c3h.md) tests the spacing of displays under five stochastic rules. The parity separation in one schedule follows from the even ages and twelve cyclic positions. The reported effects on unanimity are simulation estimates. The scope of L130 is unchanged.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

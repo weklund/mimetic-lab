@@ -49,6 +49,10 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [design](eval/models/c3h-design.md) compares all 60 pairs with matching first and last displays, mean age and adjacent overlap. Each of five responses faces separate tests of average effects, individual schedule differences and paired switches under two openings.
 
+[Results](eval/models/c3h.md) put every average spacing effect inside five points. L204 failed. For one convex comparison the narrow schedule linked two halves of the group that the wide schedule kept separate, with an 11.41-point gain in the primary opening and 11.61 in split. The filtered convex bound remains unresolved.
+
+The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether allowing votes to cross between otherwise disconnected groups changes unanimity when display times stay fixed. Distinguish agreement within each group, opposition between groups and agreement across the entire roster. The C3h exception changes timing and connections together.
+
 **[C3g, First Exposure versus Repeated Reinforcement](https://github.com/weklund/mimetic-lab/milestone/25)**
 
 The [design](eval/models/c3g-design.md) moves a post's first display independently of its next three. Five response families each face the same timing comparisons. One grid matches the total number of updates gained across the two interventions.
@@ -57,7 +61,7 @@ The [design](eval/models/c3g-design.md) moves a post's first display independent
 
 [Three exploratory analyses](eval/models/c3g.md#three-exploratory-analyses-after-review) distinguish relative gains on rare outcomes from absolute gains and show how paired groups can switch even at identical hit rates. Nine of fourteen reproductions concern equivalence under low absolute hit rates.
 
-The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether changing the gaps between displays matters when the first display, mean age, number of repeats and adjacent overlap all stay fixed. C3g varied spacing along with the timing of exposure.
+C3g varied spacing along with the timing of exposure. C3h holds the first and last displays fixed while moving the two inner ones.
 
 **[C3f, Transmission Speed versus Panel Overlap](https://github.com/weklund/mimetic-lab/milestone/24)**
 
@@ -155,7 +159,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3e-visibility | Which part of the C3d gap comes from seeing more positions and which from accumulated weight? | Score L141 through L152 under five response rules. | Cross visibility with weight. Check recency, clipping and both openings. | [Registration](eval/models/c3e-design.md) after [PR #80](https://github.com/weklund/mimetic-lab/pull/80). [Results](eval/models/c3e.md) reproduce L141 to L144, L147 and L149 to L151. L146 and L148 are refuted. L145 and L152 remain open. |
 | C3f-transmission | Do early appearances or repeated positions explain the advantage of recent votes? | Test L153 through L165 across five responses. | Verify delay, overlap and exposure counts. Preserve misses and both schedule designs. | [Registration](eval/models/c3f-design.md) after [PR #81](https://github.com/weklund/mimetic-lab/pull/81). [Results](eval/models/c3f.md) reproduce six claims, refute L155 and L161, and leave L158 to L160 and L164 to L165 open. |
 | C3g-reinforcement | Does a new vote matter most on first display or through later displays? | Test L166 through L190 separately by response family. | Audit all three grids, both openings, paired decisions and complete paths. | [Registration](eval/models/c3g-design.md) after [PR #82](https://github.com/weklund/mimetic-lab/pull/82). [Results](eval/models/c3g.md) reproduce 14, refute six and leave L168, L169, L178, L183 and L189 open. |
-| C3h-spacing | Do gaps between displays matter under each response rule? | Test L191 through L215 on all 60 matched pairs. | Check every cell and both openings, the residue sensitivity, the switch rates and the 1,240 intervals. | [Registration](eval/models/c3h-design.md) after [PR #83](https://github.com/weklund/mimetic-lab/pull/83). |
+| C3h-spacing | Do gaps between displays matter under each response rule? | Test L191 through L215 on all 60 matched pairs. | Check every cell and both openings, the residue sensitivity, the switch rates and the 1,240 intervals. | [Registration](eval/models/c3h-design.md) after [PR #83](https://github.com/weklund/mimetic-lab/pull/83). [Results](eval/models/c3h.md) reproduce 20, refute L204 and leave L203, L208, L209 and L212 open. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L215 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -183,6 +187,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.26 records C3h results and the exploratory recount of opposing groups.
 
 - 2026-12-26 v0.26 registers C3h after the C3g matched comparisons.
 
