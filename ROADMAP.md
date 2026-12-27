@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.24, 2026-12-26. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.25, 2026-12-26. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ What the lab can establish, claim by claim:
 
 ## Research priorities
 
-The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e and C3f address initiation, spread and recovery under the second.
+The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f and C3g address initiation, spread and recovery under the second.
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
@@ -45,13 +45,23 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 ## Milestones
 
-**Next milestone · [C3f, Transmission Speed versus Panel Overlap](https://github.com/weklund/mimetic-lab/milestone/24)**
+**Next milestone · [C3g, First Exposure versus Repeated Reinforcement](https://github.com/weklund/mimetic-lab/milestone/25)**
+
+The [design](eval/models/c3g-design.md) moves a post's first display independently of its next three. Five response families each face the same timing comparisons. One grid matches the total number of updates gained across the two interventions.
+
+[Results](eval/models/c3g.md) show a repeat advantage of 13.04 percentage points for convex response and 5.38 for linear response. Only the convex advantage clears the five-point minimum on the primary grid. With equal total advancement, the linear effects agree within five points. The convex comparison remains unresolved.
+
+[Three exploratory analyses](eval/models/c3g.md#three-exploratory-analyses-after-review) distinguish relative gains on rare outcomes from absolute gains and show how paired groups can switch even at identical hit rates. Nine of fourteen reproductions concern equivalence under low absolute hit rates.
+
+The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether changing the gaps between displays matters when the first display, mean age, number of repeats and adjacent overlap all stay fixed. C3g varied spacing along with the timing of exposure.
+
+**[C3f, Transmission Speed versus Panel Overlap](https://github.com/weklund/mimetic-lab/milestone/24)**
 
 The [design](eval/models/c3f-design.md) varies the delay before people see a vote and the number of positions shared across adjacent turns. Two schedule constructions check how much the result depends on the placement of repeat appearances.
 
 [Results](eval/models/c3f.md) show a larger effect of earlier exposure than of adjacent overlap on the fixed schedules. The advantage held after a divided opening. Both overlap comparisons ruled out a five-point increase. Delaying the newest window left a 4.67-point difference from random selection. Its equivalence to random selection remains open. [Exploratory checks](eval/models/c3f.md#three-exploratory-analyses-after-review) found offsetting changes in 9.59% of primary pairs. Linear and convex rules supplied 88.59% of the speed gain, which largely developed by update 180.
 
-The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether seeing a new vote immediately or seeing it repeated sooner drives the timing effect. C3f shifted all four appearances together.
+C3f shifted all four appearances together. C3g separates the first display from the three repeats.
 
 **[C3e, Visibility versus Accumulated Weight](https://github.com/weklund/mimetic-lab/milestone/23)**
 
@@ -140,12 +150,13 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3d-crowd | Can remembered support become self-sustaining? | Prove the boundary and test L131 through L140 across three memory rules. | Count current positions once. Keep misses and reversals. | [Registration](eval/models/c3d-design.md) after [PR #79](https://github.com/weklund/mimetic-lab/pull/79). [Results](eval/models/c3d.md) prove L130, reproduce L131 through L138 and L140, and refute L139. |
 | C3e-visibility | Which part of the C3d gap comes from seeing more positions and which from accumulated weight? | Score L141 through L152 under five response rules. | Cross visibility with weight. Check recency, clipping and both openings. | [Registration](eval/models/c3e-design.md) after [PR #80](https://github.com/weklund/mimetic-lab/pull/80). [Results](eval/models/c3e.md) reproduce L141 to L144, L147 and L149 to L151. L146 and L148 are refuted. L145 and L152 remain open. |
 | C3f-transmission | Do early appearances or repeated positions explain the advantage of recent votes? | Test L153 through L165 across five responses. | Verify delay, overlap and exposure counts. Preserve misses and both schedule designs. | [Registration](eval/models/c3f-design.md) after [PR #81](https://github.com/weklund/mimetic-lab/pull/81). [Results](eval/models/c3f.md) reproduce six claims, refute L155 and L161, and leave L158 to L160 and L164 to L165 open. |
+| C3g-reinforcement | Does a new vote matter most on first display or through later displays? | Test L166 through L190 separately by response family. | Audit all three grids, both openings, paired decisions and complete paths. | [Registration](eval/models/c3g-design.md) after [PR #82](https://github.com/weklund/mimetic-lab/pull/82). [Results](eval/models/c3g.md) reproduce 14, refute six and leave L168, L169, L178, L183 and L189 open. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L165 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L190 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. The remaining comparisons and empirical questions stay open. M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. The remaining comparisons and empirical questions stay open. M7 comes last.
 
 ## Process
 
@@ -167,6 +178,10 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.25 records C3g results and the equal advancement comparison.
+
+- 2026-12-26 v0.25 registers C3g after the C3f family analysis.
 
 - 2026-12-26 v0.24 records timing and overlap results, both schedule checks and the independent recount.
 

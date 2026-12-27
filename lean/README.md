@@ -145,6 +145,8 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 [C3f](../eval/models/c3f.md) compares exposure schedules at fixed weight. All panels see four matching positions while the roster remains unanimous. The corresponding conditional survival equality is an analytic control. The timing and overlap verdicts are simulation estimates. C3f introduces no new Lean theorem.
 
+[C3g](../eval/models/c3g.md) varies the timing of first and repeated displays. It retains C3f’s survival control. The 25 decisions describe simulations with stochastic ballots and leave the deterministic scope of L130 unchanged.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

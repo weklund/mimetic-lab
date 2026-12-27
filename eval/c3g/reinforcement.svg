@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="616" viewBox="0 0 1120 616" role="img" aria-labelledby="title desc">
+<title id="title">Earlier repeats minus earlier first display</title>
+<desc id="desc">Primary opening. The convex gap drops from 13.04 to 2.11 points when the schedule advances both interventions by three turns in total. Intervals include the five-point boundary in the latter case.</desc>
+<rect width="1120" height="616" fill="#ffffff"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="30" y="43" font-size="30" font-weight="700" text-anchor="start" fill="#142e46">How much more do earlier repeats contribute?</text>
+<text x="30" y="76" font-size="19" font-weight="400" text-anchor="start" fill="#50657a">Difference in whole-group unanimity by turn 240   ·   Primary opening   ·   Percentage points</text>
+<circle cx="39" cy="111" r="6.5" fill="#075f86"/>
+<text x="57" y="117" font-size="18" font-weight="600" text-anchor="start" fill="#075f86">P    Two turns per display</text>
+<path d="M353 103l8 8-8 8-8-8z" fill="#aa461f"/>
+<text x="372" y="117" font-size="18" font-weight="600" text-anchor="start" fill="#aa461f">M    Three turns in total</text>
+<rect x="695" y="101" width="24" height="18" fill="#e3eee9"/>
+<text x="729" y="117" font-size="18" font-weight="400" text-anchor="start" fill="#50657a">Within five points of zero</text>
+<rect x="226" y="140" width="320" height="370" fill="#e3eee9"/>
+<path d="M226 140v370" stroke="#b5c6ce" stroke-width="1.5"/>
+<text x="226" y="538" font-size="17" font-weight="500" text-anchor="middle" fill="#50657a">−5</text>
+<path d="M386 140v370" stroke="#708494" stroke-width="1.5"/>
+<text x="386" y="538" font-size="17" font-weight="500" text-anchor="middle" fill="#50657a">0</text>
+<path d="M546 140v370" stroke="#b5c6ce" stroke-width="1.5"/>
+<text x="546" y="538" font-size="17" font-weight="500" text-anchor="middle" fill="#50657a">5</text>
+<path d="M706 140v370" stroke="#b5c6ce" stroke-width="1.5"/>
+<text x="706" y="538" font-size="17" font-weight="500" text-anchor="middle" fill="#50657a">10</text>
+<path d="M866 140v370" stroke="#b5c6ce" stroke-width="1.5"/>
+<text x="866" y="538" font-size="17" font-weight="500" text-anchor="middle" fill="#50657a">15</text>
+<text x="30" y="184" font-size="20" font-weight="600" text-anchor="start" fill="#50657a">U</text>
+<text x="63" y="184" font-size="20" font-weight="600" text-anchor="start" fill="#142e46">Sign</text>
+<path d="M30 214h1060" stroke="#d6e1e7"/>
+<path d="M278.59 163H487.16M278.59 158v10M487.16 158v10" stroke="#075f86" stroke-width="3"/>
+<circle cx="382.88" cy="163" r="6.5" fill="#075f86"/>
+<text x="1080" y="169" font-size="19" font-weight="600" text-anchor="end" fill="#075f86">−0.10</text>
+<path d="M276.45 191H485.01M276.45 186v10M485.01 186v10" stroke="#aa461f" stroke-width="3"/>
+<path d="M380.73 183l8 8-8 8-8-8z" fill="#aa461f"/>
+<text x="1080" y="197" font-size="19" font-weight="600" text-anchor="end" fill="#aa461f">−0.16</text>
+<text x="30" y="258" font-size="20" font-weight="600" text-anchor="start" fill="#50657a">W</text>
+<text x="63" y="258" font-size="20" font-weight="600" text-anchor="start" fill="#142e46">Diminishing</text>
+<path d="M30 288h1060" stroke="#d6e1e7"/>
+<path d="M298.91 237H507.47M298.91 232v10M507.47 232v10" stroke="#075f86" stroke-width="3"/>
+<circle cx="403.19" cy="237" r="6.5" fill="#075f86"/>
+<text x="1080" y="243" font-size="19" font-weight="600" text-anchor="end" fill="#075f86">0.54</text>
+<path d="M282.11 265H490.67M282.11 260v10M490.67 260v10" stroke="#aa461f" stroke-width="3"/>
+<path d="M386.39 257l8 8-8 8-8-8z" fill="#aa461f"/>
+<text x="1080" y="271" font-size="19" font-weight="600" text-anchor="end" fill="#aa461f">0.01</text>
+<text x="30" y="332" font-size="20" font-weight="600" text-anchor="start" fill="#50657a">R</text>
+<text x="63" y="332" font-size="20" font-weight="600" text-anchor="start" fill="#142e46">Linear</text>
+<path d="M30 362h1060" stroke="#d6e1e7"/>
+<path d="M453.99 311H662.55M453.99 306v10M662.55 306v10" stroke="#075f86" stroke-width="3"/>
+<circle cx="558.27" cy="311" r="6.5" fill="#075f86"/>
+<text x="1080" y="317" font-size="19" font-weight="600" text-anchor="end" fill="#075f86">5.38</text>
+<path d="M304.77 339H513.33M304.77 334v10M513.33 334v10" stroke="#aa461f" stroke-width="3"/>
+<path d="M409.05 331l8 8-8 8-8-8z" fill="#aa461f"/>
+<text x="1080" y="345" font-size="19" font-weight="600" text-anchor="end" fill="#aa461f">0.72</text>
+<text x="30" y="406" font-size="20" font-weight="600" text-anchor="start" fill="#50657a">V</text>
+<text x="63" y="406" font-size="20" font-weight="600" text-anchor="start" fill="#142e46">Convex</text>
+<path d="M30 436h1060" stroke="#d6e1e7"/>
+<path d="M698.91 385H907.47M698.91 380v10M907.47 380v10" stroke="#075f86" stroke-width="3"/>
+<circle cx="803.19" cy="385" r="6.5" fill="#075f86"/>
+<text x="1080" y="391" font-size="19" font-weight="600" text-anchor="end" fill="#075f86">13.04</text>
+<path d="M349.1 413H557.66M349.1 408v10M557.66 408v10" stroke="#aa461f" stroke-width="3"/>
+<path d="M453.38 405l8 8-8 8-8-8z" fill="#aa461f"/>
+<text x="1080" y="419" font-size="19" font-weight="600" text-anchor="end" fill="#aa461f">2.11</text>
+<text x="30" y="480" font-size="20" font-weight="600" text-anchor="start" fill="#50657a">T</text>
+<text x="63" y="480" font-size="20" font-weight="600" text-anchor="start" fill="#142e46">Threshold</text>
+<path d="M30 510h1060" stroke="#d6e1e7"/>
+<path d="M287.19 459H495.75M287.19 454v10M495.75 454v10" stroke="#075f86" stroke-width="3"/>
+<circle cx="391.47" cy="459" r="6.5" fill="#075f86"/>
+<text x="1080" y="465" font-size="19" font-weight="600" text-anchor="end" fill="#075f86">0.17</text>
+<path d="M278.01 487H486.57M278.01 482v10M486.57 482v10" stroke="#aa461f" stroke-width="3"/>
+<path d="M382.29 479l8 8-8 8-8-8z" fill="#aa461f"/>
+<text x="1080" y="493" font-size="19" font-weight="600" text-anchor="end" fill="#aa461f">−0.12</text>
+<text x="30" y="574" font-size="17" font-weight="400" text-anchor="start" fill="#50657a">Positive values favor earlier repeats. Negative values favor an earlier first display.</text>
+<text x="30" y="599" font-size="17" font-weight="400" text-anchor="start" fill="#50657a">Whiskers show simultaneous 95% intervals over all 150 registered estimates.</text>
+</g>
+</svg>
