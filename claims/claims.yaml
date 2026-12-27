@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.38 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.39 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -289,6 +289,14 @@ milestones:
       Track first agreement, who breaks it, first return and target identity.
       Publish fixed follow-up windows, all conditional denominators, event archives,
       100 simultaneous intervals, 25 decisions and independent model checks.
+  C3l-dissent:
+    target: L335
+    needs: [L321, L322, L323, L324, L325, L326, L327, L328, L329, L330, L331, L332, L333, L334, L335, L336, L337, L338, L339, L340, L341, L342, L343, L344, L345, L346, L347, L348, L349, L350, L351, L352, L353, L354, L355, L356, L357, L358, L359, L360, L361]
+    next: [G4]
+    done_when: >
+      Prove the first-break law in Lean. Test all nine ballot interventions
+      and publish paired first returns, redirection, all 225 intervals, decisions,
+      independent reconstruction and numerical reconciliation with C3k.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -13174,6 +13182,1484 @@ claims:
       - "Split 1100 1/1 100.00 [0.03, 100.00]. 0011 2/2 100.00 [1.58, 100.00]."
     status: stated
 
+  - id: L321
+    title: First-break law for paired voting
+    priority: P0
+    milestone: C3l-dissent
+    kind: theorem
+    statement: >
+      In the unforced paired C3l model, survival through d more ticks has probability
+      (pq)^d. First break at d+1 has this factor times one minus pq. The A-only,
+      B-only and joint factors are (1-p)q, p(1-q) and (1-p)(1-q).
+      With reversal probabilities a and b the solo reversal factors are aq and pb.
+      At any deadline the B shares among solo departures and among solo reversals
+      are p(1-q)/((1-p)q+p(1-q)) and pb/(aq+pb) when defined.
+    source:
+      - "Preregistration eval/models/c3l-design.md. Analytic calculation in C3k."
+      - "lean/SackTheorem/FirstBreak.lean and lean/SackTheorem/FirstBreakAxiomAudit.lean. See eval/models/c3l.md."
+    assumptions:
+      - "While unanimous, each group uses a fixed normalized law on keep, blank and reverse. p and q are retention probabilities in A and B."
+      - "The pair is conditionally independent given the unbroken history. Conditional shares require positive conditioning mass."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Unanimity motivates the question. The stochastic clock is a model assumption."
+      - assumption: constant-paired-hazard
+        origin: modeling-convenience
+        role: setup
+        note: "All four votes seen during a unanimous spell are identical. The group directions are fixed and private draws are fresh."
+    counterexample: >
+      A permitted finite deadline and ballot law violating a stated probability or a defined share.
+    formalization_delta: >
+      The theorem concerns the first change from unanimity under a fixed paired ballot law.
+      It leaves later behavior, the Python implementation and human motivation outside its scope.
+    stands_in_for: G4
+    review_flags:
+      - "Require Lean proofs and axiom guards. The intervention at tick zero is a distinct experiment."
+      - "Lean verifies survival, first arrival, type masses, total mass and both deadline shares. All 14 axiom guards passed."
+    status: proved-in-lean
+
+  - id: L322
+    title: Early recovery under sign U
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with sign U response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 12 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/U.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Early in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 0.01 [-1.66, 1.67]. KZ minus KR 0.00 [-1.66, 1.67]."
+      - "0011. ZK minus RK 0.00 [-1.67, 1.67]. KZ minus KR 0.00 [-1.66, 1.67]."
+    status: refuted
+
+  - id: L323
+    title: Early recovery under diminishing W
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with diminishing W response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 12 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/W.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Early in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 0.09 [-1.58, 1.76]. KZ minus KR 0.09 [-1.58, 1.76]."
+      - "0011. ZK minus RK 0.07 [-1.59, 1.74]. KZ minus KR 0.10 [-1.57, 1.76]."
+    status: refuted
+
+  - id: L324
+    title: Early recovery under linear R
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with linear R response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 12 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/R.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Early in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 1.13 [-0.53, 2.80]. KZ minus KR 1.19 [-0.48, 2.85]."
+      - "0011. ZK minus RK 1.13 [-0.53, 2.80]. KZ minus KR 1.17 [-0.49, 2.84]."
+    status: refuted
+
+  - id: L325
+    title: Early recovery under convex V
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with convex V response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 12 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/V.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Early in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 25.33 [23.67, 27.00]. KZ minus KR 25.07 [23.40, 26.74]."
+      - "0011. ZK minus RK 24.95 [23.28, 26.62]. KZ minus KR 24.99 [23.32, 26.65]."
+    status: reproduced
+
+  - id: L326
+    title: Early recovery under threshold T
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with threshold T response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 12 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/T.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Early in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 0.04 [-1.63, 1.70]. KZ minus KR 0.04 [-1.63, 1.70]."
+      - "0011. ZK minus RK 0.03 [-1.64, 1.69]. KZ minus KR 0.03 [-1.63, 1.70]."
+    status: refuted
+
+  - id: L327
+    title: Loss of original target under sign U
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with sign U response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/U.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Loss in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 0.01 [-1.66, 1.67]. KZ minus KR 0.01 [-1.66, 1.67]."
+      - "0011. ZK minus RK 0.00 [-1.66, 1.67]. KZ minus KR 0.01 [-1.66, 1.67]."
+    status: refuted
+
+  - id: L328
+    title: Loss of original target under diminishing W
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with diminishing W response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/W.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Loss in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 0.11 [-1.56, 1.77]. KZ minus KR 0.11 [-1.55, 1.78]."
+      - "0011. ZK minus RK 0.09 [-1.57, 1.76]. KZ minus KR 0.12 [-1.55, 1.78]."
+    status: refuted
+
+  - id: L329
+    title: Loss of original target under linear R
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with linear R response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/R.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Loss in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 1.29 [-0.38, 2.96]. KZ minus KR 1.34 [-0.33, 3.01]."
+      - "0011. ZK minus RK 1.31 [-0.36, 2.97]. KZ minus KR 1.32 [-0.35, 2.99]."
+    status: refuted
+
+  - id: L330
+    title: Loss of original target under convex V
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with convex V response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/V.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Loss in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 21.29 [19.62, 22.95]. KZ minus KR 21.05 [19.39, 22.72]."
+      - "0011. ZK minus RK 20.16 [18.50, 21.83]. KZ minus KR 20.75 [19.09, 22.42]."
+    status: reproduced
+
+  - id: L331
+    title: Loss of original target under threshold T
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with threshold T response and opposing directions, a solo blank instead of reversal raises the probability of returning first to the original target by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/T.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Loss in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. ZK minus RK 0.05 [-1.62, 1.72]. KZ minus KR 0.06 [-1.61, 1.73]."
+      - "0011. ZK minus RK 0.03 [-1.64, 1.70]. KZ minus KR 0.04 [-1.63, 1.70]."
+    status: refuted
+
+  - id: L332
+    title: Redirection under sign U
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with sign U response and opposing directions, a solo reversal instead of a blank raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/U.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 0.00 [-1.67, 1.67]. KR minus KZ 0.00 [-1.67, 1.67]."
+      - "0011. RK minus ZK 0.00 [-1.67, 1.67]. KR minus KZ 0.00 [-1.66, 1.67]."
+    status: refuted
+
+  - id: L333
+    title: Redirection under diminishing W
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with diminishing W response and opposing directions, a solo reversal instead of a blank raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/W.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 0.01 [-1.65, 1.68]. KR minus KZ 0.01 [-1.66, 1.68]."
+      - "0011. RK minus ZK 0.01 [-1.66, 1.68]. KR minus KZ 0.01 [-1.66, 1.67]."
+    status: refuted
+
+  - id: L334
+    title: Redirection under linear R
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with linear R response and opposing directions, a solo reversal instead of a blank raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/R.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 0.14 [-1.53, 1.81]. KR minus KZ 0.11 [-1.56, 1.78]."
+      - "0011. RK minus ZK 0.06 [-1.61, 1.73]. KR minus KZ 0.09 [-1.58, 1.76]."
+    status: refuted
+
+  - id: L335
+    title: Redirection under convex V
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with convex V response and opposing directions, a solo reversal instead of a blank raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/V.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 4.32 [2.65, 5.99]. KR minus KZ 4.34 [2.67, 6.00]."
+      - "0011. RK minus ZK 3.98 [2.32, 5.65]. KR minus KZ 4.09 [2.42, 5.75]."
+    status: stated
+
+  - id: L336
+    title: Redirection under threshold T
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with threshold T response and opposing directions, a solo reversal instead of a blank raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/T.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 0.00 [-1.66, 1.67]. KR minus KZ 0.01 [-1.66, 1.67]."
+      - "0011. RK minus ZK 0.00 [-1.66, 1.67]. KR minus KZ 0.00 [-1.67, 1.67]."
+    status: refuted
+
+  - id: L337
+    title: No observed return under sign U
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with sign U response and opposing directions, a solo reversal instead of a blank raises the probability of no return by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/U.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Unsettled in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 0.01 [-1.66, 1.67]. KR minus KZ 0.01 [-1.66, 1.67]."
+      - "0011. RK minus ZK 0.00 [-1.66, 1.67]. KR minus KZ 0.00 [-1.67, 1.67]."
+    status: refuted
+
+  - id: L338
+    title: No observed return under diminishing W
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with diminishing W response and opposing directions, a solo reversal instead of a blank raises the probability of no return by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/W.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Unsettled in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 0.09 [-1.58, 1.76]. KR minus KZ 0.10 [-1.56, 1.77]."
+      - "0011. RK minus ZK 0.08 [-1.58, 1.75]. KR minus KZ 0.11 [-1.56, 1.78]."
+    status: refuted
+
+  - id: L339
+    title: No observed return under linear R
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with linear R response and opposing directions, a solo reversal instead of a blank raises the probability of no return by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/R.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Unsettled in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 1.15 [-0.51, 2.82]. KR minus KZ 1.23 [-0.44, 2.90]."
+      - "0011. RK minus ZK 1.25 [-0.42, 2.91]. KR minus KZ 1.23 [-0.44, 2.90]."
+    status: refuted
+
+  - id: L340
+    title: No observed return under convex V
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with convex V response and opposing directions, a solo reversal instead of a blank raises the probability of no return by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/V.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Unsettled in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 16.97 [15.30, 18.63]. KR minus KZ 16.72 [15.05, 18.38]."
+      - "0011. RK minus ZK 16.18 [14.52, 17.85]. KR minus KZ 16.67 [15.00, 18.33]."
+    status: reproduced
+
+  - id: L341
+    title: No observed return under threshold T
+    priority: P0
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with threshold T response and opposing directions, a solo reversal instead of a blank raises the probability of no return by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/T.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Unsettled in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZK 0.05 [-1.62, 1.71]. KR minus KZ 0.05 [-1.61, 1.72]."
+      - "0011. RK minus ZK 0.02 [-1.64, 1.69]. KR minus KZ 0.04 [-1.63, 1.70]."
+    status: refuted
+
+  - id: L342
+    title: Direction of the reversing voter under sign U
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with sign U response and opposing directions, a solo reversal by conflicting B instead of aligned A raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Compare KR with RK.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/U.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Alignment in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. KR minus RK 0.00 [-1.67, 1.67]."
+      - "0011. KR minus RK 0.01 [-1.66, 1.67]."
+    status: refuted
+
+  - id: L343
+    title: Direction of the reversing voter under diminishing W
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with diminishing W response and opposing directions, a solo reversal by conflicting B instead of aligned A raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Compare KR with RK.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/W.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Alignment in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. KR minus RK 0.00 [-1.67, 1.67]."
+      - "0011. KR minus RK -0.00 [-1.67, 1.67]."
+    status: refuted
+
+  - id: L344
+    title: Direction of the reversing voter under linear R
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with linear R response and opposing directions, a solo reversal by conflicting B instead of aligned A raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Compare KR with RK.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/R.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Alignment in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. KR minus RK 0.00 [-1.67, 1.67]."
+      - "0011. KR minus RK 0.03 [-1.64, 1.70]."
+    status: refuted
+
+  - id: L345
+    title: Direction of the reversing voter under convex V
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with convex V response and opposing directions, a solo reversal by conflicting B instead of aligned A raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Compare KR with RK.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/V.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Alignment in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. KR minus RK 0.02 [-1.65, 1.69]."
+      - "0011. KR minus RK -0.03 [-1.70, 1.64]."
+    status: refuted
+
+  - id: L346
+    title: Direction of the reversing voter under threshold T
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with threshold T response and opposing directions, a solo reversal by conflicting B instead of aligned A raises the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Compare KR with RK.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/T.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Alignment in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. KR minus RK 0.00 [-1.66, 1.67]."
+      - "0011. KR minus RK -0.01 [-1.68, 1.66]."
+    status: refuted
+
+  - id: L347
+    title: Second reversal under sign U
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with sign U response and opposing directions, two simultaneous reversals instead of a solo reversal raise the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/U.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Second in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RR minus RK 0.00 [-1.66, 1.67]. RR minus KR 0.00 [-1.66, 1.67]."
+      - "0011. RR minus RK 0.01 [-1.66, 1.68]. RR minus KR 0.00 [-1.66, 1.67]."
+    status: refuted
+
+  - id: L348
+    title: Second reversal under diminishing W
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with diminishing W response and opposing directions, two simultaneous reversals instead of a solo reversal raise the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/W.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Second in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RR minus RK 0.04 [-1.62, 1.71]. RR minus KR 0.04 [-1.62, 1.71]."
+      - "0011. RR minus RK 0.02 [-1.65, 1.69]. RR minus KR 0.02 [-1.64, 1.69]."
+    status: refuted
+
+  - id: L349
+    title: Second reversal under linear R
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with linear R response and opposing directions, two simultaneous reversals instead of a solo reversal raise the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/R.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Second in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RR minus RK 0.24 [-1.43, 1.91]. RR minus KR 0.24 [-1.43, 1.91]."
+      - "0011. RR minus RK 0.27 [-1.40, 1.93]. RR minus KR 0.24 [-1.43, 1.90]."
+    status: refuted
+
+  - id: L350
+    title: Second reversal under convex V
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with convex V response and opposing directions, two simultaneous reversals instead of a solo reversal raise the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/V.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Second in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RR minus RK 6.58 [4.92, 8.25]. RR minus KR 6.56 [4.90, 8.23]."
+      - "0011. RR minus RK 6.43 [4.76, 8.10]. RR minus KR 6.46 [4.79, 8.13]."
+    status: stated
+
+  - id: L351
+    title: Second reversal under threshold T
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with threshold T response and opposing directions, two simultaneous reversals instead of a solo reversal raise the probability of returning first to the alternative by tick 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/T.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Second in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RR minus RK 0.01 [-1.66, 1.67]. RR minus KR 0.00 [-1.66, 1.67]."
+      - "0011. RR minus RK 0.01 [-1.66, 1.67]. RR minus KR 0.02 [-1.65, 1.68]."
+    status: refuted
+
+  - id: L352
+    title: Alternative at any time under sign U
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with sign U response and opposing directions, a solo reversal instead of both keeping the target raises the probability of ever reaching the alternative in ticks 1 through 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/U.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Ever in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus KK 0.00 [-1.67, 1.67]. KR minus KK 0.00 [-1.67, 1.67]."
+      - "0011. RK minus KK 0.00 [-1.67, 1.67]. KR minus KK 0.01 [-1.66, 1.67]."
+    status: refuted
+
+  - id: L353
+    title: Alternative at any time under diminishing W
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with diminishing W response and opposing directions, a solo reversal instead of both keeping the target raises the probability of ever reaching the alternative in ticks 1 through 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/W.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Ever in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus KK 0.02 [-1.65, 1.69]. KR minus KK 0.02 [-1.65, 1.69]."
+      - "0011. RK minus KK 0.02 [-1.65, 1.68]. KR minus KK 0.01 [-1.65, 1.68]."
+    status: refuted
+
+  - id: L354
+    title: Alternative at any time under linear R
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with linear R response and opposing directions, a solo reversal instead of both keeping the target raises the probability of ever reaching the alternative in ticks 1 through 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/R.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Ever in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus KK 0.18 [-1.48, 1.85]. KR minus KK 0.18 [-1.49, 1.85]."
+      - "0011. RK minus KK 0.12 [-1.55, 1.78]. KR minus KK 0.14 [-1.53, 1.81]."
+    status: refuted
+
+  - id: L355
+    title: Alternative at any time under convex V
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with convex V response and opposing directions, a solo reversal instead of both keeping the target raises the probability of ever reaching the alternative in ticks 1 through 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/V.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Ever in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus KK 5.43 [3.77, 7.10]. KR minus KK 5.47 [3.81, 7.14]."
+      - "0011. RK minus KK 5.20 [3.54, 6.87]. KR minus KK 5.17 [3.50, 6.84]."
+    status: stated
+
+  - id: L356
+    title: Alternative at any time under threshold T
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with threshold T response and opposing directions, a solo reversal instead of both keeping the target raises the probability of ever reaching the alternative in ticks 1 through 60 by at least five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/T.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An upper limit in a required cell is below five percentage points.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Ever in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus KK 0.00 [-1.66, 1.67]. KR minus KK 0.01 [-1.66, 1.68]."
+      - "0011. RK minus KK 0.01 [-1.65, 1.68]. KR minus KK 0.00 [-1.66, 1.67]."
+    status: refuted
+
+  - id: L357
+    title: Equal initial sum under sign U
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with sign U response and opposing directions, the probability of returning first to the original target by tick 60 after a solo reversal minus that after two simultaneous blanks lies within the closed band from minus five to five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/U.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An interval in a required cell lies wholly outside the band.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Balance in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZZ -0.00 [-1.67, 1.66]. KR minus ZZ -0.01 [-1.67, 1.66]."
+      - "0011. RK minus ZZ -0.00 [-1.67, 1.67]. KR minus ZZ -0.00 [-1.67, 1.66]."
+    status: reproduced
+
+  - id: L358
+    title: Equal initial sum under diminishing W
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with diminishing W response and opposing directions, the probability of returning first to the original target by tick 60 after a solo reversal minus that after two simultaneous blanks lies within the closed band from minus five to five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/W.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An interval in a required cell lies wholly outside the band.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Balance in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZZ -0.05 [-1.72, 1.62]. KR minus ZZ -0.06 [-1.73, 1.61]."
+      - "0011. RK minus ZZ -0.03 [-1.69, 1.64]. KR minus ZZ -0.03 [-1.70, 1.64]."
+    status: reproduced
+
+  - id: L359
+    title: Equal initial sum under linear R
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with linear R response and opposing directions, the probability of returning first to the original target by tick 60 after a solo reversal minus that after two simultaneous blanks lies within the closed band from minus five to five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/R.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An interval in a required cell lies wholly outside the band.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Balance in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZZ -0.26 [-1.93, 1.41]. KR minus ZZ -0.28 [-1.95, 1.38]."
+      - "0011. RK minus ZZ -0.32 [-1.99, 1.35]. KR minus ZZ -0.30 [-1.96, 1.37]."
+    status: reproduced
+
+  - id: L360
+    title: Equal initial sum under convex V
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with convex V response and opposing directions, the probability of returning first to the original target by tick 60 after a solo reversal minus that after two simultaneous blanks lies within the closed band from minus five to five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/V.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An interval in a required cell lies wholly outside the band.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Balance in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZZ -6.47 [-8.14, -4.81]. KR minus ZZ -6.69 [-8.35, -5.02]."
+      - "0011. RK minus ZZ -6.71 [-8.37, -5.04]. KR minus ZZ -7.06 [-8.73, -5.40]."
+    status: refuted
+
+  - id: L361
+    title: Equal initial sum under threshold T
+    priority: P1
+    milestone: C3l-dissent
+    kind: model
+    statement: >
+      In C3l with threshold T response and opposing directions, the probability of returning first to the original target by tick 60 after a solo reversal minus that after two simultaneous blanks lies within the closed band from minus five to five percentage points.
+      Require routes 1100 and 0011 separately. Require the comparison for each possible solo voter separately.
+    source:
+      - "Preregistration eval/models/c3l-design.md. C3k and issue 66."
+      - "C3l report eval/models/c3l.md and eval/c3l/T.json. Independent reconstruction eval/c3l/audit.py."
+    assumptions:
+      - "At unanimity override one pair and resume paired voting for 60 ticks. A supports the original target and B favors the alternative. K keeps, Z abstains and R reverses."
+      - "Use 65536 worlds with paired draws and simultaneous bounds for 225 estimates. Include all worlds in each rate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective agreement motivates the model. The intervention is assigned."
+      - assumption: forced-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "Two voters act simultaneously. Group directions and future draws stay fixed when changing the public pair."
+    counterexample: >
+      An interval in a required cell lies wholly outside the band.
+    formalization_delta: >
+      Each vote names an external target or is blank. A changed vote can change exposure for others.
+      The initial unanimous roster and the private signal law are imposed.
+    stands_in_for: G4
+    review_flags:
+      - "Effects apply to the assigned ballot changes. L321 concerns unforced breaks only."
+      - "C3l Balance in percentage points with simultaneous 95% limits. All intervals in eval/c3l/intervals.csv."
+      - "1100. RK minus ZZ -0.04 [-1.71, 1.63]. KR minus ZZ -0.04 [-1.71, 1.63]."
+      - "0011. RK minus ZZ -0.01 [-1.68, 1.65]. KR minus ZZ -0.02 [-1.69, 1.65]."
+    status: reproduced
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -13296,3 +14782,5 @@ changelog:
   - "2026-12-26 v0.2.37 reports C3j. Thirteen reproduced and thirty-three refuted. L272, L288, L293 and L294 remain stated. All earlier records unchanged."
   - "2026-12-26 v0.2.38 registers C3k and L296 through L320 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.38 reports C3k. L314, L318 and L319 reproduced. Eight predictions refuted and fourteen remain stated. All earlier records unchanged."
+  - "2026-12-26 v0.2.39 registers C3l and L321 through L361 before implementation, proof or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.39 reports C3l. L321 proved in Lean. Seven predictions reproduced, 30 refuted and L335, L350 and L355 remain stated. All earlier records unchanged."

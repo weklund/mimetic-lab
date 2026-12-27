@@ -1,0 +1,1512 @@
+{
+  "R": {
+    "0000/KR": {
+      "6": {
+        "loss": 435,
+        "redirect": 0,
+        "unsettled": 435
+      },
+      "12": {
+        "loss": 744,
+        "redirect": 1,
+        "unsettled": 743
+      },
+      "24": {
+        "loss": 890,
+        "redirect": 27,
+        "unsettled": 863
+      },
+      "36": {
+        "loss": 913,
+        "redirect": 42,
+        "unsettled": 871
+      },
+      "48": {
+        "loss": 922,
+        "redirect": 49,
+        "unsettled": 873
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            2056,
+            9,
+            963
+          ],
+          [
+            0,
+            730,
+            5
+          ],
+          [
+            52,
+            51,
+            61670
+          ]
+        ],
+        "loss": 920,
+        "redirect": 55,
+        "unsettled": 865
+      }
+    },
+    "0000/RK": {
+      "6": {
+        "loss": 430,
+        "redirect": 0,
+        "unsettled": 430
+      },
+      "12": {
+        "loss": 735,
+        "redirect": 6,
+        "unsettled": 729
+      },
+      "24": {
+        "loss": 847,
+        "redirect": 35,
+        "unsettled": 812
+      },
+      "36": {
+        "loss": 855,
+        "redirect": 59,
+        "unsettled": 796
+      },
+      "48": {
+        "loss": 857,
+        "redirect": 69,
+        "unsettled": 788
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            2378,
+            8,
+            906
+          ],
+          [
+            0,
+            728,
+            23
+          ],
+          [
+            60,
+            90,
+            61343
+          ]
+        ],
+        "loss": 854,
+        "redirect": 75,
+        "unsettled": 779
+      }
+    },
+    "0011/KR": {
+      "6": {
+        "loss": 435,
+        "redirect": 0,
+        "unsettled": 435
+      },
+      "12": {
+        "loss": 770,
+        "redirect": 5,
+        "unsettled": 765
+      },
+      "24": {
+        "loss": 865,
+        "redirect": 28,
+        "unsettled": 837
+      },
+      "36": {
+        "loss": 867,
+        "redirect": 39,
+        "unsettled": 828
+      },
+      "48": {
+        "loss": 864,
+        "redirect": 44,
+        "unsettled": 820
+      },
+      "60": {
+        "change_in_current_division": -1,
+        "flows": [
+          [
+            2500,
+            18,
+            917
+          ],
+          [
+            2,
+            888,
+            24
+          ],
+          [
+            68,
+            68,
+            61051
+          ]
+        ],
+        "loss": 865,
+        "redirect": 60,
+        "unsettled": 805
+      }
+    },
+    "0011/RK": {
+      "6": {
+        "loss": 436,
+        "redirect": 0,
+        "unsettled": 436
+      },
+      "12": {
+        "loss": 743,
+        "redirect": 2,
+        "unsettled": 741
+      },
+      "24": {
+        "loss": 839,
+        "redirect": 22,
+        "unsettled": 817
+      },
+      "36": {
+        "loss": 863,
+        "redirect": 29,
+        "unsettled": 834
+      },
+      "48": {
+        "loss": 859,
+        "redirect": 38,
+        "unsettled": 821
+      },
+      "60": {
+        "change_in_current_division": 1,
+        "flows": [
+          [
+            2486,
+            15,
+            911
+          ],
+          [
+            1,
+            891,
+            22
+          ],
+          [
+            68,
+            48,
+            61094
+          ]
+        ],
+        "loss": 857,
+        "redirect": 40,
+        "unsettled": 817
+      }
+    },
+    "1100/KR": {
+      "6": {
+        "loss": 436,
+        "redirect": 0,
+        "unsettled": 436
+      },
+      "12": {
+        "loss": 778,
+        "redirect": 4,
+        "unsettled": 774
+      },
+      "24": {
+        "loss": 854,
+        "redirect": 42,
+        "unsettled": 812
+      },
+      "36": {
+        "loss": 877,
+        "redirect": 61,
+        "unsettled": 816
+      },
+      "48": {
+        "loss": 880,
+        "redirect": 70,
+        "unsettled": 810
+      },
+      "60": {
+        "change_in_current_division": 2,
+        "flows": [
+          [
+            2580,
+            23,
+            948
+          ],
+          [
+            2,
+            972,
+            23
+          ],
+          [
+            90,
+            74,
+            60824
+          ]
+        ],
+        "loss": 879,
+        "redirect": 72,
+        "unsettled": 807
+      }
+    },
+    "1100/RK": {
+      "6": {
+        "loss": 435,
+        "redirect": 0,
+        "unsettled": 435
+      },
+      "12": {
+        "loss": 743,
+        "redirect": 6,
+        "unsettled": 737
+      },
+      "24": {
+        "loss": 839,
+        "redirect": 47,
+        "unsettled": 792
+      },
+      "36": {
+        "loss": 847,
+        "redirect": 77,
+        "unsettled": 770
+      },
+      "48": {
+        "loss": 852,
+        "redirect": 85,
+        "unsettled": 767
+      },
+      "60": {
+        "change_in_current_division": 1,
+        "flows": [
+          [
+            2577,
+            26,
+            930
+          ],
+          [
+            4,
+            956,
+            18
+          ],
+          [
+            106,
+            87,
+            60832
+          ]
+        ],
+        "loss": 846,
+        "redirect": 91,
+        "unsettled": 755
+      }
+    }
+  },
+  "T": {
+    "0000/KR": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 27,
+        "redirect": 2,
+        "unsettled": 25
+      },
+      "24": {
+        "loss": 33,
+        "redirect": 3,
+        "unsettled": 30
+      },
+      "36": {
+        "loss": 33,
+        "redirect": 5,
+        "unsettled": 28
+      },
+      "48": {
+        "loss": 33,
+        "redirect": 5,
+        "unsettled": 28
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            203,
+            0,
+            35
+          ],
+          [
+            0,
+            96,
+            0
+          ],
+          [
+            2,
+            6,
+            65194
+          ]
+        ],
+        "loss": 33,
+        "redirect": 6,
+        "unsettled": 27
+      }
+    },
+    "0000/RK": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 21,
+        "redirect": 3,
+        "unsettled": 18
+      },
+      "24": {
+        "loss": 30,
+        "redirect": 6,
+        "unsettled": 24
+      },
+      "36": {
+        "loss": 30,
+        "redirect": 5,
+        "unsettled": 25
+      },
+      "48": {
+        "loss": 31,
+        "redirect": 4,
+        "unsettled": 27
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            213,
+            0,
+            33
+          ],
+          [
+            0,
+            92,
+            2
+          ],
+          [
+            2,
+            6,
+            65188
+          ]
+        ],
+        "loss": 31,
+        "redirect": 4,
+        "unsettled": 27
+      }
+    },
+    "0011/KR": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 21,
+        "redirect": 0,
+        "unsettled": 21
+      },
+      "24": {
+        "loss": 23,
+        "redirect": 0,
+        "unsettled": 23
+      },
+      "36": {
+        "loss": 24,
+        "redirect": 0,
+        "unsettled": 24
+      },
+      "48": {
+        "loss": 24,
+        "redirect": 0,
+        "unsettled": 24
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            201,
+            0,
+            26
+          ],
+          [
+            0,
+            104,
+            2
+          ],
+          [
+            2,
+            2,
+            65199
+          ]
+        ],
+        "loss": 24,
+        "redirect": 0,
+        "unsettled": 24
+      }
+    },
+    "0011/RK": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 18,
+        "redirect": 1,
+        "unsettled": 17
+      },
+      "24": {
+        "loss": 20,
+        "redirect": 2,
+        "unsettled": 18
+      },
+      "36": {
+        "loss": 19,
+        "redirect": 3,
+        "unsettled": 16
+      },
+      "48": {
+        "loss": 19,
+        "redirect": 3,
+        "unsettled": 16
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            204,
+            0,
+            22
+          ],
+          [
+            0,
+            107,
+            2
+          ],
+          [
+            3,
+            5,
+            65193
+          ]
+        ],
+        "loss": 19,
+        "redirect": 3,
+        "unsettled": 16
+      }
+    },
+    "1100/KR": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 24,
+        "redirect": 1,
+        "unsettled": 23
+      },
+      "24": {
+        "loss": 37,
+        "redirect": 2,
+        "unsettled": 35
+      },
+      "36": {
+        "loss": 39,
+        "redirect": 4,
+        "unsettled": 35
+      },
+      "48": {
+        "loss": 39,
+        "redirect": 4,
+        "unsettled": 35
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            219,
+            0,
+            41
+          ],
+          [
+            0,
+            109,
+            0
+          ],
+          [
+            2,
+            4,
+            65161
+          ]
+        ],
+        "loss": 39,
+        "redirect": 4,
+        "unsettled": 35
+      }
+    },
+    "1100/RK": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 24,
+        "redirect": 1,
+        "unsettled": 23
+      },
+      "24": {
+        "loss": 32,
+        "redirect": 1,
+        "unsettled": 31
+      },
+      "36": {
+        "loss": 33,
+        "redirect": 2,
+        "unsettled": 31
+      },
+      "48": {
+        "loss": 33,
+        "redirect": 2,
+        "unsettled": 31
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            221,
+            0,
+            33
+          ],
+          [
+            0,
+            108,
+            0
+          ],
+          [
+            0,
+            2,
+            65172
+          ]
+        ],
+        "loss": 33,
+        "redirect": 2,
+        "unsettled": 31
+      }
+    }
+  },
+  "U": {
+    "0000/KR": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 3,
+        "redirect": 0,
+        "unsettled": 3
+      },
+      "24": {
+        "loss": 3,
+        "redirect": 0,
+        "unsettled": 3
+      },
+      "36": {
+        "loss": 3,
+        "redirect": 0,
+        "unsettled": 3
+      },
+      "48": {
+        "loss": 3,
+        "redirect": 0,
+        "unsettled": 3
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            64,
+            0,
+            3
+          ],
+          [
+            0,
+            34,
+            0
+          ],
+          [
+            0,
+            0,
+            65435
+          ]
+        ],
+        "loss": 3,
+        "redirect": 0,
+        "unsettled": 3
+      }
+    },
+    "0000/RK": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 3,
+        "redirect": 0,
+        "unsettled": 3
+      },
+      "24": {
+        "loss": 4,
+        "redirect": -1,
+        "unsettled": 5
+      },
+      "36": {
+        "loss": 6,
+        "redirect": 0,
+        "unsettled": 6
+      },
+      "48": {
+        "loss": 6,
+        "redirect": 0,
+        "unsettled": 6
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            61,
+            0,
+            6
+          ],
+          [
+            0,
+            33,
+            1
+          ],
+          [
+            0,
+            1,
+            65434
+          ]
+        ],
+        "loss": 6,
+        "redirect": 0,
+        "unsettled": 6
+      }
+    },
+    "0011/KR": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 3,
+        "redirect": 0,
+        "unsettled": 3
+      },
+      "24": {
+        "loss": 4,
+        "redirect": 3,
+        "unsettled": 1
+      },
+      "36": {
+        "loss": 4,
+        "redirect": 3,
+        "unsettled": 1
+      },
+      "48": {
+        "loss": 4,
+        "redirect": 3,
+        "unsettled": 1
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            69,
+            0,
+            4
+          ],
+          [
+            0,
+            35,
+            0
+          ],
+          [
+            0,
+            3,
+            65425
+          ]
+        ],
+        "loss": 4,
+        "redirect": 3,
+        "unsettled": 1
+      }
+    },
+    "0011/RK": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 1,
+        "redirect": 0,
+        "unsettled": 1
+      },
+      "24": {
+        "loss": 2,
+        "redirect": 0,
+        "unsettled": 2
+      },
+      "36": {
+        "loss": 2,
+        "redirect": 0,
+        "unsettled": 2
+      },
+      "48": {
+        "loss": 2,
+        "redirect": 0,
+        "unsettled": 2
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            70,
+            0,
+            2
+          ],
+          [
+            0,
+            34,
+            0
+          ],
+          [
+            0,
+            0,
+            65430
+          ]
+        ],
+        "loss": 2,
+        "redirect": 0,
+        "unsettled": 2
+      }
+    },
+    "1100/KR": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 2,
+        "redirect": 0,
+        "unsettled": 2
+      },
+      "24": {
+        "loss": 5,
+        "redirect": 0,
+        "unsettled": 5
+      },
+      "36": {
+        "loss": 5,
+        "redirect": 0,
+        "unsettled": 5
+      },
+      "48": {
+        "loss": 5,
+        "redirect": 0,
+        "unsettled": 5
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            82,
+            0,
+            5
+          ],
+          [
+            0,
+            28,
+            0
+          ],
+          [
+            0,
+            0,
+            65421
+          ]
+        ],
+        "loss": 5,
+        "redirect": 0,
+        "unsettled": 5
+      }
+    },
+    "1100/RK": {
+      "6": {
+        "loss": 0,
+        "redirect": 0,
+        "unsettled": 0
+      },
+      "12": {
+        "loss": 4,
+        "redirect": 0,
+        "unsettled": 4
+      },
+      "24": {
+        "loss": 4,
+        "redirect": 0,
+        "unsettled": 4
+      },
+      "36": {
+        "loss": 5,
+        "redirect": 0,
+        "unsettled": 5
+      },
+      "48": {
+        "loss": 5,
+        "redirect": 0,
+        "unsettled": 5
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            84,
+            0,
+            5
+          ],
+          [
+            0,
+            28,
+            0
+          ],
+          [
+            0,
+            0,
+            65419
+          ]
+        ],
+        "loss": 5,
+        "redirect": 0,
+        "unsettled": 5
+      }
+    }
+  },
+  "V": {
+    "0000/KR": {
+      "6": {
+        "loss": 11562,
+        "redirect": 0,
+        "unsettled": 11562
+      },
+      "12": {
+        "loss": 15987,
+        "redirect": 1,
+        "unsettled": 15986
+      },
+      "24": {
+        "loss": 16944,
+        "redirect": 80,
+        "unsettled": 16864
+      },
+      "36": {
+        "loss": 16418,
+        "redirect": 320,
+        "unsettled": 16098
+      },
+      "48": {
+        "loss": 15944,
+        "redirect": 616,
+        "unsettled": 15328
+      },
+      "60": {
+        "change_in_current_division": 1488,
+        "flows": [
+          [
+            20299,
+            699,
+            15238
+          ],
+          [
+            7,
+            1566,
+            21
+          ],
+          [
+            408,
+            316,
+            26982
+          ]
+        ],
+        "loss": 15522,
+        "redirect": 987,
+        "unsettled": 14535
+      }
+    },
+    "0000/RK": {
+      "6": {
+        "loss": 12851,
+        "redirect": 0,
+        "unsettled": 12851
+      },
+      "12": {
+        "loss": 16142,
+        "redirect": 5,
+        "unsettled": 16137
+      },
+      "24": {
+        "loss": 14995,
+        "redirect": 117,
+        "unsettled": 14878
+      },
+      "36": {
+        "loss": 13347,
+        "redirect": 465,
+        "unsettled": 12882
+      },
+      "48": {
+        "loss": 12270,
+        "redirect": 930,
+        "unsettled": 11340
+      },
+      "60": {
+        "change_in_current_division": 388,
+        "flows": [
+          [
+            30679,
+            871,
+            11048
+          ],
+          [
+            26,
+            1638,
+            61
+          ],
+          [
+            383,
+            602,
+            20228
+          ]
+        ],
+        "loss": 11510,
+        "redirect": 1386,
+        "unsettled": 10124
+      }
+    },
+    "0011/KR": {
+      "6": {
+        "loss": 12296,
+        "redirect": 0,
+        "unsettled": 12296
+      },
+      "12": {
+        "loss": 16376,
+        "redirect": 13,
+        "unsettled": 16363
+      },
+      "24": {
+        "loss": 16463,
+        "redirect": 358,
+        "unsettled": 16105
+      },
+      "36": {
+        "loss": 15430,
+        "redirect": 1103,
+        "unsettled": 14327
+      },
+      "48": {
+        "loss": 14433,
+        "redirect": 1907,
+        "unsettled": 12526
+      },
+      "60": {
+        "change_in_current_division": 721,
+        "flows": [
+          [
+            27908,
+            2353,
+            11777
+          ],
+          [
+            84,
+            3099,
+            86
+          ],
+          [
+            445,
+            495,
+            19289
+          ]
+        ],
+        "loss": 13601,
+        "redirect": 2678,
+        "unsettled": 10923
+      }
+    },
+    "0011/RK": {
+      "6": {
+        "loss": 12183,
+        "redirect": 0,
+        "unsettled": 12183
+      },
+      "12": {
+        "loss": 16352,
+        "redirect": 8,
+        "unsettled": 16344
+      },
+      "24": {
+        "loss": 16199,
+        "redirect": 332,
+        "unsettled": 15867
+      },
+      "36": {
+        "loss": 15010,
+        "redirect": 1048,
+        "unsettled": 13962
+      },
+      "48": {
+        "loss": 14079,
+        "redirect": 1830,
+        "unsettled": 12249
+      },
+      "60": {
+        "change_in_current_division": 699,
+        "flows": [
+          [
+            28152,
+            2328,
+            11406
+          ],
+          [
+            71,
+            3193,
+            93
+          ],
+          [
+            448,
+            446,
+            19399
+          ]
+        ],
+        "loss": 13215,
+        "redirect": 2610,
+        "unsettled": 10605
+      }
+    },
+    "1100/KR": {
+      "6": {
+        "loss": 12183,
+        "redirect": 0,
+        "unsettled": 12183
+      },
+      "12": {
+        "loss": 16429,
+        "redirect": 3,
+        "unsettled": 16426
+      },
+      "24": {
+        "loss": 16734,
+        "redirect": 329,
+        "unsettled": 16405
+      },
+      "36": {
+        "loss": 15673,
+        "redirect": 1136,
+        "unsettled": 14537
+      },
+      "48": {
+        "loss": 14649,
+        "redirect": 2028,
+        "unsettled": 12621
+      },
+      "60": {
+        "change_in_current_division": 776,
+        "flows": [
+          [
+            28810,
+            2614,
+            11778
+          ],
+          [
+            124,
+            3121,
+            78
+          ],
+          [
+            470,
+            430,
+            18111
+          ]
+        ],
+        "loss": 13798,
+        "redirect": 2842,
+        "unsettled": 10956
+      }
+    },
+    "1100/RK": {
+      "6": {
+        "loss": 12296,
+        "redirect": 0,
+        "unsettled": 12296
+      },
+      "12": {
+        "loss": 16602,
+        "redirect": 8,
+        "unsettled": 16594
+      },
+      "24": {
+        "loss": 16825,
+        "redirect": 362,
+        "unsettled": 16463
+      },
+      "36": {
+        "loss": 15775,
+        "redirect": 1171,
+        "unsettled": 14604
+      },
+      "48": {
+        "loss": 14788,
+        "redirect": 2012,
+        "unsettled": 12776
+      },
+      "60": {
+        "change_in_current_division": 803,
+        "flows": [
+          [
+            28962,
+            2579,
+            11953
+          ],
+          [
+            105,
+            3137,
+            80
+          ],
+          [
+            477,
+            436,
+            17807
+          ]
+        ],
+        "loss": 13950,
+        "redirect": 2830,
+        "unsettled": 11120
+      }
+    }
+  },
+  "W": {
+    "0000/KR": {
+      "6": {
+        "loss": 23,
+        "redirect": 0,
+        "unsettled": 23
+      },
+      "12": {
+        "loss": 57,
+        "redirect": 0,
+        "unsettled": 57
+      },
+      "24": {
+        "loss": 69,
+        "redirect": 0,
+        "unsettled": 69
+      },
+      "36": {
+        "loss": 71,
+        "redirect": 0,
+        "unsettled": 71
+      },
+      "48": {
+        "loss": 71,
+        "redirect": 0,
+        "unsettled": 71
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            370,
+            0,
+            80
+          ],
+          [
+            0,
+            182,
+            3
+          ],
+          [
+            9,
+            3,
+            64889
+          ]
+        ],
+        "loss": 71,
+        "redirect": 0,
+        "unsettled": 71
+      }
+    },
+    "0000/RK": {
+      "6": {
+        "loss": 22,
+        "redirect": 0,
+        "unsettled": 22
+      },
+      "12": {
+        "loss": 45,
+        "redirect": 0,
+        "unsettled": 45
+      },
+      "24": {
+        "loss": 48,
+        "redirect": 6,
+        "unsettled": 42
+      },
+      "36": {
+        "loss": 50,
+        "redirect": 10,
+        "unsettled": 40
+      },
+      "48": {
+        "loss": 51,
+        "redirect": 10,
+        "unsettled": 41
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            423,
+            1,
+            56
+          ],
+          [
+            0,
+            179,
+            4
+          ],
+          [
+            5,
+            13,
+            64855
+          ]
+        ],
+        "loss": 52,
+        "redirect": 10,
+        "unsettled": 42
+      }
+    },
+    "0011/KR": {
+      "6": {
+        "loss": 23,
+        "redirect": 0,
+        "unsettled": 23
+      },
+      "12": {
+        "loss": 63,
+        "redirect": 0,
+        "unsettled": 63
+      },
+      "24": {
+        "loss": 76,
+        "redirect": 3,
+        "unsettled": 73
+      },
+      "36": {
+        "loss": 77,
+        "redirect": 5,
+        "unsettled": 72
+      },
+      "48": {
+        "loss": 78,
+        "redirect": 5,
+        "unsettled": 73
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            440,
+            1,
+            77
+          ],
+          [
+            0,
+            258,
+            4
+          ],
+          [
+            1,
+            7,
+            64748
+          ]
+        ],
+        "loss": 77,
+        "redirect": 4,
+        "unsettled": 73
+      }
+    },
+    "0011/RK": {
+      "6": {
+        "loss": 23,
+        "redirect": 0,
+        "unsettled": 23
+      },
+      "12": {
+        "loss": 49,
+        "redirect": 1,
+        "unsettled": 48
+      },
+      "24": {
+        "loss": 59,
+        "redirect": 3,
+        "unsettled": 56
+      },
+      "36": {
+        "loss": 60,
+        "redirect": 7,
+        "unsettled": 53
+      },
+      "48": {
+        "loss": 61,
+        "redirect": 7,
+        "unsettled": 54
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            434,
+            0,
+            71
+          ],
+          [
+            0,
+            258,
+            2
+          ],
+          [
+            9,
+            9,
+            64753
+          ]
+        ],
+        "loss": 62,
+        "redirect": 7,
+        "unsettled": 55
+      }
+    },
+    "1100/KR": {
+      "6": {
+        "loss": 23,
+        "redirect": 0,
+        "unsettled": 23
+      },
+      "12": {
+        "loss": 60,
+        "redirect": 0,
+        "unsettled": 60
+      },
+      "24": {
+        "loss": 73,
+        "redirect": 5,
+        "unsettled": 68
+      },
+      "36": {
+        "loss": 76,
+        "redirect": 5,
+        "unsettled": 71
+      },
+      "48": {
+        "loss": 75,
+        "redirect": 6,
+        "unsettled": 69
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            433,
+            2,
+            84
+          ],
+          [
+            1,
+            251,
+            4
+          ],
+          [
+            10,
+            10,
+            64741
+          ]
+        ],
+        "loss": 75,
+        "redirect": 7,
+        "unsettled": 68
+      }
+    },
+    "1100/RK": {
+      "6": {
+        "loss": 23,
+        "redirect": 0,
+        "unsettled": 23
+      },
+      "12": {
+        "loss": 59,
+        "redirect": 2,
+        "unsettled": 57
+      },
+      "24": {
+        "loss": 67,
+        "redirect": 8,
+        "unsettled": 59
+      },
+      "36": {
+        "loss": 68,
+        "redirect": 8,
+        "unsettled": 60
+      },
+      "48": {
+        "loss": 69,
+        "redirect": 9,
+        "unsettled": 60
+      },
+      "60": {
+        "change_in_current_division": 0,
+        "flows": [
+          [
+            447,
+            0,
+            74
+          ],
+          [
+            0,
+            248,
+            6
+          ],
+          [
+            5,
+            15,
+            64741
+          ]
+        ],
+        "loss": 69,
+        "redirect": 9,
+        "unsettled": 60
+      }
+    }
+  }
+}

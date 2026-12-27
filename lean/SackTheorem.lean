@@ -18,3 +18,5 @@ public import SackTheorem.SourceControl
 public import SackTheorem.SourceControlAxiomAudit
 public import SackTheorem.AccumulatingCrowd
 public import SackTheorem.AccumulatingCrowdAxiomAudit
+public import SackTheorem.FirstBreak
+public import SackTheorem.FirstBreakAxiomAudit
