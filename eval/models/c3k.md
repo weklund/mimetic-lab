@@ -131,7 +131,7 @@ For each claim, compare its minimum with the smaller of the two connected-route 
 | Refuted | 8 | 0 |
 | Unresolved | 14 | 14 |
 
-For example, the calculated conflicting share of solo departures under convex response clears the 55% mark by just 0.66 percentage points. Other estimates have very small denominators. The deterministic calculation helps explain uncertainty in the sampled decisions. It cannot replace the four required simultaneous lower limits or establish a formal proof.
+For example, the calculated conflicting share of solo departures under convex response clears the 55% mark by just 0.66 percentage points. For L316, sign response produced zero eligible returns in primary 1100 and split 0011 and just one in each of the other two cells. The deterministic calculation helps explain uncertainty in the sampled decisions. It cannot replace the four required simultaneous lower limits or establish a formal proof.
 
 ## Reproduction and archives
 

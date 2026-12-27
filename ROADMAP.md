@@ -45,9 +45,13 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 ## Milestones
 
-**Next milestone · [C3l, The Power of Dissent](https://github.com/weklund/mimetic-lab/milestone/30)**
+**[C3l, The Power of Dissent](https://github.com/weklund/mimetic-lab/milestone/30)**
 
-The [preregistration](eval/models/c3l-design.md) asks whether a reversal redirects agreement or leaves the crowd divided for longer. Test nine forced ballot pairs from the same unanimous state. Prove the first-break law for unforced voting in Lean.
+The [preregistration](eval/models/c3l-design.md) asks whether a reversal redirects agreement or leaves the crowd divided for longer. Nine interventions start from the same unanimous state. [L321](lean/SackTheorem/FirstBreak.lean) proves the time and type of the first unforced break under fixed paired voting laws.
+
+[Results](eval/models/c3l.md) show that under convex response, reversing instead of abstaining reduced original-first returns by 20.16–21.29 points. The alternative gained 3.98–4.34 points and no return by tick 60 gained 16.18–16.97 points. A reversal and a retained vote also differed from two blanks despite the same initial sum. Seven predictions reproduced, 30 were refuted and three remain open.
+
+An open question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether the timing and distribution of exposure explain this difference between equal sums. The comparison changes which ballots people see and leaves later feedback free to evolve.
 
 **[C3k, The Fragility of Consensus](https://github.com/weklund/mimetic-lab/milestone/29)**
 
@@ -193,7 +197,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3i-connectivity | What changes when votes can cross between groups at fixed display times? | Test L216 through L245 across all sixteen routes. | Verify both graphs and outcomes, three openings, the C3h clock comparison and all 330 intervals. | [Registration](eval/models/c3i-design.md) after [PR #84](https://github.com/weklund/mimetic-lab/pull/84). [Results](eval/models/c3i.md) reproduce eleven and refute nineteen predictions. |
 | C3j-evidence | Can voters converge under opposing private evidence? | Test L246 through L295 with the same routing in all three environments. | Verify all ballots, mixture identities, paired controls, 405 intervals and fifty decisions. | [Registration](eval/models/c3j-design.md) after [PR #85](https://github.com/weklund/mimetic-lab/pull/85). [Results](eval/models/c3j.md) leave L272, L288, L293 and L294 open. |
 | C3k-fragility | How does agreement end and return? | Test L296 through L320 separately on both connected routes and both main openings. | Verify first departures, duration and return curves, all denominators, intervals and numerical benchmarks. | [Registration](eval/models/c3k-design.md) after [PR #86](https://github.com/weklund/mimetic-lab/pull/86). [Results](eval/models/c3k.md) reproduce L314, L318 and L319. |
-| C3l-dissent | Can one reversal redirect agreement? | Prove L321 and test L322 through L361 across nine interventions. | Audit the Lean proof, paired ballots, 225 simultaneous intervals and finite-state predictions. | [Registration](eval/models/c3l-design.md) after [PR #87](https://github.com/weklund/mimetic-lab/pull/87). |
+| C3l-dissent | Can one reversal redirect agreement? | Prove L321 and test L322 through L361 across nine interventions. | Audit the Lean proof, paired ballots, 225 simultaneous intervals and finite-state predictions. | [Registration](eval/models/c3l-design.md) after [PR #87](https://github.com/weklund/mimetic-lab/pull/87). [Proof](lean/SackTheorem/FirstBreak.lean) and [results](eval/models/c3l.md) leave L335, L350 and L355 open. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L361 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -222,6 +226,7 @@ These describe the method and are not claims about mimesis, so they are not on t
 
 ## Change log
 
+- 2026-12-26 v0.30 records L321 and the C3l intervention results, reconstruction and numerical checks.
 - 2026-12-26 v0.30 registers C3l after the C3k analysis of first departures.
 
 - 2026-12-26 v0.29 records C3k results, eligibility counts and the finite-state comparison.
