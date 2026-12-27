@@ -49,6 +49,10 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [preregistration](eval/models/c3k-design.md) follows each first agreement for up to 60 ticks and each observed break for another 60. How long does agreement last? Which group first departs or switches sides? Does unanimity return, and does it name the same target?
 
+[Results](eval/models/c3k.md) show a seven-tick median first spell under convex response and opposing evidence. About 96% of breaks were solo abstentions. Across the four main cells 68.40–71.00% of breaks led to another unanimous vote within 60 ticks, and 92.62–92.76% of returns named the first target. The conflicting group supplied over half of solo departures. The stricter 55% minimum remains unresolved. Three predictions reproduced, eight were refuted and fourteen remain open.
+
+The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether the kind of departure changes what happens next. At the same unanimous roster, assign one voter to abstain or reverse while the other retains the target. Compare first returns and target switches with shared future draws. This would separate the effect of the ballot change from the selection of voters who leave on their own.
+
 **[C3j, Competing Realities](https://github.com/weklund/mimetic-lab/milestone/28)**
 
 The [preregistration](eval/models/c3j-design.md) asks whether voters can agree when each group receives evidence favoring a different target. Compare shared, independent and opposing directions at fixed routes, signal reliability and exposure times. Measure agreement, persistence and opposition against local voting and check agreement against a private-only control.
@@ -184,7 +188,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3h-spacing | Do gaps between displays matter under each response rule? | Test L191 through L215 on all 60 matched pairs. | Check every cell and both openings, the residue sensitivity, the switch rates and the 1,240 intervals. | [Registration](eval/models/c3h-design.md) after [PR #83](https://github.com/weklund/mimetic-lab/pull/83). [Results](eval/models/c3h.md) reproduce 20, refute L204 and leave L203, L208, L209 and L212 open. |
 | C3i-connectivity | What changes when votes can cross between groups at fixed display times? | Test L216 through L245 across all sixteen routes. | Verify both graphs and outcomes, three openings, the C3h clock comparison and all 330 intervals. | [Registration](eval/models/c3i-design.md) after [PR #84](https://github.com/weklund/mimetic-lab/pull/84). [Results](eval/models/c3i.md) reproduce eleven and refute nineteen predictions. |
 | C3j-evidence | Can voters converge under opposing private evidence? | Test L246 through L295 with the same routing in all three environments. | Verify all ballots, mixture identities, paired controls, 405 intervals and fifty decisions. | [Registration](eval/models/c3j-design.md) after [PR #85](https://github.com/weklund/mimetic-lab/pull/85). [Results](eval/models/c3j.md) leave L272, L288, L293 and L294 open. |
-| C3k-fragility | How does agreement end and return? | Test L296 through L320 separately on both connected routes and both main openings. | Verify first departures, duration and return curves, all denominators, intervals and numerical benchmarks. | [Registration](eval/models/c3k-design.md) after [PR #86](https://github.com/weklund/mimetic-lab/pull/86). |
+| C3k-fragility | How does agreement end and return? | Test L296 through L320 separately on both connected routes and both main openings. | Verify first departures, duration and return curves, all denominators, intervals and numerical benchmarks. | [Registration](eval/models/c3k-design.md) after [PR #86](https://github.com/weklund/mimetic-lab/pull/86). [Results](eval/models/c3k.md) reproduce L314, L318 and L319. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L320 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -212,6 +216,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.29 records C3k results, eligibility counts and the finite-state comparison.
 
 - 2026-12-26 v0.29 registers C3k after the gap between first and final agreement in C3j.
 

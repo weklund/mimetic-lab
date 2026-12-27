@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="518" viewBox="0 0 1040 518" role="img" aria-labelledby="title desc">
+<title id="title">First unanimous spell and first return</title>
+<desc id="desc">In the primary convex 1100 cell under opposing evidence, the first spell has a median of seven ticks. Most first returns select the original target.</desc>
+<rect width="1040" height="518" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="28" y="42" font-size="29" font-weight="700" fill="#132f49" text-anchor="start">How long did agreement last, and did it return?</text>
+<text x="29" y="73" font-size="18" font-weight="400" fill="#4d6575" text-anchor="start">Convex response   /   Opposing evidence   /   Primary opening   /   Route 1100</text>
+<text x="77" y="116" font-size="22" font-weight="700" fill="#132f49" text-anchor="start">Still unanimous</text>
+<text x="77" y="142" font-size="16" font-weight="400" fill="#4d6575" text-anchor="start">23,289 worlds with a first hit</text>
+<line x1="77" y1="407.0" x2="497" y2="407.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="67" y="412.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">0%</text>
+<line x1="77" y1="347.0" x2="497" y2="347.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="67" y="352.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">25%</text>
+<line x1="77" y1="287.0" x2="497" y2="287.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="67" y="292.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">50%</text>
+<line x1="77" y1="227.0" x2="497" y2="227.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="67" y="232.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">75%</text>
+<line x1="77" y1="167.0" x2="497" y2="167.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="67" y="172.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">100%</text>
+<text x="77" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">0</text>
+<text x="147" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">10</text>
+<text x="217" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">20</text>
+<text x="287" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">30</text>
+<text x="357" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">40</text>
+<text x="427" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">50</text>
+<text x="497" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">60</text>
+<text x="287" y="457" font-size="16" font-weight="400" fill="#4d6575" text-anchor="middle">Ticks after first agreement</text>
+<text x="586" y="116" font-size="22" font-weight="700" fill="#132f49" text-anchor="start">Agreed again by this tick</text>
+<text x="586" y="142" font-size="16" font-weight="400" fill="#4d6575" text-anchor="start">23,267 worlds with a first break</text>
+<line x1="586" y1="407.0" x2="1006" y2="407.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="576" y="412.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">0%</text>
+<line x1="586" y1="347.0" x2="1006" y2="347.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="576" y="352.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">25%</text>
+<line x1="586" y1="287.0" x2="1006" y2="287.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="576" y="292.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">50%</text>
+<line x1="586" y1="227.0" x2="1006" y2="227.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="576" y="232.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">75%</text>
+<line x1="586" y1="167.0" x2="1006" y2="167.0" stroke="#d9e4e9" stroke-width="1"/>
+<text x="576" y="172.0" font-size="14" font-weight="400" fill="#4d6575" text-anchor="end">100%</text>
+<text x="586" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">0</text>
+<text x="656" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">10</text>
+<text x="726" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">20</text>
+<text x="796" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">30</text>
+<text x="866" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">40</text>
+<text x="936" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">50</text>
+<text x="1006" y="430" font-size="14" font-weight="400" fill="#4d6575" text-anchor="middle">60</text>
+<text x="796" y="457" font-size="16" font-weight="400" fill="#4d6575" text-anchor="middle">Ticks after first break</text>
+<path d="M77 167.00 H84 V192.56 H91 V215.37 H98 V235.28 H105 V253.47 H112 V269.20 H119 V283.56 H126 V297.01 H133 V308.83 H140 V319.51 H147 V328.54 H154 V336.51 H161 V344.45 H168 V350.78 H175 V356.92 H182 V362.14 H189 V367.20 H196 V371.44 H203 V375.00 H210 V378.59 H217 V381.72 H224 V384.78 H231 V387.27 H238 V389.41 H245 V391.50 H252 V392.95 H259 V394.60 H266 V395.89 H273 V396.96 H280 V398.06 H287 V398.83 H294 V399.64 H301 V400.38 H308 V401.02 H315 V401.46 H322 V402.04 H329 V402.49 H336 V402.94 H343 V403.29 H350 V403.77 H357 V404.08 H364 V404.46 H371 V404.76 H378 V405.00 H385 V405.20 H392 V405.38 H399 V405.60 H406 V405.71 H413 V405.89 H420 V405.98 H427 V406.08 H434 V406.22 H441 V406.33 H448 V406.42 H455 V406.46 H462 V406.56 H469 V406.59 H476 V406.64 H483 V406.67 H490 V406.74 H497 V406.77" stroke="#132f49" stroke-width="3" fill="none"/>
+<path d="M586 407.00 H593 V407.00 H600 V407.00 H607 V407.00 H614 V407.00 H621 V407.00 H628 V353.00 H635 V346.11 H642 V339.62 H649 V336.46 H656 V328.14 H663 V318.65 H670 V312.39 H677 V308.33 H684 V304.52 H691 V300.48 H698 V296.44 H705 V293.47 H712 V290.77 H719 V288.30 H726 V285.61 H733 V283.44 H740 V281.24 H747 V279.45 H754 V277.80 H761 V276.07 H768 V274.58 H775 V273.10 H782 V271.67 H789 V270.48 H796 V268.93 H803 V267.89 H810 V266.92 H817 V265.92 H824 V264.79 H831 V263.80 H838 V262.87 H845 V261.91 H852 V260.98 H859 V260.32 H866 V259.69 H873 V258.98 H880 V258.34 H887 V257.75 H894 V257.07 H901 V256.52 H908 V255.99 H915 V255.41 H922 V254.85 H929 V254.33 H936 V253.79 H943 V253.26 H950 V252.77 H957 V252.18 H964 V251.71 H971 V251.26 H978 V250.81 H985 V250.19 H992 V249.82 H999 V249.41 H1006 V248.94" stroke="#047568" stroke-width="3" fill="none"/>
+<path d="M586 407.00 H593 V407.00 H600 V407.00 H607 V407.00 H614 V407.00 H621 V407.00 H628 V407.00 H635 V407.00 H642 V407.00 H649 V407.00 H656 V407.00 H663 V406.99 H670 V406.98 H677 V406.96 H684 V406.94 H691 V406.93 H698 V406.88 H705 V406.86 H712 V406.76 H719 V406.74 H726 V406.67 H733 V406.61 H740 V406.50 H747 V406.42 H754 V406.30 H761 V406.16 H768 V405.95 H775 V405.77 H782 V405.46 H789 V405.25 H796 V405.08 H803 V404.79 H810 V404.52 H817 V404.10 H824 V403.84 H831 V403.59 H838 V403.26 H845 V402.97 H852 V402.60 H859 V402.42 H866 V402.13 H873 V401.85 H880 V401.43 H887 V401.03 H894 V400.58 H901 V400.15 H908 V399.84 H915 V399.40 H922 V399.00 H929 V398.63 H936 V398.18 H943 V397.90 H950 V397.58 H957 V397.26 H964 V396.86 H971 V396.48 H978 V396.06 H985 V395.79 H992 V395.41 H999 V394.98 H1006 V394.66" stroke="#ac461e" stroke-width="3" fill="none"/>
+<text x="156" y="275" font-size="17" font-weight="700" fill="#132f49" text-anchor="start">Median of 7 ticks</text>
+<text x="77" y="494" font-size="16" font-weight="400" fill="#4d6575" text-anchor="start">The two clocks use different denominators.</text>
+<line x1="586" y1="490" x2="610" y2="490" stroke="#047568" stroke-width="4"/>
+<text x="619" y="496" font-size="16" font-weight="700" fill="#047568" text-anchor="start">Same target  65.9%</text>
+<line x1="810" y1="490" x2="834" y2="490" stroke="#ac461e" stroke-width="4"/>
+<text x="843" y="496" font-size="16" font-weight="700" fill="#ac461e" text-anchor="start">Other target  5.1%</text>
+</g>
+</svg>

@@ -134,7 +134,7 @@ Under opposing evidence all fourteen connected routes increased the observed hit
 
 For each of 32,768 worlds compare 0000 separately with 1100 and 0011 under opposing evidence. The two comparisons reuse a world. A gain means only the connected route hit. A loss means only the local route hit.
 
-| Opening | Gained | Lost | Net gain in points | Share of gains from local opposition |
+| Opening | Gained | Lost | Net gain in points | Share of gains where the local groups opposed each other |
 | --- | ---: | ---: | ---: | ---: |
 | Primary | 32.80% | 12.83% | +19.98 | 90.14% |
 | Split | 32.84% | 13.03% | +19.81 | 90.95% |
