@@ -1,0 +1,1260 @@
+{
+  "cells": {
+    "0000": {
+      "LAR": {
+        "counts": {
+          "EA": 23689,
+          "ED": 2984604,
+          "EO": 137435,
+          "LA": 115463,
+          "LD": 2850736,
+          "LO": 179529,
+          "XA": 125909,
+          "XD": 2888607,
+          "XO": 131212
+        },
+        "joint": [
+          [
+            1022,
+            187,
+            4075
+          ],
+          [
+            993,
+            5470,
+            22976
+          ],
+          [
+            17708,
+            24075,
+            185638
+          ]
+        ],
+        "sha256": "3907a90d9bb729a4203c7fc522fff1db3bea96ce000a2eb92cafee7747dec294"
+      },
+      "LBR": {
+        "counts": {
+          "EA": 17905,
+          "ED": 3037147,
+          "EO": 90676,
+          "LA": 101218,
+          "LD": 2896951,
+          "LO": 147559,
+          "XA": 124127,
+          "XD": 2893649,
+          "XO": 127952
+        },
+        "joint": [
+          [
+            721,
+            146,
+            3001
+          ],
+          [
+            676,
+            3564,
+            15246
+          ],
+          [
+            15971,
+            20904,
+            201915
+          ]
+        ],
+        "sha256": "0528fb83d080fe20c6cd61ac0936f795aaf2fcf8691474ee61e80ee25c0da51d"
+      },
+      "PAR": {
+        "counts": {
+          "EA": 92842,
+          "ED": 2998770,
+          "EO": 54116,
+          "LA": 151152,
+          "LD": 2838027,
+          "LO": 156549,
+          "XA": 129768,
+          "XD": 2885939,
+          "XO": 130021
+        },
+        "joint": [
+          [
+            3263,
+            582,
+            13652
+          ],
+          [
+            444,
+            2365,
+            9990
+          ],
+          [
+            21794,
+            23198,
+            186856
+          ]
+        ],
+        "sha256": "31aeef0818262536ad7fe9a02aa5e00c979c55abf45102125af80d39b772a2a6"
+      },
+      "PBR": {
+        "counts": {
+          "EA": 45642,
+          "ED": 3081675,
+          "EO": 18411,
+          "LA": 111715,
+          "LD": 2924255,
+          "LO": 109758,
+          "XA": 125213,
+          "XD": 2896173,
+          "XO": 124342
+        },
+        "joint": [
+          [
+            1601,
+            300,
+            6573
+          ],
+          [
+            174,
+            839,
+            3534
+          ],
+          [
+            17304,
+            17440,
+            214379
+          ]
+        ],
+        "sha256": "daef634ebbadd8ad246e4c150b2ef99b737caf3ae104dc1d8b26cec188f59948"
+      }
+    },
+    "0011": {
+      "LAR": {
+        "counts": {
+          "EA": 35718,
+          "ED": 2985922,
+          "EO": 124088,
+          "LA": 185469,
+          "LD": 2719853,
+          "LO": 240406,
+          "XA": 215383,
+          "XD": 2711289,
+          "XO": 219056
+        },
+        "joint": [
+          [
+            1744,
+            479,
+            5270
+          ],
+          [
+            1683,
+            6273,
+            19113
+          ],
+          [
+            28448,
+            33600,
+            165534
+          ]
+        ],
+        "sha256": "686617064fc7a5d8b8984b09c671c5580a08b6bc395ea0071c61377b783c9583"
+      },
+      "LBR": {
+        "counts": {
+          "EA": 34800,
+          "ED": 2980820,
+          "EO": 130108,
+          "LA": 185495,
+          "LD": 2719886,
+          "LO": 240347,
+          "XA": 215196,
+          "XD": 2711322,
+          "XO": 219210
+        },
+        "joint": [
+          [
+            1697,
+            442,
+            5131
+          ],
+          [
+            1791,
+            6455,
+            19667
+          ],
+          [
+            28351,
+            33412,
+            165198
+          ]
+        ],
+        "sha256": "aa1f64a9112a9a346de405f7d1d7762bd3a526fd5f2c9721090e242f867793b0"
+      },
+      "PAR": {
+        "counts": {
+          "EA": 185293,
+          "ED": 2932339,
+          "EO": 28096,
+          "LA": 233132,
+          "LD": 2719666,
+          "LO": 192930,
+          "XA": 219210,
+          "XD": 2711351,
+          "XO": 215167
+        },
+        "joint": [
+          [
+            7606,
+            2157,
+            23928
+          ],
+          [
+            405,
+            1711,
+            4969
+          ],
+          [
+            31455,
+            28893,
+            161020
+          ]
+        ],
+        "sha256": "9f76ec9d3096ef24612732f237852ee46c09d306ecc14a802ddd5a368e765fab"
+      },
+      "PBR": {
+        "counts": {
+          "EA": 177053,
+          "ED": 2937721,
+          "EO": 30954,
+          "LA": 231169,
+          "LD": 2719608,
+          "LO": 194951,
+          "XA": 218735,
+          "XD": 2711494,
+          "XO": 215499
+        },
+        "joint": [
+          [
+            7240,
+            2123,
+            22739
+          ],
+          [
+            443,
+            1828,
+            5363
+          ],
+          [
+            31431,
+            29114,
+            161863
+          ]
+        ],
+        "sha256": "f5011bc7cb67142e664400c95fd448d53ff8f5be1799c98ef9dcc66be3d32e8f"
+      }
+    },
+    "1100": {
+      "LAR": {
+        "counts": {
+          "EA": 35965,
+          "ED": 2969673,
+          "EO": 140090,
+          "LA": 196722,
+          "LD": 2694999,
+          "LO": 254007,
+          "XA": 225816,
+          "XD": 2690307,
+          "XO": 229605
+        },
+        "joint": [
+          [
+            1883,
+            504,
+            5228
+          ],
+          [
+            1906,
+            7234,
+            20731
+          ],
+          [
+            29764,
+            34749,
+            160145
+          ]
+        ],
+        "sha256": "6302e330ef3fc33275dce12bc1c6ff8b90d2b530d14e0a2971f9d9a51c3c91a9"
+      },
+      "LBR": {
+        "counts": {
+          "EA": 33458,
+          "ED": 2973427,
+          "EO": 138843,
+          "LA": 195661,
+          "LD": 2694546,
+          "LO": 255521,
+          "XA": 225621,
+          "XD": 2690162,
+          "XO": 229945
+        },
+        "joint": [
+          [
+            1769,
+            466,
+            4918
+          ],
+          [
+            1990,
+            7346,
+            20589
+          ],
+          [
+            29581,
+            34854,
+            160631
+          ]
+        ],
+        "sha256": "0426e87cb18ea3a659a8da28edc12e19a5dbcd77f0847b771bad2009d5e8f696"
+      },
+      "PAR": {
+        "counts": {
+          "EA": 196192,
+          "ED": 2919446,
+          "EO": 30090,
+          "LA": 247811,
+          "LD": 2695169,
+          "LO": 202748,
+          "XA": 230720,
+          "XD": 2689915,
+          "XO": 225093
+        },
+        "joint": [
+          [
+            8507,
+            2455,
+            24525
+          ],
+          [
+            477,
+            1820,
+            5055
+          ],
+          [
+            32803,
+            30048,
+            156454
+          ]
+        ],
+        "sha256": "c74dfde1c414b45e27c17b79cb6703c91198e11e264d894c91c6a3f3eb4cc124"
+      },
+      "PBR": {
+        "counts": {
+          "EA": 176664,
+          "ED": 2937690,
+          "EO": 31374,
+          "LA": 245263,
+          "LD": 2694796,
+          "LO": 205669,
+          "XA": 230273,
+          "XD": 2690339,
+          "XO": 225116
+        },
+        "joint": [
+          [
+            7898,
+            2198,
+            22299
+          ],
+          [
+            478,
+            1961,
+            5289
+          ],
+          [
+            32945,
+            30589,
+            158487
+          ]
+        ],
+        "sha256": "5d831e117fb6af9ec5d7949deae209d46ce0eba3c2cd583bb448619274784e81"
+      }
+    }
+  },
+  "claims": {
+    "L420": "reproduced",
+    "L425": "reproduced",
+    "L430": "refuted",
+    "L435": "reproduced",
+    "L440": "reproduced",
+    "L445": "reproduced",
+    "L450": "refuted",
+    "L455": "refuted",
+    "L460": "reproduced",
+    "L465": "reproduced",
+    "L470": "reproduced",
+    "L475": "reproduced",
+    "L480": "reproduced"
+  },
+  "effects": [
+    {
+      "control": "LAR",
+      "estimate": 0.02198314666748047,
+      "field": "EA",
+      "lower": 0.02075969424055472,
+      "route": "0000",
+      "squares": 546109,
+      "total": 69153,
+      "treatment": "PAR",
+      "upper": 0.023206599094406217,
+      "variance": 0.013983742585737891,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.02648639678955078,
+      "field": "EO",
+      "lower": 0.02522685890404716,
+      "route": "0000",
+      "squares": 591535,
+      "total": 83319,
+      "treatment": "LAR",
+      "upper": 0.0277459346750544,
+      "variance": 0.014968853907735075,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.0045032501220703125,
+      "field": "ED",
+      "lower": 0.0027925181907903747,
+      "route": "0000",
+      "squares": 1137626,
+      "total": 14166,
+      "treatment": "PAR",
+      "upper": 0.00621398205335025,
+      "variance": 0.03011663278739639,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.011345227559407553,
+      "field": "LA",
+      "lower": 0.010362799382288696,
+      "route": "0000",
+      "squares": 316805,
+      "total": 35689,
+      "treatment": "PAR",
+      "upper": 0.01232765573652641,
+      "variance": 0.008263783774599796,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.007305145263671875,
+      "field": "LO",
+      "lower": 0.006479908068809371,
+      "route": "0000",
+      "squares": 203562,
+      "total": 22980,
+      "treatment": "LAR",
+      "upper": 0.008130382458534379,
+      "variance": 0.005339206642252772,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": -0.004040082295735677,
+      "field": "LD",
+      "lower": -0.005255477992792976,
+      "route": "0000",
+      "squares": 520353,
+      "total": -12709,
+      "treatment": "PAR",
+      "upper": -0.0028246865986783776,
+      "variance": 0.013768377245149751,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.0012267430623372395,
+      "field": "XA",
+      "lower": 0.0007667523330282226,
+      "route": "0000",
+      "squares": 37817,
+      "total": 3859,
+      "treatment": "PAR",
+      "upper": 0.0016867337916462565,
+      "variance": 0.0010003072957600456,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.00037860870361328125,
+      "field": "XO",
+      "lower": 4.0937301629835046e-05,
+      "route": "0000",
+      "squares": 11897,
+      "total": 1191,
+      "treatment": "LAR",
+      "upper": 0.0007162801055967275,
+      "variance": 0.0003150207277772893,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": -0.0008481343587239584,
+      "field": "XD",
+      "lower": -0.0013491304290996226,
+      "route": "0000",
+      "squares": 49714,
+      "total": -2668,
+      "treatment": "PAR",
+      "upper": -0.0003471382883482942,
+      "variance": 0.0013162569382818596,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.008548736572265625,
+      "field": "AA",
+      "lower": 0.007542699924928672,
+      "route": "0000",
+      "squares": 2315,
+      "total": 2241,
+      "treatment": "PAR",
+      "upper": 0.009554773219602578,
+      "variance": 0.008757976681969584,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.011844635009765625,
+      "field": "OO",
+      "lower": 0.01068930010475104,
+      "route": "0000",
+      "squares": 3239,
+      "total": 3105,
+      "treatment": "LAR",
+      "upper": 0.01299996991478021,
+      "variance": 0.012215555663491598,
+      "voter": "A"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.008817354838053385,
+      "field": "EA",
+      "lower": 0.007981254911127065,
+      "route": "0000",
+      "squares": 211339,
+      "total": 27737,
+      "treatment": "PBR",
+      "upper": 0.009653454764979705,
+      "variance": 0.005520846879435475,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.02297242482503255,
+      "field": "EO",
+      "lower": 0.02179902518225373,
+      "route": "0000",
+      "squares": 498303,
+      "total": 72265,
+      "treatment": "LBR",
+      "upper": 0.024145824467811373,
+      "variance": 0.012672837509813035,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.014155069986979166,
+      "field": "ED",
+      "lower": 0.012771885886467195,
+      "route": "0000",
+      "squares": 709634,
+      "total": 44528,
+      "treatment": "PBR",
+      "upper": 0.015538254087491137,
+      "variance": 0.018598586048545532,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.0033369064331054688,
+      "field": "LA",
+      "lower": 0.002732712365462868,
+      "route": "0000",
+      "squares": 87355,
+      "total": 10497,
+      "treatment": "PBR",
+      "upper": 0.003941100500748069,
+      "variance": 0.002302991060383399,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.012016614278157553,
+      "field": "LO",
+      "lower": 0.011022022422264546,
+      "route": "0000",
+      "squares": 326941,
+      "total": 37801,
+      "treatment": "LBR",
+      "upper": 0.01301120613405056,
+      "variance": 0.008516612210703286,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.008679707845052084,
+      "field": "LD",
+      "lower": 0.007578332051926068,
+      "route": "0000",
+      "squares": 414292,
+      "total": 27304,
+      "treatment": "PBR",
+      "upper": 0.0097810836381781,
+      "variance": 0.010899694247774443,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.0003452301025390625,
+      "field": "XA",
+      "lower": 2.4424885859360363e-05,
+      "route": "0000",
+      "squares": 9470,
+      "total": 1086,
+      "treatment": "PBR",
+      "upper": 0.0006660353192187646,
+      "variance": 0.00025075109983714654,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.0011475880940755208,
+      "field": "XO",
+      "lower": 0.000709159706914821,
+      "route": "0000",
+      "squares": 32194,
+      "total": 3610,
+      "treatment": "LBR",
+      "upper": 0.0015860164812362206,
+      "variance": 0.0008515360383180556,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.0008023579915364584,
+      "field": "XD",
+      "lower": 0.00032839799454261896,
+      "route": "0000",
+      "squares": 41664,
+      "total": 2524,
+      "treatment": "PBR",
+      "upper": 0.0012763179885302979,
+      "variance": 0.0011030795050886227,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.00335693359375,
+      "field": "AA",
+      "lower": 0.002660127306877721,
+      "route": "0000",
+      "squares": 900,
+      "total": 880,
+      "treatment": "PBR",
+      "upper": 0.004053739880622279,
+      "variance": 0.003421971589695319,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.010395050048828125,
+      "field": "OO",
+      "lower": 0.009313961230445337,
+      "route": "0000",
+      "squares": 2761,
+      "total": 2725,
+      "treatment": "LBR",
+      "upper": 0.011476138867210913,
+      "variance": 0.010424361850657631,
+      "voter": "B"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.050934791564941406,
+      "field": "EA",
+      "lower": 0.04919223197344481,
+      "route": "1100",
+      "squares": 1282601,
+      "total": 160227,
+      "treatment": "PAR",
+      "upper": 0.052677351156438006,
+      "variance": 0.03138308983347219,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.034968058268229164,
+      "field": "EO",
+      "lower": 0.03357342773422799,
+      "route": "1100",
+      "squares": 761664,
+      "total": 110000,
+      "treatment": "LAR",
+      "upper": 0.03636268880223034,
+      "variance": 0.01895451261032299,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": -0.01596673329671224,
+      "field": "ED",
+      "lower": -0.018005148501400673,
+      "route": "1100",
+      "squares": 1685797,
+      "total": -50227,
+      "treatment": "PAR",
+      "upper": -0.013928318092023804,
+      "variance": 0.044403602302318254,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.016240755716959637,
+      "field": "LA",
+      "lower": 0.015096938050184312,
+      "route": "1100",
+      "squares": 460237,
+      "total": 51089,
+      "treatment": "PAR",
+      "upper": 0.01738457338373496,
+      "variance": 0.011928400200307205,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.01629479726155599,
+      "field": "LO",
+      "lower": 0.015137647436374822,
+      "route": "1100",
+      "squares": 472863,
+      "total": 51259,
+      "treatment": "LAR",
+      "upper": 0.017451947086737155,
+      "variance": 0.012261117973513789,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 5.4041544596354164e-05,
+      "field": "LD",
+      "lower": -0.001220382116453592,
+      "route": "1100",
+      "squares": 580762,
+      "total": 170,
+      "treatment": "PAR",
+      "upper": 0.0013284652056463006,
+      "variance": 0.015384994750406824,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.0015589396158854167,
+      "field": "XA",
+      "lower": 0.0010631293239748494,
+      "route": "1100",
+      "squares": 48180,
+      "total": 4904,
+      "treatment": "PAR",
+      "upper": 0.002054749907795984,
+      "variance": 0.001273908693640398,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.001434326171875,
+      "field": "XO",
+      "lower": 0.000945273547495508,
+      "route": "1100",
+      "squares": 46122,
+      "total": 4512,
+      "treatment": "LAR",
+      "upper": 0.001923378796254492,
+      "variance": 0.0012197631064954687,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": -0.00012461344401041666,
+      "field": "XD",
+      "lower": -0.0006458895199463767,
+      "route": "1100",
+      "squares": 56190,
+      "total": -392,
+      "treatment": "PAR",
+      "upper": 0.00039666263192554346,
+      "variance": 0.0014885168119213392,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.0252685546875,
+      "field": "AA",
+      "lower": 0.02368119209350121,
+      "route": "1100",
+      "squares": 6840,
+      "total": 6624,
+      "treatment": "PAR",
+      "upper": 0.02685591728149879,
+      "variance": 0.025454126540666734,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.02065277099609375,
+      "field": "OO",
+      "lower": 0.01919769305657708,
+      "route": "1100",
+      "squares": 5588,
+      "total": 5414,
+      "treatment": "LAR",
+      "upper": 0.02210784893561042,
+      "variance": 0.020890071059792358,
+      "voter": "A"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.04552396138509115,
+      "field": "EA",
+      "lower": 0.04386159028722083,
+      "route": "1100",
+      "squares": 1144336,
+      "total": 143206,
+      "treatment": "PBR",
+      "upper": 0.04718633248296147,
+      "variance": 0.028242228134777572,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.034163475036621094,
+      "field": "EO",
+      "lower": 0.03279101788472182,
+      "route": "1100",
+      "squares": 733653,
+      "total": 107469,
+      "treatment": "LBR",
+      "upper": 0.035535932188520365,
+      "variance": 0.018268093973292366,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": -0.011360486348470053,
+      "field": "ED",
+      "lower": -0.013333652825014652,
+      "route": "1100",
+      "squares": 1565335,
+      "total": -35737,
+      "treatment": "PBR",
+      "upper": -0.009387319871925454,
+      "variance": 0.04133831332284862,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.015768051147460938,
+      "field": "LA",
+      "lower": 0.01464247196901566,
+      "route": "1100",
+      "squares": 442764,
+      "total": 49602,
+      "treatment": "PBR",
+      "upper": 0.016893630325906215,
+      "variance": 0.011480652775706276,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.015847524007161457,
+      "field": "LO",
+      "lower": 0.014704337903662212,
+      "route": "1100",
+      "squares": 459170,
+      "total": 49852,
+      "treatment": "LBR",
+      "upper": 0.016990710110660702,
+      "variance": 0.011912752422615918,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 7.947285970052083e-05,
+      "field": "LD",
+      "lower": -0.0011786639948952137,
+      "route": "1100",
+      "squares": 563586,
+      "total": 250,
+      "treatment": "PBR",
+      "upper": 0.0013376097142962552,
+      "variance": 0.014929981006481538,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.0014788309733072917,
+      "field": "XA",
+      "lower": 0.0009915647430493858,
+      "route": "1100",
+      "squares": 45594,
+      "total": 4652,
+      "treatment": "PBR",
+      "upper": 0.0019660972035651977,
+      "variance": 0.0012056461798560882,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.0015350977579752605,
+      "field": "XO",
+      "lower": 0.0010354779580306534,
+      "route": "1100",
+      "squares": 49349,
+      "total": 4829,
+      "treatment": "LBR",
+      "upper": 0.0020347175579198675,
+      "variance": 0.0013049505039849129,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 5.626678466796875e-05,
+      "field": "XD",
+      "lower": -0.00047141639930750026,
+      "route": "1100",
+      "squares": 58327,
+      "total": 177,
+      "treatment": "PBR",
+      "upper": 0.0005839499686434378,
+      "variance": 0.0015451405575431626,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.023380279541015625,
+      "field": "AA",
+      "lower": 0.021843442978297,
+      "route": "1100",
+      "squares": 6345,
+      "total": 6129,
+      "treatment": "PBR",
+      "upper": 0.02491711610373425,
+      "variance": 0.023657706925964514,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.020542144775390625,
+      "field": "OO",
+      "lower": 0.019094041691375012,
+      "route": "1100",
+      "squares": 5527,
+      "total": 5385,
+      "treatment": "LBR",
+      "upper": 0.021990247859406238,
+      "variance": 0.02066193089414755,
+      "voter": "B"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.04754861195882162,
+      "field": "EA",
+      "lower": 0.045853622720775415,
+      "route": "0011",
+      "squares": 1198923,
+      "total": 149575,
+      "treatment": "PAR",
+      "upper": 0.04924360119686782,
+      "variance": 0.029499855157382057,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.030515034993489582,
+      "field": "EO",
+      "lower": 0.029207310466153838,
+      "route": "0011",
+      "squares": 651834,
+      "total": 95992,
+      "treatment": "LAR",
+      "upper": 0.031822759520825326,
+      "variance": 0.016336598968535287,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": -0.01703357696533203,
+      "field": "ED",
+      "lower": -0.019010384163435826,
+      "route": "0011",
+      "squares": 1577763,
+      "total": -53583,
+      "treatment": "PAR",
+      "upper": -0.015056769767228237,
+      "variance": 0.04150646143690868,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.015151659647623697,
+      "field": "LA",
+      "lower": 0.014033722182638146,
+      "route": "0011",
+      "squares": 435059,
+      "total": 47663,
+      "treatment": "PAR",
+      "upper": 0.01626959711260925,
+      "variance": 0.011295597922025375,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.015092213948567709,
+      "field": "LO",
+      "lower": 0.013970994889916974,
+      "route": "0011",
+      "squares": 437984,
+      "total": 47476,
+      "treatment": "LAR",
+      "upper": 0.016213433007218444,
+      "variance": 0.011374882130886726,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": -5.9445699055989586e-05,
+      "field": "LD",
+      "lower": -0.0013199446630643037,
+      "route": "0011",
+      "squares": 566061,
+      "total": -187,
+      "treatment": "PAR",
+      "upper": 0.0012010532649523247,
+      "variance": 0.01499554914800137,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.001216570536295573,
+      "field": "XA",
+      "lower": 0.0007574191581588331,
+      "route": "0011",
+      "squares": 37589,
+      "total": 3827,
+      "treatment": "PAR",
+      "upper": 0.0016757219144323129,
+      "variance": 0.000994292190148209,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.001236279805501302,
+      "field": "XO",
+      "lower": 0.000775304895486338,
+      "route": "0011",
+      "squares": 38085,
+      "total": 3889,
+      "treatment": "LAR",
+      "upper": 0.001697254715516266,
+      "variance": 0.0010073834090033574,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 1.9709269205729168e-05,
+      "field": "XD",
+      "lower": -0.0004790430952982833,
+      "route": "0011",
+      "squares": 48992,
+      "total": 62,
+      "treatment": "PAR",
+      "upper": 0.0005184616337097416,
+      "variance": 0.0012978493432630204,
+      "voter": "A"
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.02236175537109375,
+      "field": "AA",
+      "lower": 0.0208552910520155,
+      "route": "0011",
+      "squares": 6058,
+      "total": 5862,
+      "treatment": "PAR",
+      "upper": 0.023868219690172,
+      "variance": 0.022609474180178942,
+      "voter": "A"
+    },
+    {
+      "control": "PAR",
+      "estimate": 0.01740264892578125,
+      "field": "OO",
+      "lower": 0.016050544481592533,
+      "route": "0011",
+      "squares": 4706,
+      "total": 4562,
+      "treatment": "LAR",
+      "upper": 0.018754753369969967,
+      "variance": 0.01764918046867773,
+      "voter": "A"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.04522101084391276,
+      "field": "EA",
+      "lower": 0.043560152927028625,
+      "route": "0011",
+      "squares": 1141121,
+      "total": 142253,
+      "treatment": "PBR",
+      "upper": 0.04688186876079689,
+      "variance": 0.02818455073855604,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.03152020772298177,
+      "field": "EO",
+      "lower": 0.030182771311385758,
+      "route": "0011",
+      "squares": 687148,
+      "total": 99154,
+      "treatment": "LBR",
+      "upper": 0.03285764413457779,
+      "variance": 0.017209747687575355,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": -0.01370080312093099,
+      "field": "ED",
+      "lower": -0.015664865489987464,
+      "route": "0011",
+      "squares": 1551733,
+      "total": -43099,
+      "treatment": "PBR",
+      "upper": -0.011736740751874516,
+      "variance": 0.040919330422588794,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.014519373575846354,
+      "field": "LA",
+      "lower": 0.01342241169934656,
+      "route": "0011",
+      "squares": 415468,
+      "total": 45674,
+      "treatment": "PBR",
+      "upper": 0.015616335452346147,
+      "variance": 0.010795372330060986,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.014430999755859375,
+      "field": "LO",
+      "lower": 0.013328387465287927,
+      "route": "0011",
+      "squares": 420416,
+      "total": 45396,
+      "treatment": "LBR",
+      "upper": 0.015533612046430823,
+      "variance": 0.010929008531523404,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": -8.837381998697917e-05,
+      "field": "LD",
+      "lower": -0.0013331245201102617,
+      "route": "0011",
+      "squares": 549662,
+      "total": -278,
+      "treatment": "PBR",
+      "upper": 0.0011563768801363032,
+      "variance": 0.01456111807256113,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.001125017801920573,
+      "field": "XA",
+      "lower": 0.0006702018058568442,
+      "route": "0011",
+      "squares": 36419,
+      "total": 3539,
+      "treatment": "PBR",
+      "upper": 0.0015798337979843018,
+      "variance": 0.0009635120362631814,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.0011796951293945312,
+      "field": "XO",
+      "lower": 0.0007211614557972229,
+      "route": "0011",
+      "squares": 37419,
+      "total": 3711,
+      "treatment": "LBR",
+      "upper": 0.0016382288029918395,
+      "variance": 0.0009898770745276487,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 5.4677327473958336e-05,
+      "field": "XD",
+      "lower": -0.0004419026938388585,
+      "route": "0011",
+      "squares": 48324,
+      "total": 172,
+      "treatment": "PBR",
+      "upper": 0.0005512573487867752,
+      "variance": 0.0012801507178332929,
+      "voter": "B"
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.021144866943359375,
+      "field": "AA",
+      "lower": 0.019675032800117002,
+      "route": "0011",
+      "squares": 5721,
+      "total": 5543,
+      "treatment": "PBR",
+      "upper": 0.022614701086601748,
+      "variance": 0.02137685920483461,
+      "voter": "B"
+    },
+    {
+      "control": "PBR",
+      "estimate": 0.017650604248046875,
+      "field": "OO",
+      "lower": 0.016289082749182348,
+      "route": "0011",
+      "squares": 4783,
+      "total": 4627,
+      "treatment": "LBR",
+      "upper": 0.019012125746911402,
+      "variance": 0.017934221604789323,
+      "voter": "B"
+    }
+  ],
+  "rule": "V",
+  "ticks": 240,
+  "worlds": 262144
+}

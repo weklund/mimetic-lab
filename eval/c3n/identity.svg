@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="762" viewBox="0 0 1160 762" role="img" aria-labelledby="title desc">
+<title id="title">How long does the shift in target last?</title>
+<desc id="desc">Four versus one reversal under convex response. In ticks 109–120, both target shifts exceed one percentage point while division is within one point. In ticks 229–240 all three differences fit within one point. Four separate simultaneous intervals per row.</desc>
+<rect width="1160" height="762" fill="#F9FBFB"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="36" font-size="15" fill="#066557" font-weight="700" text-anchor="start">C3n   /   CONVEX RESPONSE   •   TWO CONNECTED ROUTES</text>
+<text x="36" y="81" font-size="33" fill="#132F42" font-weight="700" text-anchor="start">How long does the shift in target last?</text>
+<text x="36" y="113" font-size="18" fill="#486174" font-weight="400" text-anchor="start">Four reversals compared with one at the same final tick. Differences in percentage points.</text>
+<text x="36" y="157" font-size="16" fill="#486174" font-weight="700" text-anchor="start">Window and outcome</text>
+<text x="945" y="157" font-size="16" fill="#486174" font-weight="700" text-anchor="start">Estimate range</text>
+<rect x="354" y="180" width="156" height="154" fill="#E0ECE9"/>
+<path d="M276.00 180 L276.00 334" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="276" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">−2</text>
+<path d="M354.00 180 L354.00 334" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="354" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">−1</text>
+<path d="M432.00 180 L432.00 334" stroke="#748E95" stroke-width="1.6" stroke-linecap="round"/>
+<text x="432" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">0</text>
+<path d="M510.00 180 L510.00 334" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="510" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">1</text>
+<path d="M588.00 180 L588.00 334" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="588" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">2</text>
+<path d="M666.00 180 L666.00 334" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="666" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">3</text>
+<path d="M744.00 180 L744.00 334" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="744" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">4</text>
+<path d="M822.00 180 L822.00 334" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="822" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">5</text>
+<path d="M900.00 180 L900.00 334" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="900" y="157" font-size="16" fill="#486174" font-weight="500" text-anchor="middle">6</text>
+<path d="M36.00 180 L1124.00 180" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="204" font-size="15" fill="#486174" font-weight="700" text-anchor="start">TICKS 36–47</text>
+<text x="36" y="234" font-size="17" fill="#006D60" font-weight="600" text-anchor="start">Alternative gain</text>
+<path d="M815.70 217 L842.88 217" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="829.29" cy="217" r="3" fill="#006D60"/>
+<path d="M774.12 225 L800.05 225" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="787.09" cy="225" r="3" fill="#006D60"/>
+<path d="M789.66 233 L816.10 233" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="802.88" cy="233" r="3" fill="#006D60"/>
+<path d="M771.77 241 L797.68 241" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="784.72" cy="241" r="3" fill="#006D60"/>
+<text x="945" y="234" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">+4.522 to +5.093</text>
+<text x="36" y="275" font-size="17" fill="#A94725" font-weight="600" text-anchor="start">Original loss</text>
+<path d="M693.87 258 L715.63 258" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="704.75" cy="258" r="3" fill="#A94725"/>
+<path d="M687.77 266 L709.18 266" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="698.48" cy="266" r="3" fill="#A94725"/>
+<path d="M659.82 274 L680.22 274" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="670.02" cy="274" r="3" fill="#A94725"/>
+<path d="M667.43 282 L688.29 282" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="677.86" cy="282" r="3" fill="#A94725"/>
+<text x="945" y="275" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">+3.052 to +3.497</text>
+<text x="36" y="316" font-size="17" fill="#3B5290" font-weight="600" text-anchor="start">Division change</text>
+<path d="M291.56 299 L323.36 299" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="307.46" cy="299" r="3" fill="#3B5290"/>
+<path d="M328.00 307 L358.78 307" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="343.39" cy="307" r="3" fill="#3B5290"/>
+<path d="M283.72 315 L314.56 315" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="299.14" cy="315" r="3" fill="#3B5290"/>
+<path d="M309.81 323 L340.45 323" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="325.13" cy="323" r="3" fill="#3B5290"/>
+<text x="945" y="316" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">−1.703 to −1.136</text>
+<rect x="354" y="346" width="156" height="154" fill="#E0ECE9"/>
+<path d="M276.00 346 L276.00 500" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M354.00 346 L354.00 500" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M432.00 346 L432.00 500" stroke="#748E95" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M510.00 346 L510.00 500" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M588.00 346 L588.00 500" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M666.00 346 L666.00 500" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M744.00 346 L744.00 500" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M822.00 346 L822.00 500" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M900.00 346 L900.00 500" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M36.00 346 L1124.00 346" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="370" font-size="15" fill="#486174" font-weight="700" text-anchor="start">TICKS 109–120</text>
+<text x="36" y="400" font-size="17" fill="#006D60" font-weight="600" text-anchor="start">Alternative gain</text>
+<path d="M549.76 383 L567.60 383" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="558.68" cy="383" r="3" fill="#006D60"/>
+<path d="M546.21 391 L563.77 391" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="554.99" cy="391" r="3" fill="#006D60"/>
+<path d="M541.46 399 L558.90 399" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="550.18" cy="399" r="3" fill="#006D60"/>
+<path d="M536.69 407 L553.81 407" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="545.25" cy="407" r="3" fill="#006D60"/>
+<text x="945" y="400" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">+1.452 to +1.624</text>
+<text x="36" y="441" font-size="17" fill="#A94725" font-weight="600" text-anchor="start">Original loss</text>
+<path d="M550.07 424 L568.13 424" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="559.10" cy="424" r="3" fill="#A94725"/>
+<path d="M546.69 432 L564.53 432" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="555.61" cy="432" r="3" fill="#A94725"/>
+<path d="M540.97 440 L558.46 440" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="549.72" cy="440" r="3" fill="#A94725"/>
+<path d="M535.96 448 L553.16 448" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="544.56" cy="448" r="3" fill="#A94725"/>
+<text x="945" y="441" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">+1.443 to +1.629</text>
+<text x="36" y="482" font-size="17" fill="#3B5290" font-weight="600" text-anchor="start">Division change</text>
+<path d="M422.48 465 L442.36 465" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="432.42" cy="465" r="3" fill="#3B5290"/>
+<path d="M422.81 473 L442.43 473" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="432.62" cy="473" r="3" fill="#3B5290"/>
+<path d="M421.70 481 L441.37 481" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="431.54" cy="481" r="3" fill="#3B5290"/>
+<path d="M421.60 489 L441.02 489" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="431.31" cy="489" r="3" fill="#3B5290"/>
+<text x="945" y="482" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">−0.009 to +0.008</text>
+<rect x="354" y="512" width="156" height="154" fill="#E0ECE9"/>
+<path d="M276.00 512 L276.00 666" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M354.00 512 L354.00 666" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M432.00 512 L432.00 666" stroke="#748E95" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M510.00 512 L510.00 666" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M588.00 512 L588.00 666" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M666.00 512 L666.00 666" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M744.00 512 L744.00 666" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M822.00 512 L822.00 666" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M900.00 512 L900.00 666" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<path d="M36.00 512 L1124.00 512" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="536" font-size="15" fill="#486174" font-weight="700" text-anchor="start">TICKS 229–240</text>
+<text x="36" y="566" font-size="17" fill="#006D60" font-weight="600" text-anchor="start">Alternative gain</text>
+<path d="M440.29 549 L448.03 549" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="444.16" cy="549" r="3" fill="#006D60"/>
+<path d="M439.73 557 L447.34 557" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="443.53" cy="557" r="3" fill="#006D60"/>
+<path d="M437.91 565 L445.07 565" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="441.49" cy="565" r="3" fill="#006D60"/>
+<path d="M437.23 573 L444.32 573" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="440.78" cy="573" r="3" fill="#006D60"/>
+<text x="945" y="566" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">+0.113 to +0.156</text>
+<text x="36" y="607" font-size="17" fill="#A94725" font-weight="600" text-anchor="start">Original loss</text>
+<path d="M439.37 590 L447.00 590" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="443.19" cy="590" r="3" fill="#A94725"/>
+<path d="M440.08 598 L447.87 598" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="443.97" cy="598" r="3" fill="#A94725"/>
+<path d="M438.05 606 L445.24 606" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="441.64" cy="606" r="3" fill="#A94725"/>
+<path d="M437.63 614 L444.78 614" stroke="#A94725" stroke-width="2" stroke-linecap="round"/>
+<circle cx="441.20" cy="614" r="3" fill="#A94725"/>
+<text x="945" y="607" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">+0.118 to +0.154</text>
+<text x="36" y="648" font-size="17" fill="#3B5290" font-weight="600" text-anchor="start">Division change</text>
+<path d="M426.96 631 L435.09 631" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="431.03" cy="631" r="3" fill="#3B5290"/>
+<path d="M428.32 639 L436.55 639" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="432.44" cy="639" r="3" fill="#3B5290"/>
+<path d="M428.26 647 L436.04 647" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="432.15" cy="647" r="3" fill="#3B5290"/>
+<path d="M428.55 655 L436.30 655" stroke="#3B5290" stroke-width="2" stroke-linecap="round"/>
+<circle cx="432.43" cy="655" r="3" fill="#3B5290"/>
+<text x="945" y="648" font-size="16" fill="#132F42" font-weight="400" text-anchor="start">−0.012 to +0.006</text>
+<path d="M36.00 678 L1124.00 678" stroke="#CDDBDF" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="710" font-size="16" fill="#486174" font-weight="400" text-anchor="start">Dots show estimates with simultaneous 95% intervals. Each row shows 1100 A, 1100 B, 0011 A and 0011 B from top to bottom.</text>
+<text x="36" y="737" font-size="16" fill="#486174" font-weight="400" text-anchor="start">Shading marks ±1 point. Original loss is one minus four. Alternative gain and division change are four minus one.</text>
+</g>
+</svg>
