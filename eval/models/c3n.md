@@ -24,7 +24,7 @@ Yes under V, the convex response. In the first two cycles after all intervention
 
 All five rules met equivalence for **each** target and for division in ticks 229–240. All five failed the two extended target minima. Only V had an established shift at the previous horizon that could fade. In V the alternative gain was **0.11–0.16 points** and the original loss was **0.12–0.15 points**. Their intervals excluded zero while fitting entirely inside the one-point band. A small residual is compatible with convergence at this resolution. The three windows cannot date the crossing or establish a permanent limit.
 
-### 4. Did the same world favor the same target twice?
+### 4. Did the same world reach the same target first in both windows?
 
 For each window take the first unanimous roster observed, including one already unanimous at the first tick. A window with no such roster contributes “neither.” Under V the probability of the alternative coming first in both windows rose by **2.11–2.53 points**. The probability of the original coming first in both fell by **1.74–2.07 points**. Both directional predictions remain unresolved for U, W, R and T. First hits in both windows were rare under these rules.
 
@@ -108,6 +108,83 @@ Percentages of world-ticks for each window, then percentages of worlds for recur
 
 <!-- End C3n results -->
 
+## Exploratory analyses of recurrence
+
+We selected these questions after seeing the C3n results. They leave all 65 registered decisions unchanged. Tables below use convex response V on the connected routes. A denotes the alternative target and O the original. E covers ticks 36–47 and L covers 109–120. Each fraction below specifies its own denominator. The registered simultaneous intervals cover only the original contrasts.
+
+[All arms and denominators](../c3n/recurrence.csv) · [All decompositions](../c3n/decomposition.csv) · [Continuity replay](../c3n/episodes.py) · [Analysis](../c3n/followups.py)
+
+<!-- C3n followups -->
+
+### 1. Establishment and later agreement
+
+Let p be the probability of a target coming first in E and q the fraction of those worlds in which it also comes first in L. Recurrence equals p × q. We split its change into the change in p times average q and the change in q times average p, weighting the two schedules equally. Both terms use four minus one, even for the original target. They sum before rounding.
+
+| Route | Voter | Target | Early first, one → four | Late given early, one → four | Establishment (pp) | Conditional (pp) | Joint change (pp) |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 1100 | A | A | 2.90% → 13.54% | 24.73% → 23.97% | +2.589 | −0.062 | +2.527 |
+| 1100 | B | A | 2.73% → 12.36% | 24.73% → 24.38% | +2.364 | −0.026 | +2.338 |
+| 1100 | A | O | 11.39% → 2.80% | 24.22% → 24.76% | −2.103 | +0.038 | −2.065 |
+| 1100 | B | O | 11.42% → 2.95% | 24.55% → 25.38% | −2.114 | +0.059 | −2.054 |
+| 0011 | A | A | 2.86% → 12.85% | 23.28% → 22.58% | +2.291 | −0.055 | +2.236 |
+| 0011 | B | A | 2.77% → 12.25% | 23.34% → 22.55% | +2.174 | −0.059 | +2.114 |
+| 0011 | A | O | 10.33% → 2.70% | 23.17% → 24.15% | −1.804 | +0.064 | −1.740 |
+| 0011 | B | O | 10.65% → 2.91% | 23.13% → 23.95% | −1.821 | +0.056 | −1.765 |
+
+In each comparison the early term accounts for more than the net change. The conditional term offsets part of it. Repeating a reversal puts many more worlds in the set where the alternative comes first early. Comparing those selected sets cannot isolate a causal effect on later agreement.
+
+### 2. How often did the first target change?
+
+Within each early target, the next three columns divide all early hits according to the first unanimous roster in L. A switch means the other target came first in L. The path between the windows may have switched several times.
+
+| Route | Arm | Early target | Early hits | Same | Other | Neither |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| 1100 | PAR | A | 35,487 | 23.97% | 6.92% | 69.11% |
+| 1100 | LAR | A | 7,615 | 24.73% | 6.62% | 68.65% |
+| 1100 | PBR | A | 32,395 | 24.38% | 6.78% | 68.83% |
+| 1100 | LBR | A | 7,153 | 24.73% | 6.51% | 68.75% |
+| 1100 | PAR | O | 7,352 | 24.76% | 6.49% | 68.76% |
+| 1100 | LAR | O | 29,871 | 24.22% | 6.38% | 69.40% |
+| 1100 | PBR | O | 7,728 | 25.38% | 6.19% | 68.44% |
+| 1100 | LBR | O | 29,925 | 24.55% | 6.65% | 68.80% |
+| 0011 | PAR | A | 33,691 | 22.58% | 6.40% | 71.02% |
+| 0011 | LAR | A | 7,493 | 23.28% | 6.39% | 70.33% |
+| 0011 | PBR | A | 32,102 | 22.55% | 6.61% | 70.83% |
+| 0011 | LBR | A | 7,270 | 23.34% | 6.08% | 70.58% |
+| 0011 | PAR | O | 7,085 | 24.15% | 5.72% | 70.13% |
+| 0011 | LAR | O | 27,069 | 23.17% | 6.22% | 70.61% |
+| 0011 | PBR | O | 7,634 | 23.95% | 5.80% | 70.25% |
+| 0011 | LBR | O | 27,913 | 23.13% | 6.42% | 70.46% |
+
+For either early target the same target came first more often than the other target. In most worlds with an early hit neither target reached unanimity in L. Dropping those worlds would inflate both conditional rates.
+
+### 3. Did agreement last continuously?
+
+We replayed all ballots and checked their hashes and both first labels against the archived joint counts. For a repeated first target we counted every roster from its first E hit through tick 109, the first tick of L. If all showed that target, the run continued into L. Otherwise unanimity had to break and return by the first L hit. A return could have occurred before L began.
+
+| Route | Arm | Target | First in both | Unbroken | Renewed | Renewed share |
+| --- | --- | --- | ---: | ---: | ---: | ---: |
+| 1100 | PAR | A | 8,507 | 21 | 8,486 | 99.75% |
+| 1100 | LAR | A | 1,883 | 8 | 1,875 | 99.58% |
+| 1100 | PBR | A | 7,898 | 21 | 7,877 | 99.73% |
+| 1100 | LBR | A | 1,769 | 12 | 1,757 | 99.32% |
+| 1100 | PAR | O | 1,820 | 5 | 1,815 | 99.73% |
+| 1100 | LAR | O | 7,234 | 22 | 7,212 | 99.70% |
+| 1100 | PBR | O | 1,961 | 8 | 1,953 | 99.59% |
+| 1100 | LBR | O | 7,346 | 25 | 7,321 | 99.66% |
+| 0011 | PAR | A | 7,606 | 16 | 7,590 | 99.79% |
+| 0011 | LAR | A | 1,744 | 6 | 1,738 | 99.66% |
+| 0011 | PBR | A | 7,240 | 15 | 7,225 | 99.79% |
+| 0011 | LBR | A | 1,697 | 5 | 1,692 | 99.71% |
+| 0011 | PAR | O | 1,711 | 4 | 1,707 | 99.77% |
+| 0011 | LAR | O | 6,273 | 15 | 6,258 | 99.76% |
+| 0011 | PBR | O | 1,828 | 6 | 1,822 | 99.67% |
+| 0011 | LBR | O | 6,455 | 16 | 6,439 | 99.75% |
+
+Across these cells **99.32–99.79%** of repeated first targets followed at least one break. A break includes a single blank. It need not involve unanimous support for the other target.
+
+<!-- End C3n followups -->
+
 ## Verification and limits
 
 We drew 262,144 independent paired worlds in each comparison. Arms, routes, rules and outcomes share inputs as registered. The 60 cells contain 15,728,640 histories and 7,549,747,200 post-zero ballot slots including overrides. The paired world remains the unit of analysis. We used [simultaneous empirical Bernstein intervals](c3n-design.md#sampling-and-uncertainty) on the 330 distinct contrasts, including the local route. Tests of a minimum and of equivalence on the same X contrast use the same interval. Verdict counts summarize dependent tests.
@@ -123,14 +200,16 @@ This tests an intervention history in a fixed two-target model. A reversal names
 Use Python 3.12 and the [pinned dependencies](../e2/requirements.txt) from the repository root.
 
 ```bash
-python -m unittest eval.c3n.test_c3n -v
+python -m unittest eval.c3n.test_c3n eval.c3n.test_followups -v
 for rule in U W R V T
 do
   python -m eval.c3n --replay --rule "$rule"
   python -m eval.c3n.audit --rule "$rule"
+  python -m eval.c3n.episodes --rule "$rule" --check
   python -m eval.c3n.benchmark --rule "$rule" --check
 done
 python -m eval.c3n.report --check
+python -m eval.c3n.followups --check
 ```
 
-Each [family archive](../c3n/) stores JSON totals and SHA-256 hashes of the actual signed ballot bytes in world order from tick zero through 240, CSV counts of the three roster states per tick, compressed per-world observations and numerical predictions. Decompress the binary as unsigned bytes. Read 262,144 rows of four intermediate dates in voter order. Then read routes 0000, 1100 and 0011 with arms PAR, LAR, PBR, LBR per route. Each cell contains 262,144 rows of eleven bytes. The first nine are tick counts EA, EO, ED, LA, LO, LD, XA, XO, XD. The last two label the first target in E and L, with 0 for alternative, 1 for original and 2 for neither. Replay compares the decompressed bytes. To regenerate, use `--write` in place of `--replay` and omit `--check` from the numerical and report commands.
+Each [family archive](../c3n/) stores JSON totals and SHA-256 hashes of the actual signed ballot bytes in world order from tick zero through 240, CSV counts of the three roster states per tick, compressed per-world observations and numerical predictions. Decompress the binary as unsigned bytes. Read 262,144 rows of four intermediate dates in voter order. Then read routes 0000, 1100 and 0011 with arms PAR, LAR, PBR, LBR per route. Each cell contains 262,144 rows of eleven bytes. The first nine are tick counts EA, EO, ED, LA, LO, LD, XA, XO, XD. The last two label the first target in E and L, with 0 for alternative, 1 for original and 2 for neither. Replay compares the decompressed bytes. To regenerate, use `--write` in place of `--replay` and omit `--check` from the numerical, episode, report and follow-up commands.

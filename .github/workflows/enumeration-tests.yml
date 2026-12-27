@@ -504,8 +504,10 @@ jobs:
       - run: python -m pip install -r eval/e2/requirements.txt
       - if: matrix.rule == 'U'
         run: |
-          python -m unittest eval.c3n.test_c3n -v
+          python -m unittest eval.c3n.test_c3n eval.c3n.test_followups -v
           python -m eval.c3n.report --check
+          python -m eval.c3n.followups --check
       - run: python -m eval.c3n --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3n.audit --rule ${{ matrix.rule }}
+      - run: python -m eval.c3n.episodes --rule ${{ matrix.rule }} --check
       - run: python -m eval.c3n.benchmark --rule ${{ matrix.rule }} --check
