@@ -140,6 +140,34 @@ On the fixed schedules, earlier transmission saved an estimated 15.50 updates on
 
 At a unanimous state, all four visible positions must already agree because each person is represented only by their current position. Conditional on the same response rule, unanimous side and latent sign, the chance of holding for twelve more turns is p¹² under every schedule. Here p averages the one-step probability of confirming that side over a fresh signal. This is an analytic control checked numerically. Observed sustained rates can differ because groups reach unanimity at different times, with different targets and different opportunities for recovery.
 
+## Three exploratory analyses after review
+
+These [follow-ups](../c3f/followups.json) use the fixed F0, F2, D0 and D2 paths. The registered decisions above stay fixed.
+
+**How much does a small average hide?** Moving from zero to two shared positions changed whether the group ever reached unanimity in 15,711 of 163,840 primary comparisons (9.59%). A gain is a miss that became a hit using the same draws. The split opening also had 9.59% discordance (7,882 gains and 7,834 losses).
+
+| Primary timing | Paired comparisons | Gains | Losses | Changed | Net points |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Fast | 81,920 | 3,184 | 3,682 | 8.38% | −0.608 |
+| Delayed | 81,920 | 4,677 | 4,168 | 10.80% | +0.621 |
+| Both | 163,840 | 7,861 | 7,850 | 9.59% | +0.007 |
+
+Each index contributes five rules at two delays. The ten comparisons share randomness. The switch rate depends on the pairing and describes simulated group paths. It cannot estimate the share of people affected by overlap.
+
+**Which rules carry the speed effect?** In the primary opening, linear and convex responses supply 88.59% of the equal-weight difference. Removing V and reweighting the remaining four equally gives 4.53 points, below the five-point benchmark. The split values are 89.07% and 4.64 points. Changing the mix changes the question L154 answers.
+
+| Earlier display gain in points | U | W | R | V | T |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Primary | 0.39 | 2.90 | 13.28 | 24.34 | 1.56 |
+| Split | 0.36 | 2.76 | 13.90 | 24.12 | 1.54 |
+
+**When does the gap emerge?** The difference in cumulative first hits grows after the first circuit and changes little from 180 to 240. The archive says nothing about convergence beyond update 240.
+
+| Earlier display gain in points by update | 12 | 60 | 120 | 180 | 240 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Primary | 0.12 | 5.14 | 7.94 | 8.58 | 8.49 |
+| Split | 0.14 | 5.27 | 8.04 | 8.62 | 8.54 |
+
 ## Interpretation and limits
 
 The result favors earlier visibility on the tested schedules. It does not identify a single causal step. Delaying all four appearances moves both first exposure and reinforcement. A useful next experiment for [#66](https://github.com/weklund/mimetic-lab/issues/66) would move the first appearance alone and then move the repeat appearances alone while tracking the resulting overlap and spacing.
@@ -155,6 +183,7 @@ python -m unittest eval.c3f.test_c3f -v
 python -m eval.c3f --replay
 python -m eval.c3f.audit
 python -m eval.c3f.illustrate --check
+python -m eval.c3f.followups --check
 ```
 
 [Primary archive](../c3f/primary.bin.gz) · [Split archive](../c3f/split.bin.gz) · [Trajectories](../c3f/trajectories.csv) · [Counts, hashes and decisions](../c3f/results.json)

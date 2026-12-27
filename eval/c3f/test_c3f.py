@@ -159,3 +159,23 @@ class IndependentRecount(TestCase):
         parts.pop(0)
         with self.assertRaises(ValueError):
             audit_score(result)
+
+
+class Followups(TestCase):
+    def test_transient_and_miss(self):
+        from .followups import passage
+        votes = np.zeros((2, 240), dtype=np.int8)
+        votes[0, :12] = -1
+        np.testing.assert_array_equal(passage(np.zeros((2, 12)), votes), [12, 241])
+
+    def test_cancellation_and_family_weights(self):
+        from .followups import summarize
+        first = {p: np.full((5, 2), 241) for p in ("F0", "F2", "D0", "D2")}
+        first["F0"][3, 0] = 60
+        first["F2"][3, 1] = 120
+        result = summarize(first)
+        pool = result["overlap"]["pooled"]
+        self.assertEqual((pool["net_pp"], pool["changed_pct"]), (0, 10))
+        self.assertEqual(result["without_V_pp"], 0)
+        self.assertEqual(result["RV_share_pct"], 100)
+        self.assertEqual(list(result["speed_pp"].values()), [0, 5, 10, 10, 10])

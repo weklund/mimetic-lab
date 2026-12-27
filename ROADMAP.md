@@ -49,7 +49,7 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [design](eval/models/c3f-design.md) varies the delay before people see a vote and the number of positions shared across adjacent turns. Two schedule constructions check how much the result depends on the placement of repeat appearances.
 
-[Results](eval/models/c3f.md) show a larger effect of earlier exposure than of adjacent overlap on the fixed schedules. The advantage held after a divided opening. Both overlap comparisons ruled out a five-point increase. Delaying the newest window left a 4.67-point difference from random selection. Its equivalence to random selection remains open.
+[Results](eval/models/c3f.md) show a larger effect of earlier exposure than of adjacent overlap on the fixed schedules. The advantage held after a divided opening. Both overlap comparisons ruled out a five-point increase. Delaying the newest window left a 4.67-point difference from random selection. Its equivalence to random selection remains open. [Exploratory checks](eval/models/c3f.md#three-exploratory-analyses-after-review) found offsetting changes in 9.59% of primary pairs. Linear and convex rules supplied 88.59% of the speed gain, which largely developed by update 180.
 
 The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether seeing a new vote immediately or seeing it repeated sooner drives the timing effect. C3f shifted all four appearances together.
 

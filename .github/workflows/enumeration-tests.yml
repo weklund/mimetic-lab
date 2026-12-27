@@ -323,3 +323,4 @@ jobs:
       - run: python -m eval.c3f --replay
       - run: python -m eval.c3f.audit
       - run: python -m eval.c3f.illustrate --check
+      - run: python -m eval.c3f.followups --check
