@@ -49,6 +49,10 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [design](eval/models/c3i-design.md) assigns one voter per group to update simultaneously. Vary which group supplies each of four posts while keeping their ages fixed. Compare disconnected and connected routes, and track both collective agreement and opposition.
 
+[Results](eval/models/c3i.md) show a convex gain of 12.29 points in primary and 12.77 in split when two-cross routes connected all twelve voters instead of forming two disconnected sets. Under linear response, contact reduced opposition by more than seven points while raising unanimity by less than two in the matched comparison. Eleven predictions reproduced and nineteen were refuted.
+
+The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is how far these results depend on the two groups sharing a latent signal direction. Compare shared, independent and opposing private evidence at the same exposure ages and routes. Track agreement, opposition and persistence separately.
+
 **[C3h, The Spacing of Influence](https://github.com/weklund/mimetic-lab/milestone/26)**
 
 The [design](eval/models/c3h-design.md) compares all 60 pairs with matching first and last displays, mean age and adjacent overlap. Each of five responses faces separate tests of average effects, individual schedule differences and paired switches under two openings.
@@ -57,7 +61,7 @@ The [design](eval/models/c3h-design.md) compares all 60 pairs with matching firs
 
 [Three exploratory checks](eval/models/c3h.md#three-exploratory-analyses-after-review) locate the largest gap in one comparison, trace paired gains to histories with opposing halves and quantify how rare outcomes affect equivalence.
 
-The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) is whether allowing votes to cross between otherwise disconnected groups changes unanimity when display times stay fixed. Distinguish agreement within each group, opposition between groups and agreement across the entire roster. The C3h exception changes timing and connections together.
+The C3h exception changes timing and connections together. C3i varies contacts at fixed ages with paired updates.
 
 **[C3g, First Exposure versus Repeated Reinforcement](https://github.com/weklund/mimetic-lab/milestone/25)**
 
@@ -166,7 +170,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3f-transmission | Do early appearances or repeated positions explain the advantage of recent votes? | Test L153 through L165 across five responses. | Verify delay, overlap and exposure counts. Preserve misses and both schedule designs. | [Registration](eval/models/c3f-design.md) after [PR #81](https://github.com/weklund/mimetic-lab/pull/81). [Results](eval/models/c3f.md) reproduce six claims, refute L155 and L161, and leave L158 to L160 and L164 to L165 open. |
 | C3g-reinforcement | Does a new vote matter most on first display or through later displays? | Test L166 through L190 separately by response family. | Audit all three grids, both openings, paired decisions and complete paths. | [Registration](eval/models/c3g-design.md) after [PR #82](https://github.com/weklund/mimetic-lab/pull/82). [Results](eval/models/c3g.md) reproduce 14, refute six and leave L168, L169, L178, L183 and L189 open. |
 | C3h-spacing | Do gaps between displays matter under each response rule? | Test L191 through L215 on all 60 matched pairs. | Check every cell and both openings, the residue sensitivity, the switch rates and the 1,240 intervals. | [Registration](eval/models/c3h-design.md) after [PR #83](https://github.com/weklund/mimetic-lab/pull/83). [Results](eval/models/c3h.md) reproduce 20, refute L204 and leave L203, L208, L209 and L212 open. |
-| C3i-connectivity | What changes when votes can cross between groups at fixed display times? | Test L216 through L245 across all sixteen routes. | Verify both graphs and outcomes, three openings, the C3h clock comparison and all 330 intervals. | [Registration](eval/models/c3i-design.md) after [PR #84](https://github.com/weklund/mimetic-lab/pull/84). |
+| C3i-connectivity | What changes when votes can cross between groups at fixed display times? | Test L216 through L245 across all sixteen routes. | Verify both graphs and outcomes, three openings, the C3h clock comparison and all 330 intervals. | [Registration](eval/models/c3i-design.md) after [PR #84](https://github.com/weklund/mimetic-lab/pull/84). [Results](eval/models/c3i.md) reproduce eleven and refute nineteen predictions. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L245 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -194,6 +198,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.27 records C3i results on cross-group information at fixed ages.
 
 - 2026-12-26 v0.27 registers C3i after the C3h disconnected schedule finding.
 

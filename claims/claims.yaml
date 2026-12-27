@@ -9548,6 +9548,7 @@ claims:
       one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/U.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9568,7 +9569,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "One in percentage points with simultaneous intervals. Primary 0.049 [-2.358, 2.455]. Split 0.080 [-2.326, 2.487]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L217
     title: One cross-group source under diminishing response W
@@ -9580,6 +9582,7 @@ claims:
       one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/W.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9600,7 +9603,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "One in percentage points with simultaneous intervals. Primary 0.428 [-1.978, 2.834]. Split 0.368 [-2.038, 2.775]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L218
     title: One cross-group source under linear response R
@@ -9612,6 +9616,7 @@ claims:
       one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/R.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9632,7 +9637,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "One in percentage points with simultaneous intervals. Primary 1.759 [-0.648, 4.165]. Split 1.849 [-0.558, 4.255]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L219
     title: One cross-group source under convex response V
@@ -9644,6 +9650,7 @@ claims:
       one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/V.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9664,7 +9671,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "One in percentage points with simultaneous intervals. Primary 12.401 [9.994, 14.807]. Split 12.684 [10.277, 15.090]."
+    status: reproduced
 
   - id: L220
     title: One cross-group source under threshold response T
@@ -9676,6 +9684,7 @@ claims:
       one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/T.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9696,7 +9705,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "One in percentage points with simultaneous intervals. Primary 0.135 [-2.271, 2.541]. Split 0.145 [-2.261, 2.551]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L221
     title: Two sources with matched overlap under sign response U
@@ -9708,6 +9718,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/U.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9728,7 +9739,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Primary 0.044 [-2.362, 2.451]. Split 0.049 [-2.358, 2.455]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L222
     title: Two sources with matched overlap under diminishing response W
@@ -9740,6 +9752,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/W.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9760,7 +9773,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Primary 0.334 [-2.072, 2.741]. Split 0.381 [-2.025, 2.788]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L223
     title: Two sources with matched overlap under linear response R
@@ -9772,6 +9786,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/R.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9792,7 +9807,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Primary 1.808 [-0.598, 4.215]. Split 1.651 [-0.755, 4.057]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L224
     title: Two sources with matched overlap under convex response V
@@ -9804,6 +9820,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/V.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9824,7 +9841,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Primary 11.790 [9.384, 14.197]. Split 12.103 [9.697, 14.510]."
+    status: reproduced
 
   - id: L225
     title: Two sources with matched overlap under threshold response T
@@ -9836,6 +9854,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/T.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9856,7 +9875,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Primary 0.079 [-2.327, 2.486]. Split 0.090 [-2.316, 2.496]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L226
     title: Reachability at fixed cross-group count under sign response U
@@ -9868,6 +9888,7 @@ claims:
       the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/U.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9888,7 +9909,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Reach in percentage points with simultaneous intervals. Primary 0.119 [-2.287, 2.525]. Split 0.157 [-2.250, 2.563]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L227
     title: Reachability at fixed cross-group count under diminishing response W
@@ -9900,6 +9922,7 @@ claims:
       the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/W.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9920,7 +9943,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Reach in percentage points with simultaneous intervals. Primary 0.398 [-2.009, 2.804]. Split 0.330 [-2.077, 2.736]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L228
     title: Reachability at fixed cross-group count under linear response R
@@ -9932,6 +9956,7 @@ claims:
       the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/R.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9952,7 +9977,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Reach in percentage points with simultaneous intervals. Primary 2.235 [-0.172, 4.641]. Split 2.050 [-0.357, 4.456]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L229
     title: Reachability at fixed cross-group count under convex response V
@@ -9964,6 +9990,7 @@ claims:
       the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/V.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -9984,7 +10011,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Reach in percentage points with simultaneous intervals. Primary 12.291 [9.885, 14.698]. Split 12.773 [10.366, 15.179]."
+    status: reproduced
 
   - id: L230
     title: Reachability at fixed cross-group count under threshold response T
@@ -9996,6 +10024,7 @@ claims:
       the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/T.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -10016,7 +10045,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Reach in percentage points with simultaneous intervals. Primary 0.066 [-2.340, 2.473]. Split 0.239 [-2.167, 2.646]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L231
     title: Prevention of opposing consensus under sign response U
@@ -10028,6 +10058,7 @@ claims:
       the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/U.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -10048,7 +10079,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Opposition in percentage points with simultaneous intervals. Primary 0.258 [-2.149, 2.664]. Split 0.288 [-2.118, 2.695]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L232
     title: Prevention of opposing consensus under diminishing response W
@@ -10060,6 +10092,7 @@ claims:
       the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/W.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -10080,7 +10113,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Opposition in percentage points with simultaneous intervals. Primary 1.450 [-0.957, 3.856]. Split 1.476 [-0.931, 3.882]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L233
     title: Prevention of opposing consensus under linear response R
@@ -10092,6 +10126,7 @@ claims:
       the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/R.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -10112,7 +10147,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Opposition in percentage points with simultaneous intervals. Primary 7.571 [5.165, 9.978]. Split 7.831 [5.424, 10.237]."
+    status: reproduced
 
   - id: L234
     title: Prevention of opposing consensus under convex response V
@@ -10124,6 +10160,7 @@ claims:
       the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/V.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -10144,7 +10181,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Opposition in percentage points with simultaneous intervals. Primary 50.385 [47.978, 52.791]. Split 52.919 [50.513, 55.325]."
+    status: reproduced
 
   - id: L235
     title: Prevention of opposing consensus under threshold response T
@@ -10156,6 +10194,7 @@ claims:
       the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/T.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
@@ -10176,7 +10215,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Opposition in percentage points with simultaneous intervals. Primary 0.725 [-1.682, 3.131]. Split 0.879 [-1.528, 3.285]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L236
     title: Agreement after an opposed start under sign response U
@@ -10188,6 +10228,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/U.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
@@ -10208,7 +10249,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Opposed 0.044 [-2.362, 2.451]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L237
     title: Agreement after an opposed start under diminishing response W
@@ -10220,6 +10262,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/W.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
@@ -10240,7 +10283,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Opposed 0.383 [-2.023, 2.789]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L238
     title: Agreement after an opposed start under linear response R
@@ -10252,6 +10296,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/R.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
@@ -10272,7 +10317,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Opposed 1.729 [-0.678, 4.135]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L239
     title: Agreement after an opposed start under convex response V
@@ -10284,6 +10330,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/V.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
@@ -10304,7 +10351,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Opposed 21.646 [19.240, 24.053]."
+    status: reproduced
 
   - id: L240
     title: Agreement after an opposed start under threshold response T
@@ -10316,6 +10364,7 @@ claims:
       the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/T.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
@@ -10336,7 +10385,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Matched in percentage points with simultaneous intervals. Opposed -0.014 [-2.420, 2.393]. The five-point minimum fails. Smaller effects remain possible."
+    status: refuted
 
   - id: L241
     title: Four versus one cross-group source under sign response U
@@ -10348,6 +10398,7 @@ claims:
       the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/U.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
@@ -10368,7 +10419,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Extra in percentage points with simultaneous intervals. Primary -0.018 [-2.425, 2.388]. Split 0.051 [-2.355, 2.458]. Both intervals lie inside the equivalence band."
+    status: reproduced
 
   - id: L242
     title: Four versus one cross-group source under diminishing response W
@@ -10380,6 +10432,7 @@ claims:
       the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/W.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
@@ -10400,7 +10453,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Extra in percentage points with simultaneous intervals. Primary 0.155 [-2.252, 2.561]. Split 0.257 [-2.149, 2.664]. Both intervals lie inside the equivalence band."
+    status: reproduced
 
   - id: L243
     title: Four versus one cross-group source under linear response R
@@ -10412,6 +10466,7 @@ claims:
       the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/R.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
@@ -10432,7 +10487,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Extra in percentage points with simultaneous intervals. Primary 0.942 [-1.464, 3.349]. Split 0.437 [-1.969, 2.844]. Both intervals lie inside the equivalence band."
+    status: reproduced
 
   - id: L244
     title: Four versus one cross-group source under convex response V
@@ -10444,6 +10500,7 @@ claims:
       the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/V.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
@@ -10464,7 +10521,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Extra in percentage points with simultaneous intervals. Primary 0.124 [-2.283, 2.530]. Split 0.390 [-2.017, 2.796]. Both intervals lie inside the equivalence band."
+    status: reproduced
 
   - id: L245
     title: Four versus one cross-group source under threshold response T
@@ -10476,6 +10534,7 @@ claims:
       the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
     source:
       - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+      - "Results in eval/models/c3i.md and eval/c3i/T.json. Independent reconstruction in eval/c3i/audit.py."
     assumptions:
       - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
       - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
@@ -10496,7 +10555,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
-    status: stated
+      - "Extra in percentage points with simultaneous intervals. Primary -0.001 [-2.407, 2.406]. Split 0.029 [-2.377, 2.435]. Both intervals lie inside the equivalence band."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -10615,3 +10675,4 @@ changelog:
   - "2026-12-26 v0.2.35 registers C3h and L191 through L215 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.35 reports C3h. Twenty reproduced. L204 refuted. L203, L208, L209 and L212 remain stated. All earlier records unchanged."
   - "2026-12-26 v0.2.36 registers C3i and L216 through L245 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.36 reports C3i. L219, L224, L229, L233, L234, L239 and L241 through L245 reproduced. The other nineteen minimum predictions were refuted. All earlier records unchanged."

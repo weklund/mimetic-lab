@@ -120,6 +120,8 @@ E1. Docking with Black. SEED on (stages 1 to 3 off), H3 with Black's `gamma` gri
 
 [R1. Robustness and Replication](r1.md) tests five earlier findings on fresh starts with a second implementation. The [registration](r1-design.md) separates the six primary comparisons from changes to the graph, population size, vote publication, resistance, copying, hostility, decay and endpoint definitions. L82, L83, L84 and L86 reproduced. L85 stays open.
 
+[C3i. The Divided Crowd](c3i.md) uses two synchronized groups of six, each updating one voter per tick. The [registration](c3i-design.md) fixes post ages and varies the supplying groups. With two cross-group sources and the same consecutive overlap, the connected routes outperformed the disconnected route by over twelve points for convex response in both main openings. The other rules fell short of five.
+
 [C3h. The Spacing of Influence](c3h.md) holds first and last exposure, mean age and adjacent overlap fixed. Across the [registered](c3h-design.md) census, all five average effects fell inside the five-point band. A single pair that changes whether voters see across the even and odd positions refuted the uniform convex bound L204 under both openings.
 
 [C3g. First Exposure versus Repeated Reinforcement](c3g.md) varies the timing of the debut and three later displays to different people. The [registration](c3g-design.md) scores each response separately. Earlier repeats clear a five-point gain under linear and convex response. Only the convex advantage over an earlier first display clears five points on the primary grid. Matching total advancement reduces both observed gaps.
@@ -182,6 +184,8 @@ One dataset, one prediction, one result recorded whatever it is. A second test n
 E0 runs in Python with NetworkX. It uses no random draws. The enumeration tests regenerate the complete JSON counts and agent table through six vertices and check T1 and T2. The replay command in [M4b](tipping-point.md#reproduce) reconstructs per-step JSON series for any case, readable by `eval/judge/judge_common.load_series`. No judge scores them. Stochastic experiments also use NumPy and record their seeds.
 
 ## Change log
+
+- 2026-12-26 links C3i and L216 through L245 on cross-group visibility.
 
 - 2026-12-26 links C3h and L191 through L215 on spacing within matched display schedules.
 

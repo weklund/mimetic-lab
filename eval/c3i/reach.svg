@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="595" viewBox="0 0 1100 595" role="img" aria-labelledby="title desc">
+<title id="title">Who can reach voter A0?</title>
+<desc id="desc">Two cross-group sources on every panel. With 1001 only six voters are connected to A0. With 1010 all twelve are connected. The convex hit rates in the primary opening are 68.20% and 79.53% respectively.</desc>
+<rect width="1100" height="595" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="31" y="45" font-size="33" font-weight="700" fill="#142f44" text-anchor="start">Who can reach voter A0?</text>
+<text x="31" y="81" font-size="20" font-weight="400" fill="#536777" text-anchor="start">Both routes show two votes from the other group at every turn. All four display ages are fixed.</text>
+<rect x="33" y="109" width="19" height="19" rx="5" fill="#142f44" stroke="#8ba3ac"/>
+<text x="62" y="125" font-size="18" font-weight="400" fill="#536777" text-anchor="start">Recipient</text>
+<rect x="218" y="109" width="19" height="19" rx="5" fill="#036979" stroke="#8ba3ac"/>
+<text x="247" y="125" font-size="18" font-weight="400" fill="#536777" text-anchor="start">Direct source</text>
+<rect x="452" y="109" width="19" height="19" rx="5" fill="#c6ece8" stroke="#8ba3ac"/>
+<text x="481" y="125" font-size="18" font-weight="400" fill="#536777" text-anchor="start">Indirect source</text>
+<rect x="699" y="109" width="19" height="19" rx="5" fill="white" stroke="#8ba3ac"/>
+<text x="728" y="125" font-size="18" font-weight="400" fill="#536777" text-anchor="start">No path to A0</text>
+<rect x="30" y="151" width="510" height="332" rx="14" fill="#f3f7f8"/>
+<text x="285" y="190" font-size="22" font-weight="700" fill="#142f44" text-anchor="middle">1001   ·   Two components of six</text>
+<circle cx="85" cy="245" r="26" fill="#142f44" />
+<text x="85" y="251" font-size="18" font-weight="700" fill="white" text-anchor="middle">A0</text>
+<circle cx="165" cy="245" r="26" fill="white" stroke="#95aab4" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="165" y="251" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">A1</text>
+<circle cx="245" cy="245" r="26" fill="#036979" />
+<text x="245" y="251" font-size="18" font-weight="700" fill="white" text-anchor="middle">A2</text>
+<circle cx="325" cy="245" r="26" fill="white" stroke="#95aab4" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="325" y="251" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">A3</text>
+<circle cx="405" cy="245" r="26" fill="#036979" />
+<text x="405" y="251" font-size="18" font-weight="700" fill="white" text-anchor="middle">A4</text>
+<circle cx="485" cy="245" r="26" fill="white" stroke="#95aab4" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="485" y="251" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">A5</text>
+<circle cx="85" cy="320" r="26" fill="white" stroke="#95aab4" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="85" y="326" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">B0</text>
+<circle cx="165" cy="320" r="26" fill="#036979" />
+<text x="165" y="326" font-size="18" font-weight="700" fill="white" text-anchor="middle">B1</text>
+<circle cx="245" cy="320" r="26" fill="white" stroke="#95aab4" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="245" y="326" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">B2</text>
+<circle cx="325" cy="320" r="26" fill="#c6ece8" />
+<text x="325" y="326" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">B3</text>
+<circle cx="405" cy="320" r="26" fill="white" stroke="#95aab4" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="405" y="326" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">B4</text>
+<circle cx="485" cy="320" r="26" fill="#036979" />
+<text x="485" y="326" font-size="18" font-weight="700" fill="white" text-anchor="middle">B5</text>
+<text x="285" y="379" font-size="18" font-weight="400" fill="#536777" text-anchor="middle">Other group at ages 1 and 5</text>
+<text x="285" y="436" font-size="35" font-weight="700" fill="#036979" text-anchor="middle">68.20%</text>
+<text x="285" y="464" font-size="17" font-weight="400" fill="#536777" text-anchor="middle">reached unanimity</text>
+<rect x="560" y="151" width="510" height="332" rx="14" fill="#f3f7f8"/>
+<text x="815" y="190" font-size="22" font-weight="700" fill="#142f44" text-anchor="middle">1010   ·   One connected group</text>
+<circle cx="615" cy="245" r="26" fill="#142f44" />
+<text x="615" y="251" font-size="18" font-weight="700" fill="white" text-anchor="middle">A0</text>
+<circle cx="695" cy="245" r="26" fill="#036979" />
+<text x="695" y="251" font-size="18" font-weight="700" fill="white" text-anchor="middle">A1</text>
+<circle cx="775" cy="245" r="26" fill="#c6ece8" />
+<text x="775" y="251" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">A2</text>
+<circle cx="855" cy="245" r="26" fill="#c6ece8" />
+<text x="855" y="251" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">A3</text>
+<circle cx="935" cy="245" r="26" fill="#036979" />
+<text x="935" y="251" font-size="18" font-weight="700" fill="white" text-anchor="middle">A4</text>
+<circle cx="1015" cy="245" r="26" fill="#c6ece8" />
+<text x="1015" y="251" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">A5</text>
+<circle cx="615" cy="320" r="26" fill="#c6ece8" />
+<text x="615" y="326" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">B0</text>
+<circle cx="695" cy="320" r="26" fill="#c6ece8" />
+<text x="695" y="326" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">B1</text>
+<circle cx="775" cy="320" r="26" fill="#036979" />
+<text x="775" y="326" font-size="18" font-weight="700" fill="white" text-anchor="middle">B2</text>
+<circle cx="855" cy="320" r="26" fill="#c6ece8" />
+<text x="855" y="326" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">B3</text>
+<circle cx="935" cy="320" r="26" fill="#c6ece8" />
+<text x="935" y="326" font-size="18" font-weight="700" fill="#142f44" text-anchor="middle">B4</text>
+<circle cx="1015" cy="320" r="26" fill="#036979" />
+<text x="1015" y="326" font-size="18" font-weight="700" fill="white" text-anchor="middle">B5</text>
+<text x="815" y="379" font-size="18" font-weight="400" fill="#536777" text-anchor="middle">Other group at ages 1 and 4</text>
+<text x="815" y="436" font-size="35" font-weight="700" fill="#036979" text-anchor="middle">79.53%</text>
+<text x="815" y="464" font-size="17" font-weight="400" fill="#536777" text-anchor="middle">reached unanimity</text>
+<text x="31" y="524" font-size="18" font-weight="700" fill="#142f44" text-anchor="start">Convex response   ·   Primary opening   ·   32,768 worlds per route   ·   120 paired updates</text>
+<text x="31" y="560" font-size="18" font-weight="400" fill="#536777" text-anchor="start">Colors show possible paths over successive turns. The registered comparison averages three</text>
+<text x="31" y="584" font-size="18" font-weight="400" fill="#536777" text-anchor="start">connected routes. Route 1010 is one of them.</text>
+</g>
+</svg>

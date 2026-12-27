@@ -149,6 +149,8 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 [C3h](../eval/models/c3h.md) tests the spacing of displays under five stochastic rules. The parity separation in one schedule follows from the even ages and twelve cyclic positions. The reported effects on unanimity are simulation estimates. The scope of L130 is unchanged.
 
+[C3i](../eval/models/c3i.md) tests two groups updating simultaneously. The graph census, clock check and route relabelings are executable controls. The results on agreement and opposition remain simulation estimates. They do not extend L130.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).

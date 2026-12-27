@@ -27,6 +27,7 @@ on:
       - 'eval/c3f/**'
       - 'eval/c3g/**'
       - 'eval/c3h/**'
+      - 'eval/c3i/**'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -63,6 +64,7 @@ on:
       - 'eval/c3f/**'
       - 'eval/c3g/**'
       - 'eval/c3h/**'
+      - 'eval/c3i/**'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -366,3 +368,25 @@ jobs:
           python -m eval.c3h.illustrate --check
       - run: python -m eval.c3h --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3h.audit --rule ${{ matrix.rule }}
+
+  c3i:
+    name: C3i connectivity, fixed timing and independent reconstruction (${{ matrix.rule }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        rule: ['U', 'W', 'R', 'V', 'T']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - if: matrix.rule == 'U'
+        run: |
+          python -m eval.c3i.routes
+          python -m unittest eval.c3i.test_c3i -v
+          python -m eval.c3i.control
+          python -m eval.c3i.illustrate --check
+      - run: python -m eval.c3i --replay --rule ${{ matrix.rule }}
+      - run: python -m eval.c3i.audit --rule ${{ matrix.rule }}
