@@ -43,12 +43,14 @@ class RecoveryTests(unittest.TestCase):
             a = np.zeros((m+1, 256), dtype=bool)
             b = np.broadcast_to(idx < m, a.shape)
             c = idx < np.arange(m+1)[:, None]
-            expected = [decision(m, j) for j in range(m+1)]
-            for tie in (False, True):
-                actual = classify(a, b, c, np.full(m+1, tie))
-                forced = sum(x == 2 or (tie and x == 1) for x, _ in expected)
-                calls = [sum(y == k for _, y in expected) for k in range(3)]
-                self.assertEqual(actual.tolist(), [forced, *calls])
+            # Check one composition per call. Batch totals can hide swapped decisions.
+            for j in range(m+1):
+                forced, selective = decision(m, j)
+                for tie in (False, True):
+                    actual = classify(a[j:j+1], b[j:j+1], c[j:j+1], np.array([tie]))
+                    expected = [forced == 2 or (tie and forced == 1),
+                                selective == 0, selective == 1, selective == 2]
+                    self.assertEqual(actual.tolist(), expected, (m, j, tie))
 
     def test_tallies(self):
         for k in range(4):
