@@ -151,6 +151,12 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 [C3i](../eval/models/c3i.md) tests two groups updating simultaneously. The graph census, clock check and route relabelings are executable controls. The results on agreement and opposition remain simulation estimates. They do not extend L130.
 
+## C3l · The first break
+
+[L321](SackTheorem/FirstBreak.lean) enumerates two independent three-way ballots with fixed laws at each tick of an unbroken spell. Only a pair of votes to keep the target continues the experiment. If retention probabilities are p and q, `survival` gives (pq)ⁿ through n ticks, including pq = 1. `first_break`, `first_types` and `partition` identify the time, side and reversal masses. `total_mass` accounts for spells still running. For any finite deadline with positive conditioning mass, `departure_share` and `reversal_share` cancel a common time factor. These shares are among solo departures and solo reversals respectively.
+
+All 14 [axiom guards](SackTheorem/FirstBreakAxiomAudit.lean) pin the same three standard axioms as L130. [C3l](../eval/models/c3l-design.md) uses the law to weight eight possible breaks. Calibration, the simulation and the dynamics following a break are outside the proof.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
@@ -174,6 +180,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/TippingPoint.lean` and `SackTheorem/TippingPointAxiomAudit.lean` contain L6 and its axiom guards
 - `SackTheorem/FirstStone.lean` and `SackTheorem/FirstStoneAxiomAudit.lean` contain L8 and L9 and their axiom guards
 - `SackTheorem/UpdateOrder.lean` and `SackTheorem/UpdateOrderAxiomAudit.lean` contain L10 to L12, their axiom guards and executable checks
+- `SackTheorem/FirstBreak.lean` and `SackTheorem/FirstBreakAxiomAudit.lean` contain L321 and its axiom guards
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
 ## License
