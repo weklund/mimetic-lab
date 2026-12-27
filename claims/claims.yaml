@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.37 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.38 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -281,6 +281,14 @@ milestones:
       Compare shared, independent and opposing latent directions at fixed routings.
       Publish the full design, event archives, bounds, mixture and control checks,
       ballot reconstruction, replay and all fifty decisions including unresolved cases.
+  C3k-fragility:
+    target: L304
+    needs: [L296, L297, L298, L299, L300, L301, L302, L303, L304, L305, L306, L307, L308, L309, L310, L311, L312, L313, L314, L315, L316, L317, L318, L319, L320]
+    next: [G4]
+    done_when: >
+      Track first agreement, who breaks it, first return and target identity.
+      Publish fixed follow-up windows, all conditional denominators, event archives,
+      100 simultaneous intervals, 25 decisions and independent model checks.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -12266,6 +12274,906 @@ claims:
       - "C3j Interaction in points. Primary -0.06 [-4.93, 4.80]. Split -0.13 [-4.99, 4.74]. Simultaneous 95% intervals."
     status: refuted
 
+  - id: L296
+    title: First spell survival under sign U
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with sign U response and opposing evidence, at least 50% of first hits remain unanimous for six further ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/U.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Only the first spell is followed. A later spell cannot repair a break."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Survival. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 0/120 0.00 [0.00, 6.68]. 0011 0/98 0.00 [0.00, 8.12]."
+      - "Split 1100 0/101 0.00 [0.00, 7.88]. 0011 0/92 0.00 [0.00, 8.62]."
+    status: refuted
+
+  - id: L297
+    title: First spell survival under diminishing W
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with diminishing W response and opposing evidence, at least 50% of first hits remain unanimous for six further ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/W.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Only the first spell is followed. A later spell cannot repair a break."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Survival. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 0/633 0.00 [0.00, 1.30]. 0011 0/584 0.00 [0.00, 1.41]."
+      - "Split 1100 0/631 0.00 [0.00, 1.31]. 0011 3/627 0.48 [0.02, 2.34]."
+    status: refuted
+
+  - id: L298
+    title: First spell survival under linear R
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with linear R response and opposing evidence, at least 50% of first hits remain unanimous for six further ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/R.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Only the first spell is followed. A later spell cannot repair a break."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Survival. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 70/3195 2.19 [1.40, 3.24]. 0011 66/3131 2.11 [1.33, 3.15]."
+      - "Split 1100 66/3184 2.07 [1.30, 3.10]. 0011 56/2972 1.88 [1.13, 2.91]."
+    status: refuted
+
+  - id: L299
+    title: First spell survival under convex V
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with convex V response and opposing evidence, at least 50% of first hits remain unanimous for six further ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/V.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Only the first spell is followed. A later spell cannot repair a break."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Survival. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 11978/23289 51.43 [50.29, 52.57]. 0011 11725/22986 51.01 [49.86, 52.16]."
+      - "Split 1100 11893/23428 50.76 [49.62, 51.90]. 0011 11687/22899 51.04 [49.88, 52.19]."
+    status: stated
+
+  - id: L300
+    title: First spell survival under threshold T
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with threshold T response and opposing evidence, at least 50% of first hits remain unanimous for six further ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/T.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Only the first spell is followed. A later spell cannot repair a break."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Survival. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 1/321 0.31 [0.00, 3.30]. 0011 1/293 0.34 [0.00, 3.61]."
+      - "Split 1100 0/314 0.00 [0.00, 2.61]. 0011 0/293 0.00 [0.00, 2.79]."
+    status: refuted
+
+  - id: L301
+    title: First solo departure under sign U
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with sign U response and opposing evidence, at least 55% of solo first departures come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/U.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "A departure includes abstention. The other voter must retain the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Departure. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 48/79 60.76 [40.68, 78.57]. 0011 37/64 57.81 [35.67, 77.93]."
+      - "Split 1100 32/59 54.24 [31.53, 75.76]. 0011 23/50 46.00 [22.79, 70.52]."
+    status: stated
+
+  - id: L302
+    title: First solo departure under diminishing W
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with diminishing W response and opposing evidence, at least 55% of solo first departures come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/W.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "A departure includes abstention. The other voter must retain the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Departure. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 285/469 60.77 [52.67, 68.47]. 0011 236/413 57.14 [48.47, 65.52]."
+      - "Split 1100 264/464 56.90 [48.72, 64.82]. 0011 280/465 60.22 [52.08, 67.98]."
+    status: stated
+
+  - id: L303
+    title: First solo departure under linear R
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with linear R response and opposing evidence, at least 55% of solo first departures come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/R.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "A departure includes abstention. The other voter must retain the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Departure. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 1514/2671 56.68 [53.31, 60.01]. 0011 1515/2633 57.54 [54.15, 60.88]."
+      - "Split 1100 1450/2629 55.15 [51.75, 58.53]. 0011 1435/2467 58.17 [54.67, 61.61]."
+    status: stated
+
+  - id: L304
+    title: First solo departure under convex V
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with convex V response and opposing evidence, at least 55% of solo first departures come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/V.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "A departure includes abstention. The other voter must retain the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Departure. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 12481/22607 55.21 [54.05, 56.36]. 0011 12404/22334 55.54 [54.38, 56.70]."
+      - "Split 1100 12660/22738 55.68 [54.53, 56.82]. 0011 12259/22226 55.16 [53.99, 56.32]."
+    status: stated
+
+  - id: L305
+    title: First solo departure under threshold T
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with threshold T response and opposing evidence, at least 55% of solo first departures come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/T.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "A departure includes abstention. The other voter must retain the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Departure. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 120/213 56.34 [44.21, 67.96]. 0011 116/198 58.59 [45.99, 70.45]."
+      - "Split 1100 110/210 52.38 [40.24, 64.33]. 0011 98/188 52.13 [39.31, 64.75]."
+    status: stated
+
+  - id: L306
+    title: First solo reversal under sign U
+    priority: P1
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with sign U response and opposing evidence, at least 55% of solo reversals at the first break come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/U.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "One voter must name the other target while the other voter retains the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Reversal. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 12/15 80.00 [32.93, 99.16]. 0011 6/13 46.15 [7.87, 88.44]."
+      - "Split 1100 7/15 46.67 [9.66, 86.79]. 0011 6/12 50.00 [8.69, 91.31]."
+    status: stated
+
+  - id: L307
+    title: First solo reversal under diminishing W
+    priority: P1
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with diminishing W response and opposing evidence, at least 55% of solo reversals at the first break come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/W.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "One voter must name the other target while the other voter retains the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Reversal. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 46/68 67.65 [45.94, 85.03]. 0011 53/74 71.62 [51.03, 87.33]."
+      - "Split 1100 41/77 53.25 [33.33, 72.46]. 0011 43/66 65.15 [43.09, 83.40]."
+    status: stated
+
+  - id: L308
+    title: First solo reversal under linear R
+    priority: P1
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with linear R response and opposing evidence, at least 55% of solo reversals at the first break come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/R.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "One voter must name the other target while the other voter retains the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Reversal. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 148/235 62.98 [51.49, 73.53]. 0011 140/233 60.09 [48.50, 70.94]."
+      - "Split 1100 120/218 55.05 [43.08, 66.62]. 0011 134/219 61.19 [49.24, 72.27]."
+    status: stated
+
+  - id: L309
+    title: First solo reversal under convex V
+    priority: P1
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with convex V response and opposing evidence, at least 55% of solo reversals at the first break come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/V.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "One voter must name the other target while the other voter retains the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Reversal. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 193/319 60.50 [50.64, 69.81]. 0011 185/322 57.45 [47.61, 66.90]."
+      - "Split 1100 201/340 59.12 [49.55, 68.23]. 0011 182/314 57.96 [47.99, 67.50]."
+    status: stated
+
+  - id: L310
+    title: First solo reversal under threshold T
+    priority: P1
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with threshold T response and opposing evidence, at least 55% of solo reversals at the first break come from the group whose direction conflicts with the first target.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/T.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "One voter must name the other target while the other voter retains the first target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Reversal. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 25/42 59.52 [32.24, 83.13]. 0011 21/39 53.85 [26.40, 79.70]."
+      - "Split 1100 18/31 58.06 [26.88, 85.15]. 0011 20/32 62.50 [31.13, 87.69]."
+    status: stated
+
+  - id: L311
+    title: First return under sign U
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with sign U response and opposing evidence, at least 50% of observed first breaks are followed by a return to unanimity within 60 ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/U.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Joint departures count as breaks. A return can select either target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Return. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 0/120 0.00 [0.00, 6.68]. 0011 1/98 1.02 [0.00, 10.45]."
+      - "Split 1100 1/101 0.99 [0.00, 10.15]. 0011 0/92 0.00 [0.00, 8.62]."
+    status: refuted
+
+  - id: L312
+    title: First return under diminishing W
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with diminishing W response and opposing evidence, at least 50% of observed first breaks are followed by a return to unanimity within 60 ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/W.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Joint departures count as breaks. A return can select either target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Return. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 4/633 0.63 [0.05, 2.60]. 0011 5/584 0.86 [0.09, 3.11]."
+      - "Split 1100 4/631 0.63 [0.05, 2.61]. 0011 5/627 0.80 [0.09, 2.90]."
+    status: refuted
+
+  - id: L313
+    title: First return under linear R
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with linear R response and opposing evidence, at least 50% of observed first breaks are followed by a return to unanimity within 60 ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/R.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Joint departures count as breaks. A return can select either target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Return. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 214/3195 6.70 [5.26, 8.37]. 0011 205/3131 6.55 [5.11, 8.22]."
+      - "Split 1100 225/3184 7.07 [5.58, 8.78]. 0011 218/2972 7.34 [5.78, 9.14]."
+    status: refuted
+
+  - id: L314
+    title: First return under convex V
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with convex V response and opposing evidence, at least 50% of observed first breaks are followed by a return to unanimity within 60 ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/V.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Joint departures count as breaks. A return can select either target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Return. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 16519/23267 71.00 [69.95, 72.03]. 0011 15798/22961 68.80 [67.73, 69.86]."
+      - "Split 1100 16590/23394 70.92 [69.87, 71.94]. 0011 15644/22870 68.40 [67.33, 69.47]."
+    status: reproduced
+
+  - id: L315
+    title: First return under threshold T
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with threshold T response and opposing evidence, at least 50% of observed first breaks are followed by a return to unanimity within 60 ticks.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/T.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Joint departures count as breaks. A return can select either target."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Return. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 2/321 0.62 [0.01, 3.94]. 0011 2/293 0.68 [0.01, 4.31]."
+      - "Split 1100 1/314 0.32 [0.00, 3.37]. 0011 2/293 0.68 [0.01, 4.31]."
+    status: refuted
+
+  - id: L316
+    title: Same target on return under sign U
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with sign U response and opposing evidence, at least 55% of observed first returns name the same target as the initial agreement.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/U.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Condition on a return within 60 ticks of an observed break. Longer waits are censored."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Same. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 0/0 undefined [0.00, 100.00]. 0011 1/1 100.00 [0.03, 100.00]."
+      - "Split 1100 0/1 0.00 [0.00, 99.98]. 0011 0/0 undefined [0.00, 100.00]."
+    status: stated
+
+  - id: L317
+    title: Same target on return under diminishing W
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with diminishing W response and opposing evidence, at least 55% of observed first returns name the same target as the initial agreement.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/W.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Condition on a return within 60 ticks of an observed break. Longer waits are censored."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Same. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 2/4 50.00 [0.65, 99.35]. 0011 1/5 20.00 [0.01, 91.44]."
+      - "Split 1100 3/4 75.00 [4.01, 99.99]. 0011 3/5 60.00 [2.97, 99.50]."
+    status: stated
+
+  - id: L318
+    title: Same target on return under linear R
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with linear R response and opposing evidence, at least 55% of observed first returns name the same target as the initial agreement.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/R.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Condition on a return within 60 ticks of an observed break. Longer waits are censored."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Same. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 169/214 78.97 [68.01, 87.63]. 0011 148/205 72.20 [60.30, 82.25]."
+      - "Split 1100 163/225 72.44 [61.15, 82.05]. 0011 169/218 77.52 [66.50, 86.39]."
+    status: reproduced
+
+  - id: L319
+    title: Same target on return under convex V
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with convex V response and opposing evidence, at least 55% of observed first returns name the same target as the initial agreement.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/V.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Condition on a return within 60 ticks of an observed break. Longer waits are censored."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Same. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 15323/16519 92.76 [92.03, 93.44]. 0011 14641/15798 92.68 [91.93, 93.38]."
+      - "Split 1100 15373/16590 92.66 [91.93, 93.35]. 0011 14489/15644 92.62 [91.86, 93.32]."
+    status: reproduced
+
+  - id: L320
+    title: Same target on return under threshold T
+    priority: P0
+    milestone: C3k-fragility
+    kind: model
+    statement: >
+      In C3k with threshold T response and opposing evidence, at least 55% of observed first returns name the same target as the initial agreement.
+      Require both primary and split, each on 1100 and 0011 separately.
+    source:
+      - "Preregistration eval/models/c3k-design.md. C3j and issue 66."
+      - "C3k report eval/models/c3k.md and eval/c3k/T.json. Independent reconstruction eval/c3k/audit.py."
+    assumptions:
+      - "Two groups of six update simultaneously in pairs. A first hit requires all twelve to name one nonblank target by tick 120. Observe the first break for 60 more ticks and the first return for 60 ticks after that break."
+      - "All four lower limits must reach the minimum under simultaneous binomial intervals covering 100 estimates."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "The question of agreement motivates the model. The clock and response functions are assigned."
+      - assumption: first-spell
+        origin: modeling-convenience
+        role: setup
+        note: "Condition on a return within 60 ticks of an observed break. Longer waits are censored."
+    counterexample: >
+      An upper limit in any required cell falls strictly below the minimum.
+    formalization_delta: >
+      The lab assigns opposite directions with noisy private signs. Every voter sees four past votes.
+      Departure is a change in recorded behavior. Its motivation is unknown.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional model prediction. Eligibility can be rare. No claim about human behavior or peace after expulsion."
+      - "C3k Same. Counts, percent and simultaneous 95% limits. See eval/c3k/intervals.csv."
+      - "Primary 1100 1/2 50.00 [0.01, 99.99]. 0011 1/2 50.00 [0.01, 99.99]."
+      - "Split 1100 1/1 100.00 [0.03, 100.00]. 0011 2/2 100.00 [1.58, 100.00]."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -12386,3 +13294,5 @@ changelog:
   - "2026-12-26 v0.2.36 reports C3i. L219, L224, L229, L233, L234, L239 and L241 through L245 reproduced. The other nineteen minimum predictions were refuted. All earlier records unchanged."
   - "2026-12-26 v0.2.37 registers C3j and L246 through L295 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.37 reports C3j. Thirteen reproduced and thirty-three refuted. L272, L288, L293 and L294 remain stated. All earlier records unchanged."
+  - "2026-12-26 v0.2.38 registers C3k and L296 through L320 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.38 reports C3k. L314, L318 and L319 reproduced. Eight predictions refuted and fourteen remain stated. All earlier records unchanged."

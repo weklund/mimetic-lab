@@ -1,0 +1,1450 @@
+{
+  "cells": {
+    "opposed": {
+      "independent": {
+        "0000": {
+          "abstain": {
+            "breaks": 224,
+            "returns": 3,
+            "same": 3
+          },
+          "break_pairs": [
+            [
+              0,
+              116,
+              23
+            ],
+            [
+              108,
+              77,
+              12
+            ],
+            [
+              15,
+              13,
+              2
+            ]
+          ],
+          "broke": 366,
+          "conflict": 55,
+          "conflict_reversal": 9,
+          "entered": 366,
+          "joint": {
+            "breaks": 104,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 501,
+          "returned": 3,
+          "reversal": 17,
+          "same": 3,
+          "sha256": "904caed1a728d8c6ccbaf0cc0608bc6ec6e0d74c1302ee49aefb2aea3760f9a0",
+          "solo": 93,
+          "survived": 0,
+          "switch": {
+            "breaks": 38,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 239,
+            "returns": 2,
+            "same": 2
+          },
+          "break_pairs": [
+            [
+              0,
+              113,
+              30
+            ],
+            [
+              126,
+              93,
+              17
+            ],
+            [
+              29,
+              16,
+              3
+            ]
+          ],
+          "broke": 427,
+          "conflict": 63,
+          "conflict_reversal": 11,
+          "entered": 427,
+          "joint": {
+            "breaks": 129,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 595,
+          "returned": 4,
+          "reversal": 22,
+          "same": 4,
+          "sha256": "7d9698a864daa362ddd069b4791e98a932ca15286d8a15a4bc2433f71856d710",
+          "solo": 109,
+          "survived": 0,
+          "switch": {
+            "breaks": 59,
+            "returns": 2,
+            "same": 2
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 252,
+            "returns": 2,
+            "same": 1
+          },
+          "break_pairs": [
+            [
+              0,
+              139,
+              21
+            ],
+            [
+              113,
+              101,
+              19
+            ],
+            [
+              25,
+              13,
+              6
+            ]
+          ],
+          "broke": 437,
+          "conflict": 67,
+          "conflict_reversal": 15,
+          "entered": 437,
+          "joint": {
+            "breaks": 139,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 607,
+          "returned": 3,
+          "reversal": 21,
+          "same": 2,
+          "sha256": "287ed004ce38a54242324def2e04566d2504fb99a2bde7d0035d13f1bfe9372d",
+          "solo": 108,
+          "survived": 0,
+          "switch": {
+            "breaks": 46,
+            "returns": 0,
+            "same": 0
+          }
+        }
+      },
+      "opposing": {
+        "0000": {
+          "abstain": {
+            "breaks": 146,
+            "returns": 0,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              70,
+              20
+            ],
+            [
+              76,
+              68,
+              9
+            ],
+            [
+              12,
+              9,
+              1
+            ]
+          ],
+          "broke": 265,
+          "conflict": 110,
+          "conflict_reversal": 17,
+          "entered": 265,
+          "joint": {
+            "breaks": 87,
+            "returns": 1,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 361,
+          "returned": 1,
+          "reversal": 32,
+          "same": 0,
+          "sha256": "702132371a6d3f0c437bc55308c2d3df7e00d5481628fca4c851416736617824",
+          "solo": 178,
+          "survived": 0,
+          "switch": {
+            "breaks": 32,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 172,
+            "returns": 1,
+            "same": 1
+          },
+          "break_pairs": [
+            [
+              0,
+              85,
+              22
+            ],
+            [
+              87,
+              60,
+              10
+            ],
+            [
+              22,
+              16,
+              1
+            ]
+          ],
+          "broke": 303,
+          "conflict": 121,
+          "conflict_reversal": 21,
+          "entered": 303,
+          "joint": {
+            "breaks": 87,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 408,
+          "returned": 1,
+          "reversal": 44,
+          "same": 1,
+          "sha256": "efeaac634b575561c87ac6ae21ee90fbeff999e26f15bc29215c61b4fb6293bf",
+          "solo": 216,
+          "survived": 0,
+          "switch": {
+            "breaks": 44,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 180,
+            "returns": 0,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              89,
+              21
+            ],
+            [
+              91,
+              75,
+              16
+            ],
+            [
+              25,
+              16,
+              3
+            ]
+          ],
+          "broke": 336,
+          "conflict": 138,
+          "conflict_reversal": 28,
+          "entered": 336,
+          "joint": {
+            "breaks": 110,
+            "returns": 2,
+            "same": 2
+          },
+          "median": 1,
+          "restricted_total": 467,
+          "returned": 2,
+          "reversal": 46,
+          "same": 2,
+          "sha256": "6d0ae4efb4d258b01714a205a4bf569365d35063c3ba191f927ae08ecc0ad6df",
+          "solo": 226,
+          "survived": 0,
+          "switch": {
+            "breaks": 46,
+            "returns": 0,
+            "same": 0
+          }
+        }
+      },
+      "shared": {
+        "0000": {
+          "abstain": {
+            "breaks": 302,
+            "returns": 4,
+            "same": 4
+          },
+          "break_pairs": [
+            [
+              0,
+              162,
+              26
+            ],
+            [
+              140,
+              115,
+              17
+            ],
+            [
+              28,
+              15,
+              7
+            ]
+          ],
+          "broke": 510,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 510,
+          "joint": {
+            "breaks": 154,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 712,
+          "returned": 4,
+          "reversal": 0,
+          "same": 4,
+          "sha256": "8413e7ccc0b8deead48f12997cd3fcca53336058d37ab02b25abcc5b5b216fdb",
+          "solo": 0,
+          "survived": 0,
+          "switch": {
+            "breaks": 54,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 312,
+            "returns": 2,
+            "same": 2
+          },
+          "break_pairs": [
+            [
+              0,
+              152,
+              36
+            ],
+            [
+              160,
+              124,
+              19
+            ],
+            [
+              32,
+              17,
+              7
+            ]
+          ],
+          "broke": 547,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 547,
+          "joint": {
+            "breaks": 167,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 792,
+          "returned": 5,
+          "reversal": 0,
+          "same": 5,
+          "sha256": "2dd144372788ef444d1f21fc97308068f7081832f1ce75aa73cebc23532f7279",
+          "solo": 0,
+          "survived": 0,
+          "switch": {
+            "breaks": 68,
+            "returns": 3,
+            "same": 3
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 351,
+            "returns": 3,
+            "same": 2
+          },
+          "break_pairs": [
+            [
+              0,
+              180,
+              28
+            ],
+            [
+              171,
+              142,
+              23
+            ],
+            [
+              43,
+              15,
+              11
+            ]
+          ],
+          "broke": 613,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 613,
+          "joint": {
+            "breaks": 191,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 885,
+          "returned": 3,
+          "reversal": 0,
+          "same": 2,
+          "sha256": "552b847b9e3d0250ff8b9ab657196f254f2f8c2bb612db3d4284eb273e3c0ddc",
+          "solo": 0,
+          "survived": 0,
+          "switch": {
+            "breaks": 71,
+            "returns": 0,
+            "same": 0
+          }
+        }
+      }
+    },
+    "primary": {
+      "independent": {
+        "0000": {
+          "abstain": {
+            "breaks": 232,
+            "returns": 1,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              122,
+              22
+            ],
+            [
+              110,
+              76,
+              13
+            ],
+            [
+              30,
+              14,
+              1
+            ]
+          ],
+          "broke": 388,
+          "conflict": 52,
+          "conflict_reversal": 12,
+          "entered": 388,
+          "joint": {
+            "breaks": 104,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 552,
+          "returned": 1,
+          "reversal": 21,
+          "same": 0,
+          "sha256": "a6636ea66d6ea04cafdcd2272a88893d5a95e1adc6723128fdf540014c3099b5",
+          "solo": 101,
+          "survived": 1,
+          "switch": {
+            "breaks": 52,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 236,
+            "returns": 0,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              127,
+              24
+            ],
+            [
+              109,
+              85,
+              14
+            ],
+            [
+              30,
+              20,
+              2
+            ]
+          ],
+          "broke": 411,
+          "conflict": 54,
+          "conflict_reversal": 12,
+          "entered": 411,
+          "joint": {
+            "breaks": 121,
+            "returns": 2,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 554,
+          "returned": 2,
+          "reversal": 20,
+          "same": 1,
+          "sha256": "90f6f16d01f019e6afbd29f1e50e572d584179f0904b159e973491f4d1d2a2ed",
+          "solo": 94,
+          "survived": 0,
+          "switch": {
+            "breaks": 54,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 242,
+            "returns": 0,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              126,
+              30
+            ],
+            [
+              116,
+              83,
+              15
+            ],
+            [
+              34,
+              18,
+              2
+            ]
+          ],
+          "broke": 424,
+          "conflict": 67,
+          "conflict_reversal": 14,
+          "entered": 424,
+          "joint": {
+            "breaks": 118,
+            "returns": 3,
+            "same": 2
+          },
+          "median": 1,
+          "restricted_total": 584,
+          "returned": 3,
+          "reversal": 20,
+          "same": 2,
+          "sha256": "fd460be5afff09d086bc5894561d2f0a907a5a46f50bc19af43f7d9e7f1e4cbb",
+          "solo": 109,
+          "survived": 0,
+          "switch": {
+            "breaks": 64,
+            "returns": 0,
+            "same": 0
+          }
+        }
+      },
+      "opposing": {
+        "0000": {
+          "abstain": {
+            "breaks": 171,
+            "returns": 1,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              83,
+              18
+            ],
+            [
+              88,
+              57,
+              10
+            ],
+            [
+              18,
+              22,
+              1
+            ]
+          ],
+          "broke": 297,
+          "conflict": 111,
+          "conflict_reversal": 18,
+          "entered": 297,
+          "joint": {
+            "breaks": 90,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 436,
+          "returned": 1,
+          "reversal": 36,
+          "same": 0,
+          "sha256": "3974e325e8bc2173390f67a8ff7e7bf268836c30e29f6628490665ebab6976c7",
+          "solo": 207,
+          "survived": 1,
+          "switch": {
+            "breaks": 36,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 159,
+            "returns": 0,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              88,
+              18
+            ],
+            [
+              71,
+              70,
+              9
+            ],
+            [
+              21,
+              13,
+              3
+            ]
+          ],
+          "broke": 293,
+          "conflict": 116,
+          "conflict_reversal": 21,
+          "entered": 293,
+          "joint": {
+            "breaks": 95,
+            "returns": 2,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 397,
+          "returned": 2,
+          "reversal": 39,
+          "same": 1,
+          "sha256": "26dd57ab74d869bab36e8c9a02d20cd7498ef796e45930aca82d687f6335af20",
+          "solo": 198,
+          "survived": 1,
+          "switch": {
+            "breaks": 39,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 171,
+            "returns": 0,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              90,
+              21
+            ],
+            [
+              81,
+              70,
+              15
+            ],
+            [
+              21,
+              19,
+              4
+            ]
+          ],
+          "broke": 321,
+          "conflict": 120,
+          "conflict_reversal": 25,
+          "entered": 321,
+          "joint": {
+            "breaks": 108,
+            "returns": 2,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 465,
+          "returned": 2,
+          "reversal": 42,
+          "same": 1,
+          "sha256": "2acc0fcd6daac15aed54b12c4fced84720e2e0c5ffee6c67d489155d5aec5d81",
+          "solo": 213,
+          "survived": 1,
+          "switch": {
+            "breaks": 42,
+            "returns": 0,
+            "same": 0
+          }
+        }
+      },
+      "shared": {
+        "0000": {
+          "abstain": {
+            "breaks": 301,
+            "returns": 4,
+            "same": 4
+          },
+          "break_pairs": [
+            [
+              0,
+              158,
+              26
+            ],
+            [
+              143,
+              97,
+              19
+            ],
+            [
+              32,
+              12,
+              4
+            ]
+          ],
+          "broke": 491,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 491,
+          "joint": {
+            "breaks": 132,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 700,
+          "returned": 5,
+          "reversal": 0,
+          "same": 5,
+          "sha256": "399ef0bc4b2891f58315f15b09bfed616e9c11cb46f10bf3dda5bc31824f1dff",
+          "solo": 0,
+          "survived": 1,
+          "switch": {
+            "breaks": 58,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 319,
+            "returns": 3,
+            "same": 3
+          },
+          "break_pairs": [
+            [
+              0,
+              161,
+              31
+            ],
+            [
+              158,
+              117,
+              25
+            ],
+            [
+              30,
+              21,
+              3
+            ]
+          ],
+          "broke": 546,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 546,
+          "joint": {
+            "breaks": 166,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 762,
+          "returned": 4,
+          "reversal": 0,
+          "same": 4,
+          "sha256": "81cf4e8d823d40106bf6087dbb0b683ba50fbb671e8596d97f0db28195e0ac6b",
+          "solo": 0,
+          "survived": 0,
+          "switch": {
+            "breaks": 61,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 322,
+            "returns": 3,
+            "same": 3
+          },
+          "break_pairs": [
+            [
+              0,
+              153,
+              34
+            ],
+            [
+              169,
+              110,
+              17
+            ],
+            [
+              41,
+              21,
+              3
+            ]
+          ],
+          "broke": 548,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 548,
+          "joint": {
+            "breaks": 151,
+            "returns": 2,
+            "same": 2
+          },
+          "median": 1,
+          "restricted_total": 771,
+          "returned": 5,
+          "reversal": 0,
+          "same": 5,
+          "sha256": "37ecabd94129789e243276d3404cf8aef8772a2edd02558f8be16c0c2562edc4",
+          "solo": 0,
+          "survived": 0,
+          "switch": {
+            "breaks": 75,
+            "returns": 0,
+            "same": 0
+          }
+        }
+      }
+    },
+    "split": {
+      "independent": {
+        "0000": {
+          "abstain": {
+            "breaks": 258,
+            "returns": 1,
+            "same": 1
+          },
+          "break_pairs": [
+            [
+              0,
+              128,
+              21
+            ],
+            [
+              130,
+              101,
+              16
+            ],
+            [
+              32,
+              23,
+              2
+            ]
+          ],
+          "broke": 453,
+          "conflict": 49,
+          "conflict_reversal": 7,
+          "entered": 453,
+          "joint": {
+            "breaks": 142,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 619,
+          "returned": 4,
+          "reversal": 12,
+          "same": 3,
+          "sha256": "f5dfe51d4dbb37028982e92f455287e1a931ce3143dd9bb264bd9fe2551aea9b",
+          "solo": 96,
+          "survived": 0,
+          "switch": {
+            "breaks": 53,
+            "returns": 2,
+            "same": 1
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 228,
+            "returns": 1,
+            "same": 1
+          },
+          "break_pairs": [
+            [
+              0,
+              113,
+              24
+            ],
+            [
+              115,
+              90,
+              17
+            ],
+            [
+              27,
+              27,
+              3
+            ]
+          ],
+          "broke": 416,
+          "conflict": 45,
+          "conflict_reversal": 12,
+          "entered": 416,
+          "joint": {
+            "breaks": 137,
+            "returns": 2,
+            "same": 2
+          },
+          "median": 1,
+          "restricted_total": 602,
+          "returned": 4,
+          "reversal": 21,
+          "same": 4,
+          "sha256": "ef54388a929c8c5f35c0ef669556fa7e720fb00fcf0d4b3bff56e0601b86240d",
+          "solo": 90,
+          "survived": 1,
+          "switch": {
+            "breaks": 51,
+            "returns": 1,
+            "same": 1
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 267,
+            "returns": 1,
+            "same": 1
+          },
+          "break_pairs": [
+            [
+              0,
+              132,
+              29
+            ],
+            [
+              135,
+              118,
+              20
+            ],
+            [
+              19,
+              23,
+              2
+            ]
+          ],
+          "broke": 478,
+          "conflict": 54,
+          "conflict_reversal": 10,
+          "entered": 478,
+          "joint": {
+            "breaks": 163,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 687,
+          "returned": 3,
+          "reversal": 17,
+          "same": 3,
+          "sha256": "1c4a4396ad8623336c2717df9c9ede309e6ba8de50d5ee5c5c16d5a7a49870de",
+          "solo": 111,
+          "survived": 0,
+          "switch": {
+            "breaks": 48,
+            "returns": 1,
+            "same": 1
+          }
+        }
+      },
+      "opposing": {
+        "0000": {
+          "abstain": {
+            "breaks": 171,
+            "returns": 0,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              92,
+              12
+            ],
+            [
+              79,
+              59,
+              15
+            ],
+            [
+              12,
+              19,
+              1
+            ]
+          ],
+          "broke": 289,
+          "conflict": 99,
+          "conflict_reversal": 16,
+          "entered": 289,
+          "joint": {
+            "breaks": 94,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 396,
+          "returned": 2,
+          "reversal": 24,
+          "same": 1,
+          "sha256": "2e5f4dbd4bdf75ad103539428db2ef71f25401c72b3c73a925afe9dee82b3e80",
+          "solo": 195,
+          "survived": 0,
+          "switch": {
+            "breaks": 24,
+            "returns": 1,
+            "same": 0
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 156,
+            "returns": 1,
+            "same": 1
+          },
+          "break_pairs": [
+            [
+              0,
+              76,
+              18
+            ],
+            [
+              80,
+              62,
+              17
+            ],
+            [
+              14,
+              24,
+              2
+            ]
+          ],
+          "broke": 293,
+          "conflict": 98,
+          "conflict_reversal": 20,
+          "entered": 293,
+          "joint": {
+            "breaks": 105,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 397,
+          "returned": 2,
+          "reversal": 32,
+          "same": 2,
+          "sha256": "492f544cc9685d5feb222b196be454863ccaf76ac14410840128075d9d7e1d7a",
+          "solo": 188,
+          "survived": 0,
+          "switch": {
+            "breaks": 32,
+            "returns": 0,
+            "same": 0
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 179,
+            "returns": 0,
+            "same": 0
+          },
+          "break_pairs": [
+            [
+              0,
+              86,
+              21
+            ],
+            [
+              93,
+              70,
+              13
+            ],
+            [
+              10,
+              20,
+              1
+            ]
+          ],
+          "broke": 314,
+          "conflict": 110,
+          "conflict_reversal": 18,
+          "entered": 314,
+          "joint": {
+            "breaks": 104,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 449,
+          "returned": 1,
+          "reversal": 31,
+          "same": 1,
+          "sha256": "0f5bddb2974c1b91a8aed153a87c7338bdb62ec8018c3d29e1419c5073d90b61",
+          "solo": 210,
+          "survived": 0,
+          "switch": {
+            "breaks": 31,
+            "returns": 0,
+            "same": 0
+          }
+        }
+      },
+      "shared": {
+        "0000": {
+          "abstain": {
+            "breaks": 333,
+            "returns": 3,
+            "same": 3
+          },
+          "break_pairs": [
+            [
+              0,
+              169,
+              34
+            ],
+            [
+              164,
+              117,
+              22
+            ],
+            [
+              33,
+              23,
+              1
+            ]
+          ],
+          "broke": 563,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 563,
+          "joint": {
+            "breaks": 163,
+            "returns": 0,
+            "same": 0
+          },
+          "median": 1,
+          "restricted_total": 786,
+          "returned": 4,
+          "reversal": 0,
+          "same": 4,
+          "sha256": "30e43c2b4a0616ff432fe5d1461f19cce7fbb161bbd9a177c250d1dcff3ba1eb",
+          "solo": 0,
+          "survived": 0,
+          "switch": {
+            "breaks": 67,
+            "returns": 1,
+            "same": 1
+          }
+        },
+        "0011": {
+          "abstain": {
+            "breaks": 315,
+            "returns": 1,
+            "same": 1
+          },
+          "break_pairs": [
+            [
+              0,
+              164,
+              35
+            ],
+            [
+              151,
+              117,
+              21
+            ],
+            [
+              29,
+              29,
+              4
+            ]
+          ],
+          "broke": 550,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 550,
+          "joint": {
+            "breaks": 171,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 819,
+          "returned": 3,
+          "reversal": 0,
+          "same": 3,
+          "sha256": "a60798b90be013b10a647deef41594028c75b0067b78ecf62e4c247771ffc297",
+          "solo": 0,
+          "survived": 1,
+          "switch": {
+            "breaks": 64,
+            "returns": 1,
+            "same": 1
+          }
+        },
+        "1100": {
+          "abstain": {
+            "breaks": 332,
+            "returns": 2,
+            "same": 2
+          },
+          "break_pairs": [
+            [
+              0,
+              167,
+              36
+            ],
+            [
+              165,
+              135,
+              25
+            ],
+            [
+              26,
+              26,
+              5
+            ]
+          ],
+          "broke": 585,
+          "conflict": 0,
+          "conflict_reversal": 0,
+          "entered": 585,
+          "joint": {
+            "breaks": 191,
+            "returns": 1,
+            "same": 1
+          },
+          "median": 1,
+          "restricted_total": 828,
+          "returned": 4,
+          "reversal": 0,
+          "same": 4,
+          "sha256": "845c41a83c28e839cddbda32ab13d417c3f6f84f11c0d6faa448c0e1c689fc4d",
+          "solo": 0,
+          "survived": 0,
+          "switch": {
+            "breaks": 62,
+            "returns": 1,
+            "same": 1
+          }
+        }
+      }
+    }
+  },
+  "claims": {
+    "L300": {
+      "cells": {
+        "primary/0011": {
+          "estimate": 0.0034129692832764505,
+          "k": 1,
+          "lower": 8.533486298700765e-07,
+          "n": 293,
+          "upper": 0.03611367739676663
+        },
+        "primary/1100": {
+          "estimate": 0.003115264797507788,
+          "k": 1,
+          "lower": 7.789132642210816e-07,
+          "n": 321,
+          "upper": 0.03301131024205717
+        },
+        "split/0011": {
+          "estimate": 0.0,
+          "k": 0,
+          "lower": 0.0,
+          "n": 293,
+          "upper": 0.02791043786822156
+        },
+        "split/1100": {
+          "estimate": 0.0,
+          "k": 0,
+          "lower": 0.0,
+          "n": 314,
+          "upper": 0.02606836800645007
+        }
+      },
+      "metric": "Survival",
+      "minimum": 0.5,
+      "status": "refuted"
+    },
+    "L305": {
+      "cells": {
+        "primary/0011": {
+          "estimate": 0.5858585858585859,
+          "k": 116,
+          "lower": 0.45987630652152156,
+          "n": 198,
+          "upper": 0.7044878426099538
+        },
+        "primary/1100": {
+          "estimate": 0.5633802816901409,
+          "k": 120,
+          "lower": 0.44209639655535005,
+          "n": 213,
+          "upper": 0.6796168264131738
+        },
+        "split/0011": {
+          "estimate": 0.5212765957446809,
+          "k": 98,
+          "lower": 0.3931366375243309,
+          "n": 188,
+          "upper": 0.6474988173846578
+        },
+        "split/1100": {
+          "estimate": 0.5238095238095238,
+          "k": 110,
+          "lower": 0.4024457141263079,
+          "n": 210,
+          "upper": 0.6432506114566846
+        }
+      },
+      "metric": "Departure",
+      "minimum": 0.55,
+      "status": "stated"
+    },
+    "L310": {
+      "cells": {
+        "primary/0011": {
+          "estimate": 0.5384615384615384,
+          "k": 21,
+          "lower": 0.26404184589764734,
+          "n": 39,
+          "upper": 0.7970174552903145
+        },
+        "primary/1100": {
+          "estimate": 0.5952380952380952,
+          "k": 25,
+          "lower": 0.3224401320274549,
+          "n": 42,
+          "upper": 0.8313424522186753
+        },
+        "split/0011": {
+          "estimate": 0.625,
+          "k": 20,
+          "lower": 0.3113144488784688,
+          "n": 32,
+          "upper": 0.8769011897929667
+        },
+        "split/1100": {
+          "estimate": 0.5806451612903226,
+          "k": 18,
+          "lower": 0.26883839298836565,
+          "n": 31,
+          "upper": 0.8514542397898907
+        }
+      },
+      "metric": "Reversal",
+      "minimum": 0.55,
+      "status": "stated"
+    },
+    "L315": {
+      "cells": {
+        "primary/0011": {
+          "estimate": 0.006825938566552901,
+          "k": 2,
+          "lower": 7.701962484996105e-05,
+          "n": 293,
+          "upper": 0.04310178395808284
+        },
+        "primary/1100": {
+          "estimate": 0.006230529595015576,
+          "k": 2,
+          "lower": 7.029114047651941e-05,
+          "n": 321,
+          "upper": 0.03940562232163669
+        },
+        "split/0011": {
+          "estimate": 0.006825938566552901,
+          "k": 2,
+          "lower": 7.701962484996105e-05,
+          "n": 293,
+          "upper": 0.04310178395808284
+        },
+        "split/1100": {
+          "estimate": 0.0031847133757961785,
+          "k": 1,
+          "lower": 7.962775657732735e-07,
+          "n": 314,
+          "upper": 0.033735839325550354
+        }
+      },
+      "metric": "Return",
+      "minimum": 0.5,
+      "status": "refuted"
+    },
+    "L320": {
+      "cells": {
+        "primary/0011": {
+          "estimate": 0.5,
+          "k": 1,
+          "lower": 0.00012500781347679624,
+          "n": 2,
+          "upper": 0.9998749921865232
+        },
+        "primary/1100": {
+          "estimate": 0.5,
+          "k": 1,
+          "lower": 0.00012500781347679624,
+          "n": 2,
+          "upper": 0.9998749921865232
+        },
+        "split/0011": {
+          "estimate": 1.0,
+          "k": 2,
+          "lower": 0.015811388300841896,
+          "n": 2,
+          "upper": 1.0
+        },
+        "split/1100": {
+          "estimate": 1.0,
+          "k": 1,
+          "lower": 0.00025,
+          "n": 1,
+          "upper": 1.0
+        }
+      },
+      "metric": "Same",
+      "minimum": 0.55,
+      "status": "stated"
+    }
+  },
+  "rule": "T",
+  "ticks": 240,
+  "worlds": 32768
+}
