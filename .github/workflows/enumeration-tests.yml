@@ -31,6 +31,7 @@ on:
       - 'eval/c3j/**'
       - 'eval/c3k/**'
       - 'eval/c3l/**'
+      - 'eval/c3m/**'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -71,6 +72,7 @@ on:
       - 'eval/c3j/**'
       - 'eval/c3k/**'
       - 'eval/c3l/**'
+      - 'eval/c3m/**'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -462,3 +464,25 @@ jobs:
       - run: python -m eval.c3l --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3l.audit --rule ${{ matrix.rule }}
       - run: python -m eval.c3l.benchmark --rule ${{ matrix.rule }} --check
+
+  c3m:
+    name: C3m persistence, schedule audit and numerical check (${{ matrix.rule }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        rule: ['U', 'W', 'R', 'V', 'T']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - if: matrix.rule == 'U'
+        run: |
+          python -m unittest eval.c3m.test_c3m eval.c3m.test_followups -v
+          python -m eval.c3m.report --check
+          python -m eval.c3m.followups --check
+      - run: python -m eval.c3m --replay --rule ${{ matrix.rule }}
+      - run: python -m eval.c3m.audit --rule ${{ matrix.rule }}
+      - run: python -m eval.c3m.benchmark --rule ${{ matrix.rule }} --check

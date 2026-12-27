@@ -1,0 +1,1323 @@
+{
+  "cells": {
+    "0000": {
+      "AR": {
+        "E": 786274,
+        "L": 786347,
+        "M": 169,
+        "O": 145,
+        "P": 786355,
+        "S": 2217759,
+        "during": 1572625,
+        "sha256": "dc08eef57790dd82357a5a41a5ea8108717ab7c3248a7996670d708553c05339"
+      },
+      "AZ": {
+        "E": 786237,
+        "L": 786347,
+        "M": 169,
+        "O": 145,
+        "P": 786355,
+        "S": 2217604,
+        "during": 1572588,
+        "sha256": "a4adad0a92312cca16237e37c18306252311345ba506b53f281efabd4804a503"
+      },
+      "BR": {
+        "E": 786277,
+        "L": 786347,
+        "M": 170,
+        "O": 145,
+        "P": 786354,
+        "S": 2217904,
+        "during": 1572632,
+        "sha256": "8065ff26315589a40b2db21b9f0c39e4d9c0b9af0adc4b329943a462332d6a97"
+      },
+      "BZ": {
+        "E": 786227,
+        "L": 786347,
+        "M": 170,
+        "O": 145,
+        "P": 786354,
+        "S": 2217664,
+        "during": 1572581,
+        "sha256": "0f6ad0cab2e31d750527d057a70538fbd48aad6438428d5d4fa4ca03fd9c7c03"
+      },
+      "IR": {
+        "E": 786331,
+        "L": 786347,
+        "M": 198,
+        "O": 127,
+        "P": 786351,
+        "S": 2273180,
+        "during": 1572601,
+        "sha256": "82a1125b5b3ee5c32d4b38b501b2e37072980a868305f58102d86438ecb392ce"
+      },
+      "IZ": {
+        "E": 786385,
+        "L": 786347,
+        "M": 168,
+        "O": 143,
+        "P": 786362,
+        "S": 2217211,
+        "during": 1572796,
+        "sha256": "5832831ed8005b53f6ea94a294951fbdb36e8aa3d2b2fd61fcd4cbb127bdcc1b"
+      },
+      "K": {
+        "E": 786214,
+        "L": 786347,
+        "M": 169,
+        "O": 145,
+        "P": 786355,
+        "S": 2217558,
+        "during": 1572566,
+        "sha256": "e35e5f5d54d3f0eac358ea2c9ed846c99791156a9686e5268e97a543bb0a9426"
+      },
+      "LAR": {
+        "E": 786214,
+        "L": 786347,
+        "M": 180,
+        "O": 136,
+        "P": 786358,
+        "S": 2241552,
+        "during": 1572566,
+        "sha256": "5f42f38c1afb577315e863d22dce65d64fabfe18bdb2a93f568d63cb72000730"
+      },
+      "LAZ": {
+        "E": 786214,
+        "L": 786347,
+        "M": 166,
+        "O": 144,
+        "P": 786362,
+        "S": 2219577,
+        "during": 1572566,
+        "sha256": "cc158a0040ebd7896af02c66baf708a54864f09c817de07bd924b6992c6ccd09"
+      },
+      "LBR": {
+        "E": 786214,
+        "L": 786347,
+        "M": 174,
+        "O": 136,
+        "P": 786362,
+        "S": 2239126,
+        "during": 1572566,
+        "sha256": "bfe07861b0289d32495a2651d76a88f6c5d6c25a9755125a4fcecb25d8a60d2e"
+      },
+      "LBZ": {
+        "E": 786214,
+        "L": 786347,
+        "M": 168,
+        "O": 146,
+        "P": 786356,
+        "S": 2214778,
+        "during": 1572566,
+        "sha256": "dfcb5c538cd5f608cc1ed5bc6083eb8044eaa2028c54c7e8a26332fbec39d483"
+      },
+      "PAR": {
+        "E": 786340,
+        "L": 786347,
+        "M": 186,
+        "O": 134,
+        "P": 786352,
+        "S": 2246961,
+        "during": 1572682,
+        "sha256": "1e956e7ec48be41f8679f60c2337c1cf0ef82e42752b71749a548893b00f850c"
+      },
+      "PAZ": {
+        "E": 786334,
+        "L": 786347,
+        "M": 169,
+        "O": 142,
+        "P": 786361,
+        "S": 2220088,
+        "during": 1572730,
+        "sha256": "af51fe3d34f57fb4a818ffbed8f3503c9cf88faeca476f800ebe53cbc9e35c15"
+      },
+      "PBR": {
+        "E": 786346,
+        "L": 786347,
+        "M": 178,
+        "O": 136,
+        "P": 786358,
+        "S": 2243777,
+        "during": 1572713,
+        "sha256": "1eb4f5b600ccea646a79dd022edb8a061e3ffe09841da84f48b65dcd26311a5e"
+      },
+      "PBZ": {
+        "E": 786333,
+        "L": 786347,
+        "M": 168,
+        "O": 146,
+        "P": 786356,
+        "S": 2214681,
+        "during": 1572722,
+        "sha256": "98b77182ef120147a7ad9f9e5a53dcb33c8747a18c22c023dea3f91bcb6d20a4"
+      },
+      "SR": {
+        "E": 786308,
+        "L": 786347,
+        "M": 200,
+        "O": 126,
+        "P": 786352,
+        "S": 2273421,
+        "during": 1572562,
+        "sha256": "e1697fc22f42799c34fdd4862a5818e7fd7c8906c59451408545c43c9410dbb4"
+      },
+      "SZ": {
+        "E": 786343,
+        "L": 786347,
+        "M": 169,
+        "O": 143,
+        "P": 786363,
+        "S": 2217282,
+        "during": 1572743,
+        "sha256": "fcc75c2745764c601c5f66818a8ebfdbb7068e3860da015298db7dac2cb45e74"
+      }
+    },
+    "0011": {
+      "AR": {
+        "E": 786269,
+        "L": 786334,
+        "M": 143,
+        "O": 147,
+        "P": 786368,
+        "S": 2181931,
+        "during": 1572611,
+        "sha256": "96e7e1fb3d631ef94b51533072581bad806d5edcd1990360037cb3963602e7a5"
+      },
+      "AZ": {
+        "E": 786212,
+        "L": 786334,
+        "M": 142,
+        "O": 147,
+        "P": 786369,
+        "S": 2181735,
+        "during": 1572552,
+        "sha256": "0a58d4c0d16932aef8a0edf984947b1e14492109e0a703bf2ac0911edd7db84d"
+      },
+      "BR": {
+        "E": 786267,
+        "L": 786334,
+        "M": 142,
+        "O": 147,
+        "P": 786369,
+        "S": 2181942,
+        "during": 1572606,
+        "sha256": "fc13cd000954b036334181656c03887ef737fa8b0583440512be5348caf5d345"
+      },
+      "BZ": {
+        "E": 786229,
+        "L": 786334,
+        "M": 142,
+        "O": 147,
+        "P": 786369,
+        "S": 2181744,
+        "during": 1572567,
+        "sha256": "134d9d5bd9d25bbd7b1233e6ef70130d378601cf262600a5853616dbf7554502"
+      },
+      "IR": {
+        "E": 786323,
+        "L": 786334,
+        "M": 174,
+        "O": 123,
+        "P": 786359,
+        "S": 2240744,
+        "during": 1572577,
+        "sha256": "649bce6cb6f08c9ef0625a7cc027f96cd3d04acab79f8876931c9dc9cb14c7c4"
+      },
+      "IZ": {
+        "E": 786388,
+        "L": 786334,
+        "M": 141,
+        "O": 143,
+        "P": 786372,
+        "S": 2181929,
+        "during": 1572795,
+        "sha256": "eece3b062c583380dbf914806a2586705e01363d40faf00246159548b885dee8"
+      },
+      "K": {
+        "E": 786199,
+        "L": 786334,
+        "M": 142,
+        "O": 147,
+        "P": 786369,
+        "S": 2181644,
+        "during": 1572538,
+        "sha256": "8548d57ed40a18dd4e2184292b94a96c80ee8a62b980446beb5ba3a9e32dcdb5"
+      },
+      "LAR": {
+        "E": 786199,
+        "L": 786334,
+        "M": 147,
+        "O": 131,
+        "P": 786381,
+        "S": 2206920,
+        "during": 1572538,
+        "sha256": "f53b5ac53b8cf3406adcd899ab50a56c68c13baa390e69eb291471385ac1d2eb"
+      },
+      "LAZ": {
+        "E": 786199,
+        "L": 786334,
+        "M": 140,
+        "O": 143,
+        "P": 786378,
+        "S": 2182713,
+        "during": 1572538,
+        "sha256": "f200a30ce5ec2a0bc309362e9a5d4a582be9645e00f41957feb29f9f75777abe"
+      },
+      "LBR": {
+        "E": 786199,
+        "L": 786334,
+        "M": 155,
+        "O": 137,
+        "P": 786362,
+        "S": 2204699,
+        "during": 1572538,
+        "sha256": "788a35872c8d71088682649ccec4f7ba821ee5f88ad0339ce5f7556908a991fb"
+      },
+      "LBZ": {
+        "E": 786199,
+        "L": 786334,
+        "M": 141,
+        "O": 148,
+        "P": 786366,
+        "S": 2180080,
+        "during": 1572538,
+        "sha256": "52a2fb9ba4e63444210f061b31f82a1b0fcd6e07bf6a82f138318e3a8b0499c0"
+      },
+      "PAR": {
+        "E": 786341,
+        "L": 786334,
+        "M": 154,
+        "O": 129,
+        "P": 786374,
+        "S": 2214657,
+        "during": 1572680,
+        "sha256": "afe36c7a585a9c60aad2c5a61f9bab8cc1d8e6a4a30314c7474429c0bcd31627"
+      },
+      "PAZ": {
+        "E": 786330,
+        "L": 786334,
+        "M": 141,
+        "O": 141,
+        "P": 786377,
+        "S": 2183283,
+        "during": 1572714,
+        "sha256": "ad526111862f69f9aab0d1050e9aef3756c1f41cc5c0a54d9f4097056d9ea911"
+      },
+      "PBR": {
+        "E": 786326,
+        "L": 786334,
+        "M": 157,
+        "O": 133,
+        "P": 786367,
+        "S": 2211511,
+        "during": 1572677,
+        "sha256": "9a3152166df25c1fa22d1534bf2b3ca621477b4f3b9d49bab554b7c819ed9582"
+      },
+      "PBZ": {
+        "E": 786326,
+        "L": 786334,
+        "M": 142,
+        "O": 147,
+        "P": 786365,
+        "S": 2180065,
+        "during": 1572714,
+        "sha256": "9c6f86d0977261fb5f923aaf3977200c6141d1f61506ae9762edf72979255f73"
+      },
+      "SR": {
+        "E": 786304,
+        "L": 786334,
+        "M": 173,
+        "O": 125,
+        "P": 786356,
+        "S": 2241548,
+        "during": 1572534,
+        "sha256": "cce70954eb227645a9ae160ea5d7e690aa6f032c581fe37b525a64784acf4b96"
+      },
+      "SZ": {
+        "E": 786341,
+        "L": 786334,
+        "M": 140,
+        "O": 145,
+        "P": 786371,
+        "S": 2181946,
+        "during": 1572722,
+        "sha256": "1d680a74881b820c2e4b12e554debecb5c952417994e2fab75d0049c076a19a4"
+      }
+    },
+    "1100": {
+      "AR": {
+        "E": 786273,
+        "L": 786339,
+        "M": 190,
+        "O": 184,
+        "P": 786339,
+        "S": 2167564,
+        "during": 1572595,
+        "sha256": "1162ed99850fa33e4afd2893e0fb2b2aa1dec43c4335b7320ab5582e0eb4467b"
+      },
+      "AZ": {
+        "E": 786213,
+        "L": 786339,
+        "M": 190,
+        "O": 185,
+        "P": 786339,
+        "S": 2167457,
+        "during": 1572533,
+        "sha256": "b25abb304a8d628f9995ec71c8982826c1fa80168972376970ae9b85ac318190"
+      },
+      "BR": {
+        "E": 786262,
+        "L": 786339,
+        "M": 190,
+        "O": 185,
+        "P": 786339,
+        "S": 2167464,
+        "during": 1572582,
+        "sha256": "112111ef457df4708699a1d3f5fc7e30bdc82b0da3f693ee23df59bea943b4ca"
+      },
+      "BZ": {
+        "E": 786206,
+        "L": 786339,
+        "M": 190,
+        "O": 185,
+        "P": 786339,
+        "S": 2167362,
+        "during": 1572525,
+        "sha256": "3628b887c0e758eb2f10b1761df1517a01791bf2944d52e2ffa60ccca8dc10d0"
+      },
+      "IR": {
+        "E": 786320,
+        "L": 786339,
+        "M": 220,
+        "O": 155,
+        "P": 786348,
+        "S": 2226137,
+        "during": 1572567,
+        "sha256": "db14e1e9ffb86a3f75e575692cbd5fe4950cbbb66b1779df5ceba646838976f9"
+      },
+      "IZ": {
+        "E": 786384,
+        "L": 786339,
+        "M": 181,
+        "O": 177,
+        "P": 786357,
+        "S": 2167414,
+        "during": 1572793,
+        "sha256": "18624f23891d5743e017e1cfb64b9b920980025205fbbb892c9de37bf52fe897"
+      },
+      "K": {
+        "E": 786189,
+        "L": 786339,
+        "M": 190,
+        "O": 185,
+        "P": 786339,
+        "S": 2167294,
+        "during": 1572507,
+        "sha256": "9642ce479306f8fa615afec42e644d68c9e31fe5a90c8e6502460eef39582034"
+      },
+      "LAR": {
+        "E": 786189,
+        "L": 786339,
+        "M": 201,
+        "O": 165,
+        "P": 786350,
+        "S": 2192473,
+        "during": 1572507,
+        "sha256": "d8b9d183011e461c2c3f53df91f086242fb5db04a3a18caf6fe71f77420a2aa4"
+      },
+      "LAZ": {
+        "E": 786189,
+        "L": 786339,
+        "M": 186,
+        "O": 177,
+        "P": 786348,
+        "S": 2168817,
+        "during": 1572507,
+        "sha256": "419cd3ce67838949e8ba63b8395e9a71e8a5bffaf23fe1ad36b1942981791e7e"
+      },
+      "LBR": {
+        "E": 786189,
+        "L": 786339,
+        "M": 194,
+        "O": 167,
+        "P": 786359,
+        "S": 2190028,
+        "during": 1572507,
+        "sha256": "17183c989cd40ec0fd5a6d00bbe65f881635d5a6245a4c9bab4ad9099410d3af"
+      },
+      "LBZ": {
+        "E": 786189,
+        "L": 786339,
+        "M": 185,
+        "O": 180,
+        "P": 786355,
+        "S": 2165950,
+        "during": 1572507,
+        "sha256": "ee63c35c2e4bd8d05a136f8743c13bdf13c5b5544b15d9cf417b81f43a7b86b3"
+      },
+      "PAR": {
+        "E": 786342,
+        "L": 786339,
+        "M": 202,
+        "O": 159,
+        "P": 786356,
+        "S": 2199878,
+        "during": 1572667,
+        "sha256": "b5d9a24487c168c56a4ec945f0bf1a3498aaf342b63170de9297456f2138079c"
+      },
+      "PAZ": {
+        "E": 786328,
+        "L": 786339,
+        "M": 185,
+        "O": 178,
+        "P": 786350,
+        "S": 2169466,
+        "during": 1572712,
+        "sha256": "484660cfc588cf8ffc137dbc707ecba37cfb2e714dd0796b2d7b2ecff1278bf5"
+      },
+      "PBR": {
+        "E": 786335,
+        "L": 786339,
+        "M": 199,
+        "O": 165,
+        "P": 786359,
+        "S": 2196791,
+        "during": 1572670,
+        "sha256": "cb1914642a5f6e1a73952fbb15af09cc14638876a496f262c8df6c1a9239fe20"
+      },
+      "PBZ": {
+        "E": 786321,
+        "L": 786339,
+        "M": 185,
+        "O": 181,
+        "P": 786352,
+        "S": 2165716,
+        "during": 1572698,
+        "sha256": "44488c520a9d9dda58fff105f50ea5857ba492fecd71c9240f2a08a662121e48"
+      },
+      "SR": {
+        "E": 786306,
+        "L": 786339,
+        "M": 220,
+        "O": 155,
+        "P": 786348,
+        "S": 2226907,
+        "during": 1572525,
+        "sha256": "c1a5517bbfc759738b06a87f673494176e1a2c65ca5c37ba7855e0194d8573ab"
+      },
+      "SZ": {
+        "E": 786337,
+        "L": 786339,
+        "M": 180,
+        "O": 175,
+        "P": 786362,
+        "S": 2167565,
+        "during": 1572722,
+        "sha256": "5c9f0886503cbe2e5d94d15ea446748ca4bbb86d26276aaa7a3d424135f0ff35"
+      }
+    }
+  },
+  "claims": {
+    "L366": "refuted",
+    "L371": "reproduced",
+    "L376": "refuted",
+    "L381": "refuted",
+    "L386": "reproduced",
+    "L391": "refuted",
+    "L396": "refuted",
+    "L401": "refuted",
+    "L406": "reproduced",
+    "L411": "reproduced",
+    "L416": "refuted"
+  },
+  "coincidences": [
+    16377,
+    32916,
+    16243
+  ],
+  "effects": [
+    {
+      "control": "AZ",
+      "estimate": 4.7047932942708336e-05,
+      "field": "E",
+      "lower": -0.017118266400067646,
+      "metric": "Impact",
+      "route": "0000",
+      "treatment": "AR",
+      "upper": 0.01721236226595306
+    },
+    {
+      "control": "AZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Fade",
+      "route": "0000",
+      "treatment": "AR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "AZ",
+      "estimate": 7.62939453125e-06,
+      "field": "P",
+      "lower": -0.017157684938479103,
+      "metric": "RepeatZ",
+      "route": "0000",
+      "treatment": "PAZ",
+      "upper": 0.017172943727541603
+    },
+    {
+      "control": "LAZ",
+      "estimate": -1.2715657552083333e-06,
+      "field": "P",
+      "lower": -0.01716658589876556,
+      "metric": "RepeatZ",
+      "route": "0000",
+      "treatment": "PAZ",
+      "upper": 0.017164042767255146
+    },
+    {
+      "control": "LAZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "0000",
+      "treatment": "PAZ",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "AR",
+      "estimate": -3.814697265625e-06,
+      "field": "P",
+      "lower": -0.017169129030275978,
+      "metric": "RepeatR",
+      "route": "0000",
+      "treatment": "PAR",
+      "upper": 0.017161499635744728
+    },
+    {
+      "control": "LAR",
+      "estimate": -7.62939453125e-06,
+      "field": "P",
+      "lower": -0.017172943727541603,
+      "metric": "RepeatR",
+      "route": "0000",
+      "treatment": "PAR",
+      "upper": 0.017157684938479103
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "0000",
+      "treatment": "PAR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BZ",
+      "estimate": 6.357828776041667e-05,
+      "field": "E",
+      "lower": -0.017101736045249935,
+      "metric": "Impact",
+      "route": "0000",
+      "treatment": "BR",
+      "upper": 0.01722889262077077
+    },
+    {
+      "control": "BZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Fade",
+      "route": "0000",
+      "treatment": "BR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BZ",
+      "estimate": 2.5431315104166665e-06,
+      "field": "P",
+      "lower": -0.017162771201499935,
+      "metric": "RepeatZ",
+      "route": "0000",
+      "treatment": "PBZ",
+      "upper": 0.01716785746452077
+    },
+    {
+      "control": "LBZ",
+      "estimate": 0.0,
+      "field": "P",
+      "lower": -0.017165314333010353,
+      "metric": "RepeatZ",
+      "route": "0000",
+      "treatment": "PBZ",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "LBZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "0000",
+      "treatment": "PBZ",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BR",
+      "estimate": 5.086263020833333e-06,
+      "field": "P",
+      "lower": -0.01716022806998952,
+      "metric": "RepeatR",
+      "route": "0000",
+      "treatment": "PBR",
+      "upper": 0.017170400596031185
+    },
+    {
+      "control": "LBR",
+      "estimate": -5.086263020833333e-06,
+      "field": "P",
+      "lower": -0.017170400596031185,
+      "metric": "RepeatR",
+      "route": "0000",
+      "treatment": "PBR",
+      "upper": 0.01716022806998952
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "0000",
+      "treatment": "PBR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "IZ",
+      "estimate": 1.2715657552083333e-06,
+      "field": "P",
+      "lower": -0.017164042767255146,
+      "metric": "TogetherZ",
+      "route": "0000",
+      "treatment": "SZ",
+      "upper": 0.01716658589876556
+    },
+    {
+      "control": "IR",
+      "estimate": 1.2715657552083333e-06,
+      "field": "P",
+      "lower": -0.017164042767255146,
+      "metric": "TogetherR",
+      "route": "0000",
+      "treatment": "SR",
+      "upper": 0.01716658589876556
+    },
+    {
+      "control": "SZ",
+      "estimate": 3.0517578125e-05,
+      "field": "O",
+      "lower": -0.017134796754885353,
+      "metric": "Withdraw",
+      "route": "0000",
+      "treatment": "K",
+      "upper": 0.017195831911135353
+    },
+    {
+      "control": "K",
+      "estimate": 0.0,
+      "field": "M",
+      "lower": -0.017165314333010353,
+      "metric": "Switch",
+      "route": "0000",
+      "treatment": "SZ",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "K",
+      "estimate": -3.509521484375e-05,
+      "field": "S",
+      "lower": -0.017200409547854102,
+      "metric": "Support",
+      "route": "0000",
+      "treatment": "SZ",
+      "upper": 0.017130219118166604
+    },
+    {
+      "control": "SZ",
+      "estimate": 0.0004730224609375,
+      "field": "M",
+      "lower": -0.016692291872072853,
+      "metric": "Redirect",
+      "route": "0000",
+      "treatment": "SR",
+      "upper": 0.017638336793947853
+    },
+    {
+      "control": "IZ",
+      "estimate": 3.0517578125e-05,
+      "field": "O",
+      "lower": -0.017134796754885353,
+      "metric": "Withdraw",
+      "route": "0000",
+      "treatment": "K",
+      "upper": 0.017195831911135353
+    },
+    {
+      "control": "K",
+      "estimate": -1.52587890625e-05,
+      "field": "M",
+      "lower": -0.017180573122072853,
+      "metric": "Switch",
+      "route": "0000",
+      "treatment": "IZ",
+      "upper": 0.017150055543947853
+    },
+    {
+      "control": "K",
+      "estimate": -4.4123331705729166e-05,
+      "field": "S",
+      "lower": -0.017209437664716082,
+      "metric": "Support",
+      "route": "0000",
+      "treatment": "IZ",
+      "upper": 0.017121191001304624
+    },
+    {
+      "control": "IZ",
+      "estimate": 0.000457763671875,
+      "field": "M",
+      "lower": -0.016707550661135353,
+      "metric": "Redirect",
+      "route": "0000",
+      "treatment": "IR",
+      "upper": 0.017623078004885353
+    },
+    {
+      "control": "AZ",
+      "estimate": 7.62939453125e-05,
+      "field": "E",
+      "lower": -0.017089020387697853,
+      "metric": "Impact",
+      "route": "1100",
+      "treatment": "AR",
+      "upper": 0.017241608278322853
+    },
+    {
+      "control": "AZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Fade",
+      "route": "1100",
+      "treatment": "AR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "AZ",
+      "estimate": 1.3987223307291666e-05,
+      "field": "P",
+      "lower": -0.01715132710970306,
+      "metric": "RepeatZ",
+      "route": "1100",
+      "treatment": "PAZ",
+      "upper": 0.017179301556317646
+    },
+    {
+      "control": "LAZ",
+      "estimate": 2.5431315104166665e-06,
+      "field": "P",
+      "lower": -0.017162771201499935,
+      "metric": "RepeatZ",
+      "route": "1100",
+      "treatment": "PAZ",
+      "upper": 0.01716785746452077
+    },
+    {
+      "control": "LAZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "1100",
+      "treatment": "PAZ",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "AR",
+      "estimate": 2.1616617838541668e-05,
+      "field": "P",
+      "lower": -0.01714369771517181,
+      "metric": "RepeatR",
+      "route": "1100",
+      "treatment": "PAR",
+      "upper": 0.017186930950848896
+    },
+    {
+      "control": "LAR",
+      "estimate": 7.62939453125e-06,
+      "field": "P",
+      "lower": -0.017157684938479103,
+      "metric": "RepeatR",
+      "route": "1100",
+      "treatment": "PAR",
+      "upper": 0.017172943727541603
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "1100",
+      "treatment": "PAR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BZ",
+      "estimate": 7.120768229166667e-05,
+      "field": "E",
+      "lower": -0.017094106650718685,
+      "metric": "Impact",
+      "route": "1100",
+      "treatment": "BR",
+      "upper": 0.01723652201530202
+    },
+    {
+      "control": "BZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Fade",
+      "route": "1100",
+      "treatment": "BR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BZ",
+      "estimate": 1.6530354817708332e-05,
+      "field": "P",
+      "lower": -0.017148783978192646,
+      "metric": "RepeatZ",
+      "route": "1100",
+      "treatment": "PBZ",
+      "upper": 0.01718184468782806
+    },
+    {
+      "control": "LBZ",
+      "estimate": -3.814697265625e-06,
+      "field": "P",
+      "lower": -0.017169129030275978,
+      "metric": "RepeatZ",
+      "route": "1100",
+      "treatment": "PBZ",
+      "upper": 0.017161499635744728
+    },
+    {
+      "control": "LBZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "1100",
+      "treatment": "PBZ",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BR",
+      "estimate": 2.5431315104166668e-05,
+      "field": "P",
+      "lower": -0.017139883017906185,
+      "metric": "RepeatR",
+      "route": "1100",
+      "treatment": "PBR",
+      "upper": 0.01719074564811452
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.0,
+      "field": "P",
+      "lower": -0.017165314333010353,
+      "metric": "RepeatR",
+      "route": "1100",
+      "treatment": "PBR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "1100",
+      "treatment": "PBR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "IZ",
+      "estimate": 6.357828776041667e-06,
+      "field": "P",
+      "lower": -0.01715895650423431,
+      "metric": "TogetherZ",
+      "route": "1100",
+      "treatment": "SZ",
+      "upper": 0.017171672161786396
+    },
+    {
+      "control": "IR",
+      "estimate": 0.0,
+      "field": "P",
+      "lower": -0.017165314333010353,
+      "metric": "TogetherR",
+      "route": "1100",
+      "treatment": "SR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "SZ",
+      "estimate": 0.000152587890625,
+      "field": "O",
+      "lower": -0.017012726442385353,
+      "metric": "Withdraw",
+      "route": "1100",
+      "treatment": "K",
+      "upper": 0.017317902223635353
+    },
+    {
+      "control": "K",
+      "estimate": -0.000152587890625,
+      "field": "M",
+      "lower": -0.017317902223635353,
+      "metric": "Switch",
+      "route": "1100",
+      "treatment": "SZ",
+      "upper": 0.017012726442385353
+    },
+    {
+      "control": "K",
+      "estimate": 3.445943196614583e-05,
+      "field": "S",
+      "lower": -0.017130854901044205,
+      "metric": "Support",
+      "route": "1100",
+      "treatment": "SZ",
+      "upper": 0.0171997737649765
+    },
+    {
+      "control": "SZ",
+      "estimate": 0.0006103515625,
+      "field": "M",
+      "lower": -0.016554962770510353,
+      "metric": "Redirect",
+      "route": "1100",
+      "treatment": "SR",
+      "upper": 0.017775665895510353
+    },
+    {
+      "control": "IZ",
+      "estimate": 0.0001220703125,
+      "field": "O",
+      "lower": -0.017043244020510353,
+      "metric": "Withdraw",
+      "route": "1100",
+      "treatment": "K",
+      "upper": 0.017287384645510353
+    },
+    {
+      "control": "K",
+      "estimate": -0.0001373291015625,
+      "field": "M",
+      "lower": -0.017302643434572853,
+      "metric": "Switch",
+      "route": "1100",
+      "treatment": "IZ",
+      "upper": 0.017027985231447853
+    },
+    {
+      "control": "K",
+      "estimate": 1.52587890625e-05,
+      "field": "S",
+      "lower": -0.017150055543947853,
+      "metric": "Support",
+      "route": "1100",
+      "treatment": "IZ",
+      "upper": 0.017180573122072853
+    },
+    {
+      "control": "IZ",
+      "estimate": 0.0005950927734375,
+      "field": "M",
+      "lower": -0.016570221559572853,
+      "metric": "Redirect",
+      "route": "1100",
+      "treatment": "IR",
+      "upper": 0.017760407106447853
+    },
+    {
+      "control": "AZ",
+      "estimate": 7.2479248046875e-05,
+      "field": "E",
+      "lower": -0.017092835084963478,
+      "metric": "Impact",
+      "route": "0011",
+      "treatment": "AR",
+      "upper": 0.017237793581057228
+    },
+    {
+      "control": "AZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Fade",
+      "route": "0011",
+      "treatment": "AR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "AZ",
+      "estimate": 1.0172526041666666e-05,
+      "field": "P",
+      "lower": -0.017155141806968685,
+      "metric": "RepeatZ",
+      "route": "0011",
+      "treatment": "PAZ",
+      "upper": 0.01717548685905202
+    },
+    {
+      "control": "LAZ",
+      "estimate": -1.2715657552083333e-06,
+      "field": "P",
+      "lower": -0.01716658589876556,
+      "metric": "RepeatZ",
+      "route": "0011",
+      "treatment": "PAZ",
+      "upper": 0.017164042767255146
+    },
+    {
+      "control": "LAZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "0011",
+      "treatment": "PAZ",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "AR",
+      "estimate": 7.62939453125e-06,
+      "field": "P",
+      "lower": -0.017157684938479103,
+      "metric": "RepeatR",
+      "route": "0011",
+      "treatment": "PAR",
+      "upper": 0.017172943727541603
+    },
+    {
+      "control": "LAR",
+      "estimate": -8.900960286458334e-06,
+      "field": "P",
+      "lower": -0.01717421529329681,
+      "metric": "RepeatR",
+      "route": "0011",
+      "treatment": "PAR",
+      "upper": 0.017156413372723896
+    },
+    {
+      "control": "LAR",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "0011",
+      "treatment": "PAR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BZ",
+      "estimate": 4.8319498697916664e-05,
+      "field": "E",
+      "lower": -0.017116994834312435,
+      "metric": "Impact",
+      "route": "0011",
+      "treatment": "BR",
+      "upper": 0.01721363383170827
+    },
+    {
+      "control": "BZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Fade",
+      "route": "0011",
+      "treatment": "BR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BZ",
+      "estimate": -5.086263020833333e-06,
+      "field": "P",
+      "lower": -0.017170400596031185,
+      "metric": "RepeatZ",
+      "route": "0011",
+      "treatment": "PBZ",
+      "upper": 0.01716022806998952
+    },
+    {
+      "control": "LBZ",
+      "estimate": -1.2715657552083333e-06,
+      "field": "P",
+      "lower": -0.01716658589876556,
+      "metric": "RepeatZ",
+      "route": "0011",
+      "treatment": "PBZ",
+      "upper": 0.017164042767255146
+    },
+    {
+      "control": "LBZ",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "0011",
+      "treatment": "PBZ",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "BR",
+      "estimate": -2.5431315104166665e-06,
+      "field": "P",
+      "lower": -0.01716785746452077,
+      "metric": "RepeatR",
+      "route": "0011",
+      "treatment": "PBR",
+      "upper": 0.017162771201499935
+    },
+    {
+      "control": "LBR",
+      "estimate": 6.357828776041667e-06,
+      "field": "P",
+      "lower": -0.01715895650423431,
+      "metric": "RepeatR",
+      "route": "0011",
+      "treatment": "PBR",
+      "upper": 0.017171672161786396
+    },
+    {
+      "control": "LBR",
+      "estimate": 0.0,
+      "field": "L",
+      "lower": -0.017165314333010353,
+      "metric": "Tail",
+      "route": "0011",
+      "treatment": "PBR",
+      "upper": 0.017165314333010353
+    },
+    {
+      "control": "IZ",
+      "estimate": -1.2715657552083333e-06,
+      "field": "P",
+      "lower": -0.01716658589876556,
+      "metric": "TogetherZ",
+      "route": "0011",
+      "treatment": "SZ",
+      "upper": 0.017164042767255146
+    },
+    {
+      "control": "IR",
+      "estimate": -3.814697265625e-06,
+      "field": "P",
+      "lower": -0.017169129030275978,
+      "metric": "TogetherR",
+      "route": "0011",
+      "treatment": "SR",
+      "upper": 0.017161499635744728
+    },
+    {
+      "control": "SZ",
+      "estimate": 3.0517578125e-05,
+      "field": "O",
+      "lower": -0.017134796754885353,
+      "metric": "Withdraw",
+      "route": "0011",
+      "treatment": "K",
+      "upper": 0.017195831911135353
+    },
+    {
+      "control": "K",
+      "estimate": -3.0517578125e-05,
+      "field": "M",
+      "lower": -0.017195831911135353,
+      "metric": "Switch",
+      "route": "0011",
+      "treatment": "SZ",
+      "upper": 0.017134796754885353
+    },
+    {
+      "control": "K",
+      "estimate": 3.8401285807291666e-05,
+      "field": "S",
+      "lower": -0.01712691304720306,
+      "metric": "Support",
+      "route": "0011",
+      "treatment": "SZ",
+      "upper": 0.017203715618817644
+    },
+    {
+      "control": "SZ",
+      "estimate": 0.0005035400390625,
+      "field": "M",
+      "lower": -0.016661774293947853,
+      "metric": "Redirect",
+      "route": "0011",
+      "treatment": "SR",
+      "upper": 0.017668854372072853
+    },
+    {
+      "control": "IZ",
+      "estimate": 6.103515625e-05,
+      "field": "O",
+      "lower": -0.017104279176760353,
+      "metric": "Withdraw",
+      "route": "0011",
+      "treatment": "K",
+      "upper": 0.017226349489260353
+    },
+    {
+      "control": "K",
+      "estimate": -1.52587890625e-05,
+      "field": "M",
+      "lower": -0.017180573122072853,
+      "metric": "Switch",
+      "route": "0011",
+      "treatment": "IZ",
+      "upper": 0.017150055543947853
+    },
+    {
+      "control": "K",
+      "estimate": 3.62396240234375e-05,
+      "field": "S",
+      "lower": -0.017129074708986915,
+      "metric": "Support",
+      "route": "0011",
+      "treatment": "IZ",
+      "upper": 0.01720155395703379
+    },
+    {
+      "control": "IZ",
+      "estimate": 0.0005035400390625,
+      "field": "M",
+      "lower": -0.016661774293947853,
+      "metric": "Redirect",
+      "route": "0011",
+      "treatment": "IR",
+      "upper": 0.017668854372072853
+    }
+  ],
+  "rule": "T",
+  "ticks": 120,
+  "worlds": 65536
+}

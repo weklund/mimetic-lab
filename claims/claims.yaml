@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.39 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.40 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -297,6 +297,14 @@ milestones:
       Prove the first-break law in Lean. Test all nine ballot interventions
       and publish paired first returns, redirection, all 225 intervals, decisions,
       independent reconstruction and numerical reconciliation with C3k.
+  C3m-persistence:
+    target: L400
+    needs: [L362, L363, L364, L365, L366, L367, L368, L369, L370, L371, L372, L373, L374, L375, L376, L377, L378, L379, L380, L381, L382, L383, L384, L385, L386, L387, L388, L389, L390, L391, L392, L393, L394, L395, L396, L397, L398, L399, L400, L401, L402, L403, L404, L405, L406, L407, L408, L409, L410, L411, L412, L413, L414, L415, L416]
+    next: [G4]
+    done_when: >
+      Test duration, repetition, coordination and withdrawal after the forced
+      votes leave the roster. Archive all 390 simultaneous intervals, decisions,
+      independent reconstruction, numerical checks and the four answers.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -14660,6 +14668,1986 @@ claims:
       - "0011. RK minus ZZ -0.01 [-1.68, 1.65]. KR minus ZZ -0.02 [-1.69, 1.65]."
     status: reproduced
 
+  - id: L362
+    title: Early disruption under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the mean fraction of ticks 6 to 17 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Impact in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+      - "0011. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L363
+    title: Early disruption under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the mean fraction of ticks 6 to 17 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Impact in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.01 [-1.71, 1.73]. BR minus BZ 0.01 [-1.71, 1.73]."
+      - "0011. AR minus AZ 0.01 [-1.70, 1.73]. BR minus BZ 0.01 [-1.71, 1.73]."
+    status: refuted
+
+  - id: L364
+    title: Early disruption under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the mean fraction of ticks 6 to 17 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Impact in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.20 [-1.52, 1.92]. BR minus BZ 0.20 [-1.52, 1.91]."
+      - "0011. AR minus AZ 0.21 [-1.50, 1.93]. BR minus BZ 0.20 [-1.51, 1.92]."
+    status: refuted
+
+  - id: L365
+    title: Early disruption under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the mean fraction of ticks 6 to 17 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Impact in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 14.94 [13.23, 16.66]. BR minus BZ 14.77 [13.06, 16.49]."
+      - "0011. AR minus AZ 14.50 [12.78, 16.21]. BR minus BZ 14.67 [12.95, 16.38]."
+    status: reproduced
+
+  - id: L366
+    title: Early disruption under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the mean fraction of ticks 6 to 17 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Impact in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.01 [-1.71, 1.72]. BR minus BZ 0.01 [-1.71, 1.72]."
+      - "0011. AR minus AZ 0.01 [-1.71, 1.72]. BR minus BZ 0.00 [-1.71, 1.72]."
+    status: refuted
+
+  - id: L367
+    title: Late convergence under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Fade in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+      - "0011. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L368
+    title: Late convergence under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Fade in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+      - "0011. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L369
+    title: Late convergence under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Fade in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ -0.00 [-1.72, 1.72]."
+      - "0011. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L370
+    title: Late convergence under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Fade in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.13 [-1.58, 1.85]. BR minus BZ 0.10 [-1.62, 1.82]."
+      - "0011. AR minus AZ 0.03 [-1.69, 1.74]. BR minus BZ 0.04 [-1.67, 1.76]."
+    status: reproduced
+
+  - id: L371
+    title: Late convergence under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after a solo reversal at zero minus that after a solo blank by the same voter
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Fade in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+      - "0011. AR minus AZ 0.00 [-1.72, 1.72]. BR minus BZ 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L372
+    title: Repeated abstention under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo blanks minus that after one blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus AZ -0.00 [-1.72, 1.72]. PAZ minus LAZ -0.00 [-1.72, 1.72]. PBZ minus BZ 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]."
+      - "0011. PAZ minus AZ 0.00 [-1.72, 1.72]. PAZ minus LAZ 0.00 [-1.72, 1.72]. PBZ minus BZ 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L373
+    title: Repeated abstention under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo blanks minus that after one blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus AZ 0.00 [-1.72, 1.72]. PAZ minus LAZ -0.00 [-1.72, 1.72]. PBZ minus BZ 0.00 [-1.71, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]."
+      - "0011. PAZ minus AZ 0.00 [-1.72, 1.72]. PAZ minus LAZ 0.00 [-1.72, 1.72]. PBZ minus BZ 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L374
+    title: Repeated abstention under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo blanks minus that after one blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus AZ 0.04 [-1.68, 1.76]. PAZ minus LAZ 0.01 [-1.71, 1.73]. PBZ minus BZ 0.04 [-1.68, 1.76]. PBZ minus LBZ 0.01 [-1.71, 1.72]."
+      - "0011. PAZ minus AZ 0.03 [-1.68, 1.75]. PAZ minus LAZ 0.01 [-1.71, 1.72]. PBZ minus BZ 0.04 [-1.68, 1.75]. PBZ minus LBZ 0.01 [-1.71, 1.73]."
+    status: refuted
+
+  - id: L375
+    title: Repeated abstention under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo blanks minus that after one blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus AZ 10.08 [8.36, 11.79]. PAZ minus LAZ 4.61 [2.89, 6.33]. PBZ minus BZ 9.87 [8.16, 11.59]. PBZ minus LBZ 4.58 [2.87, 6.30]."
+      - "0011. PAZ minus AZ 9.34 [7.62, 11.06]. PAZ minus LAZ 4.15 [2.43, 5.86]. PBZ minus BZ 9.27 [7.55, 10.98]. PBZ minus LBZ 4.26 [2.54, 5.97]."
+    status: stated
+
+  - id: L376
+    title: Repeated abstention under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo blanks minus that after one blank by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus AZ 0.00 [-1.72, 1.72]. PAZ minus LAZ 0.00 [-1.72, 1.72]. PBZ minus BZ 0.00 [-1.71, 1.72]. PBZ minus LBZ -0.00 [-1.72, 1.72]."
+      - "0011. PAZ minus AZ 0.00 [-1.72, 1.72]. PAZ minus LAZ -0.00 [-1.72, 1.72]. PBZ minus BZ -0.00 [-1.72, 1.72]. PBZ minus LBZ -0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L377
+    title: Repeated reversal under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo reversals minus that after one reversal by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAR minus AR -0.00 [-1.72, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBR minus BR -0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+      - "0011. PAR minus AR 0.00 [-1.72, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBR minus BR 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L378
+    title: Repeated reversal under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo reversals minus that after one reversal by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAR minus AR 0.00 [-1.72, 1.72]. PAR minus LAR -0.00 [-1.72, 1.71]. PBR minus BR -0.00 [-1.72, 1.72]. PBR minus LBR -0.00 [-1.72, 1.72]."
+      - "0011. PAR minus AR -0.00 [-1.72, 1.71]. PAR minus LAR -0.00 [-1.72, 1.71]. PBR minus BR -0.00 [-1.72, 1.71]. PBR minus LBR -0.00 [-1.72, 1.71]."
+    status: refuted
+
+  - id: L379
+    title: Repeated reversal under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo reversals minus that after one reversal by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAR minus AR 0.00 [-1.72, 1.72]. PAR minus LAR -0.02 [-1.74, 1.69]. PBR minus BR 0.01 [-1.71, 1.73]. PBR minus LBR -0.03 [-1.74, 1.69]."
+      - "0011. PAR minus AR 0.00 [-1.71, 1.72]. PAR minus LAR -0.03 [-1.75, 1.69]. PBR minus BR 0.00 [-1.71, 1.72]. PBR minus LBR -0.03 [-1.74, 1.69]."
+    status: refuted
+
+  - id: L380
+    title: Repeated reversal under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo reversals minus that after one reversal by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAR minus AR 6.89 [5.17, 8.60]. PAR minus LAR -1.73 [-3.45, -0.01]. PBR minus BR 7.60 [5.89, 9.32]. PBR minus LBR -1.11 [-2.83, 0.60]."
+      - "0011. PAR minus AR 6.36 [4.64, 8.08]. PAR minus LAR -1.82 [-3.54, -0.11]. PBR minus BR 6.80 [5.08, 8.52]. PBR minus LBR -1.45 [-3.17, 0.27]."
+    status: refuted
+
+  - id: L381
+    title: Repeated reversal under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided after four solo reversals minus that after one reversal by the same voter
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test each voter against both the tick zero and tick 30 controls separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m RepeatR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAR minus AR 0.00 [-1.71, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBR minus BR 0.00 [-1.71, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+      - "0011. PAR minus AR 0.00 [-1.72, 1.72]. PAR minus LAR -0.00 [-1.72, 1.72]. PBR minus BR -0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L382
+    title: Late repetition effect under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after four solo assignments minus that after only the matching assignment at tick 30
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter and each assigned action, blank or reversal, separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Tail in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus LAZ 0.00 [-1.72, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+      - "0011. PAZ minus LAZ 0.00 [-1.72, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L383
+    title: Late repetition effect under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after four solo assignments minus that after only the matching assignment at tick 30
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter and each assigned action, blank or reversal, separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Tail in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus LAZ 0.00 [-1.72, 1.72]. PAR minus LAR -0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+      - "0011. PAZ minus LAZ 0.00 [-1.72, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L384
+    title: Late repetition effect under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after four solo assignments minus that after only the matching assignment at tick 30
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter and each assigned action, blank or reversal, separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Tail in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus LAZ 0.00 [-1.72, 1.72]. PAR minus LAR -0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+      - "0011. PAZ minus LAZ 0.00 [-1.72, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L385
+    title: Late repetition effect under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after four solo assignments minus that after only the matching assignment at tick 30
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter and each assigned action, blank or reversal, separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Tail in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus LAZ 0.17 [-1.55, 1.88]. PAR minus LAR 0.04 [-1.67, 1.76]. PBZ minus LBZ 0.08 [-1.63, 1.80]. PBR minus LBR 0.07 [-1.64, 1.79]."
+      - "0011. PAZ minus LAZ 0.08 [-1.64, 1.79]. PAR minus LAR -0.07 [-1.79, 1.64]. PBZ minus LBZ 0.11 [-1.61, 1.83]. PBR minus LBR -0.07 [-1.79, 1.64]."
+    status: reproduced
+
+  - id: L386
+    title: Late repetition effect under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the mean fraction of ticks 109 to 120 spent divided after four solo assignments minus that after only the matching assignment at tick 30
+      lies in the closed band from minus five to five percentage points. Require routes 1100 and 0011 separately. Test each voter and each assigned action, blank or reversal, separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A required interval lies wholly outside the band.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Tail in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. PAZ minus LAZ 0.00 [-1.72, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+      - "0011. PAZ minus LAZ 0.00 [-1.72, 1.72]. PAR minus LAR 0.00 [-1.72, 1.72]. PBZ minus LBZ 0.00 [-1.72, 1.72]. PBR minus LBR 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L387
+    title: Synchronized withdrawals under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four blanks each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus IZ 0.00 [-1.72, 1.72]."
+      - "0011. SZ minus IZ -0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L388
+    title: Synchronized withdrawals under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four blanks each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus IZ -0.00 [-1.72, 1.72]."
+      - "0011. SZ minus IZ 0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L389
+    title: Synchronized withdrawals under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four blanks each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus IZ 0.00 [-1.71, 1.72]."
+      - "0011. SZ minus IZ -0.01 [-1.72, 1.71]."
+    status: refuted
+
+  - id: L390
+    title: Synchronized withdrawals under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four blanks each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus IZ 0.10 [-1.61, 1.82]."
+      - "0011. SZ minus IZ 0.08 [-1.64, 1.79]."
+    status: refuted
+
+  - id: L391
+    title: Synchronized withdrawals under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four blanks each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherZ in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus IZ 0.00 [-1.72, 1.72]."
+      - "0011. SZ minus IZ -0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L392
+    title: Synchronized reversals under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four reversals each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus IR 0.00 [-1.72, 1.72]."
+      - "0011. SR minus IR 0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L393
+    title: Synchronized reversals under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four reversals each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus IR 0.00 [-1.72, 1.72]."
+      - "0011. SR minus IR 0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L394
+    title: Synchronized reversals under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four reversals each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus IR -0.01 [-1.73, 1.71]."
+      - "0011. SR minus IR -0.01 [-1.72, 1.71]."
+    status: refuted
+
+  - id: L395
+    title: Synchronized reversals under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four reversals each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus IR -0.56 [-2.28, 1.15]."
+      - "0011. SR minus IR -0.51 [-2.23, 1.20]."
+    status: refuted
+
+  - id: L396
+    title: Synchronized reversals under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the mean fraction of ticks 36 to 47 spent divided under shared minus independent intermediate dates
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test two voters assigned four reversals each.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m TogetherR in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus IR 0.00 [-1.72, 1.72]."
+      - "0011. SR minus IR -0.00 [-1.72, 1.72]."
+    status: refuted
+
+  - id: L397
+    title: Withdrawal and the original target under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the probability of any unanimity for the original during ticks 36 to 95 under K minus that after two voters each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Withdraw in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. K minus SZ -0.00 [-1.72, 1.72]. K minus IZ -0.00 [-1.72, 1.72]."
+      - "0011. K minus SZ 0.00 [-1.71, 1.72]. K minus IZ 0.00 [-1.71, 1.72]."
+    status: refuted
+
+  - id: L398
+    title: Withdrawal and the original target under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the probability of any unanimity for the original during ticks 36 to 95 under K minus that after two voters each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Withdraw in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. K minus SZ 0.01 [-1.71, 1.72]. K minus IZ 0.01 [-1.71, 1.72]."
+      - "0011. K minus SZ 0.02 [-1.70, 1.74]. K minus IZ 0.02 [-1.70, 1.74]."
+    status: refuted
+
+  - id: L399
+    title: Withdrawal and the original target under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the probability of any unanimity for the original during ticks 36 to 95 under K minus that after two voters each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Withdraw in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. K minus SZ 0.30 [-1.41, 2.02]. K minus IZ 0.29 [-1.43, 2.00]."
+      - "0011. K minus SZ 0.29 [-1.43, 2.00]. K minus IZ 0.30 [-1.42, 2.01]."
+    status: refuted
+
+  - id: L400
+    title: Withdrawal and the original target under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the probability of any unanimity for the original during ticks 36 to 95 under K minus that after two voters each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Withdraw in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. K minus SZ 28.03 [26.32, 29.75]. K minus IZ 27.90 [26.18, 29.62]."
+      - "0011. K minus SZ 26.12 [24.40, 27.84]. K minus IZ 25.87 [24.15, 27.59]."
+    status: reproduced
+
+  - id: L401
+    title: Withdrawal and the original target under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the probability of any unanimity for the original during ticks 36 to 95 under K minus that after two voters each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Withdraw in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. K minus SZ 0.02 [-1.70, 1.73]. K minus IZ 0.01 [-1.70, 1.73]."
+      - "0011. K minus SZ 0.00 [-1.71, 1.72]. K minus IZ 0.01 [-1.71, 1.72]."
+    status: refuted
+
+  - id: L402
+    title: Withdrawal and switching under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Switch in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K -0.01 [-1.72, 1.71]. IZ minus K -0.01 [-1.72, 1.71]."
+      - "0011. SZ minus K 0.00 [-1.72, 1.72]. IZ minus K 0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L403
+    title: Withdrawal and switching under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Switch in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K 0.01 [-1.71, 1.73]. IZ minus K 0.01 [-1.71, 1.72]."
+      - "0011. SZ minus K -0.00 [-1.72, 1.71]. IZ minus K -0.01 [-1.72, 1.71]."
+    status: reproduced
+
+  - id: L404
+    title: Withdrawal and switching under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Switch in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K -0.06 [-1.77, 1.66]. IZ minus K -0.04 [-1.76, 1.67]."
+      - "0011. SZ minus K -0.03 [-1.74, 1.69]. IZ minus K -0.05 [-1.77, 1.66]."
+    status: reproduced
+
+  - id: L405
+    title: Withdrawal and switching under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Switch in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K 8.47 [6.75, 10.18]. IZ minus K 8.37 [6.65, 10.08]."
+      - "0011. SZ minus K 8.15 [6.43, 9.86]. IZ minus K 7.97 [6.26, 9.69]."
+    status: refuted
+
+  - id: L406
+    title: Withdrawal and switching under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Switch in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K -0.02 [-1.73, 1.70]. IZ minus K -0.01 [-1.73, 1.70]."
+      - "0011. SZ minus K -0.00 [-1.72, 1.71]. IZ minus K -0.00 [-1.72, 1.72]."
+    status: reproduced
+
+  - id: L407
+    title: Withdrawal and ordinary support under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the mean fraction of newly cast ballots naming the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Support in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K 0.00 [-1.71, 1.72]. IZ minus K 0.00 [-1.71, 1.72]."
+      - "0011. SZ minus K 0.02 [-1.70, 1.73]. IZ minus K 0.02 [-1.70, 1.74]."
+    status: reproduced
+
+  - id: L408
+    title: Withdrawal and ordinary support under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the mean fraction of newly cast ballots naming the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Support in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K 0.05 [-1.67, 1.77]. IZ minus K 0.06 [-1.66, 1.78]."
+      - "0011. SZ minus K 0.03 [-1.68, 1.75]. IZ minus K 0.04 [-1.68, 1.76]."
+    status: reproduced
+
+  - id: L409
+    title: Withdrawal and ordinary support under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the mean fraction of newly cast ballots naming the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Support in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K 0.25 [-1.46, 1.97]. IZ minus K 0.25 [-1.46, 1.97]."
+      - "0011. SZ minus K 0.24 [-1.48, 1.96]. IZ minus K 0.24 [-1.48, 1.95]."
+    status: reproduced
+
+  - id: L410
+    title: Withdrawal and ordinary support under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the mean fraction of newly cast ballots naming the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Support in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K 10.49 [8.77, 12.20]. IZ minus K 10.39 [8.68, 12.11]."
+      - "0011. SZ minus K 10.14 [8.43, 11.86]. IZ minus K 9.98 [8.26, 11.69]."
+    status: refuted
+
+  - id: L411
+    title: Withdrawal and ordinary support under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the mean fraction of newly cast ballots naming the alternative during ticks 36 to 95 after two voters each cast four blanks minus that under K
+      is at most five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      A lower limit in a required comparison exceeds five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Support in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SZ minus K 0.00 [-1.71, 1.72]. IZ minus K 0.00 [-1.72, 1.72]."
+      - "0011. SZ minus K 0.00 [-1.71, 1.72]. IZ minus K 0.00 [-1.71, 1.72]."
+    status: reproduced
+
+  - id: L412
+    title: Redirection after release under sign U
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with sign U response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each reverse four times minus that after they each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/U.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus SZ 0.02 [-1.69, 1.74]. IR minus IZ 0.02 [-1.69, 1.74]."
+      - "0011. SR minus SZ 0.01 [-1.71, 1.72]. IR minus IZ 0.01 [-1.71, 1.72]."
+    status: refuted
+
+  - id: L413
+    title: Redirection after release under diminishing W
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with diminishing W response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each reverse four times minus that after they each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/W.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus SZ 0.15 [-1.57, 1.86]. IR minus IZ 0.14 [-1.57, 1.86]."
+      - "0011. SR minus SZ 0.14 [-1.57, 1.86]. IR minus IZ 0.15 [-1.57, 1.87]."
+    status: refuted
+
+  - id: L414
+    title: Redirection after release under linear R
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with linear R response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each reverse four times minus that after they each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/R.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus SZ 1.46 [-0.25, 3.18]. IR minus IZ 1.40 [-0.31, 3.12]."
+      - "0011. SR minus SZ 1.47 [-0.24, 3.19]. IR minus IZ 1.46 [-0.26, 3.18]."
+    status: refuted
+
+  - id: L415
+    title: Redirection after release under convex V
+    priority: P0
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with convex V response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each reverse four times minus that after they each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/V.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus SZ 26.43 [24.71, 28.15]. IR minus IZ 25.65 [23.94, 27.37]."
+      - "0011. SR minus SZ 26.45 [24.74, 28.17]. IR minus IZ 25.74 [24.03, 27.46]."
+    status: reproduced
+
+  - id: L416
+    title: Redirection after release under threshold T
+    priority: P1
+    milestone: C3m-persistence
+    kind: model
+    statement: >
+      In C3m with threshold T response and opposing evidence, the probability of any unanimity for the alternative during ticks 36 to 95 after two voters each reverse four times minus that after they each cast four blanks
+      is at least five percentage points. Require routes 1100 and 0011 separately. Test shared and independent intermediate dates separately.
+    source:
+      - "Preregistration eval/models/c3m-design.md. C3l followups and issue 66."
+      - "C3m report eval/models/c3m.md and eval/c3m/T.json. Independent reconstruction eval/c3m/audit.py."
+    assumptions:
+      - "Division means absence of unanimity for either target. K retains both ballots at zero and then runs freely. Four assignments occur at zero, 6 or 12, 18 or 24 and 30."
+      - "Use all 65536 paired worlds and 390 simultaneous intervals. Windows include both endpoints. A and B have opposing evidence."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. The timing and ballot rules are assigned."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The same voters act every sixth tick. Overrides expire at the next turn. Shared timing concerns only intermediate dates."
+    counterexample: >
+      An upper limit in a required comparison is below five points.
+    formalization_delta: >
+      A forced ballot can equal the free vote. A blank leaves both targets unnamed.
+      A reversal names the alternative regardless of current consensus.
+    stands_in_for: G4
+    review_flags:
+      - "Measures post-intervention responses in this model. Motives and retaliation are absent."
+      - "C3m Redirect in percentage points with simultaneous 95% limits. All intervals in eval/c3m/intervals.csv."
+      - "1100. SR minus SZ 0.06 [-1.66, 1.78]. IR minus IZ 0.06 [-1.66, 1.78]."
+      - "0011. SR minus SZ 0.05 [-1.67, 1.77]. IR minus IZ 0.05 [-1.67, 1.77]."
+    status: refuted
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -14784,3 +16772,5 @@ changelog:
   - "2026-12-26 v0.2.38 reports C3k. L314, L318 and L319 reproduced. Eight predictions refuted and fourteen remain stated. All earlier records unchanged."
   - "2026-12-26 v0.2.39 registers C3l and L321 through L361 before implementation, proof or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.39 reports C3l. L321 proved in Lean. Seven predictions reproduced, 30 refuted and L335, L350 and L355 remain stated. All earlier records unchanged."
+  - "2026-12-26 v0.2.40 registers C3m and L362 through L416 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.40 reports C3m. Twenty-one predictions reproduced, 33 refuted and L375 remains stated. All earlier records unchanged."
