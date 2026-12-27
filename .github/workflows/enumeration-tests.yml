@@ -480,8 +480,9 @@ jobs:
       - run: python -m pip install -r eval/e2/requirements.txt
       - if: matrix.rule == 'U'
         run: |
-          python -m unittest eval.c3m.test_c3m -v
+          python -m unittest eval.c3m.test_c3m eval.c3m.test_followups -v
           python -m eval.c3m.report --check
+          python -m eval.c3m.followups --check
       - run: python -m eval.c3m --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3m.audit --rule ${{ matrix.rule }}
       - run: python -m eval.c3m.benchmark --rule ${{ matrix.rule }} --check

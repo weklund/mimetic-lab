@@ -158,6 +158,55 @@ Percentages. E covers ticks 6–17 for opening comparisons only. P and L measure
 
 <!-- End C3m tables -->
 
+## Exploratory analyses of target identity
+
+We chose these three questions after inspecting the archived outcomes. They use the same 65,536 paired worlds per comparison. The 390 simultaneous intervals cover the registered contrasts. We make no additional statistical decisions here.
+
+The tables show **percentage-point differences** under convex response V on the two connected routes. Each row sums to zero before rounding. The [counts and differences](../c3m/followups.csv) include every rule and route. The [analysis](../c3m/followups.py) uses current roster counts for the first and third questions and each world's record of unanimity for the second.
+
+<!-- C3m followups -->
+
+### 1. Which target gained time after repeated reversals?
+
+Compare the same voter reversing four times with reversing only at tick 30. Each entry measures the change in the share of ticks 36–47 spent in that state, averaged over worlds. Original and alternative each require all twelve votes.
+
+| Route | Comparison | Original | Alternative | Divided |
+| --- | --- | ---: | ---: | ---: |
+| 1100 | PAR − LAR | −3.45 | +5.18 | −1.73 |
+| 1100 | PBR − LBR | −3.48 | +4.59 | −1.11 |
+| 0011 | PAR − LAR | −3.04 | +4.87 | −1.82 |
+| 0011 | PBR − LBR | −3.09 | +4.54 | −1.45 |
+
+In every comparison, the roster spent less time divided and less time unanimous for the original. The extra time unanimous for the alternative accounts for both differences. Measuring division alone hides the change of target.
+
+### 2. Which outcomes became more common after withdrawal?
+
+Compare two voters assigned four blanks each on shared (SZ) or independently drawn intermediate dates (IZ) with K. Count each world once over ticks 36–95. A world can reach unanimity for both targets at different times, in either order.
+
+| Route | Comparison | Original only | Alternative only | Both | Neither |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 1100 | SZ − K | −26.84 | +9.66 | −1.19 | +18.37 |
+| 1100 | IZ − K | −26.70 | +9.57 | −1.20 | +18.33 |
+| 0011 | SZ − K | −25.11 | +9.15 | −1.01 | +16.97 |
+| 0011 | IZ − K | −24.86 | +8.98 | −1.01 | +16.89 |
+
+The biggest gain was in worlds that never reached unanimity during this window. The share reaching only the alternative also rose. Fewer worlds reached both targets, so the overall increase in reaching the alternative was smaller. For instance, on 1100 with shared dates, +9.66 points for the alternative alone and −1.19 for both give the +8.47 points in question 4 above. These are net changes in frequencies. They do not trace individual paths between categories.
+
+### 3. Was a target difference still visible at the end?
+
+Repeat the first comparison over ticks 109–120. Three decimal places show how little the share of divided ticks changed.
+
+| Route | Comparison | Original | Alternative | Divided |
+| --- | --- | ---: | ---: | ---: |
+| 1100 | PAR − LAR | −1.676 | +1.632 | +0.044 |
+| 1100 | PBR − LBR | −1.657 | +1.583 | +0.075 |
+| 0011 | PAR − LAR | −1.409 | +1.484 | −0.074 |
+| 0011 | PBR − LBR | −1.389 | +1.463 | −0.075 |
+
+The division differences straddled zero. The alternative still gained time in all four estimates as the original lost time. The registered late equivalence test concerns division alone. These estimates establish neither a lasting effect nor equivalence for either target.
+
+<!-- End C3m followups -->
+
 ## Verification and limitations
 
 The [reconstruction](../c3m/audit.py) decodes dates by voter, builds the exposure graph and samples with scalar cutoffs. It verifies every schedule, all ballot hashes and curves, per-world observations, intervals and decisions. Single and repeated histories agree before their first differing assignment. Shared and independently scheduled pairs agree along the complete path when both dates coincide.
@@ -175,7 +224,7 @@ The experiment starts from the [final reviewed revision of #88](https://github.c
 From the repository root use Python 3.12 and the [pinned dependencies](../e2/requirements.txt).
 
 ```bash
-python -m unittest eval.c3m.test_c3m -v
+python -m unittest eval.c3m.test_c3m eval.c3m.test_followups -v
 for rule in U W R V T
 do
   python -m eval.c3m --rule "$rule" --replay
@@ -183,6 +232,7 @@ do
   python -m eval.c3m.benchmark --rule "$rule" --check
 done
 python -m eval.c3m.report --check
+python -m eval.c3m.followups --check
 ```
 
-Each [family archive](../c3m/) includes JSON totals and SHA-256 hashes of actual signed ballot bytes in world order from tick zero through 120, tick by tick CSV counts, compressed per-world data and a numerical benchmark. Decompress the binary as unsigned bytes. First read 65,536 rows of four dates in A then B order. Then traverse routes 0000, 1100, 0011 with arms K, AZ, BZ, AR, BR, LAZ, LBZ, LAR, LBR, PAZ, PBZ, PAR, PBR, SZ, SR, IZ, IR per route. Each block holds 65,536 rows of seven counts in E, P, L, O, M, S, during order. The denominators are 12, 12, 12, 1, 1, 120 and 24. E for active schedules and division during intervention are descriptive only. Replay checks byte equality after decompression. To regenerate, replace `--replay` with `--write` and omit `--check` from the numerical and report steps.
+Each [family archive](../c3m/) includes JSON totals and SHA-256 hashes of actual signed ballot bytes in world order from tick zero through 120, tick by tick CSV counts, compressed per-world data and a numerical benchmark. Decompress the binary as unsigned bytes. First read 65,536 rows of four dates in A then B order. Then traverse routes 0000, 1100, 0011 with arms K, AZ, BZ, AR, BR, LAZ, LBZ, LAR, LBR, PAZ, PBZ, PAR, PBR, SZ, SR, IZ, IR per route. Each block holds 65,536 rows of seven counts in E, P, L, O, M, S, during order. The denominators are 12, 12, 12, 1, 1, 120 and 24. E for active schedules and division during intervention are descriptive only. Replay checks byte equality after decompression. To regenerate, replace `--replay` with `--write` and omit `--check` from the numerical, report and follow-up steps.
