@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="976" viewBox="0 0 1160 976" role="img" aria-labelledby="title desc">
+<title id="title">Which past votes can still change the crowd?</title>
+<desc id="desc">A swap of the third and sixth pairs preserves visible votes at tick 48. The third pair becomes visible at 49. In the separate matching experiment, two newest pairs suffice for equivalence in late target balance under convex response. Five give exactly identical future trajectories.</desc>
+<rect x="0" y="0" width="1160" height="976" rx="0" fill="#F9FBFB"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38" y="36" font-size="15" fill="#006D60" font-weight="700" text-anchor="start">C3o   /   THE MEMORY OF THE CROWD</text>
+<text x="38" y="80" font-size="32" fill="#15354A" font-weight="700" text-anchor="start">Which past votes can still change the crowd?</text>
+<text x="38" y="122" font-size="21" fill="#15354A" font-weight="700" text-anchor="start">1    Swap two pairs while holding the next visible posts fixed</text>
+<text x="38" y="152" font-size="17" fill="#465F70" font-weight="400" text-anchor="start">Each column represents a pair of ballots after tick 47. The two histories have identical group totals.</text>
+<text x="38" y="197" font-size="16" fill="#465F70" font-weight="700" text-anchor="start">Pair age</text>
+<text x="38" y="232" font-size="16" fill="#465F70" font-weight="700" text-anchor="start">Visible at 48</text>
+<text x="38" y="267" font-size="16" fill="#465F70" font-weight="700" text-anchor="start">HA</text>
+<text x="38" y="302" font-size="16" fill="#465F70" font-weight="700" text-anchor="start">HO</text>
+<text x="38" y="337" font-size="16" fill="#465F70" font-weight="700" text-anchor="start">At tick 49</text>
+<text x="281" y="197" font-size="17" fill="#15354A" font-weight="700" text-anchor="middle">1</text>
+<text x="281" y="232" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">Yes</text>
+<rect x="211" y="245" width="140" height="30" rx="5" fill="#E5ECEE"/>
+<text x="281" y="266" font-size="16" fill="#465F70" font-weight="600" text-anchor="middle">Unchanged</text>
+<rect x="211" y="280" width="140" height="30" rx="5" fill="#E5ECEE"/>
+<text x="281" y="301" font-size="16" fill="#465F70" font-weight="600" text-anchor="middle">Unchanged</text>
+<text x="281" y="337" font-size="16" fill="#465F70" font-weight="400" text-anchor="middle">Visible</text>
+<text x="432" y="197" font-size="17" fill="#15354A" font-weight="700" text-anchor="middle">2</text>
+<text x="432" y="232" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">Yes</text>
+<rect x="362" y="245" width="140" height="30" rx="5" fill="#E5ECEE"/>
+<text x="432" y="266" font-size="16" fill="#465F70" font-weight="600" text-anchor="middle">Unchanged</text>
+<rect x="362" y="280" width="140" height="30" rx="5" fill="#E5ECEE"/>
+<text x="432" y="301" font-size="16" fill="#465F70" font-weight="600" text-anchor="middle">Unchanged</text>
+<text x="432" y="337" font-size="16" fill="#465F70" font-weight="400" text-anchor="middle">Hidden</text>
+<text x="583" y="197" font-size="17" fill="#15354A" font-weight="700" text-anchor="middle">3</text>
+<text x="583" y="232" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">No</text>
+<rect x="513" y="245" width="140" height="30" rx="5" fill="#006D60"/>
+<text x="583" y="266" font-size="16" fill="white" font-weight="600" text-anchor="middle">Alternative</text>
+<rect x="513" y="280" width="140" height="30" rx="5" fill="#AC4622"/>
+<text x="583" y="301" font-size="16" fill="white" font-weight="600" text-anchor="middle">Original</text>
+<text x="583" y="337" font-size="16" fill="#006D60" font-weight="700" text-anchor="middle">Now visible</text>
+<text x="734" y="197" font-size="17" fill="#15354A" font-weight="700" text-anchor="middle">4</text>
+<text x="734" y="232" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">Yes</text>
+<rect x="664" y="245" width="140" height="30" rx="5" fill="#E5ECEE"/>
+<text x="734" y="266" font-size="16" fill="#465F70" font-weight="600" text-anchor="middle">Unchanged</text>
+<rect x="664" y="280" width="140" height="30" rx="5" fill="#E5ECEE"/>
+<text x="734" y="301" font-size="16" fill="#465F70" font-weight="600" text-anchor="middle">Unchanged</text>
+<text x="734" y="337" font-size="16" fill="#465F70" font-weight="400" text-anchor="middle">Visible</text>
+<text x="885" y="197" font-size="17" fill="#15354A" font-weight="700" text-anchor="middle">5</text>
+<text x="885" y="232" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">Yes</text>
+<rect x="815" y="245" width="140" height="30" rx="5" fill="#E5ECEE"/>
+<text x="885" y="266" font-size="16" fill="#465F70" font-weight="600" text-anchor="middle">Unchanged</text>
+<rect x="815" y="280" width="140" height="30" rx="5" fill="#E5ECEE"/>
+<text x="885" y="301" font-size="16" fill="#465F70" font-weight="600" text-anchor="middle">Unchanged</text>
+<text x="885" y="337" font-size="16" fill="#465F70" font-weight="400" text-anchor="middle">Hidden</text>
+<text x="1036" y="197" font-size="17" fill="#15354A" font-weight="700" text-anchor="middle">6</text>
+<text x="1036" y="232" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">No</text>
+<rect x="966" y="245" width="140" height="30" rx="5" fill="#AC4622"/>
+<text x="1036" y="266" font-size="16" fill="white" font-weight="600" text-anchor="middle">Original</text>
+<rect x="966" y="280" width="140" height="30" rx="5" fill="#006D60"/>
+<text x="1036" y="301" font-size="16" fill="white" font-weight="600" text-anchor="middle">Alternative</text>
+<text x="1036" y="337" font-size="16" fill="#465F70" font-weight="700" text-anchor="middle">Gone</text>
+<path d="M38.00 365 L1122.00 365" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="405" font-size="21" fill="#15354A" font-weight="700" text-anchor="start">2    Match the newest pairs between the two reversal schedules</text>
+<text x="38" y="436" font-size="17" fill="#465F70" font-weight="400" text-anchor="start">Convex response, ticks 109–120. Shading shows the visible part of the ±1 percentage point equivalence band.</text>
+<text x="38" y="481" font-size="16" fill="#465F70" font-weight="700" text-anchor="start">Pairs matched</text>
+<text x="906" y="481" font-size="16" fill="#465F70" font-weight="700" text-anchor="start">Estimate range (points)</text>
+<rect x="201.0" y="498" width="385" height="390" rx="0" fill="#DDEDE7"/>
+<path d="M236.00 498 L236.00 888" stroke="#83A497" stroke-width="1.5" stroke-linecap="round"/>
+<text x="236" y="481" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">0</text>
+<path d="M323.50 498 L323.50 888" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="323.5" y="481" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">0.25</text>
+<path d="M411.00 498 L411.00 888" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="411.0" y="481" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">0.5</text>
+<path d="M498.50 498 L498.50 888" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="498.5" y="481" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">0.75</text>
+<path d="M586.00 498 L586.00 888" stroke="#83A497" stroke-width="1.5" stroke-linecap="round"/>
+<text x="586" y="481" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">1</text>
+<path d="M673.50 498 L673.50 888" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="673.5" y="481" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">1.25</text>
+<path d="M761.00 498 L761.00 888" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="761.0" y="481" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">1.5</text>
+<path d="M848.50 498 L848.50 888" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="848.5" y="481" font-size="16" fill="#465F70" font-weight="500" text-anchor="middle">1.75</text>
+<path d="M38.00 498 L1120.00 498" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="536" font-size="17" fill="#15354A" font-weight="600" text-anchor="start">0   Natural</text>
+<path d="M769.43 521.0 L843.17 521.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="806.30" cy="521.0" r="2.7" fill="#15354A"/>
+<path d="M749.31 527.0 L822.21 527.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="785.76" cy="527.0" r="2.7" fill="#15354A"/>
+<path d="M727.25 533.0 L798.01 533.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="762.63" cy="533.0" r="2.7" fill="#15354A"/>
+<path d="M706.62 539.0 L776.64 539.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="741.63" cy="539.0" r="2.7" fill="#15354A"/>
+<text x="906" y="536" font-size="16" fill="#15354A" font-weight="600" text-anchor="start">+1.445 to +1.629</text>
+<path d="M38.00 563 L1120.00 563" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="601" font-size="17" fill="#15354A" font-weight="600" text-anchor="start">1</text>
+<path d="M569.99 574.0 L632.32 574.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="601.15" cy="574.0" r="2.7" fill="#006D60"/>
+<path d="M575.88 580.0 L637.83 580.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="606.85" cy="580.0" r="2.7" fill="#AC4622"/>
+<path d="M559.08 586.0 L620.83 586.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="589.96" cy="586.0" r="2.7" fill="#006D60"/>
+<path d="M560.96 592.0 L622.26 592.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="591.61" cy="592.0" r="2.7" fill="#AC4622"/>
+<path d="M540.95 598.0 L600.67 598.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="570.81" cy="598.0" r="2.7" fill="#006D60"/>
+<path d="M552.12 604.0 L612.15 604.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="582.14" cy="604.0" r="2.7" fill="#AC4622"/>
+<path d="M526.30 610.0 L585.30 610.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="555.80" cy="610.0" r="2.7" fill="#006D60"/>
+<path d="M534.70 616.0 L593.62 616.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="564.16" cy="616.0" r="2.7" fill="#AC4622"/>
+<text x="906" y="601" font-size="16" fill="#15354A" font-weight="600" text-anchor="start">+0.914 to +1.060</text>
+<path d="M38.00 628 L1120.00 628" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="666" font-size="17" fill="#15354A" font-weight="600" text-anchor="start">2</text>
+<path d="M447.32 639.0 L500.86 639.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="474.09" cy="639.0" r="2.7" fill="#006D60"/>
+<path d="M454.67 645.0 L507.41 645.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="481.04" cy="645.0" r="2.7" fill="#AC4622"/>
+<path d="M445.27 651.0 L498.81 651.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="472.04" cy="651.0" r="2.7" fill="#006D60"/>
+<path d="M450.18 657.0 L502.90 657.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="476.54" cy="657.0" r="2.7" fill="#AC4622"/>
+<path d="M427.41 663.0 L478.70 663.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="453.06" cy="663.0" r="2.7" fill="#006D60"/>
+<path d="M443.41 669.0 L495.43 669.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="469.42" cy="669.0" r="2.7" fill="#AC4622"/>
+<path d="M418.37 675.0 L469.12 675.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="443.74" cy="675.0" r="2.7" fill="#006D60"/>
+<path d="M426.32 681.0 L476.88 681.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="451.60" cy="681.0" r="2.7" fill="#AC4622"/>
+<text x="906" y="666" font-size="16" fill="#15354A" font-weight="600" text-anchor="start">+0.594 to +0.700</text>
+<path d="M38.00 693 L1120.00 693" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="731" font-size="17" fill="#15354A" font-weight="600" text-anchor="start">3</text>
+<path d="M370.67 704.0 L417.46 704.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="394.06" cy="704.0" r="2.7" fill="#006D60"/>
+<path d="M373.23 710.0 L418.57 710.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="395.90" cy="710.0" r="2.7" fill="#AC4622"/>
+<path d="M369.83 716.0 L416.38 716.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="393.11" cy="716.0" r="2.7" fill="#006D60"/>
+<path d="M369.26 722.0 L414.46 722.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="391.86" cy="722.0" r="2.7" fill="#AC4622"/>
+<path d="M352.94 728.0 L396.96 728.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="374.95" cy="728.0" r="2.7" fill="#006D60"/>
+<path d="M364.44 734.0 L409.00 734.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="386.72" cy="734.0" r="2.7" fill="#AC4622"/>
+<path d="M352.02 740.0 L396.07 740.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="374.04" cy="740.0" r="2.7" fill="#006D60"/>
+<path d="M359.68 746.0 L403.52 746.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="381.60" cy="746.0" r="2.7" fill="#AC4622"/>
+<text x="906" y="731" font-size="16" fill="#15354A" font-weight="600" text-anchor="start">+0.394 to +0.457</text>
+<path d="M38.00 758 L1120.00 758" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="796" font-size="17" fill="#15354A" font-weight="600" text-anchor="start">4</text>
+<path d="M275.56 769.0 L310.06 769.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="292.81" cy="769.0" r="2.7" fill="#006D60"/>
+<path d="M276.20 775.0 L309.31 775.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="292.75" cy="775.0" r="2.7" fill="#AC4622"/>
+<path d="M276.12 781.0 L309.86 781.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="292.99" cy="781.0" r="2.7" fill="#006D60"/>
+<path d="M275.57 787.0 L308.37 787.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="291.97" cy="787.0" r="2.7" fill="#AC4622"/>
+<path d="M267.74 793.0 L299.58 793.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="283.66" cy="793.0" r="2.7" fill="#006D60"/>
+<path d="M275.91 799.0 L308.67 799.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="292.29" cy="799.0" r="2.7" fill="#AC4622"/>
+<path d="M268.72 805.0 L301.50 805.0" stroke="#006D60" stroke-width="2" stroke-linecap="round"/>
+<circle cx="285.11" cy="805.0" r="2.7" fill="#006D60"/>
+<path d="M270.35 811.0 L301.88 811.0" stroke="#AC4622" stroke-width="2" stroke-linecap="round"/>
+<circle cx="286.11" cy="811.0" r="2.7" fill="#AC4622"/>
+<text x="906" y="796" font-size="16" fill="#15354A" font-weight="600" text-anchor="start">+0.136 to +0.163</text>
+<path d="M38.00 823 L1120.00 823" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="861" font-size="17" fill="#15354A" font-weight="600" text-anchor="start">5   Exact</text>
+<path d="M228.90 834.0 L243.10 834.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="236.00" cy="834.0" r="2.7" fill="#15354A"/>
+<path d="M228.90 840.0 L243.10 840.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="236.00" cy="840.0" r="2.7" fill="#15354A"/>
+<path d="M228.90 846.0 L243.10 846.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="236.00" cy="846.0" r="2.7" fill="#15354A"/>
+<path d="M228.90 852.0 L243.10 852.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="236.00" cy="852.0" r="2.7" fill="#15354A"/>
+<path d="M228.90 858.0 L243.10 858.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="236.00" cy="858.0" r="2.7" fill="#15354A"/>
+<path d="M228.90 864.0 L243.10 864.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="236.00" cy="864.0" r="2.7" fill="#15354A"/>
+<path d="M228.90 870.0 L243.10 870.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="236.00" cy="870.0" r="2.7" fill="#15354A"/>
+<path d="M228.90 876.0 L243.10 876.0" stroke="#15354A" stroke-width="2" stroke-linecap="round"/>
+<circle cx="236.00" cy="876.0" r="2.7" fill="#15354A"/>
+<text x="906" y="861" font-size="16" fill="#15354A" font-weight="600" text-anchor="start">0</text>
+<path d="M38.00 888 L1120.00 888" stroke="#D2DFE1" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="921" font-size="16" fill="#465F70" font-weight="400" text-anchor="start">Each dot shows a late target balance difference with simultaneous 95% bounds. Both voters and routes are shown.</text>
+<text x="38" y="950" font-size="16" fill="#465F70" font-weight="400" text-anchor="start">Teal holds the copied pairs at their one-reversal values. Orange holds them at their four-reversal values.</text>
+</g>
+</svg>
