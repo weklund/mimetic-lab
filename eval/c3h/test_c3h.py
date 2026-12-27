@@ -123,3 +123,47 @@ class Inference(TestCase):
                 (Path(folder)/"U.bin.gz").write_bytes(gzip.compress(val))
             with self.assertRaisesRegex(ValueError, "U.bin.gz"):
                 compare_files("U", Path(a), Path(b))
+
+
+class AuditTests(TestCase):
+    def test_all_schedules(self):
+        from .audit import schedules
+        from .schedule import HERE
+        panels, pairs = schedules(HERE)
+        self.assertEqual(sorted(panels), USED)
+        self.assertEqual(sorted(pairs), [p.key for p in PAIRS])
+        self.assertEqual(pairs["257A-248A"], ("257A", "248A", False, 3))
+
+    def test_missing_pair(self):
+        from .audit import schedules
+        from .schedule import files
+        with TemporaryDirectory() as tmp:
+            for path, text in files().items():
+                if path == "pairs.csv":
+                    text = "\n".join(text.splitlines()[:-1])
+                (Path(tmp)/path).write_text(text)
+            with self.assertRaisesRegex(ValueError, "matched pairs"):
+                schedules(Path(tmp))
+
+    def test_known_transition_counts(self):
+        from .audit import reconstruct
+        start = np.zeros((2, 12), dtype=np.int8)
+        private = np.full((240, 2), 13, dtype=np.int8)
+        cuts = np.array([[.3]*18, [.6]*18])
+        u = np.tile([.2, .8], (240, 1))
+        record, curve, counts, hit = reconstruct(start, np.ones(2), private, cuts, u, (1,5,6,9))
+        self.assertEqual(record, bytes([12, 29, 241, 0]))
+        self.assertEqual(curve[11], (12, 1, 1))
+        self.assertEqual((counts["time"], counts["sustained"]), (253, 1))
+        np.testing.assert_array_equal(hit, [1, 0])
+
+    def test_from_counts_and_from_rows(self):
+        from .audit import audit_effects, audit_claims, schedules
+        from .schedule import HERE
+        _, pairs = schedules(HERE)
+        hits = {p: np.arange(N) % (i+2) == 0 for i, p in enumerate(USED)}
+        effects = audit_effects({k: v.astype(np.int8) for k, v in hits.items()}, pairs)
+        self.assertEqual(summarize(hits), effects)
+        both = {o: effects for o in OPENINGS}
+        for rule in RULES:
+            self.assertEqual(score(rule, both), audit_claims(rule, pairs, both))
