@@ -51,7 +51,7 @@ def draw():
                 color = ("#08685f" if p >= .8 else "#a8d9cf" if p >= .7
                          else "#dbe9ef" if p >= .6 else "#e8edf3")
                 svg.append(f'<rect x="{x}" y="{y}" width="58" height="41" rx="4" fill="{color}"/>')
-                label(x+29, y+26, f"{p*100:.1f}", 15, 'fill="white"' if p >= .8 else "")
+                label(x+29, y+26, f"{p*100:.2f}", 15, 'fill="white"' if p >= .8 else "")
     label(540, 406, "Columns show the chance that a report reverses the private cue.", 16)
     label(540, 434, "Cells show percent correct. Dark green marks at least 80%. Chance is 50%.", 15)
     return "\n".join([*svg, "</g>", "</svg>", ""])

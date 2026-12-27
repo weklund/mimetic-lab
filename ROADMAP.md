@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [I5](eval/models/i5-design.md) asks how much private evidence is needed to tell learning and coordination apart from selective copying. Compare missing reports, inaccurate reports and an analyst who mistakes a noisy report for an exact one. Test when different error rates can make two response rules observationally equivalent.
 
+[Results](eval/models/i5.md) show that 512 reports with 5% error or 384 perfect reports cleared 80% balanced accuracy in both pairs. Combining those losses missed in both. At 20% error, treating reports as perfect led to confident copier labels in 61.47% of learner trials and 63.61% of coordinator trials. With uncalibrated error, a coordinator with a 4/27 flip rate exactly matches a copier with perfect reports in the coin arm. A second independent report separates those accounts in the population.
+
+[Four algebraic checks and ten of 16 predictions reproduced](eval/i5/verdicts.csv). Six predictions were refuted. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) stays open. How many independent repeat measurements would let an analyst estimate reporting quality and still recover a response rule? What if the mistakes are correlated?
+
 **[I4, Why Do People Follow?](https://github.com/weklund/mimetic-lab/milestone/38)**
 
 [I4](eval/models/i4-design.md) varies the reliability of a displayed vote and the payoff for matching it. Compare literal copying, learning from evidence and strategic coordination. Check whether selective copying can reproduce another rule's public record and whether observing the state or private cue helps.
@@ -84,7 +88,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Lean proves L634–L639](lean/SackTheorem/Identification.lean), including the result under random assignment, the exceptions for heterogeneous evidence and lost order, and a two-vote disclosure test. [Exact enumeration](eval/i1/results.json) covers all 33,866 schedules for two through six voters. The [verification plan](eval/models/i1-design.md) records the earlier exploration.
 
-**Open identification questions.** I3 studies the cost of identifying a display response. I4 asks which display experiments separate three proposed explanations. I1 supplies neither a verdict on human motives nor a behavioral test of G4.
+**Open identification questions.** I3 studies the cost of identifying a display response. I4 asks which display experiments separate three proposed explanations. I5 tests how well imperfect cue records resolve the remaining ambiguity. I1 supplies neither a verdict on human motives nor a behavioral test of G4.
 
 **[C3p, The Timing of Influence](https://github.com/weklund/mimetic-lab/milestone/34)**
 
@@ -279,7 +283,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | I2-recovery | Is the identifying signal strong enough for a decision? | Test L640 through L661 on finite samples, omitted mechanisms and randomized displays. | Audit all budgets and settings and replay fresh draws. | [Preregistration](eval/models/i2-design.md) after [PR #95](https://github.com/weklund/mimetic-lab/pull/95). [Results](eval/models/i2.md). |
 | I3-display | How much control suffices when disagreement is rare? | Test L662 through L686 in 40 settings under three policies. | Verify the power curves, I2 endpoints, shams and fresh simulations. | [Preregistration](eval/models/i3-design.md) after [PR #96](https://github.com/weklund/mimetic-lab/pull/96). [Results](eval/models/i3.md). |
 | I4-motives | Why does a participant follow a displayed choice? | Test L687 through L709 under different information and incentives. | Verify the law comparisons, recovery rates, selective imitation and augmented records. | [Preregistration](eval/models/i4-design.md) after [PR #97](https://github.com/weklund/mimetic-lab/pull/97). [Results](eval/models/i4.md). |
-| I5-evidence | What if private evidence is measured imperfectly? | Test L710 through L729 across two pairs, five coverage levels and seven error rates. | Verify unknown-error overlap, repeated reports, calibrated and naive decisions and simulation checks. | [Preregistration](eval/models/i5-design.md) after [PR #98](https://github.com/weklund/mimetic-lab/pull/98). |
+| I5-evidence | What if private evidence is measured imperfectly? | Test L710 through L729 across two pairs, five coverage levels and seven error rates. | Verify unknown-error overlap, repeated reports, calibrated and naive decisions and simulation checks. | [Preregistration](eval/models/i5-design.md) after [PR #98](https://github.com/weklund/mimetic-lab/pull/98). [Results](eval/models/i5.md). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L709 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -307,6 +311,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.39 reports I5 recovery under imperfect measurement, unknown error and independent repeat reports.
 
 - 2026-12-27 v0.39 registers I5 before implementation and evaluation.
 

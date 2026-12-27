@@ -27159,6 +27159,7 @@ claims:
       For each I5 pair on the registered grid, one measured record has total variation distance equal to the perfect-cue distance times (1 minus twice the flip probability), with zero distance at one half. Unmeasured records have identical laws.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27179,7 +27180,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Known algebraic check. Require every registered identity and inequality for this claim."
-    status: stated
+      - "attenuation. Value 1. Minimum 1."
+    status: reproduced
 
   - id: L711
     title: An unknown error rate in arm B
@@ -27190,6 +27192,7 @@ claims:
       In I5 arm B the probability of agreement between report and display equals 7/12 minus one sixth of the flip probability for both L and GL. Its nonzero slope and the positive clean distance separate their laws even with unknown error below one half.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27210,7 +27213,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Known algebraic check. Require every registered identity and inequality for this claim."
-    status: stated
+      - "unknown error B. Value 1. Minimum 1."
+    status: reproduced
 
   - id: L712
     title: An unknown error rate in arm C
@@ -27221,6 +27225,7 @@ claims:
       In I5 arm C the observed law under S with error 4/27 equals the law under GS with a perfect report. This is the first overlap as the common upper bound on unknown error increases from zero.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27241,7 +27246,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Known algebraic check. Require every registered identity and inequality for this claim."
-    status: stated
+      - "unknown error C. Value 1. Minimum 1."
+    status: reproduced
 
   - id: L713
     title: A second independent report
@@ -27252,6 +27258,7 @@ claims:
       Two I5 reports of the same cue, conditionally independent and equally noisy, disagree with probability twice the error times one minus the error and separate the arm C overlap in L712.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27272,7 +27279,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Known algebraic check. Require every registered identity and inequality for this claim."
-    status: stated
+      - "two reports. Value 1. Minimum 1."
+    status: reproduced
 
   - id: L714
     title: Five percent errors for L versus GL
@@ -27283,6 +27291,7 @@ claims:
       In I5 arm B for L versus GL at full coverage of 512 groups with 5 percent flips, balanced forced accuracy reaches 80 percent.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27303,7 +27312,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "forced M=512 e=1/20 B. Value 0.8292849812. Minimum 0.8000000000."
+    status: reproduced
 
   - id: L715
     title: Five percent errors for S versus GS
@@ -27314,6 +27324,7 @@ claims:
       In I5 arm C for S versus GS at full coverage of 512 groups with 5 percent flips, balanced forced accuracy reaches 80 percent.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27334,7 +27345,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "forced M=512 e=1/20 C. Value 0.8218122304. Minimum 0.8000000000."
+    status: reproduced
 
   - id: L716
     title: Ten percent errors for L versus GL
@@ -27345,6 +27357,7 @@ claims:
       In I5 arm B for L versus GL at full coverage of 512 groups with 10 percent flips, balanced forced accuracy reaches 80 percent.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27365,7 +27378,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "forced M=512 e=1/10 B. Value 0.7995385010. Minimum 0.8000000000."
+    status: refuted
 
   - id: L717
     title: Ten percent errors for S versus GS
@@ -27376,6 +27390,7 @@ claims:
       In I5 arm C for S versus GS at full coverage of 512 groups with 10 percent flips, balanced forced accuracy reaches 80 percent.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27396,7 +27411,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "forced M=512 e=1/10 C. Value 0.7909190196. Minimum 0.8000000000."
+    status: refuted
 
   - id: L718
     title: One quarter missing for L versus GL
@@ -27407,6 +27423,7 @@ claims:
       In I5 arm B for L versus GL with 384 perfect reports from 512 groups, balanced forced accuracy reaches 80 percent.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27427,7 +27444,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "forced M=384 e=0 B. Value 0.8218581565. Minimum 0.8000000000."
+    status: reproduced
 
   - id: L719
     title: One quarter missing for S versus GS
@@ -27438,6 +27456,7 @@ claims:
       In I5 arm C for S versus GS with 384 perfect reports from 512 groups, balanced forced accuracy reaches 80 percent.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27458,7 +27477,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "forced M=384 e=0 C. Value 0.8160849712. Minimum 0.8000000000."
+    status: reproduced
 
   - id: L720
     title: Combined loss for L versus GL
@@ -27469,6 +27489,7 @@ claims:
       In I5 arm B for L versus GL with 384 reports from 512 groups at 5 percent error, balanced forced accuracy reaches 80 percent.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27489,7 +27510,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "forced M=384 e=1/20 B. Value 0.7950023801. Minimum 0.8000000000."
+    status: refuted
 
   - id: L721
     title: Combined loss for S versus GS
@@ -27500,6 +27522,7 @@ claims:
       In I5 arm C for S versus GS with 384 reports from 512 groups at 5 percent error, balanced forced accuracy reaches 80 percent.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27520,7 +27543,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "forced M=384 e=1/20 C. Value 0.7877802598. Minimum 0.8000000000."
+    status: refuted
 
   - id: L722
     title: Coverage versus precision for L versus GL
@@ -27531,6 +27555,7 @@ claims:
       In I5 arm B for L versus GL at 512 groups with 256 perfect reports, balanced forced accuracy exceeds that with 512 reports at 15 percent flips by at least two percentage points.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27551,7 +27576,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "clean minus noisy B. Value 0.0068234317. Minimum 0.0200000000."
+    status: refuted
 
   - id: L723
     title: Coverage versus precision for S versus GS
@@ -27562,6 +27588,7 @@ claims:
       In I5 arm C for S versus GS at 512 groups with 256 perfect reports, balanced forced accuracy exceeds that with 512 reports at 15 percent flips by at least two percentage points.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27582,7 +27609,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "clean minus noisy C. Value 0.0106062303. Minimum 0.0200000000."
+    status: refuted
 
   - id: L724
     title: Cost of a wrong likelihood for L versus GL
@@ -27593,6 +27621,7 @@ claims:
       In I5 arm B for L versus GL at full coverage of 512 groups with 20 percent flips, using the correct error instead of assuming perfect reports gains at least five percentage points in balanced forced accuracy.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27613,7 +27642,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "calibrated minus naive B. Value 0.2102038912. Minimum 0.0500000000."
+    status: reproduced
 
   - id: L725
     title: Cost of a wrong likelihood for S versus GS
@@ -27624,6 +27654,7 @@ claims:
       In I5 arm C for S versus GS at full coverage of 512 groups with 20 percent flips, using the correct error instead of assuming perfect reports gains at least five percentage points in balanced forced accuracy.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27644,7 +27675,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "calibrated minus naive C. Value 0.2041831890. Minimum 0.0500000000."
+    status: reproduced
 
   - id: L726
     title: Errors among confident calls for L versus GL
@@ -27655,6 +27687,7 @@ claims:
       In I5 arm B for L versus GL at full coverage of 512 groups with 10 percent flips, the larger of the two truth-conditional error fractions among confident calls is at most 10 percent under the calibrated classifier.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27675,7 +27708,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "worst conditional error B. Value 0.0264704045. Maximum 0.1000000000."
+    status: reproduced
 
   - id: L727
     title: Errors among confident calls for S versus GS
@@ -27686,6 +27720,7 @@ claims:
       In I5 arm C for S versus GS at full coverage of 512 groups with 10 percent flips, the larger of the two truth-conditional error fractions among confident calls is at most 10 percent under the calibrated classifier.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27706,7 +27741,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "worst conditional error C. Value 0.0281588414. Maximum 0.1000000000."
+    status: reproduced
 
   - id: L728
     title: Overtrusting the report for L versus GL
@@ -27717,6 +27753,7 @@ claims:
       In I5 arm B for L versus GL at full coverage of 512 groups with 20 percent flips, the classifier assuming perfect reports gives a confident copier label on at least 20 percent of trials generated by the primary rule.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27737,7 +27774,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "naive confident copier under primary B. Value 0.6147444204. Minimum 0.2000000000."
+    status: reproduced
 
   - id: L729
     title: Overtrusting the report for S versus GS
@@ -27748,6 +27786,7 @@ claims:
       In I5 arm C for S versus GS at full coverage of 512 groups with 20 percent flips, the classifier assuming perfect reports gives a confident copier label on at least 20 percent of trials generated by the primary rule.
     source:
       - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+      - "Results in eval/models/i5.md and eval/i5/verdicts.csv. Replay with python -m eval.i5 --check."
     assumptions:
       - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
       - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
@@ -27768,7 +27807,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
-    status: stated
+      - "naive confident copier under primary C. Value 0.6361050986. Minimum 0.2000000000."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -27912,3 +27952,4 @@ changelog:
   - "2026-12-27 v0.2.47 preregisters I4 and L687 through L709 before implementation. Seven calibration checks and 16 finite sample predictions. Earlier claims unchanged."
   - "2026-12-27 v0.2.47 reports I4. Seven calibrated checks reproduced. Six of 16 finite sample predictions reproduced and ten were refuted. Earlier claims unchanged."
   - "2026-12-27 v0.2.48 preregisters I5 before implementation. L710 through L713 check algebra. L714 through L729 predict finite recovery. Earlier claims unchanged."
+  - "2026-12-27 v0.2.48 reports I5. Four algebraic checks and ten of 16 predictions reproduced. Six predictions were refuted. Earlier claims unchanged."
