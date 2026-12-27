@@ -163,7 +163,7 @@ def diagram(doc):
     line, paper = "#D2DFE1", "#F9FBFB"
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="976" '
            'viewBox="0 0 1160 976" role="img" aria-labelledby="title desc">',
-           '<title id="title">Which past votes can still change the crowd?</title>',
+           '<title id="title">Which past votes can still change the simulated group?</title>',
            '<desc id="desc">A swap of the third and sixth pairs preserves visible votes '
            'at tick 48. The third pair becomes visible at 49. In the separate matching '
            'experiment under convex response, matching the two newest pairs brings late '
@@ -184,7 +184,7 @@ def diagram(doc):
     box(0, 0, 1160, 976, paper)
     svg.append('<g font-family="Arial, Helvetica, sans-serif">')
     text(38, 36, "C3o   /   THE MEMORY OF THE CROWD", 15, teal, 700)
-    text(38, 80, "Which past votes can still change the crowd?", 32, ink, 700)
+    text(38, 80, "Which past votes can still change the simulated group?", 32, ink, 700)
     text(38, 122, "1    Swap two pairs while holding the next visible posts fixed", 21, ink, 700)
     text(38, 152, "Each column represents a pair of ballots after tick 47. The two histories have identical group totals.", 17, gray)
     for j, label in enumerate(("Pair age", "Visible at 48", "HA", "HO", "At tick 49")):

@@ -149,7 +149,7 @@ We chose these analyses after seeing the registered results. They reuse the same
 
 **How many still differed?** After two pairs were matched, the late average met the one-point criterion, yet **3.814–4.038%** of all paired rosters still differed at tick 120. In the unedited comparison, that share was **8.310–8.662%** under V and at most **0.051%** under each other rule. Different votes can produce the same target balance. The time to an exact match depends on using the same random draws for both histories.
 
-**Did the newest pair matter most?** Matching it first removed **34.3–36.8%** of the unedited late gap. The drops did not decline steadily with age. Adding age 4 reduced the gap by **0.034–0.073 points more** than adding age 3 across all eight comparisons. The ranking also held within each comparison after dividing by the share of worlds in which the pair differed.
+**Which pair mattered most when matching newest first?** Matching it first removed **34.3–36.8%** of the unedited late gap. The drops did not decline steadily with age. Adding age 4 reduced the gap by **0.034–0.073 points more** than adding age 3 across all eight comparisons. The ranking also held within each comparison after dividing by the share of worlds in which the pair differed.
 
 Age 4 is visible at ticks 48 and 49. Age 3 is visible at 49 and 50. Each has two remaining appearances. Earlier exposure could matter, but we always matched newest first. By the time we match age 4, age 3 is already fixed. The order, the contents of the two pairs and their interactions with the rest of the roster can all affect these increments. The conditional columns also select different subsets. A test of timing would need to vary position while controlling those differences.
 
