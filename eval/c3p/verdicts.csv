@@ -1,0 +1,76 @@
+claim,rule,test,region,status
+L559,U,Initial ballots,min,reproduced
+L564,U,Next ballots,min,reproduced
+L569,U,Last display,reverse,reproduced
+L574,U,Original paths,positive,stated
+L579,U,Interchanged paths,positive,stated
+L584,U,Mean over paths,positive,stated
+L589,U,Every path,positive,stated
+L594,U,Early balance,positive,stated
+L599,U,Early balance,min,refuted
+L604,U,Early balance,eq,reproduced
+L609,U,Early division,division,reproduced
+L614,U,Late balance,positive,stated
+L619,U,Late balance,min,refuted
+L624,U,Late balance,eq,reproduced
+L629,U,Late division,division,reproduced
+L560,W,Initial ballots,min,reproduced
+L565,W,Next ballots,min,reproduced
+L570,W,Last display,reverse,reproduced
+L575,W,Original paths,positive,stated
+L580,W,Interchanged paths,positive,stated
+L585,W,Mean over paths,positive,stated
+L590,W,Every path,positive,stated
+L595,W,Early balance,positive,stated
+L600,W,Early balance,min,refuted
+L605,W,Early balance,eq,reproduced
+L610,W,Early division,division,reproduced
+L615,W,Late balance,positive,stated
+L620,W,Late balance,min,refuted
+L625,W,Late balance,eq,reproduced
+L630,W,Late division,division,reproduced
+L561,R,Initial ballots,min,reproduced
+L566,R,Next ballots,min,reproduced
+L571,R,Last display,reverse,reproduced
+L576,R,Original paths,positive,stated
+L581,R,Interchanged paths,positive,stated
+L586,R,Mean over paths,positive,stated
+L591,R,Every path,positive,stated
+L596,R,Early balance,positive,stated
+L601,R,Early balance,min,refuted
+L606,R,Early balance,eq,reproduced
+L611,R,Early division,division,reproduced
+L616,R,Late balance,positive,stated
+L621,R,Late balance,min,refuted
+L626,R,Late balance,eq,reproduced
+L631,R,Late division,division,reproduced
+L562,V,Initial ballots,min,reproduced
+L567,V,Next ballots,min,reproduced
+L572,V,Last display,reverse,reproduced
+L577,V,Original paths,positive,reproduced
+L582,V,Interchanged paths,positive,refuted
+L587,V,Mean over paths,positive,stated
+L592,V,Every path,positive,refuted
+L597,V,Early balance,positive,refuted
+L602,V,Early balance,min,refuted
+L607,V,Early balance,eq,reproduced
+L612,V,Early division,division,reproduced
+L617,V,Late balance,positive,refuted
+L622,V,Late balance,min,refuted
+L627,V,Late balance,eq,reproduced
+L632,V,Late division,division,reproduced
+L563,T,Initial ballots,min,reproduced
+L568,T,Next ballots,min,reproduced
+L573,T,Last display,reverse,reproduced
+L578,T,Original paths,positive,stated
+L583,T,Interchanged paths,positive,stated
+L588,T,Mean over paths,positive,stated
+L593,T,Every path,positive,stated
+L598,T,Early balance,positive,stated
+L603,T,Early balance,min,refuted
+L608,T,Early balance,eq,reproduced
+L613,T,Early division,division,reproduced
+L618,T,Late balance,positive,stated
+L623,T,Late balance,min,refuted
+L628,T,Late balance,eq,reproduced
+L633,T,Late division,division,reproduced

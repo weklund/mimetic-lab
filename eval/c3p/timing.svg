@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="948" viewBox="0 0 1160 948" role="img" aria-labelledby="title desc">
+<title id="title">Seeing the alternative first and assigning credit to an older vote</title>
+<desc id="desc">Every response rule gives the alternative an initial advantage that reverses on the last display. With convex response the fourth pair contributes more than the third in the original paths and less when their matching order is reversed. Every mean interval over all orders includes zero.</desc>
+<rect x="0" y="0" width="1160" height="948" fill="#F9FBFC" rx="0"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38" y="34" font-size="15" fill="#006D62" font-weight="700" text-anchor="start">C3p   /   THE TIMING OF INFLUENCE</text>
+<text x="38" y="78" font-size="34" fill="#132F49" font-weight="700" text-anchor="start">A head start that disappears</text>
+<text x="38" y="113" font-size="21" fill="#132F49" font-weight="700" text-anchor="start">1    Show each side twice, changing which side appears first</text>
+<text x="38" y="199" font-size="17" fill="#132F49" font-weight="600" text-anchor="start">F   Alternative first</text>
+<text x="38" y="244" font-size="17" fill="#132F49" font-weight="600" text-anchor="start">S   Original first</text>
+<text x="38" y="293" font-size="17" fill="#132F49" font-weight="600" text-anchor="start">Alternative vote share</text>
+<text x="38" y="317" font-size="15" fill="#455F72" font-weight="400" text-anchor="start">F minus S, points</text>
+<text x="393" y="157" font-size="17" fill="#455F72" font-weight="600" text-anchor="middle">Tick 48</text>
+<rect x="267" y="175" width="252" height="37" fill="#006D62" rx="5"/>
+<text x="393" y="200" font-size="17" fill="white" font-weight="600" text-anchor="middle">Alternative</text>
+<rect x="267" y="220" width="252" height="37" fill="#AB4524" rx="5"/>
+<text x="393" y="245" font-size="17" fill="white" font-weight="600" text-anchor="middle">Original</text>
+<text x="393" y="297" font-size="18" fill="#006D62" font-weight="700" text-anchor="middle">+14.246 to +26.378</text>
+<text x="673" y="157" font-size="17" fill="#455F72" font-weight="600" text-anchor="middle">Tick 49</text>
+<rect x="547" y="175" width="252" height="37" fill="#DFE8EE" rx="5"/>
+<text x="673" y="200" font-size="17" fill="#132F49" font-weight="600" text-anchor="middle">Both</text>
+<rect x="547" y="220" width="252" height="37" fill="#DFE8EE" rx="5"/>
+<text x="673" y="245" font-size="17" fill="#132F49" font-weight="600" text-anchor="middle">Both</text>
+<text x="673" y="297" font-size="18" fill="#006D62" font-weight="700" text-anchor="middle">+1.967 to +5.376</text>
+<text x="953" y="157" font-size="17" fill="#455F72" font-weight="600" text-anchor="middle">Tick 50</text>
+<rect x="827" y="175" width="252" height="37" fill="#AB4524" rx="5"/>
+<text x="953" y="200" font-size="17" fill="white" font-weight="600" text-anchor="middle">Original</text>
+<rect x="827" y="220" width="252" height="37" fill="#006D62" rx="5"/>
+<text x="953" y="245" font-size="17" fill="white" font-weight="600" text-anchor="middle">Alternative</text>
+<text x="953" y="297" font-size="18" fill="#AB4524" font-weight="700" text-anchor="middle">−17.884 to −12.325</text>
+<text x="38" y="359" font-size="16" fill="#455F72" font-weight="400" text-anchor="start">Ranges cover both connected routes, both voters, both histories and all five response rules.</text>
+<text x="38" y="385" font-size="16" fill="#455F72" font-weight="400" text-anchor="start">None retained a one-point advantage in target balance at ticks 53–64 or 109–120.</text>
+<path d="M38.00 411 L1122.00 411" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="451" font-size="21" fill="#132F49" font-weight="700" text-anchor="start">2    Change the order used to measure each pair’s contribution</text>
+<text x="38" y="483" font-size="17" fill="#455F72" font-weight="400" text-anchor="start">Convex response. Age 4 minus age 3 contribution to late target balance, in percentage points.</text>
+<text x="38" y="531" font-size="16" fill="#455F72" font-weight="600" text-anchor="start">Order from L to P</text>
+<text x="901" y="531" font-size="16" fill="#455F72" font-weight="600" text-anchor="start">Estimate range</text>
+<text x="295.0" y="531" font-size="15" fill="#455F72" font-weight="500" text-anchor="middle">−0.08</text>
+<path d="M295.00 547 L295.00 853" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="439.0" y="531" font-size="15" fill="#455F72" font-weight="500" text-anchor="middle">−0.04</text>
+<path d="M439.00 547 L439.00 853" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="583" y="531" font-size="15" fill="#455F72" font-weight="500" text-anchor="middle">0</text>
+<path d="M583.00 547 L583.00 853" stroke="#455F72" stroke-width="1.6" stroke-linecap="round"/>
+<text x="727.0" y="531" font-size="15" fill="#455F72" font-weight="500" text-anchor="middle">0.04</text>
+<path d="M727.00 547 L727.00 853" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="871.0" y="531" font-size="15" fill="#455F72" font-weight="500" text-anchor="middle">0.08</text>
+<path d="M871.00 547 L871.00 853" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<path d="M38.00 547 L1122.00 547" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="584" font-size="17" fill="#132F49" font-weight="600" text-anchor="start">1 → 2 → 3 → 4 → 5</text>
+<path d="M720.22 563 L817.72 563" stroke="#006D62" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="768.97" cy="563" r="3.4" fill="#006D62"/>
+<path d="M693.27 573 L790.41 573" stroke="#006D62" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="741.84" cy="573" r="3.4" fill="#006D62"/>
+<path d="M680.05 583 L775.50 583" stroke="#006D62" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="727.77" cy="583" r="3.4" fill="#006D62"/>
+<path d="M668.59 593 L763.85 593" stroke="#006D62" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="716.22" cy="593" r="3.4" fill="#006D62"/>
+<text x="901" y="584" font-size="16" fill="#132F49" font-weight="600" text-anchor="start">+0.037 to +0.052</text>
+<path d="M38.00 608 L1122.00 608" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="645" font-size="17" fill="#132F49" font-weight="600" text-anchor="start">5 → 4 → 3 → 2 → 1</text>
+<path d="M704.45 624 L801.84 624" stroke="#006D62" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="753.14" cy="624" r="3.4" fill="#006D62"/>
+<path d="M695.21 634 L792.49 634" stroke="#006D62" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="743.85" cy="634" r="3.4" fill="#006D62"/>
+<path d="M664.86 644 L760.16 644" stroke="#006D62" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="712.51" cy="644" r="3.4" fill="#006D62"/>
+<path d="M662.75 654 L757.91 654" stroke="#006D62" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="710.33" cy="654" r="3.4" fill="#006D62"/>
+<text x="901" y="645" font-size="16" fill="#132F49" font-weight="600" text-anchor="start">+0.035 to +0.047</text>
+<path d="M38.00 669 L1122.00 669" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="706" font-size="17" fill="#132F49" font-weight="600" text-anchor="start">1 → 2 → 4 → 3 → 5</text>
+<path d="M300.98 685 L399.86 685" stroke="#AB4524" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="350.42" cy="685" r="3.4" fill="#AB4524"/>
+<path d="M309.57 695 L408.10 695" stroke="#AB4524" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="358.84" cy="695" r="3.4" fill="#AB4524"/>
+<path d="M350.47 705 L447.01 705" stroke="#AB4524" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="398.74" cy="705" r="3.4" fill="#AB4524"/>
+<path d="M353.29 715 L449.64 715" stroke="#AB4524" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="401.46" cy="715" r="3.4" fill="#AB4524"/>
+<text x="901" y="706" font-size="16" fill="#132F49" font-weight="600" text-anchor="start">−0.065 to −0.050</text>
+<path d="M38.00 730 L1122.00 730" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="767" font-size="17" fill="#132F49" font-weight="600" text-anchor="start">5 → 3 → 4 → 2 → 1</text>
+<path d="M306.46 746 L405.29 746" stroke="#AB4524" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="355.87" cy="746" r="3.4" fill="#AB4524"/>
+<path d="M306.19 756 L404.85 756" stroke="#AB4524" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="355.52" cy="756" r="3.4" fill="#AB4524"/>
+<path d="M350.13 766 L446.58 766" stroke="#AB4524" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="398.36" cy="766" r="3.4" fill="#AB4524"/>
+<path d="M359.18 776 L455.48 776" stroke="#AB4524" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="407.33" cy="776" r="3.4" fill="#AB4524"/>
+<text x="901" y="767" font-size="16" fill="#132F49" font-weight="600" text-anchor="start">−0.063 to −0.049</text>
+<path d="M38.00 791 L1122.00 791" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="828" font-size="17" fill="#132F49" font-weight="600" text-anchor="start">Mean of 120</text>
+<path d="M532.57 807 L628.22 807" stroke="#132F49" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="580.39" cy="807" r="3.4" fill="#132F49"/>
+<path d="M523.79 817 L619.28 817" stroke="#132F49" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="571.54" cy="817" r="3.4" fill="#132F49"/>
+<path d="M529.55 827 L623.79 827" stroke="#132F49" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="576.67" cy="827" r="3.4" fill="#132F49"/>
+<path d="M528.28 837 L622.37 837" stroke="#132F49" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="575.32" cy="837" r="3.4" fill="#132F49"/>
+<text x="901" y="828" font-size="16" fill="#132F49" font-weight="600" text-anchor="start">−0.003 to −0.001</text>
+<path d="M38.00 853 L1122.00 853" stroke="#D4DFE4" stroke-width="1" stroke-linecap="round"/>
+<text x="38" y="890" font-size="16" fill="#455F72" font-weight="400" text-anchor="start">Each row shows estimates and simultaneous 95% bounds for 1100 A, 1100 B, 0011 A and 0011 B, top to bottom.</text>
+<text x="38" y="918" font-size="16" fill="#455F72" font-weight="400" text-anchor="start">Positive values assign more of the gap to age 4. Negative values assign more to age 3.</text>
+</g>
+</svg>

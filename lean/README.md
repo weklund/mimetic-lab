@@ -163,6 +163,14 @@ All 14 [axiom guards](SackTheorem/FirstBreakAxiomAudit.lean) pin the same three 
 
 Matching only the four visible pairs fixes the next pair (`same_next_pair`). In `hidden_witness` both groups have equal counts across rosters, but a pair at age three is exchanged with the outgoing sixth pair. An update that copies age four distinguishes them at the second step. This witness shows what the class permits. The [C3o study](../eval/models/c3o.md) separately tests all five probabilistic responses. The proof assumes no further state and leaves the Python implementation outside its scope. All four [axiom guards](SackTheorem/CrowdMemoryAxiomAudit.lean) require no axioms.
 
+## C3p · The timing of influence
+
+[L558](SackTheorem/Timing.lean) exchanges ages 3 and 4 in the roster at tick 47. The first two route selectors can vary independently. Ages 4 and 5 share a selector and enter each voter's sum with equal weight. `exchange` proves symmetry of those two contributions.
+
+Publish the same pair in both histories at 48 and again at 50. These two overrides can have different values. At 49 the swapped pairs enter together, so `free_pair_49` gives identical free ballots. At 50 the oldest pair can still differ. `retained_50` proves that the newest five agree. The C3o step lemma then gives `roster_51`. Induction on the unchanged clock gives `from_51` for every later tick.
+
+All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. The result assumes common time-indexed inputs and no state beyond the roster. The [C3p simulation](../eval/models/c3p.md) tests the case of two blank overrides and separately measures what happens without them.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
@@ -188,6 +196,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/UpdateOrder.lean` and `SackTheorem/UpdateOrderAxiomAudit.lean` contain L10 to L12, their axiom guards and executable checks
 - `SackTheorem/FirstBreak.lean` and `SackTheorem/FirstBreakAxiomAudit.lean` contain L321 and its axiom guards
 - `SackTheorem/CrowdMemory.lean` and `SackTheorem/CrowdMemoryAxiomAudit.lean` contain L482 and its four guards
+- `SackTheorem/Timing.lean` and `SackTheorem/TimingAxiomAudit.lean` contain L558 and its five guards
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
 ## License

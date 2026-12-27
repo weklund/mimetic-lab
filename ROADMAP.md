@@ -50,9 +50,11 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 ## Milestones
 
-**Next milestone · [C3p, The Timing of Influence](https://github.com/weklund/mimetic-lab/milestone/34)**
+**[C3p, The Timing of Influence](https://github.com/weklund/mimetic-lab/milestone/34)**
 
-The [preregistration](eval/models/c3p-design.md) separates the timing of a vote from the order used to attribute a gap. Exchange the third and fourth pairs at fixed exposure counts. Test all 120 orders of matching, early amplification and late persistence. Prove that setting the new pairs equal at 48 and 50 restores identical rosters at 51 under the specified routing and additive input.
+The [preregistered study](eval/models/c3p-design.md) separated the timing of a vote from the order used to attribute a gap. The [results](eval/models/c3p.md) show that an initial lead reversed on the last display under all five rules. Both early and late differences in target balance were within one point. Under convex response, interchanging ages 3 and 4 in the matching sequence reversed their ranking. Averaging over all 120 orders left the ranking unresolved.
+
+[L558](lean/SackTheorem/Timing.lean) proves that setting the two new pairs equal across histories at ticks 48 and 50 restores identical rosters at 51 when the older visible slots enter symmetrically. These findings concern the specified public voting process. They leave [competing explanations](https://github.com/weklund/mimetic-lab/issues/66) open. [Identification from histories](https://github.com/weklund/mimetic-lab/issues/68) asks what public records alone can establish about the mechanism.
 
 **[C3o, The Memory of the Crowd](https://github.com/weklund/mimetic-lab/milestone/33)**
 
@@ -235,8 +237,8 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3l-dissent | Can one reversal redirect agreement? | Prove L321 and test L322 through L361 across nine interventions. | Audit the Lean proof, paired ballots, 225 simultaneous intervals and finite-state predictions. | [Registration](eval/models/c3l-design.md) after [PR #87](https://github.com/weklund/mimetic-lab/pull/87). [Proof](lean/SackTheorem/FirstBreak.lean) and [results](eval/models/c3l.md) leave L335, L350 and L355 open. |
 | C3m-persistence | What remains after a dissenting vote leaves the roster? | Test L362 through L416 on duration, repetition, coordination and withdrawal. | Audit the schedules, free windows, 390 paired intervals, numerical propagation and decisions. | [Registration](eval/models/c3m-design.md) based on [PR #88](https://github.com/weklund/mimetic-lab/pull/88). [Results](eval/models/c3m.md) leave L375 open. |
 | C3n-identity | Does the effect on the target outlast the effect on division? | Test L417 through L481 with fresh paired worlds and twice the C3m horizon. | Audit the first targets, 330 simultaneous intervals, joint probabilities and decisions. | [Registration](eval/models/c3n-design.md) after [PR #89](https://github.com/weklund/mimetic-lab/pull/89). [Results](eval/models/c3n.md) leave eight recurrence claims open. |
-| C3p-timing | Does one tick of earlier exposure matter? | Swap ages three and four and compare all matching orders under five rules. | Prove L558, replay the control and score L559 through L633 with independent reconstruction and numerical checks. | [Registration](eval/models/c3p-design.md) after [PR #93](https://github.com/weklund/mimetic-lab/pull/93). |
 | C3o-memory | Which earlier ballots can still affect the future? | Prove L482 and test L483 through L557 with matched histories and a hidden-position comparison. | Require proof guards, exact replay, independent reconstruction and 1110 numerical comparisons. | [Registration](eval/models/c3o-design.md) after [PR #92](https://github.com/weklund/mimetic-lab/pull/92). [Results](eval/models/c3o.md) leave L521 open. |
+| C3p-timing | Does one tick of earlier exposure matter? | Swap ages three and four and compare all matching orders under five rules. | Prove L558, replay the control and score L559 through L633 with independent reconstruction and numerical checks. | [Registration](eval/models/c3p-design.md) after [PR #93](https://github.com/weklund/mimetic-lab/pull/93). [Results](eval/models/c3p.md). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L557 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -264,6 +266,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.34 reports the timing experiments, all 120 matching orders and the L558 proof.
 
 - 2026-12-27 v0.34 registers C3p after the exploratory matching analysis in C3o.
 
