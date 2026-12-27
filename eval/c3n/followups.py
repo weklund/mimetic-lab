@@ -21,7 +21,7 @@ def partition(joint, index, continuous, n=N):
     return dict(worlds=n, early=early, same=same, other=other, neither=neither,
                 continuous=continuous, renewed=same-continuous,
                 establishment=early/n, recurrence=same/n,
-                retention=same/early if early else None,
+                late_given_early=same/early if early else None,
                 switch=other/early if early else None,
                 missing=neither/early if early else None)
 
@@ -29,14 +29,14 @@ def partition(joint, index, continuous, n=N):
 def split(p, single):
     change = p["recurrence"]-single["recurrence"]
     a, b = p["establishment"], single["establishment"]
-    u, v = p["retention"], single["retention"]
+    u, v = p["late_given_early"], single["late_given_early"]
     if u is None or v is None:
-        return dict(change=change, establishment_term=None, retention_term=None)
+        return dict(change=change, establishment_term=None, conditional_term=None)
     first = (a-b)*(u+v)/2
     second = (u-v)*(a+b)/2
     if not math.isclose(first+second, change, rel_tol=0, abs_tol=1e-14):
         raise ValueError("Decomposition")
-    return dict(change=change, establishment_term=first, retention_term=second)
+    return dict(change=change, establishment_term=first, conditional_term=second)
 
 
 def collect():
@@ -74,9 +74,9 @@ def tables(rows, contrasts):
         def rates(k):
             return " → ".join(f"{100*v[k]:.2f}%" for v in pair)
         terms = [f"{100*d[k]:+.3f}".replace("-", "−")
-                 for k in ("establishment_term", "retention_term", "change")]
+                 for k in ("establishment_term", "conditional_term", "change")]
         lines.append(f"| {route} | {voter} | {target} | {rates('establishment')} | "
-                     f"{rates('retention')} | " + " | ".join(terms) + " |")
+                     f"{rates('late_given_early')} | " + " | ".join(terms) + " |")
     lines += ["", "In each comparison the early term accounts for more than the net change. "
               "The conditional term offsets part of it. Repeating a reversal puts many more "
               "worlds in the set where the alternative comes first early. Comparing those "
@@ -88,7 +88,7 @@ def tables(rows, contrasts):
               "| Route | Arm | Early target | Early hits | Same | Other | Neither |",
               "| --- | --- | --- | ---: | ---: | ---: | ---: |"]
     for c in cells:
-        rates = " | ".join(f"{100*c[k]:.2f}%" for k in ("retention", "switch", "missing"))
+        rates = " | ".join(f"{100*c[k]:.2f}%" for k in ("late_given_early", "switch", "missing"))
         lines.append(f"| {c['route']} | {c['arm']} | {c['target']} | {c['early']:,} | {rates} |")
     lines += ["", "For either early target the same target came first more often than the "
               "other target. In most worlds with an early hit neither target reached unanimity "

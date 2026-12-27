@@ -25,7 +25,7 @@ class Followups(unittest.TestCase):
 
     def test_zero_conditioning_set(self):
         row = partition([[0, 0, 0], [2, 1, 2], [1, 0, 0]], 0, 0, 6)
-        self.assertIsNone(row["retention"])
+        self.assertIsNone(row["late_given_early"])
         self.assertIsNone(split(row, row)["establishment_term"])
         with self.assertRaises(ValueError):
             partition([[0, 0, 0], [2, 1, 2], [1, 0, 0]], 0, 1, 6)
@@ -34,7 +34,7 @@ class Followups(unittest.TestCase):
         p = partition([[4, 3, 1], [0, 0, 0], [0, 0, 2]], 0, 1, 10)
         l = partition([[3, 0, 1], [0, 0, 0], [0, 0, 6]], 0, 0, 10)
         self.assertEqual(p["renewed"], 3)
-        for key, value in {"change": .1, "establishment_term": .25, "retention_term": -.15}.items():
+        for key, value in {"change": .1, "establishment_term": .25, "conditional_term": -.15}.items():
             self.assertAlmostEqual(split(p, l)[key], value)
             self.assertAlmostEqual(split(l, p)[key], -value)
 
@@ -45,4 +45,4 @@ class Followups(unittest.TestCase):
             self.assertEqual(v["same"]+v["other"]+v["neither"], v["early"])
             self.assertEqual(v["renewed"]+v["continuous"], v["same"])
             if v["early"]:
-                self.assertAlmostEqual(v["retention"]+v["switch"]+v["missing"], 1.)
+                self.assertAlmostEqual(v["late_given_early"]+v["switch"]+v["missing"], 1.)

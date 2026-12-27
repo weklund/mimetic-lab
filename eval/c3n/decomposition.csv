@@ -1,4 +1,4 @@
-rule,route,voter,target,change,establishment_term,retention_term
+rule,route,voter,target,change,establishment_term,conditional_term
 U,0000,A,A,0.0,0.0,0.0
 U,0000,B,A,0.0,0.0,0.0
 U,0000,A,O,0.0,-0.0,0.0

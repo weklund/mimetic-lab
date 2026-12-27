@@ -1,4 +1,4 @@
-rule,route,arm,target,worlds,early,same,other,neither,continuous,renewed,establishment,recurrence,retention,switch,missing
+rule,route,arm,target,worlds,early,same,other,neither,continuous,renewed,establishment,recurrence,late_given_early,switch,missing
 U,0000,PAR,A,262144,57,0,0,57,0,0,0.000217437744140625,0.0,0.0,0.0,1.0
 U,0000,LAR,A,262144,54,0,0,54,0,0,0.00020599365234375,0.0,0.0,0.0,1.0
 U,0000,PBR,A,262144,46,0,0,46,0,0,0.00017547607421875,0.0,0.0,0.0,1.0
