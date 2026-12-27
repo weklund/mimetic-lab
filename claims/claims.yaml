@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.40 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.41 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -305,6 +305,14 @@ milestones:
       Test duration, repetition, coordination and withdrawal after the forced
       votes leave the roster. Archive all 390 simultaneous intervals, decisions,
       independent reconstruction, numerical checks and the four answers.
+  C3n-identity:
+    target: L435
+    needs: [L417, L418, L419, L420, L421, L422, L423, L424, L425, L426, L427, L428, L429, L430, L431, L432, L433, L434, L435, L436, L437, L438, L439, L440, L441, L442, L443, L444, L445, L446, L447, L448, L449, L450, L451, L452, L453, L454, L455, L456, L457, L458, L459, L460, L461, L462, L463, L464, L465, L466, L467, L468, L469, L470, L471, L472, L473, L474, L475, L476, L477, L478, L479, L480, L481]
+    next: [G4]
+    done_when: >
+      Test target displacement, persistence with similar division, convergence at
+      twice the horizon and recurrence in the same world. Archive 330 intervals,
+      joint tables, reconstructions, probability checks and all 65 decisions.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -16648,6 +16656,2086 @@ claims:
       - "0011. SR minus SZ 0.05 [-1.67, 1.77]. IR minus IZ 0.05 [-1.67, 1.77]."
     status: refuted
 
+  - id: L417
+    title: Early alternative gain under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L418
+    title: Early alternative gain under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L419
+    title: Early alternative gain under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L420
+    title: Early alternative gain under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L421
+    title: Early alternative gain under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L422
+    title: Early original loss under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (one minus four) in mean fractions of ticks 36 to 47 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L423
+    title: Early original loss under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (one minus four) in mean fractions of ticks 36 to 47 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L424
+    title: Early original loss under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (one minus four) in mean fractions of ticks 36 to 47 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L425
+    title: Early original loss under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (one minus four) in mean fractions of ticks 36 to 47 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L426
+    title: Early original loss under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (one minus four) in mean fractions of ticks 36 to 47 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L427
+    title: Early division under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L428
+    title: Early division under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L429
+    title: Early division under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L430
+    title: Early division under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L431
+    title: Early division under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (four minus one) in mean fractions of ticks 36 to 47 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L432
+    title: Late alternative gain under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L433
+    title: Late alternative gain under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L434
+    title: Late alternative gain under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L435
+    title: Late alternative gain under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L436
+    title: Late alternative gain under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L437
+    title: Late original loss under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (one minus four) in mean fractions of ticks 109 to 120 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L438
+    title: Late original loss under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (one minus four) in mean fractions of ticks 109 to 120 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L439
+    title: Late original loss under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (one minus four) in mean fractions of ticks 109 to 120 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L440
+    title: Late original loss under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (one minus four) in mean fractions of ticks 109 to 120 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L441
+    title: Late original loss under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (one minus four) in mean fractions of ticks 109 to 120 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L442
+    title: Late division under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L443
+    title: Late division under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L444
+    title: Late division under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L445
+    title: Late division under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L446
+    title: Late division under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (four minus one) in mean fractions of ticks 109 to 120 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L447
+    title: Extended alternative gain under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L448
+    title: Extended alternative gain under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L449
+    title: Extended alternative gain under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L450
+    title: Extended alternative gain under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L451
+    title: Extended alternative gain under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L452
+    title: Extended original loss under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L453
+    title: Extended original loss under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L454
+    title: Extended original loss under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L455
+    title: Extended original loss under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L456
+    title: Extended original loss under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      is at least one percentage point. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is below one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L457
+    title: Extended division under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L458
+    title: Extended division under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L459
+    title: Extended division under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L460
+    title: Extended division under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L461
+    title: Extended division under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent without unanimity
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L462
+    title: Extended alternative gain within one point under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L463
+    title: Extended alternative gain within one point under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L464
+    title: Extended alternative gain within one point under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L465
+    title: Extended alternative gain within one point under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L466
+    title: Extended alternative gain within one point under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (four minus one) in mean fractions of ticks 229 to 240 spent unanimous for the alternative
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L467
+    title: Extended original loss within one point under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L468
+    title: Extended original loss within one point under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L469
+    title: Extended original loss within one point under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L470
+    title: Extended original loss within one point under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L471
+    title: Extended original loss within one point under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (one minus four) in mean fractions of ticks 229 to 240 spent unanimous for the original
+      lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      A required interval lies wholly outside the closed band from minus one to plus one point.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L472
+    title: Recurrence of the alternative under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (four minus one) in the probability that the alternative is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L473
+    title: Recurrence of the alternative under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (four minus one) in the probability that the alternative is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L474
+    title: Recurrence of the alternative under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (four minus one) in the probability that the alternative is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L475
+    title: Recurrence of the alternative under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (four minus one) in the probability that the alternative is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L476
+    title: Recurrence of the alternative under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (four minus one) in the probability that the alternative is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L477
+    title: Recurrence of the original under sign U
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with sign U response and opposing evidence, the difference (one minus four) in the probability that the original is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L478
+    title: Recurrence of the original under diminishing W
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with diminishing W response and opposing evidence, the difference (one minus four) in the probability that the original is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L479
+    title: Recurrence of the original under linear R
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with linear R response and opposing evidence, the difference (one minus four) in the probability that the original is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L480
+    title: Recurrence of the original under convex V
+    priority: P0
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with convex V response and opposing evidence, the difference (one minus four) in the probability that the original is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
+  - id: L481
+    title: Recurrence of the original under threshold T
+    priority: P1
+    milestone: C3n-identity
+    kind: model
+    statement: >
+      In C3n with threshold T response and opposing evidence, the difference (one minus four) in the probability that the original is first unanimous in both ticks 36 to 47 and ticks 109 to 120
+      is strictly positive. Require each voter on each connected route (1100 and 0011).
+    source:
+      - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+    assumptions:
+      - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
+      - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Agreement motivates the question. These timing and identity predictions belong to the model."
+      - assumption: scheduled-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The last assigned vote leaves at tick 36. Pressure depends on four recent posts."
+    counterexample: >
+      An upper limit in a required comparison is zero or less.
+    formalization_delta: >
+      A roster with any blank is divided. Unanimity for one label requires all twelve votes.
+      Repetition counts assignments even when a voter would have chosen the same ballot.
+    stands_in_for: G4
+    review_flags:
+      - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -16774,3 +18862,4 @@ changelog:
   - "2026-12-26 v0.2.39 reports C3l. L321 proved in Lean. Seven predictions reproduced, 30 refuted and L335, L350 and L355 remain stated. All earlier records unchanged."
   - "2026-12-26 v0.2.40 registers C3m and L362 through L416 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.40 reports C3m. Twenty-one predictions reproduced, 33 refuted and L375 remains stated. All earlier records unchanged."
+  - "2026-12-27 v0.2.41 registers C3n and L417 through L481 before implementation or trials. All earlier claims unchanged."
