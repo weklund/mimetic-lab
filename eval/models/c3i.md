@@ -2,7 +2,7 @@
 
 [Milestone 27](https://github.com/weklund/mimetic-lab/milestone/27) · [Published preregistration](https://github.com/weklund/mimetic-lab/commit/6d13b3067b1a567aab7792703e12695b3c627edb) · [Design](c3i-design.md) · [Claim map](../../claims/claims.yaml) · [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66)
 
-**Under convex response, giving each voter one recurring source from the other group increased whole-group unanimity by 12.40 percentage points in the primary opening and 12.68 in split.** All four placements cleared the five-point mark. When we held the number of cross-group sources at two, routes connecting everyone outperformed a route that still split voters into two sets by 12.29 and 12.77 points. The other four response families fell short of the five-point mark on both registered comparisons.
+**Under the model’s convex response rule, giving each voter one recurring source from the other group increased whole-group unanimity by 12.40 percentage points in the primary opening and 12.68 in split.** All four placements cleared the five-point mark. When we held the number of cross-group sources at two, routes connecting everyone outperformed a route that still split voters into two sets by 12.29 and 12.77 points. The other four response families fell short of the five-point mark on both registered comparisons.
 
 ## How the experiment works
 
@@ -22,11 +22,11 @@ This affects how we count opposition. Under 1001 with convex response and the pr
 
 The registered **Reach** comparison averages 1010, 0101 and 0110 against 1001. All four routes have two cross-group sources and share zero posts on successive panels within a group. Under convex response, the 95% simultaneous intervals for the gain were [9.89, 14.70] points in primary and [10.37, 15.18] in split. L229 reproduced. The change of routing also changes who is influential at each age and which paths return to a voter. This identifies effects of these assignments. It cannot establish a general effect of reachability alone.
 
-## How much contact was enough?
+## Lowest qualifying contact level on the tested grid
 
-For convex response the lowest tested count whose average gain cleared five points was **one**. One was also the lowest count at which every connected placement passed. The weakest individual lower bound across the two openings was 8.89 points. For U, W, R and T no count cleared either criterion. These thresholds refer to the tested routings, openings and time horizon. They imply neither monotonicity nor a necessary minimum for consensus.
+We compared one through four recurring cross-group sources per voter on each update against zero (0000). For convex response the lowest tested count whose average gain cleared five points was **one**. One was also the lowest count at which every connected placement passed. The weakest individual lower bound across the two openings was 8.89 points. For U, W, R and T no count cleared either criterion. These thresholds refer to the tested routings, openings and time horizon. They imply neither monotonicity nor a necessary minimum for consensus.
 
-Moving from one cross-group source on average to four changed the convex hit rate by only 0.12 points [−2.28, 2.53] in primary and 0.39 [−2.02, 2.80] in split. All five Extra comparisons met the ±5 equivalence criterion. The absolute hit rates in some families are small. Two weak interventions can easily agree within an absolute five-point margin.
+Moving from one cross-group source on average to four changed the convex hit rate by only 0.12 points [−2.28, 2.53] in primary and 0.39 [−2.02, 2.80] in split. All five Extra comparisons met the ±5 equivalence criterion. Extra compares the one-source average directly with 1111. Across those two arms and both openings, hit rates were 0.60–0.72% for U, 3.27–3.53% for W and 1.72–1.79% for T. A five-point margin is wide at those rates. The same comparison for V has rates near 81%.
 
 ## Reducing opposition and reaching agreement
 
@@ -41,6 +41,38 @@ The registered **Matched** comparison averages 1100 and 0011 against the entirel
 The [clock comparison](../c3i/clock.json) reuses the earlier C3h inputs only for validation. Delays of 1, 2, 4 and 5 within a group correspond to 2, 4, 8 and 10 in the former alternating order. Interleaving the two 0000 ballots reproduces **all ten C3h ballot hashes**. C3i measures agreement after both votes. This missed 91 of 11,287 earlier convex hits in primary and 82 of 11,218 in split. The corresponding linear counts were 303 of 2,457 and 293 of 2,564. The new estimates use fresh worlds and compare every route on the same clock.
 
 Swapping groups at odd dates, including the draws, interchanges local and cross-group sources at odd ages. [Fixed input checks](../c3i/control.py) verified this identity for all 80 rule and routing combinations. It maps 0000 to 1001, explaining why their whole-group hit probabilities agree in distribution under primary and split. Neither the named groups nor the opposed start are invariant under that relabeling. The no-influence control recorded 2 primary hits, 0 split and 3 opposed.
+
+## Exploratory checks after review
+
+These [recounts](../c3i/followups.py) use the original draws. [All five families](../c3i/followups.json) are available. The registered decisions below are unchanged.
+
+### Gains and losses can cancel
+
+For each world, compare each one-source placement with 1111 using identical private signals and ballot draws. Average the four comparisons equally. A gain means only 1111 hit, a loss means only the one-source route hit. Under convex response we found the following.
+
+| Opening | Gained | Lost | Changed | Net difference in points |
+| --- | ---: | ---: | ---: | ---: |
+| Primary | 12.67% | 12.55% | 25.21% | +0.12 |
+| Split | 12.83% | 12.44% | 25.27% | +0.39 |
+
+Rounding is separate in each column. About one in four **world and placement pairs** changed hit status despite the small net difference. The switch rate depends on the shared draws used to couple routes. Each opening still contains 32,768 independent worlds.
+
+### How long did agreement last?
+
+Moving from 0000 to the average of the four one-source routes gave these convex gains in percentage points. All three measures use all worlds as the denominator.
+
+| Opening | Ever unanimous | Seven consecutive ticks at any time | Unanimous at tick 120 |
+| --- | ---: | ---: | ---: |
+| Primary | +12.40 | +11.23 | +4.79 |
+| Split | +12.68 | +12.08 | +5.15 |
+
+The gain carries over to an uninterrupted spell of seven ticks. The smaller final-tick gain leaves open how often a spell breaks and later reforms. Only the ever-hit column here was scored.
+
+### Sixteen routes form eight symmetry pairs
+
+Swapping the groups on odd dates toggles the first and last bits. For primary and split, the shared latent direction and the opening laws survive the swap. Each pair therefore has the same distribution of whole-group agreement histories. Examples include 0000 and 1001, 0100 and 1101, and 1111 and 0110. Even one and three cross-group inputs can describe the same process after relabeling. The count alone cannot identify the mechanism.
+
+The swap maps Reach’s three connected routes to 0011, 1100 and 1111, and its control to 0000. Thus **in expectation** Reach equals two thirds of Matched plus one third of the 1111 gain over 0000. These comparisons share information. They cannot serve as independent replications. The implied convex gains are 12.04 and 12.43 points versus 12.29 and 12.77 measured directly. The archived routes reuse draws in their original order, so exact equality of the sample estimates is not required. The identity need not hold for named opposition, the opposed opening or signals tied to different group directions.
 
 ## Registered results
 
@@ -120,6 +152,7 @@ Use Python 3.12 and the [pinned dependencies](../e2/requirements.txt) from the r
 python -m eval.c3i.routes
 python -m unittest eval.c3i.test_c3i -v
 python -m eval.c3i.control
+python -m eval.c3i.followups --check
 for rule in U W R V T
 do
   python -m eval.c3i --replay --rule "$rule"

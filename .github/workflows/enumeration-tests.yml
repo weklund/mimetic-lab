@@ -387,6 +387,7 @@ jobs:
           python -m eval.c3i.routes
           python -m unittest eval.c3i.test_c3i -v
           python -m eval.c3i.control
+          python -m eval.c3i.followups --check
           python -m eval.c3i.illustrate --check
       - run: python -m eval.c3i --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3i.audit --rule ${{ matrix.rule }}
