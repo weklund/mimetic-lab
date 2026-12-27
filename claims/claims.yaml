@@ -7832,6 +7832,7 @@ claims:
       advancing the first display raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the first display effect over both repeat schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -7851,7 +7852,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/U/A in percentage points. Estimate 0.211, simultaneous interval [-3.048, 3.469]. The five-point minimum is excluded. Smaller effects remain possible."
+    status: refuted
 
   - id: L167
     title: First exposure under diminishing response W
@@ -7863,6 +7865,7 @@ claims:
       advancing the first display raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the first display effect over both repeat schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -7882,7 +7885,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/W/A in percentage points. Estimate 0.952, simultaneous interval [-2.307, 4.211]. The five-point minimum is excluded. Smaller effects remain possible."
+    status: refuted
 
   - id: L168
     title: First exposure under linear response R
@@ -7894,6 +7898,7 @@ claims:
       advancing the first display raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the first display effect over both repeat schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -7913,6 +7918,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
+      - "primary/P/R/A in percentage points. Estimate 3.580, simultaneous interval [0.321, 6.838]. The interval is positive but crosses the five-point minimum."
     status: stated
 
   - id: L169
@@ -7925,6 +7931,7 @@ claims:
       advancing the first display raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the first display effect over both repeat schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -7944,6 +7951,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
+      - "primary/P/V/A in percentage points. Estimate 6.168, simultaneous interval [2.909, 9.426]. The interval is positive but crosses the five-point minimum."
     status: stated
 
   - id: L170
@@ -7956,6 +7964,7 @@ claims:
       advancing the first display raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the first display effect over both repeat schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -7975,7 +7984,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/T/A in percentage points. Estimate 0.583, simultaneous interval [-2.676, 3.842]. The five-point minimum is excluded. Smaller effects remain possible."
+    status: refuted
 
   - id: L171
     title: Repeated displays under sign response U
@@ -7987,6 +7997,7 @@ claims:
       advancing the three repeats raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the repeat effect over both first display schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8006,7 +8017,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/U/B in percentage points. Estimate 0.113, simultaneous interval [-3.146, 3.372]. The five-point minimum is excluded. Smaller effects remain possible."
+    status: refuted
 
   - id: L172
     title: Repeated displays under diminishing response W
@@ -8018,6 +8030,7 @@ claims:
       advancing the three repeats raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the repeat effect over both first display schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8037,7 +8050,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/W/B in percentage points. Estimate 1.489, simultaneous interval [-1.770, 4.748]. The five-point minimum is excluded. Smaller effects remain possible."
+    status: refuted
 
   - id: L173
     title: Repeated displays under linear response R
@@ -8049,6 +8063,7 @@ claims:
       advancing the three repeats raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the repeat effect over both first display schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8068,7 +8083,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/R/B in percentage points. Estimate 8.963, simultaneous interval [5.704, 12.222]. The lower limit clears five points."
+    status: reproduced
 
   - id: L174
     title: Repeated displays under convex response V
@@ -8080,6 +8096,7 @@ claims:
       advancing the three repeats raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the repeat effect over both first display schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8099,7 +8116,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/V/B in percentage points. Estimate 19.205, simultaneous interval [15.946, 22.463]. The lower limit clears five points."
+    status: reproduced
 
   - id: L175
     title: Repeated displays under threshold response T
@@ -8111,6 +8129,7 @@ claims:
       advancing the three repeats raises hit probability by at least five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Average the repeat effect over both first display schedules. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8130,7 +8149,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/T/B in percentage points. Estimate 0.754, simultaneous interval [-2.505, 4.013]. The five-point minimum is excluded. Smaller effects remain possible."
+    status: refuted
 
   - id: L176
     title: Relative advantage under sign response U
@@ -8142,6 +8162,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8161,7 +8182,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/U/D in percentage points. Estimate -0.098, simultaneous interval [-3.356, 3.161]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L177
     title: Relative advantage under diminishing response W
@@ -8173,6 +8195,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8192,7 +8215,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/W/D in percentage points. Estimate 0.537, simultaneous interval [-2.722, 3.796]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L178
     title: Relative advantage under linear response R
@@ -8204,6 +8228,7 @@ claims:
       advancing the repeats raises hit probability at least five percentage points more than advancing the first display.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8223,6 +8248,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
+      - "primary/P/R/D in percentage points. Estimate 5.383, simultaneous interval [2.125, 8.642]. The interval is positive but crosses the five-point minimum."
     status: stated
 
   - id: L179
@@ -8235,6 +8261,7 @@ claims:
       advancing the repeats raises hit probability at least five percentage points more than advancing the first display.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8254,7 +8281,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/V/D in percentage points. Estimate 13.037, simultaneous interval [9.778, 16.296]. The lower limit clears five points."
+    status: reproduced
 
   - id: L180
     title: Relative advantage under threshold response T
@@ -8266,6 +8294,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8285,7 +8314,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/P/T/D in percentage points. Estimate 0.171, simultaneous interval [-3.088, 3.430]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L181
     title: Divided opening under sign response U
@@ -8297,6 +8327,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8316,7 +8347,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "split/P/U/D in percentage points. Estimate -0.006, simultaneous interval [-3.265, 3.253]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L182
     title: Divided opening under diminishing response W
@@ -8328,6 +8360,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8347,7 +8380,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "split/P/W/D in percentage points. Estimate 0.354, simultaneous interval [-2.905, 3.613]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L183
     title: Divided opening under linear response R
@@ -8359,6 +8393,7 @@ claims:
       advancing the repeats raises hit probability at least five percentage points more than advancing the first display.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8378,6 +8413,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
+      - "split/P/R/D in percentage points. Estimate 5.048, simultaneous interval [1.789, 8.306]. The interval is positive but crosses the five-point minimum."
     status: stated
 
   - id: L184
@@ -8390,6 +8426,7 @@ claims:
       advancing the repeats raises hit probability at least five percentage points more than advancing the first display.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous lower bound among 150 estimates to reach five percentage points."
@@ -8409,7 +8446,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "split/P/V/D in percentage points. Estimate 13.422, simultaneous interval [10.163, 16.680]. The lower limit clears five points."
+    status: reproduced
 
   - id: L185
     title: Divided opening under threshold response T
@@ -8421,6 +8459,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8440,7 +8479,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "split/P/T/D in percentage points. Estimate 0.171, simultaneous interval [-3.088, 3.430]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L186
     title: Equal total advancement under sign response U
@@ -8452,6 +8492,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8471,7 +8512,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/M/U/D in percentage points. Estimate -0.165, simultaneous interval [-3.424, 3.094]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L187
     title: Equal total advancement under diminishing response W
@@ -8483,6 +8525,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8502,7 +8545,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/M/W/D in percentage points. Estimate 0.012, simultaneous interval [-3.247, 3.271]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L188
     title: Equal total advancement under linear response R
@@ -8514,6 +8558,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8533,7 +8578,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/M/R/D in percentage points. Estimate 0.720, simultaneous interval [-2.539, 3.979]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: L189
     title: Equal total advancement under convex response V
@@ -8545,6 +8591,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8564,6 +8611,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
+      - "primary/M/V/D in percentage points. Estimate 2.106, simultaneous interval [-1.153, 5.364]. Zero and gaps above five points both remain possible."
     status: stated
 
   - id: L190
@@ -8576,6 +8624,7 @@ claims:
       the effects of earlier repeats and earlier first display on hit probability differ by at most five percentage points.
     source:
       - "Preregistration eval/models/c3g-design.md. C3f family analysis and issue 66."
+      - "Results in eval/models/c3g.md and eval/c3g/results.json. Independent recount in eval/c3g/audit.py."
     assumptions:
       - "C3g, twelve voters revising one at a time in cyclic order over 240 updates. Four current other positions at weight seven. A hit requires all twelve to name one target at least once."
       - "Contrast LE with EL, earlier repeats minus earlier first display. Require the simultaneous interval among 150 estimates to lie inside [-5,5] percentage points."
@@ -8595,7 +8644,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic ballots. Uncertainty covers Monte Carlo error conditional on these schedules and response rules."
-    status: stated
+      - "primary/M/T/D in percentage points. Estimate -0.116, simultaneous interval [-3.375, 3.143]. The interval lies inside the equivalence band."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -8709,3 +8759,4 @@ changelog:
   - "2026-12-26 v0.2.33 registers C3f and L153 through L165 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.33 reports C3f. L153, L154, L156, L157, L162 and L163 reproduced. L155 and L161 refuted. L158 to L160 and L164 to L165 stay stated. All earlier claims unchanged."
   - "2026-12-26 v0.2.34 registers C3g and L166 through L190 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.34 reports C3g. Fourteen predictions reproduced. L166, L167, L170, L171, L172 and L175 refuted. L168, L169, L178, L183 and L189 remain stated. All earlier claims unchanged."

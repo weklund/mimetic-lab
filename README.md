@@ -20,7 +20,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [C3g, First Exposure versus Repeated Reinforcement](eval/models/c3g-design.md)** Which response families benefit from an earlier first display and which benefit from earlier repeats? [Milestone 25](https://github.com/weklund/mimetic-lab/milestone/25)
+**Next milestone · [C3g, First Exposure versus Repeated Reinforcement](eval/models/c3g.md)** Earlier repeats beat an earlier first display by 5.38 points under linear response and 13.04 under convex response. Matching total advancement narrowed those gaps to 0.72 and 2.11 points. [Preregistration](eval/models/c3g-design.md) · [Milestone 25](https://github.com/weklund/mimetic-lab/milestone/25)
 
 **[C3f, Transmission Speed versus Panel Overlap](eval/models/c3f.md)** Moving four appearances two turns earlier increased unanimity by 8.49 percentage points. Increasing adjacent overlap from zero to two changed it by 0.007 points on average. [Preregistration](eval/models/c3f-design.md) · [Milestone 24](https://github.com/weklund/mimetic-lab/milestone/24)
 
