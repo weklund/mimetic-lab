@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**Next milestone · [C3m, The Persistence of Dissent](eval/models/c3m-design.md)** How long does a change to one public ballot matter, and what happens when a minority acts repeatedly? [Milestone 31](https://github.com/weklund/mimetic-lab/milestone/31)
+
 **[C3l, The Power of Dissent](eval/models/c3l.md)** Under convex response, one reversal instead of one abstention reduced returns to the original target by 20–21 points. About four-fifths of that drop appeared as no unanimity by tick 60. The alternative gained about four points. [First-break proof](lean/SackTheorem/FirstBreak.lean) · [Preregistration](eval/models/c3l-design.md) · [Milestone 30](https://github.com/weklund/mimetic-lab/milestone/30)
 
 **[C3k, The Fragility of Consensus](eval/models/c3k.md)** With opposing evidence and convex response, the first agreement lasted a median of seven ticks. After a break, 68.40–71.00% reached unanimity again within 60 ticks. More than 92% of those returns named the original target. [Preregistration](eval/models/c3k-design.md) · [Milestone 29](https://github.com/weklund/mimetic-lab/milestone/29)

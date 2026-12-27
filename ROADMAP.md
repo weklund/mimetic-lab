@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.30, 2026-12-26. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.31, 2026-12-26. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ What the lab can establish, claim by claim:
 
 ## Research priorities
 
-The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i, C3j, C3k and C3l address initiation, spread and recovery under the second.
+The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i, C3j, C3k, C3l and C3m address initiation, spread and recovery under the second.
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
@@ -44,6 +44,10 @@ The five questions below describe possible follow-ups. None has started. Calibra
 | [V4 · Cross-population replication](https://github.com/weklund/mimetic-lab/issues/74) | Do comparable predictions survive across mathematical agents, generative agents and people? |
 
 ## Milestones
+
+**Next milestone · [C3m, The Persistence of Dissent](https://github.com/weklund/mimetic-lab/milestone/31)**
+
+The [preregistration](eval/models/c3m-design.md) tests four questions after the assigned votes leave the roster. How long does a single departure matter? Does repetition add to a recent intervention? Does synchronized timing beat independent timing? Can withdrawals reduce agreement on one target without directing more votes toward another?
 
 **[C3l, The Power of Dissent](https://github.com/weklund/mimetic-lab/milestone/30)**
 
@@ -198,12 +202,13 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3j-evidence | Can voters converge under opposing private evidence? | Test L246 through L295 with the same routing in all three environments. | Verify all ballots, mixture identities, paired controls, 405 intervals and fifty decisions. | [Registration](eval/models/c3j-design.md) after [PR #85](https://github.com/weklund/mimetic-lab/pull/85). [Results](eval/models/c3j.md) leave L272, L288, L293 and L294 open. |
 | C3k-fragility | How does agreement end and return? | Test L296 through L320 separately on both connected routes and both main openings. | Verify first departures, duration and return curves, all denominators, intervals and numerical benchmarks. | [Registration](eval/models/c3k-design.md) after [PR #86](https://github.com/weklund/mimetic-lab/pull/86). [Results](eval/models/c3k.md) reproduce L314, L318 and L319. |
 | C3l-dissent | Can one reversal redirect agreement? | Prove L321 and test L322 through L361 across nine interventions. | Audit the Lean proof, paired ballots, 225 simultaneous intervals and finite-state predictions. | [Registration](eval/models/c3l-design.md) after [PR #87](https://github.com/weklund/mimetic-lab/pull/87). [Proof](lean/SackTheorem/FirstBreak.lean) and [results](eval/models/c3l.md) leave L335, L350 and L355 open. |
+| C3m-persistence | What remains after a dissenting vote leaves the roster? | Test L362 through L416 on duration, repetition, coordination and withdrawal. | Audit the schedules, free windows, 390 paired intervals, numerical propagation and decisions. | [Registration](eval/models/c3m-design.md) based on [PR #88](https://github.com/weklund/mimetic-lab/pull/88). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L361 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L416 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. The remaining comparisons and empirical questions stay open. M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. The remaining comparisons and empirical questions stay open. M7 comes last.
 
 ## Process
 
@@ -225,6 +230,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.31 registers C3m after the C3l distinction between past and current agreement.
 
 - 2026-12-26 v0.30 records L321 and the C3l intervention results, reconstruction and numerical checks.
 - 2026-12-26 v0.30 registers C3l after the C3k analysis of first departures.
