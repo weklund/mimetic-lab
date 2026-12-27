@@ -84,7 +84,7 @@ The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider expe
 
 ### The Village
 
-[The Village research track](ROADMAP.md#the-village-research-track) studies artificial inhabitants independently of the mathematical program. [V0a](https://github.com/weklund/mimetic-lab/issues/90) asks whether an agent distinguishes disagreement from abstention. For generative studies, start with the [ODD+LLM guide](village/README.md) and [study template](village/odd-llm.template.yaml).
+[The Village research track](ROADMAP.md#the-village-research-track) studies artificial inhabitants independently of the mathematical program. [V0a](https://github.com/weklund/mimetic-lab/issues/90) asks whether an agent distinguishes visible disagreement from abstention. For generative studies, start with the [ODD+LLM guide](village/README.md) and [study template](village/odd-llm.template.yaml).
 
 ## License
 

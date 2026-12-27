@@ -42,7 +42,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 | Stage | Question |
 | --- | --- |
 | [V0 · The Village](https://github.com/weklund/mimetic-lab/issues/70) | What must the common world let us see and vary? |
-| [V0a · The Anatomy of Social Influence](https://github.com/weklund/mimetic-lab/issues/90) | Can an agent distinguish a split vote from abstention, and does the difference survive changes in presentation? |
+| [V0a · The Anatomy of Social Influence](https://github.com/weklund/mimetic-lab/issues/90) | Can an agent distinguish visible disagreement from abstention, and does the difference survive changes in presentation? |
 | [V1 · Artificial inhabitants](https://github.com/weklund/mimetic-lab/issues/71) | Can distinct lives yield distinct choices without assigned motives? |
 | [V2 · Behavioral calibration](https://github.com/weklund/mimetic-lab/issues/72) | Where, if anywhere, are these agents credible proxies for people? |
 | [V3 · The Girardian cycle](https://github.com/weklund/mimetic-lab/issues/73) | Which stages emerge without instructions to enact them? |

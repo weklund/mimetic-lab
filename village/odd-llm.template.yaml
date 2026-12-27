@@ -40,6 +40,8 @@ odd_llm:
   C:
     CS1: null  # Known serving variability and mitigation
     CS2: null  # Parallelism, request ordering and commit order
+    # Even a single V0a decision may involve a second model role. If a model
+    # classifies refusals for DR-2, record its role here and its call in D.
     roles:  # Repeat for each distinct role in generation, behavior or measurement.
       - role_id: null
         CR1: null  # Exact model revision or snapshot
