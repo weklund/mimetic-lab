@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.47 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.48 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -361,6 +361,15 @@ milestones:
       Register the three rules and two selective imitators before implementation.
       Compare visibility, source reliability and incentives, measure finite
       recovery and audit added state or cue records. Release every decision.
+  I5-evidence:
+    target: L716
+    needs: [L710, L711, L712, L713, L714, L715, L716, L717, L718, L719, L720, L721, L722, L723, L724, L725, L726, L727, L728, L729]
+    next: [G4]
+    done_when: >
+      Register the measurement channel, competing rules and decision thresholds.
+      Check population equivalence with unknown error and recovery with partial
+      coverage, noisy reports and a mistaken likelihood. Release every verdict,
+      the exact output probabilities and an independent simulation audit.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -27141,6 +27150,626 @@ claims:
       - "S versus GS C plus cue. Value 0.7689251381 against minimum 0.8000000000."
     status: refuted
 
+  - id: L710
+    title: The loss of information from recording errors
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      For each I5 pair on the registered grid, one measured record has total variation distance equal to the perfect-cue distance times (1 minus twice the flip probability), with zero distance at one half. Unmeasured records have identical laws.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Unmeasured records retain the display and ballot. Compare exact cells on the registered error grid."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A different distance or unequal public laws.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Known algebraic check. Require every registered identity and inequality for this claim."
+    status: stated
+
+  - id: L711
+    title: An unknown error rate in arm B
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B the probability of agreement between report and display equals 7/12 minus one sixth of the flip probability for both L and GL. Its nonzero slope and the positive clean distance separate their laws even with unknown error below one half.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "The cue is correct with probability 2/3 and the display with probability 3/4 independently given truth. Allow unknown error below one half."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A wrong intercept or slope, or a zero clean distance.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Known algebraic check. Require every registered identity and inequality for this claim."
+    status: stated
+
+  - id: L712
+    title: An unknown error rate in arm C
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C the observed law under S with error 4/27 equals the law under GS with a perfect report. This is the first overlap as the common upper bound on unknown error increases from zero.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "The display is a coin. The two accounts may posit different error rates between zero and a common upper bound."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Unequal cells at the proposed overlap or an earlier intersection of the two line segments.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Known algebraic check. Require every registered identity and inequality for this claim."
+    status: stated
+
+  - id: L713
+    title: A second independent report
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      Two I5 reports of the same cue, conditionally independent and equally noisy, disagree with probability twice the error times one minus the error and separate the arm C overlap in L712.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "The two observations use independent errors given one cue, with the same rate below one half."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A wrong disagreement polynomial or equal two-report laws at the witness.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Known algebraic check. Require every registered identity and inequality for this claim."
+    status: stated
+
+  - id: L714
+    title: Five percent errors for L versus GL
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B for L versus GL at full coverage of 512 groups with 5 percent flips, balanced forced accuracy reaches 80 percent.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L715
+    title: Five percent errors for S versus GS
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C for S versus GS at full coverage of 512 groups with 5 percent flips, balanced forced accuracy reaches 80 percent.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L716
+    title: Ten percent errors for L versus GL
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B for L versus GL at full coverage of 512 groups with 10 percent flips, balanced forced accuracy reaches 80 percent.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L717
+    title: Ten percent errors for S versus GS
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C for S versus GS at full coverage of 512 groups with 10 percent flips, balanced forced accuracy reaches 80 percent.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L718
+    title: One quarter missing for L versus GL
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B for L versus GL with 384 perfect reports from 512 groups, balanced forced accuracy reaches 80 percent.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L719
+    title: One quarter missing for S versus GS
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C for S versus GS with 384 perfect reports from 512 groups, balanced forced accuracy reaches 80 percent.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L720
+    title: Combined loss for L versus GL
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B for L versus GL with 384 reports from 512 groups at 5 percent error, balanced forced accuracy reaches 80 percent.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L721
+    title: Combined loss for S versus GS
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C for S versus GS with 384 reports from 512 groups at 5 percent error, balanced forced accuracy reaches 80 percent.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Balanced accuracy below 80 percent.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L722
+    title: Coverage versus precision for L versus GL
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B for L versus GL at 512 groups with 256 perfect reports, balanced forced accuracy exceeds that with 512 reports at 15 percent flips by at least two percentage points.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A difference below two percentage points.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L723
+    title: Coverage versus precision for S versus GS
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C for S versus GS at 512 groups with 256 perfect reports, balanced forced accuracy exceeds that with 512 reports at 15 percent flips by at least two percentage points.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A difference below two percentage points.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L724
+    title: Cost of a wrong likelihood for L versus GL
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B for L versus GL at full coverage of 512 groups with 20 percent flips, using the correct error instead of assuming perfect reports gains at least five percentage points in balanced forced accuracy.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A gain below five percentage points.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L725
+    title: Cost of a wrong likelihood for S versus GS
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C for S versus GS at full coverage of 512 groups with 20 percent flips, using the correct error instead of assuming perfect reports gains at least five percentage points in balanced forced accuracy.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A gain below five percentage points.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L726
+    title: Errors among confident calls for L versus GL
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B for L versus GL at full coverage of 512 groups with 10 percent flips, the larger of the two truth-conditional error fractions among confident calls is at most 10 percent under the calibrated classifier.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Either rate above 10 percent or no calls for a truth.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L727
+    title: Errors among confident calls for S versus GS
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C for S versus GS at full coverage of 512 groups with 10 percent flips, the larger of the two truth-conditional error fractions among confident calls is at most 10 percent under the calibrated classifier.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      Either rate above 10 percent or no calls for a truth.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L728
+    title: Overtrusting the report for L versus GL
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm B for L versus GL at full coverage of 512 groups with 20 percent flips, the classifier assuming perfect reports gives a confident copier label on at least 20 percent of trials generated by the primary rule.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A confident copier call rate below 20 percent under the primary rule.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
+  - id: L729
+    title: Overtrusting the report for S versus GS
+    priority: P0
+    milestone: I5-evidence
+    kind: model
+    statement: >
+      In I5 arm C for S versus GS at full coverage of 512 groups with 20 percent flips, the classifier assuming perfect reports gives a confident copier label on at least 20 percent of trials generated by the primary rule.
+    source:
+      - "I5 preregistration eval/models/i5-design.md. Issue 68. I4 rules and public comparisons in eval/models/i4.md."
+    assumptions:
+      - "I5 static comparison. Independent groups, one committed display and one ballot. Arm B compares L with GL. Arm C compares S with GS."
+      - "Measurement channel. Independently flip the pre-display cue with the specified probability. Reporting does not change behavior. Fixed coverage is assigned independently."
+      - "Equal priors on the specified pair. Split forced ties equally. A confident call requires posterior probability at least 95 percent. Use calibrated likelihoods unless specified."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Collective accusation motivates the question. I5 does not test G4."
+      - assumption: measurement-channel
+        origin: modeling-convenience
+        role: setup
+        note: "Errors are symmetric and independent. The cue itself keeps its I4 accuracy."
+    counterexample: >
+      A confident copier call rate below 20 percent under the primary rule.
+    formalization_delta: >
+      The observable is a noisy report of a binary signal. Recovering an I4 response rule cannot establish a human motive.
+    stands_in_for: G4
+    review_flags:
+      - "Finite sample prediction. Use exact probabilities before rounding. Simulations check the computation only."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -27282,3 +27911,4 @@ changelog:
   - "2026-12-27 v0.2.46 reports I3. Eleven reproduced and 14 refuted. No earlier claim changed."
   - "2026-12-27 v0.2.47 preregisters I4 and L687 through L709 before implementation. Seven calibration checks and 16 finite sample predictions. Earlier claims unchanged."
   - "2026-12-27 v0.2.47 reports I4. Seven calibrated checks reproduced. Six of 16 finite sample predictions reproduced and ten were refuted. Earlier claims unchanged."
+  - "2026-12-27 v0.2.48 preregisters I5 before implementation. L710 through L713 check algebra. L714 through L729 predict finite recovery. Earlier claims unchanged."
