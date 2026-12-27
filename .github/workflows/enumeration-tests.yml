@@ -411,5 +411,6 @@ jobs:
         run: |
           python -m unittest eval.c3j.test_c3j -v
           python -m eval.c3j.report --check
+          python -m eval.c3j.followups --check
       - run: python -m eval.c3j --replay --rule ${{ matrix.rule }}
       - run: python -m eval.c3j.audit --rule ${{ matrix.rule }}

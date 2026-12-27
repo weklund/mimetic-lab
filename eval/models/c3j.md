@@ -18,7 +18,7 @@ The primary opening gives one voter an Alex vote and leaves eleven blank. Split 
 
 **Does social pressure matter?** With opposing directions and convex response, the paired private-only control recorded zero hits in 32,768 worlds in each main opening. M exceeded it by 70.35 and 70.44 percentage points (L264). Under linear response the gains were 9.71 and 9.60 points (L263). A zero count in this sample leaves room for a rare event.
 
-**Does contact across groups add anything when voters already imitate locally?** Convex M exceeded local voting by **19.98 points [17.54, 22.41]** in primary and **19.81 [17.38, 22.24]** in split (L259). Linear response gained only 2.13 and 1.91 points (L258 refuted), even as opposition between the named groups fell by 13.40 and 13.81 points (L273). Removing opposition and producing unanimity are different outcomes.
+**Does contact across groups add anything when voters already respond to local votes?** Convex M exceeded local voting by **19.98 points [17.54, 22.41]** in primary and **19.81 [17.38, 22.24]** in split (L259). Linear response gained only 2.13 and 1.91 points (L258 refuted), even as opposition between the named groups fell by 13.40 and 13.81 points (L273). Removing opposition and producing unanimity are different outcomes.
 
 ## A larger gain can coexist with less agreement
 
@@ -40,7 +40,7 @@ With opposing directions and convex response, **49.42%** of primary worlds under
 
 Route 1001 forms two disconnected sets, each with three voters from each named group. Under shared evidence the [odd-date relabeling](c3i.md#sixteen-routes-form-eight-symmetry-pairs) preserves the whole-group law in the two main openings. Under opposing evidence the same swap moves voters between different signal environments.
 
-With opposing evidence, 1001 exceeded 0000 by **7.78 [5.35, 10.21]** and **7.56 [5.13, 9.99]** points under convex response (L279). The actual disconnected sets opposed each other at least once in 58.37% and 60.53% of worlds. The original named groups never did in these cells. Labels hide that division. The three connected routes matched to 1001 on timing, cross-group count and adjacent overlap added a further 12.38 and 12.92 points on average (L284). Changing a route also alters feedback paths, so these estimates apply to the specified assignments.
+With opposing evidence, 1001 exceeded 0000 by **7.78 [5.35, 10.21]** and **7.56 [5.13, 9.99]** points under convex response (L279). The actual disconnected sets opposed each other at least once in 58.37% and 60.53% of worlds. The original named groups never did in this sample. Labels hide that division. The three connected routes matched to 1001 on timing, cross-group count and adjacent overlap added a further 12.38 and 12.92 points on average (L284). Changing a route also alters feedback paths, so these estimates apply to the specified assignments.
 
 ## What the independent case checks
 
@@ -122,6 +122,29 @@ Both main openings must pass. MatchedLoss uses the five-point equivalence band. 
 
 <!-- End C3j tables -->
 
+## Exploratory checks after review
+
+The [recount](../c3j/followups.py) uses only archived worlds. [Counts for all five rules](../c3j/followups.json) are available. These descriptive checks focus on convex response. None changes a registered decision.
+
+### Do the two chosen routes represent the other connected routes?
+
+Under opposing evidence all fourteen connected routes increased the observed hit rate over 0000. The smallest gain came from 0100 in both openings, the largest from 1111. The range was **17.76 to 21.67 points** in primary and **18.06 to 21.88** in split. This comparison covers the tested network and timing only. The registered interval for the mean of two routes does not cover all fourteen individually.
+
+### Which local failures became hits?
+
+For each of 32,768 worlds compare 0000 separately with 1100 and 0011 under opposing evidence. The two comparisons reuse a world. A gain means only the connected route hit. A loss means only the local route hit.
+
+| Opening | Gained | Lost | Net gain in points | Share of gains from local opposition |
+| --- | ---: | ---: | ---: | ---: |
+| Primary | 32.80% | 12.83% | +19.98 | 90.14% |
+| Split | 32.84% | 13.03% | +19.81 | 90.95% |
+
+The high share partly reflects how often local failures already featured opposition (87.08% and 87.99%). Among those failures the connected routes reached unanimity in 68.42% and 68.75% of comparisons, versus 50.45% and 50.13% among local failures without opposition. These are comparisons across paired histories. They do not show that opposition itself caused a transition. Differences use unrounded rates.
+
+### When both environments converge, do they select the same target?
+
+Hold the route fixed and change shared evidence to opposing evidence. Among the world and route pairs in which both runs hit, the first unanimous target changed in **14,241 of 38,925 (36.59%)** in primary and **14,276 of 39,026 (36.58%)** in split. This pools eligible comparisons from 1100 and 0011. These switch rates depend on sharing the same opening, group A direction, signal correctness draws and ballot uniforms across environments. They describe sensitivity to the assigned change in group B's direction. They are distinct from switching targets during a single run.
+
 ## Reproduction
 
 [Implementation](https://github.com/weklund/mimetic-lab/commit/9d0ad7abd8a599a1d58db96fd1a2e19a75cfd24f) · [Archived trials](https://github.com/weklund/mimetic-lab/commit/138d91edea72cb410ff1c9bb31b712b0bdf584db) · [Cell rates](../c3j/rates.csv) · [All 405 intervals](../c3j/effects.csv) · [Independent reconstruction](../c3j/audit.py)
@@ -136,6 +159,7 @@ do
   python -m eval.c3j.audit --rule "$rule"
 done
 python -m eval.c3j.report --check
+python -m eval.c3j.followups --check
 ```
 
 All 765 cells, 25,067,520 histories, 6,016,204,800 ballots and 50 decisions were checked. The replay compares regenerated files after decompression. The separate audit uses the C3i voter graph reconstruction, scalar cutoffs and a roster of twelve voters. It verifies the opening and sign bytes, full ballot hashes, per-world events, mixture membership, tick curves and contrasts formed within each world. The sampling unit is the paired world. No departures from the registered protocol.
