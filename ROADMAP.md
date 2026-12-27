@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.37, 2026-12-27. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.38, 2026-12-27. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ What the lab can establish, claim by claim:
 
 ## Research priorities
 
-The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i, C3j, C3k, C3l, C3m, C3n, C3o and C3p address initiation, spread and recovery under the second. I1 opens the fourth priority with a theorem about complete public histories. I2 tests practical recovery. I3 asks how much control the observer needs when disagreement is rare.
+The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i, C3j, C3k, C3l, C3m, C3n, C3o and C3p address initiation, spread and recovery under the second. I1 opens the fourth priority with a theorem about complete public histories. I2 tests practical recovery. I3 asks how much control the observer needs when disagreement is rare. I4 asks what a display response reveals about its cause.
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
@@ -50,6 +50,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 ## Milestones
 
+**[I4, Why Do People Follow?](https://github.com/weklund/mimetic-lab/milestone/38)**
+
+[I4](eval/models/i4-design.md) varies the reliability of a displayed vote and the payoff for matching it. Compare literal copying, learning from evidence and strategic coordination. Check whether selective copying can reproduce another rule's public record and whether observing the state or private cue helps.
+
 **[I3, Partial Display Control](https://github.com/weklund/mimetic-lab/milestone/37)**
 
 [I3](eval/models/i3-design.md) keeps natural choices between opposing votes. When the latest votes offer no such choice, how often must the experimenter supply a target? Compare uniform offers, priority for close panels and priority for strong leads at the same expected cost. Test dilution, missed deliveries and collecting twice as many worlds without artificial targets.
@@ -72,7 +76,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Lean proves L634–L639](lean/SackTheorem/Identification.lean), including the result under random assignment, the exceptions for heterogeneous evidence and lost order, and a two-vote disclosure test. [Exact enumeration](eval/i1/results.json) covers all 33,866 schedules for two through six voters. The [verification plan](eval/models/i1-design.md) records the earlier exploration.
 
-**Open identification questions.** I3 studies the cost of identifying a display response. A proposed I4 would ask when informational learning or strategic agreement can still mimic copying. I1 supplies neither a verdict on human motives nor a behavioral test of G4.
+**Open identification questions.** I3 studies the cost of identifying a display response. I4 asks which display experiments separate three proposed explanations. I1 supplies neither a verdict on human motives nor a behavioral test of G4.
 
 **[C3p, The Timing of Influence](https://github.com/weklund/mimetic-lab/milestone/34)**
 
@@ -266,12 +270,13 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | I1-identification | Which voting histories distinguish copying from shared judgment? | Prove the binary classification, shuffled comparison, exceptions and disclosure contrast. | Audit L634 through L639 and replay every fixed schedule through six voters. | [Plan](eval/models/i1-design.md) and [proof and evidence](eval/models/i1.md). |
 | I2-recovery | Is the identifying signal strong enough for a decision? | Test L640 through L661 on finite samples, omitted mechanisms and randomized displays. | Audit all budgets and settings and replay fresh draws. | [Preregistration](eval/models/i2-design.md) after [PR #95](https://github.com/weklund/mimetic-lab/pull/95). [Results](eval/models/i2.md). |
 | I3-display | How much control suffices when disagreement is rare? | Test L662 through L686 in 40 settings under three policies. | Verify the power curves, I2 endpoints, shams and fresh simulations. | [Preregistration](eval/models/i3-design.md) after [PR #96](https://github.com/weklund/mimetic-lab/pull/96). [Results](eval/models/i3.md). |
+| I4-motives | Why does a participant follow a displayed choice? | Test L687 through L709 under different information and incentives. | Verify the law comparisons, recovery rates, selective imitation and augmented records. | [Preregistration](eval/models/i4-design.md) after [PR #97](https://github.com/weklund/mimetic-lab/pull/97). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L686 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L709 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. C3n separates the target of agreement from its frequency. C3o changes the recent record while holding future inputs fixed. C3p tests timing and attribution order. I1 begins identification from public records. I2 tests recovery with finite samples. I3 varies display control. The remaining comparisons and empirical questions stay open. M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. C3n separates the target of agreement from its frequency. C3o changes the recent record while holding future inputs fixed. C3p tests timing and attribution order. I1 begins identification from public records. I2 tests recovery with finite samples. I3 varies display control. I4 tests rival reasons to respond. The remaining comparisons and empirical questions stay open. M7 comes last.
 
 ## Process
 
@@ -293,6 +298,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.38 registers I4 before implementation and trials.
 
 - 2026-12-27 v0.37 reports I3 offer thresholds, paired policy comparisons, dilution, delivery failures and natural sampling.
 
