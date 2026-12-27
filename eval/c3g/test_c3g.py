@@ -126,3 +126,40 @@ class Decisions(TestCase):
                 compare(Path(a), Path(b))
             with self.assertRaises(ValueError):
                 pack(np.full((1, 240), 2))
+
+
+class IndependentChecks(TestCase):
+    def test_bad_vote(self):
+        from .audit import transitions
+        start = np.zeros((1, 12), dtype=np.int8)
+        signals = np.ones((1, 240), dtype=np.int8)
+        votes = np.ones_like(signals)
+        u = np.zeros_like(signals, dtype=float)
+        transitions("R", (1,5,6,9), start, votes, signals, u)
+        votes[0, 239] = -1
+        with self.assertRaisesRegex(ValueError, "transition"):
+            transitions("R", (1,5,6,9), start, votes, signals, u)
+
+    def test_perturbed_interval_and_verdict(self):
+        import json
+        from .audit import HERE, audit_score
+        result = json.loads((HERE/REPORT).read_text())
+        audit_score(result)
+        row = result["intervals"]["primary/P/V/D"]
+        before = row["lower"]
+        row["lower"] += .01
+        with self.assertRaisesRegex(ValueError, "intervals"):
+            audit_score(result)
+        row["lower"] = before
+        del result["claims"]["L189"]
+        with self.assertRaisesRegex(ValueError, "decisions"):
+            audit_score(result)
+
+    def test_bad_panel(self):
+        from .audit import HERE, schedules
+        with TemporaryDirectory() as work:
+            rows = (HERE/CENSUS).read_text().splitlines()
+            rows[1] = "PEE,1,0,-4,-5,-7,20,"
+            (Path(work)/CENSUS).write_text("\n".join(rows))
+            with self.assertRaisesRegex(ValueError, "lags"):
+                schedules(Path(work))
