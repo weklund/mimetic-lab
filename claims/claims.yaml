@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.32 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.33 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -241,6 +241,14 @@ milestones:
       Separate visibility, recency and accumulated weight across all five
       responses. Publish both openings, clipping sensitivity, the controls,
       every trajectory, the nineteen comparisons and independent recount.
+  C3f-transmission:
+    target: L156
+    needs: [L153, L154, L155, L156, L157, L158, L159, L160, L161, L162, L163, L164, L165]
+    next: [G4]
+    done_when: >
+      Test when a vote appears and how often consecutive panels share it.
+      Publish the fixed and rotating schedules, both openings, benchmarks,
+      exposure diagnostics, all paths, fifteen comparisons and independent audit.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -7390,6 +7398,422 @@ claims:
       - "Estimate and simultaneous interval in percentage points. C-A4 6.22 [3.375, 9.066]. The interval excludes zero but includes the five-point minimum."
     status: stated
 
+  - id: L153
+    title: Does the newest-four advantage replicate?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      The newest four raise the probability of a hit over a fresh random four by at least eight percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      The benchmark bundles delay, overlap, repeated exposure and selection. It repeats the C3e comparison at weight seven on fresh indices.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 11.997 [9.203, 14.791]."
+    status: reproduced
+
+  - id: L154
+    title: Does faster transmission help?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      Averaged over both fixed overlap levels, moving the four appearances two turns earlier raises hits by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      The first opportunity moves from lag three to lag one. All subsequent opportunities also shift. A voter need not act on an observed position.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 8.493 [5.699, 11.287]."
+    status: reproduced
+
+  - id: L155
+    title: Does overlap help?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      Averaged over both delays, raising adjacent overlap from zero to two raises hits by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      Both panels agree in first, mean and last lag, and show each vote four times. The spacing of the middle observations and reuse beyond one turn still differ.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 0.007 [-2.788, 2.801]. This rules out the five-point gain. Smaller effects remain possible."
+    status: refuted
+
+  - id: L156
+    title: Does speed contribute more than overlap?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      The mean speed effect on hits exceeds the absolute mean overlap effect by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Both diagonal lower endpoints must reach five points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      The smaller of two diagonal contrasts gives this margin on the fixed grid. It cannot allocate the entire newest-versus-random difference.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. F2 minus D0 8.500 [5.705, 11.294]. F0 minus D2 8.486 [5.692, 11.281]. Both bounds clear five points. The smaller estimate gives the advantage."
+    status: reproduced
+
+  - id: L157
+    title: Is the interaction small?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      The difference between speed effects at overlap two and overlap zero lies within ten percentage points of zero.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. The entire interval must lie inside the stated closed band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      The interval lies wholly above or wholly below the band.
+    formalization_delta: >
+      The band concerns the pooled endpoint contrast. Nonlinear responses within a family may differ.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. -1.229 [-6.818, 4.360]."
+    status: reproduced
+
+  - id: L158
+    title: Does speed help when three positions repeat?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      The newest four raise hits over the same window delayed by two turns by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      Successive panels retain three positions under both schedules. Timing can change the accumulated history of choices.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 7.327 [4.532, 10.121]. The interval excludes zero but crosses the minimum."
+    status: stated
+
+  - id: L159
+    title: Is the delayed window close to random selection?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      The hit rate of the delayed four-position window lies within five percentage points of a fresh random four.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. The entire interval must lie inside the stated closed band."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      The interval lies wholly above or wholly below the band.
+    formalization_delta: >
+      Agreement in this outcome would still leave the schedules distinct. Random selection has variable coverage and delay.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 4.670 [1.876, 7.465]. The interval excludes zero but crosses the upper equivalence limit."
+    status: stated
+
+  - id: L160
+    title: Does speed help under both rotating schedules on average?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      Under the rotating schedules, advancing all appearances by two turns raises mean hits by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      The same phase is used on the ballot time scale in each speed arm. The two schedules receive equal weight.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 7.531 [4.736, 10.325]. The interval excludes zero but crosses the minimum."
+    status: stated
+
+  - id: L161
+    title: Does overlap help with a matched distribution of panel ages?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      Under the rotating schedules, using blocks instead of alternation raises mean hits by at least five percentage points across delays.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      Both schedules spend equal time on each lag set. Blocks increase adjacent overlap while also changing serial dependence beyond one step.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. -0.074 [-2.869, 2.720]. This rules out the five-point gain. Smaller effects remain possible."
+    status: refuted
+
+  - id: L162
+    title: Does speed dominate after a divided opening?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      With five supporters on each side and two blanks, the mean speed effect exceeds the absolute mean overlap effect by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. Split opening. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Both diagonal lower endpoints must reach five points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      This applies the same fixed-grid test after assigning the opening coalitions.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. F2 minus D0 8.568 [5.774, 11.363]. F0 minus D2 8.510 [5.715, 11.304]. Both bounds clear five points. The smaller estimate gives the advantage."
+    status: reproduced
+
+  - id: L163
+    title: Does the linear rule respond to speed?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      Under the linear rule alone, the fixed-grid mean speed effect on hits is at least ten percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Linear rule. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      Linear reinforcement supplied most of the prior recency gap. That observation motivates this prospective test without showing which mechanism drove it.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 13.278 [10.484, 16.073]."
+    status: reproduced
+
+  - id: L164
+    title: Does faster exposure save a round?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      Averaged across the two fixed overlap levels, faster exposure saves at least twelve updates in mean capped time to the first hit.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      Misses count as 241. This can improve through either earlier hits or fewer misses.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in updates. 15.502 [8.795, 22.209]. The interval excludes zero but crosses the minimum."
+    status: stated
+
+  - id: L165
+    title: Does earlier visibility increase sustained agreement?
+    priority: P0
+    milestone: C3f-transmission
+    kind: model
+    statement: >
+      Averaged across the two fixed overlap levels, faster exposure raises the probability of sustaining unanimity by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3f-design.md. C3e recency comparison and issue 66."
+      - "Results in eval/models/c3f.md and eval/c3f/results.json. Independent recount in eval/c3f/audit.py."
+    assumptions:
+      - "C3f, twelve people one at a time in cyclic order for twenty rounds. Four positions at total weight seven. One opening for Alex. Five rules weighted equally. A hit requires all twelve to name the same target."
+      - "Use 15 simultaneous component intervals. Require the lower endpoint to reach the stated minimum."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation of hostility motivates the comparison. No prior crisis is generated."
+      - assumption: exposure-schedule
+        origin: modeling-convenience
+        role: setup
+        note: "The lab schedules anonymous exposures. Speed moves all appearances two visits earlier. Overlap counts common positions on adjacent visits."
+    counterexample: >
+      A required upper endpoint falls below the minimum.
+    formalization_delta: >
+      Sustaining means a hit and twelve further unanimous updates at least once. Once unanimous, the same choices are visible under every schedule until a break.
+    stands_in_for: G4
+    review_flags:
+      - "Assigned schedules and synthetic choices. The intervals cover Monte Carlo error alone."
+      - "Estimate and simultaneous interval in percentage points. 5.269 [2.474, 8.063]. The interval excludes zero but crosses the minimum."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -7499,3 +7923,5 @@ changelog:
   - "2026-12-26 v0.2.32 registers C3e and L141 through L152 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.32 reports C3e. L141 to L144, L147 and L149 to L151 reproduced. L146 and L148 refuted. L145 and L152 stay stated. All earlier claims unchanged."
   - "2026-12-26 clarifies the fixed multiplier, accumulating net support, conditional survival and sampling variance after C3e review. No change to registered decisions."
+  - "2026-12-26 v0.2.33 registers C3f and L153 through L165 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.33 reports C3f. L153, L154, L156, L157, L162 and L163 reproduced. L155 and L161 refuted. L158 to L160 and L164 to L165 stay stated. All earlier claims unchanged."

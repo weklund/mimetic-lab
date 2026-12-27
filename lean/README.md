@@ -143,6 +143,8 @@ The [audit](SackTheorem/SourceControlAxiomAudit.lean) pins all five results. Onl
 
 [C3e](../eval/models/c3e.md) varies visibility and assigned weight under noisy voting. The equality of conditional one-round survival at the same weight follows from the unanimous exposure and is checked by evaluating the formula for each panel, side and latent sign. L130 retains its deterministic assumptions. None of the C3e simulation estimates is a Lean theorem.
 
+[C3f](../eval/models/c3f.md) compares exposure schedules at fixed weight. All panels see four matching positions while the roster remains unanimous. The corresponding conditional survival equality is an analytic control. The timing and overlap verdicts are simulation estimates. C3f introduces no new Lean theorem.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
