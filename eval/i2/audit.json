@@ -1,0 +1,1403 @@
+{
+  "bundles": 16384,
+  "comparisons": 718,
+  "counts": {
+    "C/classification": [
+      15823,
+      13668,
+      57,
+      2659
+    ],
+    "C/paths": [
+      932595,
+      466507,
+      233132,
+      464947,
+      466251,
+      232526,
+      465241,
+      933105
+    ],
+    "C/probe": [
+      16327
+    ],
+    "D/classification": [
+      15815,
+      13696,
+      64,
+      2624
+    ],
+    "D/paths": [
+      932037,
+      466408,
+      232705,
+      464992,
+      466244,
+      233366,
+      466970,
+      931582
+    ],
+    "D/probe": [
+      697
+    ],
+    "H/classification": [
+      15843,
+      13769,
+      62,
+      2553
+    ],
+    "H/paths": [
+      931423,
+      466319,
+      233236,
+      466724,
+      466444,
+      232815,
+      466088,
+      931255
+    ],
+    "H/probe": [
+      677
+    ],
+    "J/classification": [
+      545,
+      64,
+      13873,
+      2447
+    ],
+    "J/paths": [
+      933269,
+      387684,
+      388477,
+      388355,
+      387739,
+      388502,
+      388516,
+      931762
+    ],
+    "J/probe": [
+      708
+    ],
+    "R/0011/LAR/assigned/power/bundle": [
+      16384
+    ],
+    "R/0011/LAR/assigned/power/world": [
+      32768,
+      12535,
+      6348
+    ],
+    "R/0011/LAR/assigned/sham/bundle": [
+      732
+    ],
+    "R/0011/LAR/assigned/sham/world": [
+      32768,
+      9389,
+      9370
+    ],
+    "R/0011/LAR/natural/power/bundle": [
+      11111
+    ],
+    "R/0011/LAR/natural/power/world": [
+      5048,
+      1921,
+      985
+    ],
+    "R/0011/LAR/natural/sham/bundle": [
+      595
+    ],
+    "R/0011/LAR/natural/sham/world": [
+      5048,
+      1455,
+      1462
+    ],
+    "R/0011/LBR/assigned/power/bundle": [
+      16384
+    ],
+    "R/0011/LBR/assigned/power/world": [
+      32768,
+      12714,
+      6243
+    ],
+    "R/0011/LBR/assigned/sham/bundle": [
+      679
+    ],
+    "R/0011/LBR/assigned/sham/world": [
+      32768,
+      9354,
+      9393
+    ],
+    "R/0011/LBR/natural/power/bundle": [
+      11253
+    ],
+    "R/0011/LBR/natural/power/world": [
+      4800,
+      1819,
+      917
+    ],
+    "R/0011/LBR/natural/sham/bundle": [
+      591
+    ],
+    "R/0011/LBR/natural/sham/world": [
+      4800,
+      1365,
+      1377
+    ],
+    "R/0011/PAR/assigned/power/bundle": [
+      16384
+    ],
+    "R/0011/PAR/assigned/power/world": [
+      32768,
+      12608,
+      6244
+    ],
+    "R/0011/PAR/assigned/sham/bundle": [
+      726
+    ],
+    "R/0011/PAR/assigned/sham/world": [
+      32768,
+      9477,
+      9416
+    ],
+    "R/0011/PAR/natural/power/bundle": [
+      11165
+    ],
+    "R/0011/PAR/natural/power/world": [
+      4722,
+      1807,
+      881
+    ],
+    "R/0011/PAR/natural/sham/bundle": [
+      617
+    ],
+    "R/0011/PAR/natural/sham/world": [
+      4722,
+      1393,
+      1338
+    ],
+    "R/0011/PBR/assigned/power/bundle": [
+      16384
+    ],
+    "R/0011/PBR/assigned/power/world": [
+      32768,
+      12575,
+      6362
+    ],
+    "R/0011/PBR/assigned/sham/bundle": [
+      710
+    ],
+    "R/0011/PBR/assigned/sham/world": [
+      32768,
+      9417,
+      9414
+    ],
+    "R/0011/PBR/natural/power/bundle": [
+      11235
+    ],
+    "R/0011/PBR/natural/power/world": [
+      4793,
+      1890,
+      864
+    ],
+    "R/0011/PBR/natural/sham/bundle": [
+      667
+    ],
+    "R/0011/PBR/natural/sham/world": [
+      4793,
+      1356,
+      1397
+    ],
+    "R/1100/LAR/assigned/power/bundle": [
+      16384
+    ],
+    "R/1100/LAR/assigned/power/world": [
+      32768,
+      12482,
+      6237
+    ],
+    "R/1100/LAR/assigned/sham/bundle": [
+      737
+    ],
+    "R/1100/LAR/assigned/sham/world": [
+      32768,
+      9386,
+      9417
+    ],
+    "R/1100/LAR/natural/power/bundle": [
+      10457
+    ],
+    "R/1100/LAR/natural/power/world": [
+      4416,
+      1673,
+      846
+    ],
+    "R/1100/LAR/natural/sham/bundle": [
+      583
+    ],
+    "R/1100/LAR/natural/sham/world": [
+      4416,
+      1251,
+      1296
+    ],
+    "R/1100/LBR/assigned/power/bundle": [
+      16384
+    ],
+    "R/1100/LBR/assigned/power/world": [
+      32768,
+      12745,
+      6256
+    ],
+    "R/1100/LBR/assigned/sham/bundle": [
+      724
+    ],
+    "R/1100/LBR/assigned/sham/world": [
+      32768,
+      9480,
+      9416
+    ],
+    "R/1100/LBR/natural/power/bundle": [
+      10327
+    ],
+    "R/1100/LBR/natural/power/world": [
+      4391,
+      1632,
+      861
+    ],
+    "R/1100/LBR/natural/sham/bundle": [
+      640
+    ],
+    "R/1100/LBR/natural/sham/world": [
+      4391,
+      1263,
+      1208
+    ],
+    "R/1100/PAR/assigned/power/bundle": [
+      16384
+    ],
+    "R/1100/PAR/assigned/power/world": [
+      32768,
+      12577,
+      6318
+    ],
+    "R/1100/PAR/assigned/sham/bundle": [
+      742
+    ],
+    "R/1100/PAR/assigned/sham/world": [
+      32768,
+      9428,
+      9441
+    ],
+    "R/1100/PAR/natural/power/bundle": [
+      10465
+    ],
+    "R/1100/PAR/natural/power/world": [
+      4335,
+      1726,
+      826
+    ],
+    "R/1100/PAR/natural/sham/bundle": [
+      596
+    ],
+    "R/1100/PAR/natural/sham/world": [
+      4335,
+      1197,
+      1257
+    ],
+    "R/1100/PBR/assigned/power/bundle": [
+      16384
+    ],
+    "R/1100/PBR/assigned/power/world": [
+      32768,
+      12414,
+      6387
+    ],
+    "R/1100/PBR/assigned/sham/bundle": [
+      737
+    ],
+    "R/1100/PBR/assigned/sham/world": [
+      32768,
+      9443,
+      9453
+    ],
+    "R/1100/PBR/natural/power/bundle": [
+      10503
+    ],
+    "R/1100/PBR/natural/power/world": [
+      4427,
+      1723,
+      845
+    ],
+    "R/1100/PBR/natural/sham/bundle": [
+      660
+    ],
+    "R/1100/PBR/natural/sham/world": [
+      4427,
+      1247,
+      1291
+    ],
+    "S/classification": [
+      555,
+      62,
+      13944,
+      2378
+    ],
+    "S/paths": [
+      931210,
+      388729,
+      388796,
+      388053,
+      388343,
+      388977,
+      387625,
+      932571
+    ],
+    "S/probe": [
+      738
+    ],
+    "T/0011/LAR/assigned/power/bundle": [
+      16346
+    ],
+    "T/0011/LAR/assigned/power/world": [
+      32768,
+      11484,
+      6492
+    ],
+    "T/0011/LAR/assigned/sham/bundle": [
+      707
+    ],
+    "T/0011/LAR/assigned/sham/world": [
+      32768,
+      9112,
+      9056
+    ],
+    "T/0011/LAR/natural/power/bundle": [
+      8032
+    ],
+    "T/0011/LAR/natural/power/world": [
+      4949,
+      1717,
+      1013
+    ],
+    "T/0011/LAR/natural/sham/bundle": [
+      596
+    ],
+    "T/0011/LAR/natural/sham/world": [
+      4949,
+      1347,
+      1321
+    ],
+    "T/0011/LBR/assigned/power/bundle": [
+      16342
+    ],
+    "T/0011/LBR/assigned/power/world": [
+      32768,
+      11536,
+      6582
+    ],
+    "T/0011/LBR/assigned/sham/bundle": [
+      675
+    ],
+    "T/0011/LBR/assigned/sham/world": [
+      32768,
+      9197,
+      8952
+    ],
+    "T/0011/LBR/natural/power/bundle": [
+      8171
+    ],
+    "T/0011/LBR/natural/power/world": [
+      4883,
+      1772,
+      903
+    ],
+    "T/0011/LBR/natural/sham/bundle": [
+      603
+    ],
+    "T/0011/LBR/natural/sham/world": [
+      4883,
+      1363,
+      1369
+    ],
+    "T/0011/PAR/assigned/power/bundle": [
+      16363
+    ],
+    "T/0011/PAR/assigned/power/world": [
+      32768,
+      11399,
+      6594
+    ],
+    "T/0011/PAR/assigned/sham/bundle": [
+      735
+    ],
+    "T/0011/PAR/assigned/sham/world": [
+      32768,
+      9054,
+      9100
+    ],
+    "T/0011/PAR/natural/power/bundle": [
+      8014
+    ],
+    "T/0011/PAR/natural/power/world": [
+      4915,
+      1735,
+      1029
+    ],
+    "T/0011/PAR/natural/sham/bundle": [
+      594
+    ],
+    "T/0011/PAR/natural/sham/world": [
+      4915,
+      1348,
+      1397
+    ],
+    "T/0011/PBR/assigned/power/bundle": [
+      16358
+    ],
+    "T/0011/PBR/assigned/power/world": [
+      32768,
+      11465,
+      6506
+    ],
+    "T/0011/PBR/assigned/sham/bundle": [
+      738
+    ],
+    "T/0011/PBR/assigned/sham/world": [
+      32768,
+      9093,
+      8997
+    ],
+    "T/0011/PBR/natural/power/bundle": [
+      8091
+    ],
+    "T/0011/PBR/natural/power/world": [
+      4877,
+      1795,
+      963
+    ],
+    "T/0011/PBR/natural/sham/bundle": [
+      579
+    ],
+    "T/0011/PBR/natural/sham/world": [
+      4877,
+      1340,
+      1382
+    ],
+    "T/1100/LAR/assigned/power/bundle": [
+      16351
+    ],
+    "T/1100/LAR/assigned/power/world": [
+      32768,
+      11584,
+      6611
+    ],
+    "T/1100/LAR/assigned/sham/bundle": [
+      713
+    ],
+    "T/1100/LAR/assigned/sham/world": [
+      32768,
+      9046,
+      9125
+    ],
+    "T/1100/LAR/natural/power/bundle": [
+      7729
+    ],
+    "T/1100/LAR/natural/power/world": [
+      4616,
+      1606,
+      923
+    ],
+    "T/1100/LAR/natural/sham/bundle": [
+      612
+    ],
+    "T/1100/LAR/natural/sham/world": [
+      4616,
+      1314,
+      1237
+    ],
+    "T/1100/LBR/assigned/power/bundle": [
+      16358
+    ],
+    "T/1100/LBR/assigned/power/world": [
+      32768,
+      11351,
+      6734
+    ],
+    "T/1100/LBR/assigned/sham/bundle": [
+      734
+    ],
+    "T/1100/LBR/assigned/sham/world": [
+      32768,
+      9079,
+      9219
+    ],
+    "T/1100/LBR/natural/power/bundle": [
+      7877
+    ],
+    "T/1100/LBR/natural/power/world": [
+      4662,
+      1628,
+      950
+    ],
+    "T/1100/LBR/natural/sham/bundle": [
+      641
+    ],
+    "T/1100/LBR/natural/sham/world": [
+      4662,
+      1269,
+      1305
+    ],
+    "T/1100/PAR/assigned/power/bundle": [
+      16360
+    ],
+    "T/1100/PAR/assigned/power/world": [
+      32768,
+      11485,
+      6556
+    ],
+    "T/1100/PAR/assigned/sham/bundle": [
+      735
+    ],
+    "T/1100/PAR/assigned/sham/world": [
+      32768,
+      9140,
+      9093
+    ],
+    "T/1100/PAR/natural/power/bundle": [
+      7822
+    ],
+    "T/1100/PAR/natural/power/world": [
+      4606,
+      1587,
+      953
+    ],
+    "T/1100/PAR/natural/sham/bundle": [
+      581
+    ],
+    "T/1100/PAR/natural/sham/world": [
+      4606,
+      1286,
+      1273
+    ],
+    "T/1100/PBR/assigned/power/bundle": [
+      16354
+    ],
+    "T/1100/PBR/assigned/power/world": [
+      32768,
+      11451,
+      6578
+    ],
+    "T/1100/PBR/assigned/sham/bundle": [
+      724
+    ],
+    "T/1100/PBR/assigned/sham/world": [
+      32768,
+      9035,
+      9083
+    ],
+    "T/1100/PBR/natural/power/bundle": [
+      7712
+    ],
+    "T/1100/PBR/natural/power/world": [
+      4660,
+      1689,
+      904
+    ],
+    "T/1100/PBR/natural/sham/bundle": [
+      583
+    ],
+    "T/1100/PBR/natural/sham/world": [
+      4660,
+      1308,
+      1281
+    ],
+    "U/0011/LAR/assigned/power/bundle": [
+      16354
+    ],
+    "U/0011/LAR/assigned/power/world": [
+      32768,
+      11642,
+      6648
+    ],
+    "U/0011/LAR/assigned/sham/bundle": [
+      671
+    ],
+    "U/0011/LAR/assigned/sham/world": [
+      32768,
+      9194,
+      8941
+    ],
+    "U/0011/LAR/natural/power/bundle": [
+      8559
+    ],
+    "U/0011/LAR/natural/power/world": [
+      4897,
+      1790,
+      993
+    ],
+    "U/0011/LAR/natural/sham/bundle": [
+      583
+    ],
+    "U/0011/LAR/natural/sham/world": [
+      4897,
+      1349,
+      1394
+    ],
+    "U/0011/LBR/assigned/power/bundle": [
+      16363
+    ],
+    "U/0011/LBR/assigned/power/world": [
+      32768,
+      11545,
+      6535
+    ],
+    "U/0011/LBR/assigned/sham/bundle": [
+      741
+    ],
+    "U/0011/LBR/assigned/sham/world": [
+      32768,
+      8998,
+      9073
+    ],
+    "U/0011/LBR/natural/power/bundle": [
+      8475
+    ],
+    "U/0011/LBR/natural/power/world": [
+      4865,
+      1735,
+      939
+    ],
+    "U/0011/LBR/natural/sham/bundle": [
+      627
+    ],
+    "U/0011/LBR/natural/sham/world": [
+      4865,
+      1426,
+      1317
+    ],
+    "U/0011/PAR/assigned/power/bundle": [
+      16359
+    ],
+    "U/0011/PAR/assigned/power/world": [
+      32768,
+      11593,
+      6572
+    ],
+    "U/0011/PAR/assigned/sham/bundle": [
+      721
+    ],
+    "U/0011/PAR/assigned/sham/world": [
+      32768,
+      9218,
+      8981
+    ],
+    "U/0011/PAR/natural/power/bundle": [
+      8581
+    ],
+    "U/0011/PAR/natural/power/world": [
+      4801,
+      1766,
+      929
+    ],
+    "U/0011/PAR/natural/sham/bundle": [
+      644
+    ],
+    "U/0011/PAR/natural/sham/world": [
+      4801,
+      1322,
+      1295
+    ],
+    "U/0011/PBR/assigned/power/bundle": [
+      16362
+    ],
+    "U/0011/PBR/assigned/power/world": [
+      32768,
+      11568,
+      6708
+    ],
+    "U/0011/PBR/assigned/sham/bundle": [
+      693
+    ],
+    "U/0011/PBR/assigned/sham/world": [
+      32768,
+      9131,
+      9117
+    ],
+    "U/0011/PBR/natural/power/bundle": [
+      8581
+    ],
+    "U/0011/PBR/natural/power/world": [
+      4809,
+      1707,
+      979
+    ],
+    "U/0011/PBR/natural/sham/bundle": [
+      562
+    ],
+    "U/0011/PBR/natural/sham/world": [
+      4809,
+      1300,
+      1343
+    ],
+    "U/1100/LAR/assigned/power/bundle": [
+      16358
+    ],
+    "U/1100/LAR/assigned/power/world": [
+      32768,
+      11533,
+      6563
+    ],
+    "U/1100/LAR/assigned/sham/bundle": [
+      800
+    ],
+    "U/1100/LAR/assigned/sham/world": [
+      32768,
+      9263,
+      9095
+    ],
+    "U/1100/LAR/natural/power/bundle": [
+      8016
+    ],
+    "U/1100/LAR/natural/power/world": [
+      4746,
+      1672,
+      933
+    ],
+    "U/1100/LAR/natural/sham/bundle": [
+      597
+    ],
+    "U/1100/LAR/natural/sham/world": [
+      4746,
+      1330,
+      1277
+    ],
+    "U/1100/LBR/assigned/power/bundle": [
+      16344
+    ],
+    "U/1100/LBR/assigned/power/world": [
+      32768,
+      11641,
+      6488
+    ],
+    "U/1100/LBR/assigned/sham/bundle": [
+      742
+    ],
+    "U/1100/LBR/assigned/sham/world": [
+      32768,
+      9135,
+      8948
+    ],
+    "U/1100/LBR/natural/power/bundle": [
+      7905
+    ],
+    "U/1100/LBR/natural/power/world": [
+      4633,
+      1638,
+      921
+    ],
+    "U/1100/LBR/natural/sham/bundle": [
+      633
+    ],
+    "U/1100/LBR/natural/sham/world": [
+      4633,
+      1344,
+      1256
+    ],
+    "U/1100/PAR/assigned/power/bundle": [
+      16365
+    ],
+    "U/1100/PAR/assigned/power/world": [
+      32768,
+      11547,
+      6728
+    ],
+    "U/1100/PAR/assigned/sham/bundle": [
+      699
+    ],
+    "U/1100/PAR/assigned/sham/world": [
+      32768,
+      9196,
+      9019
+    ],
+    "U/1100/PAR/natural/power/bundle": [
+      8021
+    ],
+    "U/1100/PAR/natural/power/world": [
+      4869,
+      1664,
+      975
+    ],
+    "U/1100/PAR/natural/sham/bundle": [
+      663
+    ],
+    "U/1100/PAR/natural/sham/world": [
+      4869,
+      1341,
+      1341
+    ],
+    "U/1100/PBR/assigned/power/bundle": [
+      16343
+    ],
+    "U/1100/PBR/assigned/power/world": [
+      32768,
+      11541,
+      6796
+    ],
+    "U/1100/PBR/assigned/sham/bundle": [
+      701
+    ],
+    "U/1100/PBR/assigned/sham/world": [
+      32768,
+      8972,
+      9159
+    ],
+    "U/1100/PBR/natural/power/bundle": [
+      8055
+    ],
+    "U/1100/PBR/natural/power/world": [
+      4682,
+      1697,
+      927
+    ],
+    "U/1100/PBR/natural/sham/bundle": [
+      561
+    ],
+    "U/1100/PBR/natural/sham/world": [
+      4682,
+      1327,
+      1320
+    ],
+    "V/0011/LAR/assigned/power/bundle": [
+      16384
+    ],
+    "V/0011/LAR/assigned/power/world": [
+      32768,
+      14411,
+      6622
+    ],
+    "V/0011/LAR/assigned/sham/bundle": [
+      752
+    ],
+    "V/0011/LAR/assigned/sham/world": [
+      32768,
+      10448,
+      10606
+    ],
+    "V/0011/LAR/natural/power/bundle": [
+      11657
+    ],
+    "V/0011/LAR/natural/power/world": [
+      4023,
+      1640,
+      753
+    ],
+    "V/0011/LAR/natural/sham/bundle": [
+      616
+    ],
+    "V/0011/LAR/natural/sham/world": [
+      4023,
+      1243,
+      1219
+    ],
+    "V/0011/LBR/assigned/power/bundle": [
+      16384
+    ],
+    "V/0011/LBR/assigned/power/world": [
+      32768,
+      14643,
+      6494
+    ],
+    "V/0011/LBR/assigned/sham/bundle": [
+      768
+    ],
+    "V/0011/LBR/assigned/sham/world": [
+      32768,
+      10601,
+      10497
+    ],
+    "V/0011/LBR/natural/power/bundle": [
+      11747
+    ],
+    "V/0011/LBR/natural/power/world": [
+      3998,
+      1703,
+      749
+    ],
+    "V/0011/LBR/natural/sham/bundle": [
+      587
+    ],
+    "V/0011/LBR/natural/sham/world": [
+      3998,
+      1269,
+      1197
+    ],
+    "V/0011/PAR/assigned/power/bundle": [
+      16384
+    ],
+    "V/0011/PAR/assigned/power/world": [
+      32768,
+      14551,
+      6798
+    ],
+    "V/0011/PAR/assigned/sham/bundle": [
+      731
+    ],
+    "V/0011/PAR/assigned/sham/world": [
+      32768,
+      10457,
+      10699
+    ],
+    "V/0011/PAR/natural/power/bundle": [
+      11502
+    ],
+    "V/0011/PAR/natural/power/world": [
+      3968,
+      1677,
+      706
+    ],
+    "V/0011/PAR/natural/sham/bundle": [
+      612
+    ],
+    "V/0011/PAR/natural/sham/world": [
+      3968,
+      1228,
+      1285
+    ],
+    "V/0011/PBR/assigned/power/bundle": [
+      16384
+    ],
+    "V/0011/PBR/assigned/power/world": [
+      32768,
+      14745,
+      6576
+    ],
+    "V/0011/PBR/assigned/sham/bundle": [
+      725
+    ],
+    "V/0011/PBR/assigned/sham/world": [
+      32768,
+      10715,
+      10575
+    ],
+    "V/0011/PBR/natural/power/bundle": [
+      11548
+    ],
+    "V/0011/PBR/natural/power/world": [
+      3935,
+      1610,
+      738
+    ],
+    "V/0011/PBR/natural/sham/bundle": [
+      621
+    ],
+    "V/0011/PBR/natural/sham/world": [
+      3935,
+      1244,
+      1207
+    ],
+    "V/1100/LAR/assigned/power/bundle": [
+      16384
+    ],
+    "V/1100/LAR/assigned/power/world": [
+      32768,
+      14569,
+      6513
+    ],
+    "V/1100/LAR/assigned/sham/bundle": [
+      735
+    ],
+    "V/1100/LAR/assigned/sham/world": [
+      32768,
+      10619,
+      10617
+    ],
+    "V/1100/LAR/natural/power/bundle": [
+      10002
+    ],
+    "V/1100/LAR/natural/power/world": [
+      3129,
+      1289,
+      553
+    ],
+    "V/1100/LAR/natural/sham/bundle": [
+      571
+    ],
+    "V/1100/LAR/natural/sham/world": [
+      3129,
+      861,
+      1000
+    ],
+    "V/1100/LBR/assigned/power/bundle": [
+      16384
+    ],
+    "V/1100/LBR/assigned/power/world": [
+      32768,
+      14704,
+      6494
+    ],
+    "V/1100/LBR/assigned/sham/bundle": [
+      772
+    ],
+    "V/1100/LBR/assigned/sham/world": [
+      32768,
+      10804,
+      10528
+    ],
+    "V/1100/LBR/natural/power/bundle": [
+      10047
+    ],
+    "V/1100/LBR/natural/power/world": [
+      3329,
+      1328,
+      683
+    ],
+    "V/1100/LBR/natural/sham/bundle": [
+      591
+    ],
+    "V/1100/LBR/natural/sham/world": [
+      3329,
+      945,
+      1047
+    ],
+    "V/1100/PAR/assigned/power/bundle": [
+      16384
+    ],
+    "V/1100/PAR/assigned/power/world": [
+      32768,
+      14708,
+      6682
+    ],
+    "V/1100/PAR/assigned/sham/bundle": [
+      675
+    ],
+    "V/1100/PAR/assigned/sham/world": [
+      32768,
+      10607,
+      10708
+    ],
+    "V/1100/PAR/natural/power/bundle": [
+      9949
+    ],
+    "V/1100/PAR/natural/power/world": [
+      3211,
+      1299,
+      604
+    ],
+    "V/1100/PAR/natural/sham/bundle": [
+      572
+    ],
+    "V/1100/PAR/natural/sham/world": [
+      3211,
+      996,
+      953
+    ],
+    "V/1100/PBR/assigned/power/bundle": [
+      16384
+    ],
+    "V/1100/PBR/assigned/power/world": [
+      32768,
+      14689,
+      6579
+    ],
+    "V/1100/PBR/assigned/sham/bundle": [
+      763
+    ],
+    "V/1100/PBR/assigned/sham/world": [
+      32768,
+      10824,
+      10437
+    ],
+    "V/1100/PBR/natural/power/bundle": [
+      10082
+    ],
+    "V/1100/PBR/natural/power/world": [
+      3236,
+      1353,
+      603
+    ],
+    "V/1100/PBR/natural/sham/bundle": [
+      589
+    ],
+    "V/1100/PBR/natural/sham/world": [
+      3236,
+      979,
+      973
+    ],
+    "W/0011/LAR/assigned/power/bundle": [
+      16381
+    ],
+    "W/0011/LAR/assigned/power/world": [
+      32768,
+      12011,
+      6359
+    ],
+    "W/0011/LAR/assigned/sham/bundle": [
+      717
+    ],
+    "W/0011/LAR/assigned/sham/world": [
+      32768,
+      9261,
+      9296
+    ],
+    "W/0011/LAR/natural/power/bundle": [
+      10014
+    ],
+    "W/0011/LAR/natural/power/world": [
+      4901,
+      1830,
+      939
+    ],
+    "W/0011/LAR/natural/sham/bundle": [
+      591
+    ],
+    "W/0011/LAR/natural/sham/world": [
+      4901,
+      1358,
+      1383
+    ],
+    "W/0011/LBR/assigned/power/bundle": [
+      16380
+    ],
+    "W/0011/LBR/assigned/power/world": [
+      32768,
+      12078,
+      6416
+    ],
+    "W/0011/LBR/assigned/sham/bundle": [
+      699
+    ],
+    "W/0011/LBR/assigned/sham/world": [
+      32768,
+      9187,
+      9310
+    ],
+    "W/0011/LBR/natural/power/bundle": [
+      10096
+    ],
+    "W/0011/LBR/natural/power/world": [
+      4934,
+      1791,
+      905
+    ],
+    "W/0011/LBR/natural/sham/bundle": [
+      637
+    ],
+    "W/0011/LBR/natural/sham/world": [
+      4934,
+      1361,
+      1443
+    ],
+    "W/0011/PAR/assigned/power/bundle": [
+      16377
+    ],
+    "W/0011/PAR/assigned/power/world": [
+      32768,
+      12162,
+      6301
+    ],
+    "W/0011/PAR/assigned/sham/bundle": [
+      693
+    ],
+    "W/0011/PAR/assigned/sham/world": [
+      32768,
+      9204,
+      9251
+    ],
+    "W/0011/PAR/natural/power/bundle": [
+      9993
+    ],
+    "W/0011/PAR/natural/power/world": [
+      4941,
+      1763,
+      938
+    ],
+    "W/0011/PAR/natural/sham/bundle": [
+      627
+    ],
+    "W/0011/PAR/natural/sham/world": [
+      4941,
+      1361,
+      1368
+    ],
+    "W/0011/PBR/assigned/power/bundle": [
+      16383
+    ],
+    "W/0011/PBR/assigned/power/world": [
+      32768,
+      12081,
+      6297
+    ],
+    "W/0011/PBR/assigned/sham/bundle": [
+      699
+    ],
+    "W/0011/PBR/assigned/sham/world": [
+      32768,
+      9198,
+      9230
+    ],
+    "W/0011/PBR/natural/power/bundle": [
+      10034
+    ],
+    "W/0011/PBR/natural/power/world": [
+      4843,
+      1735,
+      952
+    ],
+    "W/0011/PBR/natural/sham/bundle": [
+      597
+    ],
+    "W/0011/PBR/natural/sham/world": [
+      4843,
+      1359,
+      1359
+    ],
+    "W/1100/LAR/assigned/power/bundle": [
+      16380
+    ],
+    "W/1100/LAR/assigned/power/world": [
+      32768,
+      12068,
+      6347
+    ],
+    "W/1100/LAR/assigned/sham/bundle": [
+      770
+    ],
+    "W/1100/LAR/assigned/sham/world": [
+      32768,
+      9287,
+      9323
+    ],
+    "W/1100/LAR/natural/power/bundle": [
+      9480
+    ],
+    "W/1100/LAR/natural/power/world": [
+      4542,
+      1688,
+      871
+    ],
+    "W/1100/LAR/natural/sham/bundle": [
+      582
+    ],
+    "W/1100/LAR/natural/sham/world": [
+      4542,
+      1272,
+      1246
+    ],
+    "W/1100/LBR/assigned/power/bundle": [
+      16381
+    ],
+    "W/1100/LBR/assigned/power/world": [
+      32768,
+      12057,
+      6422
+    ],
+    "W/1100/LBR/assigned/sham/bundle": [
+      737
+    ],
+    "W/1100/LBR/assigned/sham/world": [
+      32768,
+      9166,
+      9285
+    ],
+    "W/1100/LBR/natural/power/bundle": [
+      9424
+    ],
+    "W/1100/LBR/natural/power/world": [
+      4651,
+      1701,
+      915
+    ],
+    "W/1100/LBR/natural/sham/bundle": [
+      599
+    ],
+    "W/1100/LBR/natural/sham/world": [
+      4651,
+      1255,
+      1310
+    ],
+    "W/1100/PAR/assigned/power/bundle": [
+      16382
+    ],
+    "W/1100/PAR/assigned/power/world": [
+      32768,
+      12232,
+      6338
+    ],
+    "W/1100/PAR/assigned/sham/bundle": [
+      721
+    ],
+    "W/1100/PAR/assigned/sham/world": [
+      32768,
+      9304,
+      9251
+    ],
+    "W/1100/PAR/natural/power/bundle": [
+      9451
+    ],
+    "W/1100/PAR/natural/power/world": [
+      4540,
+      1671,
+      869
+    ],
+    "W/1100/PAR/natural/sham/bundle": [
+      637
+    ],
+    "W/1100/PAR/natural/sham/world": [
+      4540,
+      1246,
+      1333
+    ],
+    "W/1100/PBR/assigned/power/bundle": [
+      16383
+    ],
+    "W/1100/PBR/assigned/power/world": [
+      32768,
+      11997,
+      6496
+    ],
+    "W/1100/PBR/assigned/sham/bundle": [
+      705
+    ],
+    "W/1100/PBR/assigned/sham/world": [
+      32768,
+      9207,
+      9354
+    ],
+    "W/1100/PBR/natural/power/bundle": [
+      9503
+    ],
+    "W/1100/PBR/natural/power/world": [
+      4560,
+      1715,
+      882
+    ],
+    "W/1100/PBR/natural/sham/bundle": [
+      638
+    ],
+    "W/1100/PBR/natural/sham/world": [
+      4560,
+      1310,
+      1235
+    ],
+    "W/classification": [
+      8406,
+      3860,
+      3700,
+      8824
+    ],
+    "W/paths": [
+      712552,
+      510359,
+      362673,
+      509269,
+      510438,
+      364148,
+      510126,
+      714739
+    ],
+    "W/probe": [
+      12634
+    ]
+  },
+  "max_gap": 0.009632652,
+  "root": 96240,
+  "worlds": 32768
+}
