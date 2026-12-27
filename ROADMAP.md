@@ -50,9 +50,13 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 ## Milestones
 
-**Next milestone · [C3n, The Persistence of Target Identity](https://github.com/weklund/mimetic-lab/milestone/32)**
+**[C3n, The Persistence of Target Identity](https://github.com/weklund/mimetic-lab/milestone/32)**
 
 The [preregistration](eval/models/c3n-design.md) asks whether four reversals shift the target of unanimity relative to one equally recent reversal. Compare both targets and division through tick 240. Check whether the same world reaches the same target first in two separated windows.
+
+[Results](eval/models/c3n.md) show that only convex response met the joint persistence test. At ticks 109–120 the extra time unanimous for the alternative was 1.45–1.62 percentage points while the division gap was under 0.01 points in absolute value. By ticks 229–240 all five rules met the one-point equivalence tests for both targets and division. The same alternative came first in both early and late windows more often under repeated reversal in the convex model. The other rules left recurrence unresolved.
+
+The recurrence result combines the chance of reaching a target early with the chance of reaching it again later. Separating those two contributions remains open, as does the effect of offering more than two targets under [#66](https://github.com/weklund/mimetic-lab/issues/66).
 
 **[C3m, The Persistence of Dissent](https://github.com/weklund/mimetic-lab/milestone/31)**
 
@@ -216,7 +220,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3k-fragility | How does agreement end and return? | Test L296 through L320 separately on both connected routes and both main openings. | Verify first departures, duration and return curves, all denominators, intervals and numerical benchmarks. | [Registration](eval/models/c3k-design.md) after [PR #86](https://github.com/weklund/mimetic-lab/pull/86). [Results](eval/models/c3k.md) reproduce L314, L318 and L319. |
 | C3l-dissent | Can one reversal redirect agreement? | Prove L321 and test L322 through L361 across nine interventions. | Audit the Lean proof, paired ballots, 225 simultaneous intervals and finite-state predictions. | [Registration](eval/models/c3l-design.md) after [PR #87](https://github.com/weklund/mimetic-lab/pull/87). [Proof](lean/SackTheorem/FirstBreak.lean) and [results](eval/models/c3l.md) leave L335, L350 and L355 open. |
 | C3m-persistence | What remains after a dissenting vote leaves the roster? | Test L362 through L416 on duration, repetition, coordination and withdrawal. | Audit the schedules, free windows, 390 paired intervals, numerical propagation and decisions. | [Registration](eval/models/c3m-design.md) based on [PR #88](https://github.com/weklund/mimetic-lab/pull/88). [Results](eval/models/c3m.md) leave L375 open. |
-| C3n-identity | Does the effect on the target outlast the effect on division? | Test L417 through L481 with fresh paired worlds and twice the C3m horizon. | Audit the first targets, 330 simultaneous intervals, joint probabilities and decisions. | [Registration](eval/models/c3n-design.md) after [PR #89](https://github.com/weklund/mimetic-lab/pull/89). |
+| C3n-identity | Does the effect on the target outlast the effect on division? | Test L417 through L481 with fresh paired worlds and twice the C3m horizon. | Audit the first targets, 330 simultaneous intervals, joint probabilities and decisions. | [Registration](eval/models/c3n-design.md) after [PR #89](https://github.com/weklund/mimetic-lab/pull/89). [Results](eval/models/c3n.md) leave eight recurrence claims open. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L481 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -244,6 +248,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.32 reports C3n, the doubled horizon and joint first-target probabilities.
 
 - 2026-12-27 v0.32 registers C3n after the exploratory target comparisons in C3m.
 

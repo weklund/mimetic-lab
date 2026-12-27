@@ -16666,9 +16666,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16686,7 +16688,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.019]. PBR minus LBR +0.000 [-0.018, +0.019]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.019]. PBR minus LBR +0.000 [-0.018, +0.019]."
+    status: refuted
 
   - id: L418
     title: Early alternative gain under diminishing W
@@ -16698,9 +16703,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16718,7 +16725,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.004 [-0.017, +0.024]. PBR minus LBR +0.003 [-0.017, +0.023]."
+      - "0011. PAR minus LAR +0.002 [-0.018, +0.022]. PBR minus LBR +0.002 [-0.017, +0.022]."
+    status: refuted
 
   - id: L419
     title: Early alternative gain under linear R
@@ -16730,9 +16740,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16750,7 +16762,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.043 [+0.015, +0.072]. PBR minus LBR +0.039 [+0.011, +0.066]."
+      - "0011. PAR minus LAR +0.043 [+0.015, +0.070]. PBR minus LBR +0.038 [+0.010, +0.066]."
+    status: refuted
 
   - id: L420
     title: Early alternative gain under convex V
@@ -16762,9 +16777,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16782,7 +16799,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +5.093 [+4.919, +5.268]. PBR minus LBR +4.552 [+4.386, +4.719]."
+      - "0011. PAR minus LAR +4.755 [+4.585, +4.924]. PBR minus LBR +4.522 [+4.356, +4.688]."
+    status: reproduced
 
   - id: L421
     title: Early alternative gain under threshold T
@@ -16794,9 +16814,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16814,7 +16836,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.001 [-0.018, +0.020]. PBR minus LBR +0.001 [-0.018, +0.020]."
+      - "0011. PAR minus LAR +0.001 [-0.018, +0.020]. PBR minus LBR +0.001 [-0.018, +0.020]."
+    status: refuted
 
   - id: L422
     title: Early original loss under sign U
@@ -16826,9 +16851,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16846,7 +16873,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.019]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.019]. LBR minus PBR +0.000 [-0.018, +0.019]."
+    status: refuted
 
   - id: L423
     title: Early original loss under diminishing W
@@ -16858,9 +16888,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16878,7 +16910,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.002 [-0.018, +0.022]. LBR minus PBR +0.001 [-0.018, +0.021]."
+      - "0011. LAR minus PAR +0.002 [-0.018, +0.021]. LBR minus PBR +0.001 [-0.018, +0.020]."
+    status: refuted
 
   - id: L424
     title: Early original loss under linear R
@@ -16890,9 +16925,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16910,7 +16947,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.017 [-0.007, +0.042]. LBR minus PBR +0.015 [-0.008, +0.039]."
+      - "0011. LAR minus PAR +0.017 [-0.007, +0.042]. LBR minus PBR +0.017 [-0.007, +0.042]."
+    status: refuted
 
   - id: L425
     title: Early original loss under convex V
@@ -16922,9 +16962,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16942,7 +16984,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +3.497 [+3.357, +3.636]. LBR minus PBR +3.416 [+3.279, +3.554]."
+      - "0011. LAR minus PAR +3.052 [+2.921, +3.182]. LBR minus PBR +3.152 [+3.018, +3.286]."
+    status: reproduced
 
   - id: L426
     title: Early original loss under threshold T
@@ -16954,9 +16999,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -16974,7 +17021,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n EO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.019]. LBR minus PBR +0.000 [-0.019, +0.019]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.019]. LBR minus PBR +0.000 [-0.018, +0.019]."
+    status: refuted
 
   - id: L427
     title: Early division under sign U
@@ -16986,9 +17036,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17006,7 +17058,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n ED, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR -0.000 [-0.019, +0.018]. PBR minus LBR -0.000 [-0.019, +0.019]."
+      - "0011. PAR minus LAR +0.000 [-0.019, +0.019]. PBR minus LBR +0.000 [-0.019, +0.019]."
+    status: reproduced
 
   - id: L428
     title: Early division under diminishing W
@@ -17018,9 +17073,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17038,7 +17095,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n ED, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR -0.002 [-0.023, +0.019]. PBR minus LBR -0.001 [-0.022, +0.020]."
+      - "0011. PAR minus LAR -0.001 [-0.021, +0.020]. PBR minus LBR -0.001 [-0.022, +0.019]."
+    status: reproduced
 
   - id: L429
     title: Early division under linear R
@@ -17050,9 +17110,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17070,7 +17132,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n ED, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR -0.026 [-0.056, +0.005]. PBR minus LBR -0.024 [-0.052, +0.005]."
+      - "0011. PAR minus LAR -0.025 [-0.055, +0.004]. PBR minus LBR -0.021 [-0.050, +0.009]."
+    status: reproduced
 
   - id: L430
     title: Early division under convex V
@@ -17082,9 +17147,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17102,7 +17169,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n ED, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR -1.597 [-1.801, -1.393]. PBR minus LBR -1.136 [-1.333, -0.939]."
+      - "0011. PAR minus LAR -1.703 [-1.901, -1.506]. PBR minus LBR -1.370 [-1.566, -1.174]."
+    status: refuted
 
   - id: L431
     title: Early division under threshold T
@@ -17114,9 +17184,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17134,7 +17206,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n ED, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR -0.000 [-0.019, +0.019]. PBR minus LBR -0.001 [-0.020, +0.019]."
+      - "0011. PAR minus LAR -0.001 [-0.020, +0.019]. PBR minus LBR -0.000 [-0.020, +0.019]."
+    status: reproduced
 
   - id: L432
     title: Late alternative gain under sign U
@@ -17146,9 +17221,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17166,7 +17243,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L433
     title: Late alternative gain under diminishing W
@@ -17178,9 +17258,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17198,7 +17280,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L434
     title: Late alternative gain under linear R
@@ -17210,9 +17295,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17230,7 +17317,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.019, +0.019]. PBR minus LBR +0.000 [-0.018, +0.019]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L435
     title: Late alternative gain under convex V
@@ -17242,9 +17332,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17262,7 +17354,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +1.624 [+1.510, +1.738]. PBR minus LBR +1.577 [+1.464, +1.689]."
+      - "0011. PAR minus LAR +1.515 [+1.403, +1.627]. PBR minus LBR +1.452 [+1.342, +1.562]."
+    status: reproduced
 
   - id: L436
     title: Late alternative gain under threshold T
@@ -17274,9 +17369,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17294,7 +17391,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L437
     title: Late original loss under sign U
@@ -17306,9 +17406,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17326,7 +17428,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L438
     title: Late original loss under diminishing W
@@ -17338,9 +17443,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17358,7 +17465,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L439
     title: Late original loss under linear R
@@ -17370,9 +17480,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17390,7 +17502,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.019]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR -0.000 [-0.019, +0.019]."
+    status: refuted
 
   - id: L440
     title: Late original loss under convex V
@@ -17402,9 +17517,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17422,7 +17539,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +1.629 [+1.514, +1.745]. LBR minus PBR +1.585 [+1.470, +1.699]."
+      - "0011. LAR minus PAR +1.509 [+1.397, +1.621]. LBR minus PBR +1.443 [+1.333, +1.553]."
+    status: reproduced
 
   - id: L441
     title: Late original loss under threshold T
@@ -17434,9 +17554,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17454,7 +17576,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L442
     title: Late division under sign U
@@ -17466,9 +17591,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17486,7 +17613,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L443
     title: Late division under diminishing W
@@ -17498,9 +17628,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17518,7 +17650,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L444
     title: Late division under linear R
@@ -17530,9 +17665,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17550,7 +17687,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR -0.000 [-0.019, +0.019]. PBR minus LBR -0.000 [-0.019, +0.018]."
+      - "0011. PAR minus LAR -0.000 [-0.018, +0.018]. PBR minus LBR -0.000 [-0.019, +0.019]."
+    status: reproduced
 
   - id: L445
     title: Late division under convex V
@@ -17562,9 +17702,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17582,7 +17724,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.005 [-0.122, +0.133]. PBR minus LBR +0.008 [-0.118, +0.134]."
+      - "0011. PAR minus LAR -0.006 [-0.132, +0.120]. PBR minus LBR -0.009 [-0.133, +0.116]."
+    status: reproduced
 
   - id: L446
     title: Late division under threshold T
@@ -17594,9 +17739,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17614,7 +17761,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n LD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L447
     title: Extended alternative gain under sign U
@@ -17626,9 +17776,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17646,7 +17798,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L448
     title: Extended alternative gain under diminishing W
@@ -17658,9 +17813,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17678,7 +17835,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L449
     title: Extended alternative gain under linear R
@@ -17690,9 +17850,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17710,7 +17872,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L450
     title: Extended alternative gain under convex V
@@ -17722,9 +17887,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17742,7 +17909,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.156 [+0.106, +0.205]. PBR minus LBR +0.148 [+0.099, +0.197]."
+      - "0011. PAR minus LAR +0.122 [+0.076, +0.168]. PBR minus LBR +0.113 [+0.067, +0.158]."
+    status: refuted
 
   - id: L451
     title: Extended alternative gain under threshold T
@@ -17754,9 +17924,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17774,7 +17946,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L452
     title: Extended original loss under sign U
@@ -17786,9 +17961,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17806,7 +17983,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L453
     title: Extended original loss under diminishing W
@@ -17818,9 +17998,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17838,7 +18020,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L454
     title: Extended original loss under linear R
@@ -17850,9 +18035,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17870,7 +18057,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L455
     title: Extended original loss under convex V
@@ -17882,9 +18072,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17902,7 +18094,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.143 [+0.095, +0.192]. LBR minus PBR +0.154 [+0.104, +0.203]."
+      - "0011. LAR minus PAR +0.124 [+0.078, +0.170]. LBR minus PBR +0.118 [+0.072, +0.164]."
+    status: refuted
 
   - id: L456
     title: Extended original loss under threshold T
@@ -17914,9 +18109,11 @@ claims:
       is at least one percentage point. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17934,7 +18131,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, at least +1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: refuted
 
   - id: L457
     title: Extended division under sign U
@@ -17946,9 +18146,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17966,7 +18168,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L458
     title: Extended division under diminishing W
@@ -17978,9 +18183,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -17998,7 +18205,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L459
     title: Extended division under linear R
@@ -18010,9 +18220,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18030,7 +18242,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L460
     title: Extended division under convex V
@@ -18042,9 +18257,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18062,7 +18279,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR -0.012 [-0.065, +0.040]. PBR minus LBR +0.006 [-0.047, +0.058]."
+      - "0011. PAR minus LAR +0.002 [-0.048, +0.052]. PBR minus LBR +0.005 [-0.044, +0.055]."
+    status: reproduced
 
   - id: L461
     title: Extended division under threshold T
@@ -18074,9 +18294,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18094,7 +18316,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XD, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L462
     title: Extended alternative gain within one point under sign U
@@ -18106,9 +18331,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18126,7 +18353,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L463
     title: Extended alternative gain within one point under diminishing W
@@ -18138,9 +18368,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18158,7 +18390,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L464
     title: Extended alternative gain within one point under linear R
@@ -18170,9 +18405,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18190,7 +18427,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L465
     title: Extended alternative gain within one point under convex V
@@ -18202,9 +18442,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18222,7 +18464,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.156 [+0.106, +0.205]. PBR minus LBR +0.148 [+0.099, +0.197]."
+      - "0011. PAR minus LAR +0.122 [+0.076, +0.168]. PBR minus LBR +0.113 [+0.067, +0.158]."
+    status: reproduced
 
   - id: L466
     title: Extended alternative gain within one point under threshold T
@@ -18234,9 +18479,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18254,7 +18501,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XA, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L467
     title: Extended original loss within one point under sign U
@@ -18266,9 +18516,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18286,7 +18538,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L468
     title: Extended original loss within one point under diminishing W
@@ -18298,9 +18553,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18318,7 +18575,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L469
     title: Extended original loss within one point under linear R
@@ -18330,9 +18590,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18350,7 +18612,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L470
     title: Extended original loss within one point under convex V
@@ -18362,9 +18627,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18382,7 +18649,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.143 [+0.095, +0.192]. LBR minus PBR +0.154 [+0.104, +0.203]."
+      - "0011. LAR minus PAR +0.124 [+0.078, +0.170]. LBR minus PBR +0.118 [+0.072, +0.164]."
+    status: reproduced
 
   - id: L471
     title: Extended original loss within one point under threshold T
@@ -18394,9 +18664,11 @@ claims:
       lies within one percentage point of zero, inclusive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18414,7 +18686,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n XO, within +/-1 point. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+    status: reproduced
 
   - id: L472
     title: Recurrence of the alternative under sign U
@@ -18426,9 +18701,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18446,6 +18723,9 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+      - "C3n AA, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
     status: stated
 
   - id: L473
@@ -18458,9 +18738,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18478,6 +18760,9 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+      - "C3n AA, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.019, +0.020]."
     status: stated
 
   - id: L474
@@ -18490,9 +18775,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18510,6 +18797,9 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+      - "C3n AA, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.002 [-0.020, +0.024]. PBR minus LBR +0.002 [-0.021, +0.024]."
+      - "0011. PAR minus LAR +0.002 [-0.020, +0.024]. PBR minus LBR +0.002 [-0.020, +0.023]."
     status: stated
 
   - id: L475
@@ -18522,9 +18812,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18542,7 +18834,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n AA, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +2.527 [+2.368, +2.686]. PBR minus LBR +2.338 [+2.184, +2.492]."
+      - "0011. PAR minus LAR +2.236 [+2.086, +2.387]. PBR minus LBR +2.114 [+1.968, +2.261]."
+    status: reproduced
 
   - id: L476
     title: Recurrence of the alternative under threshold T
@@ -18554,9 +18849,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18574,6 +18871,9 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+      - "C3n AA, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
+      - "0011. PAR minus LAR +0.000 [-0.018, +0.018]. PBR minus LBR +0.000 [-0.018, +0.018]."
     status: stated
 
   - id: L477
@@ -18586,9 +18886,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/U.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18606,6 +18908,9 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+      - "C3n OO, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
     status: stated
 
   - id: L478
@@ -18618,9 +18923,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/W.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18638,6 +18945,9 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+      - "C3n OO, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
     status: stated
 
   - id: L479
@@ -18650,9 +18960,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/R.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18670,6 +18982,9 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+      - "C3n OO, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.001 [-0.021, +0.023]. LBR minus PBR +0.000 [-0.019, +0.020]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.019, +0.020]."
     status: stated
 
   - id: L480
@@ -18682,9 +18997,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/V.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18702,7 +19019,10 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
-    status: stated
+      - "C3n OO, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +2.065 [+1.920, +2.211]. LBR minus PBR +2.054 [+1.909, +2.199]."
+      - "0011. LAR minus PAR +1.740 [+1.605, +1.875]. LBR minus PBR +1.765 [+1.629, +1.901]."
+    status: reproduced
 
   - id: L481
     title: Recurrence of the original under threshold T
@@ -18714,9 +19034,11 @@ claims:
       is strictly positive. Require each voter on each connected route (1100 and 0011).
     source:
       - "Preregistration eval/models/c3n-design.md. Motivated by the C3m target partitions and issue 66."
+      - "C3n report eval/models/c3n.md, eval/c3n/T.json and eval/c3n/intervals.csv. Reconstruction eval/c3n/audit.py."
     assumptions:
       - "Compare four assigned reversals at zero, 6 or 12, 18 or 24 and 30 with one for the same voter at tick 30. Both targets are fixed."
       - "Use all 262144 paired worlds. Count each endpoint. A window with no unanimity has no first target. Use 330 simultaneous intervals."
+      - "Schedule as registered in c3n-design.md. Each tick the oldest pair updates simultaneously from the previous roster."
     depends_on:
       - claim: G4
         origin: girard
@@ -18734,6 +19056,9 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Tests differences under a fixed two-target mechanism. No individual motive, victim selection or human response follows."
+      - "C3n OO, strictly positive. Percentage points with simultaneous 95% limits. Each required comparison must pass."
+      - "1100. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
+      - "0011. LAR minus PAR +0.000 [-0.018, +0.018]. LBR minus PBR +0.000 [-0.018, +0.018]."
     status: stated
 
   - id: W1
@@ -18863,3 +19188,4 @@ changelog:
   - "2026-12-26 v0.2.40 registers C3m and L362 through L416 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.40 reports C3m. Twenty-one predictions reproduced, 33 refuted and L375 remains stated. All earlier records unchanged."
   - "2026-12-27 v0.2.41 registers C3n and L417 through L481 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-27 v0.2.41 reports C3n. 30 reproduced, 27 refuted and eight recurrence predictions stated. Explicitly cross-referenced the registered simultaneous pair schedule in assumptions. All earlier records unchanged."
