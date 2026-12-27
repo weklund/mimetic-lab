@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="648" viewBox="0 0 1080 648" role="img" aria-labelledby="title desc">
+<title id="title">What voter twelve sees</title>
+<desc id="desc">On the wide schedule every visible vote comes from another voter of the same parity. On the narrow schedule two come from the other parity. The probability of unanimity rises under the convex rule in both openings.</desc>
+<rect width="1080" height="648" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="32" y="43" font-size="31" font-weight="700" fill="#122c41" text-anchor="start">Same mean age, different lines of influence</text>
+<text x="32" y="77" font-size="20" font-weight="400" fill="#43596c" text-anchor="start">Four votes visible to voter 12   ·   Ages measured in updates   ·   Mean age 6 in both panels</text>
+<rect x="32" y="102" width="496" height="258" rx="14" fill="#f1f5f8"/>
+<text x="280" y="140" font-size="23" font-weight="700" fill="#122c41" text-anchor="middle">Wide gap</text>
+<text x="100" y="177" font-size="17" font-weight="400" fill="#43596c" text-anchor="middle">Age 2</text>
+<path d="M100 222L280 296" stroke="#075c77" stroke-width="2.5"/>
+<circle cx="100" cy="216" r="25" fill="#075c77"/>
+<text x="100" y="223" font-size="20" font-weight="700" fill="white" text-anchor="middle">10</text>
+<text x="220" y="177" font-size="17" font-weight="400" fill="#43596c" text-anchor="middle">Age 4</text>
+<path d="M220 222L280 296" stroke="#075c77" stroke-width="2.5"/>
+<circle cx="220" cy="216" r="25" fill="#075c77"/>
+<text x="220" y="223" font-size="20" font-weight="700" fill="white" text-anchor="middle">8</text>
+<text x="340" y="177" font-size="17" font-weight="400" fill="#43596c" text-anchor="middle">Age 8</text>
+<path d="M340 222L280 296" stroke="#075c77" stroke-width="2.5"/>
+<circle cx="340" cy="216" r="25" fill="#075c77"/>
+<text x="340" y="223" font-size="20" font-weight="700" fill="white" text-anchor="middle">4</text>
+<text x="460" y="177" font-size="17" font-weight="400" fill="#43596c" text-anchor="middle">Age 10</text>
+<path d="M460 222L280 296" stroke="#075c77" stroke-width="2.5"/>
+<circle cx="460" cy="216" r="25" fill="#075c77"/>
+<text x="460" y="223" font-size="20" font-weight="700" fill="white" text-anchor="middle">2</text>
+<rect x="210" y="271" width="140" height="43" rx="21" fill="#122c41"/>
+<text x="280" y="299" font-size="19" font-weight="700" fill="white" text-anchor="middle">Voter 12</text>
+<text x="280" y="343" font-size="18" font-weight="400" fill="#43596c" text-anchor="middle">Four even positions</text>
+<rect x="552" y="102" width="496" height="258" rx="14" fill="#f1f5f8"/>
+<text x="800" y="140" font-size="23" font-weight="700" fill="#122c41" text-anchor="middle">Narrow gap</text>
+<text x="620" y="177" font-size="17" font-weight="400" fill="#43596c" text-anchor="middle">Age 2</text>
+<path d="M620 222L800 296" stroke="#075c77" stroke-width="2.5"/>
+<circle cx="620" cy="216" r="25" fill="#075c77"/>
+<text x="620" y="223" font-size="20" font-weight="700" fill="white" text-anchor="middle">10</text>
+<text x="740" y="177" font-size="17" font-weight="400" fill="#43596c" text-anchor="middle">Age 5</text>
+<path d="M740 222L800 296" stroke="#ac441d" stroke-width="2.5"/>
+<circle cx="740" cy="216" r="25" fill="#ac441d"/>
+<text x="740" y="223" font-size="20" font-weight="700" fill="white" text-anchor="middle">7</text>
+<text x="860" y="177" font-size="17" font-weight="400" fill="#43596c" text-anchor="middle">Age 7</text>
+<path d="M860 222L800 296" stroke="#ac441d" stroke-width="2.5"/>
+<circle cx="860" cy="216" r="25" fill="#ac441d"/>
+<text x="860" y="223" font-size="20" font-weight="700" fill="white" text-anchor="middle">5</text>
+<text x="980" y="177" font-size="17" font-weight="400" fill="#43596c" text-anchor="middle">Age 10</text>
+<path d="M980 222L800 296" stroke="#075c77" stroke-width="2.5"/>
+<circle cx="980" cy="216" r="25" fill="#075c77"/>
+<text x="980" y="223" font-size="20" font-weight="700" fill="white" text-anchor="middle">2</text>
+<rect x="730" y="271" width="140" height="43" rx="21" fill="#122c41"/>
+<text x="800" y="299" font-size="19" font-weight="700" fill="white" text-anchor="middle">Voter 12</text>
+<text x="800" y="343" font-size="18" font-weight="400" fill="#43596c" text-anchor="middle">Two even and two odd positions</text>
+<text x="32" y="402" font-size="23" font-weight="700" fill="#122c41" text-anchor="start">Whole-group unanimity under convex response</text>
+<text x="32" y="432" font-size="18" font-weight="400" fill="#43596c" text-anchor="start">At least one hit by update 240   ·   16,384 groups per schedule and opening</text>
+<text x="32" y="478" font-size="19" font-weight="700" fill="#122c41" text-anchor="start">Primary</text>
+<text x="280" y="479" font-size="26" font-weight="700" fill="#122c41" text-anchor="middle">68.89%</text>
+<text x="280" y="503" font-size="16" font-weight="400" fill="#43596c" text-anchor="middle">4,137 opposing only</text>
+<text x="800" y="479" font-size="26" font-weight="700" fill="#122c41" text-anchor="middle">80.30%</text>
+<text x="800" y="503" font-size="16" font-weight="400" fill="#43596c" text-anchor="middle">0 opposing only</text>
+<text x="540" y="478" font-size="20" font-weight="700" fill="#075c77" text-anchor="middle">+11.41 points</text>
+<text x="32" y="547" font-size="19" font-weight="700" fill="#122c41" text-anchor="start">Split</text>
+<text x="280" y="548" font-size="26" font-weight="700" fill="#122c41" text-anchor="middle">68.47%</text>
+<text x="280" y="572" font-size="16" font-weight="400" fill="#43596c" text-anchor="middle">4,274 opposing only</text>
+<text x="800" y="548" font-size="26" font-weight="700" fill="#122c41" text-anchor="middle">80.08%</text>
+<text x="800" y="572" font-size="16" font-weight="400" fill="#43596c" text-anchor="middle">0 opposing only</text>
+<text x="540" y="547" font-size="20" font-weight="700" fill="#075c77" text-anchor="middle">+11.61 points</text>
+<path d="M32 589h1016" stroke="#cbd6df"/>
+<text x="32" y="615" font-size="17" font-weight="400" fill="#43596c" text-anchor="start">Exploratory count   ·   Opposing only means both halves agreed internally at the same time</text>
+<text x="32" y="638" font-size="17" font-weight="400" fill="#43596c" text-anchor="start">on opposite targets and the whole group never agreed on one target.</text>
+</g>
+</svg>

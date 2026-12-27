@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.34 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.35 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -257,6 +257,14 @@ milestones:
       Separate the timing of a post's debut and later displays for each response.
       Test two openings and three grids, including equal total advancement.
       Publish all ballots, schedule checks, intervals, decisions and the independent recount.
+  C3h-spacing:
+    target: L204
+    needs: [L191, L192, L193, L194, L195, L196, L197, L198, L199, L200, L201, L202, L203, L204, L205, L206, L207, L208, L209, L210, L211, L212, L213, L214, L215]
+    next: [G4]
+    done_when: >
+      Compare spacing within all 58 matched strata under five responses.
+      Publish both openings, every pair, signed contrasts, switch rates and the residue sensitivity.
+      Verify the replay, the independent reconstruction and all decisions.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -8672,6 +8680,856 @@ claims:
       - "primary/M/T/D in percentage points. Estimate -0.116, simultaneous interval [-3.375, 3.143]. The interval lies inside the equivalence band."
     status: reproduced
 
+  - id: L191
+    title: Motivating spacing comparison under sign response U
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under sign response U, in both the single-vote and split openings,
+      the hit probabilities for lags (1,5,6,9) and (1,3,8,9) differ by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/U.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      The middle gap changes from five updates to one, changing the two middle recipients.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary -0.159 [-3.792, 3.474]. Split -0.116 [-3.749, 3.517]."
+    status: reproduced
+
+  - id: L192
+    title: Motivating spacing comparison under diminishing response W
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under diminishing response W, in both the single-vote and split openings,
+      the hit probabilities for lags (1,5,6,9) and (1,3,8,9) differ by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/W.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      The middle gap changes from five updates to one, changing the two middle recipients.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary 0.043 [-3.590, 3.676]. Split 0.208 [-3.425, 3.840]."
+    status: reproduced
+
+  - id: L193
+    title: Motivating spacing comparison under linear response R
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under linear response R, in both the single-vote and split openings,
+      the hit probabilities for lags (1,5,6,9) and (1,3,8,9) differ by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/R.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      The middle gap changes from five updates to one, changing the two middle recipients.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary 0.604 [-3.029, 4.237]. Split -0.250 [-3.883, 3.383]."
+    status: reproduced
+
+  - id: L194
+    title: Motivating spacing comparison under convex response V
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under convex response V, in both the single-vote and split openings,
+      the hit probabilities for lags (1,5,6,9) and (1,3,8,9) differ by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/V.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      The middle gap changes from five updates to one, changing the two middle recipients.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary 1.025 [-2.608, 4.658]. Split 0.391 [-3.242, 4.024]."
+    status: reproduced
+
+  - id: L195
+    title: Motivating spacing comparison under threshold response T
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under threshold response T, in both the single-vote and split openings,
+      the hit probabilities for lags (1,5,6,9) and (1,3,8,9) differ by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/T.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      The middle gap changes from five updates to one, changing the two middle recipients.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary -0.262 [-3.895, 3.370]. Split -0.372 [-4.005, 3.261]."
+    status: reproduced
+
+  - id: L196
+    title: Average spacing effect under sign response U
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under sign response U, in both the single-vote and split openings,
+      the average narrow minus wide hit probability over the 58 matched strata lies within five percentage points of zero.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/U.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Average within strata before weighting each stratum equally. Opposing effects can cancel.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary -0.070 [-3.703, 3.563]. Split -0.059 [-3.692, 3.573]."
+    status: reproduced
+
+  - id: L197
+    title: Average spacing effect under diminishing response W
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under diminishing response W, in both the single-vote and split openings,
+      the average narrow minus wide hit probability over the 58 matched strata lies within five percentage points of zero.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/W.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Average within strata before weighting each stratum equally. Opposing effects can cancel.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary -0.082 [-3.715, 3.551]. Split -0.127 [-3.760, 3.506]."
+    status: reproduced
+
+  - id: L198
+    title: Average spacing effect under linear response R
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under linear response R, in both the single-vote and split openings,
+      the average narrow minus wide hit probability over the 58 matched strata lies within five percentage points of zero.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/R.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Average within strata before weighting each stratum equally. Opposing effects can cancel.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary -0.037 [-3.670, 3.596]. Split -0.089 [-3.722, 3.544]."
+    status: reproduced
+
+  - id: L199
+    title: Average spacing effect under convex response V
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under convex response V, in both the single-vote and split openings,
+      the average narrow minus wide hit probability over the 58 matched strata lies within five percentage points of zero.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/V.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Average within strata before weighting each stratum equally. Opposing effects can cancel.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary 0.405 [-3.228, 4.038]. Split 0.515 [-3.118, 4.148]."
+    status: reproduced
+
+  - id: L200
+    title: Average spacing effect under threshold response T
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under threshold response T, in both the single-vote and split openings,
+      the average narrow minus wide hit probability over the 58 matched strata lies within five percentage points of zero.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/T.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Average within strata before weighting each stratum equally. Opposing effects can cancel.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Narrow minus wide in percentage points. Primary -0.101 [-3.734, 3.532]. Split -0.103 [-3.736, 3.530]."
+    status: reproduced
+
+  - id: L201
+    title: Uniform spacing bound under sign response U
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under sign response U, in both the single-vote and split openings,
+      every one of the 60 matched schedule pairs has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/U.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      A single counterexample on the finite grid can refute this uniform prediction.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 120 intervals across both starts, 120 passed, 0 failed and 0 remain unresolved."
+    status: reproduced
+
+  - id: L202
+    title: Uniform spacing bound under diminishing response W
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under diminishing response W, in both the single-vote and split openings,
+      every one of the 60 matched schedule pairs has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/W.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      A single counterexample on the finite grid can refute this uniform prediction.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 120 intervals across both starts, 120 passed, 0 failed and 0 remain unresolved."
+    status: reproduced
+
+  - id: L203
+    title: Uniform spacing bound under linear response R
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under linear response R, in both the single-vote and split openings,
+      every one of the 60 matched schedule pairs has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/R.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      A single counterexample on the finite grid can refute this uniform prediction.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 120 intervals across both starts, 115 passed, 0 failed and 5 remain unresolved."
+    status: stated
+
+  - id: L204
+    title: Uniform spacing bound under convex response V
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under convex response V, in both the single-vote and split openings,
+      every one of the 60 matched schedule pairs has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/V.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      A single counterexample on the finite grid can refute this uniform prediction.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 120 intervals across both starts, 109 passed, 2 failed and 9 remain unresolved. Pair 257A minus 248A refutes the uniform bound in both starts. The wide schedule separates voters by parity."
+    status: refuted
+
+  - id: L205
+    title: Uniform spacing bound under threshold response T
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under threshold response T, in both the single-vote and split openings,
+      every one of the 60 matched schedule pairs has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/T.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      A single counterexample on the finite grid can refute this uniform prediction.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 120 intervals across both starts, 120 passed, 0 failed and 0 remain unresolved."
+    status: reproduced
+
+  - id: L206
+    title: Spacing after the residue filter under sign response U
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under sign response U, in both the single-vote and split openings,
+      each of the 50 matched pairs passing the residue filter has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/U.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Exclude pairs if either schedule draws all viewers from one residue class modulo two or three.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 100 intervals across both starts, 100 passed, 0 failed and 0 remain unresolved."
+    status: reproduced
+
+  - id: L207
+    title: Spacing after the residue filter under diminishing response W
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under diminishing response W, in both the single-vote and split openings,
+      each of the 50 matched pairs passing the residue filter has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/W.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Exclude pairs if either schedule draws all viewers from one residue class modulo two or three.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 100 intervals across both starts, 100 passed, 0 failed and 0 remain unresolved."
+    status: reproduced
+
+  - id: L208
+    title: Spacing after the residue filter under linear response R
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under linear response R, in both the single-vote and split openings,
+      each of the 50 matched pairs passing the residue filter has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/R.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Exclude pairs if either schedule draws all viewers from one residue class modulo two or three.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 100 intervals across both starts, 96 passed, 0 failed and 4 remain unresolved."
+    status: stated
+
+  - id: L209
+    title: Spacing after the residue filter under convex response V
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under convex response V, in both the single-vote and split openings,
+      each of the 50 matched pairs passing the residue filter has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/V.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Exclude pairs if either schedule draws all viewers from one residue class modulo two or three.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 100 intervals across both starts, 94 passed, 0 failed and 6 remain unresolved."
+    status: stated
+
+  - id: L210
+    title: Spacing after the residue filter under threshold response T
+    priority: P0
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under threshold response T, in both the single-vote and split openings,
+      each of the 50 matched pairs passing the residue filter has an absolute hit probability difference of at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/T.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, every required simultaneous interval must lie inside [-5,5] points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      Any required interval lies wholly outside the equivalence band.
+    formalization_delta: >
+      Exclude pairs if either schedule draws all viewers from one residue class modulo two or three.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Of 100 intervals across both starts, 100 passed, 0 failed and 0 remain unresolved."
+    status: reproduced
+
+  - id: L211
+    title: Paired switches under sign response U
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under sign response U, in both the single-vote and split openings,
+      the fraction of paired paths changing hit status, averaged over the 58 strata, is at most 5%.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/U.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, both simultaneous upper bounds must be at most 5%."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      A lower endpoint exceeds 5%.
+    formalization_delta: >
+      Switches count gains plus losses under common draws. This pairing is a simulation convention.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Paired switches in percent. Primary 0.675 [-1.141, 2.492]. Split 0.562 [-1.254, 2.379]."
+    status: reproduced
+
+  - id: L212
+    title: Paired switches under diminishing response W
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under diminishing response W, in both the single-vote and split openings,
+      the fraction of paired paths changing hit status, averaged over the 58 strata, is at most 5%.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/W.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, both simultaneous upper bounds must be at most 5%."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      A lower endpoint exceeds 5%.
+    formalization_delta: >
+      Switches count gains plus losses under common draws. This pairing is a simulation convention.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Paired switches in percent. Primary 4.209 [2.393, 6.026]. Split 4.176 [2.359, 5.992]."
+    status: stated
+
+  - id: L213
+    title: Paired switches under linear response R
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under linear response R, in both the single-vote and split openings,
+      the fraction of paired paths changing hit status, averaged over the 58 strata, is at least 10%.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/R.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, both simultaneous lower bounds must reach 10%."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      An upper endpoint falls below 10%.
+    formalization_delta: >
+      Switches count gains plus losses under common draws. This pairing is a simulation convention.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Paired switches in percent. Primary 17.155 [15.339, 18.971]. Split 17.274 [15.458, 19.091]."
+    status: reproduced
+
+  - id: L214
+    title: Paired switches under convex response V
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under convex response V, in both the single-vote and split openings,
+      the fraction of paired paths changing hit status, averaged over the 58 strata, is at least 10%.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/V.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, both simultaneous lower bounds must reach 10%."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      An upper endpoint falls below 10%.
+    formalization_delta: >
+      Switches count gains plus losses under common draws. This pairing is a simulation convention.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Paired switches in percent. Primary 23.152 [21.336, 24.969]. Split 23.270 [21.454, 25.087]."
+    status: reproduced
+
+  - id: L215
+    title: Paired switches under threshold response T
+    priority: P1
+    milestone: C3h-spacing
+    kind: model
+    statement: >
+      In C3h under threshold response T, in both the single-vote and split openings,
+      the fraction of paired paths changing hit status, averaged over the 58 strata, is at most 5%.
+    source:
+      - "Preregistration eval/models/c3h-design.md. C3g matched schedules and issue 66."
+      - "Results in eval/models/c3h.md and eval/c3h/T.json. Independent reconstruction in eval/c3h/audit.py."
+    assumptions:
+      - "Twelve voters update one at a time in cyclic order for 240 turns. A hit requires all twelve to name the same nonzero target at least once. Use four displays at total weight seven."
+      - "Across 1240 estimates, both simultaneous upper bounds must be at most 5%."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Propagation motivates this question. A synthetic timing result cannot establish the textual claim."
+      - assumption: spacing-of-displays
+        origin: modeling-convenience
+        role: setup
+        note: "Match the first and last age, sum of ages and adjacent overlap. Narrow and wide refer to the gap between the two inner displays."
+    counterexample: >
+      A lower endpoint exceeds 5%.
+    formalization_delta: >
+      Switches count gains plus losses under common draws. This pairing is a simulation convention.
+      The schedule distributes a post across four different viewers. Reciprocal desire and growing crowd weight remain outside the model.
+    stands_in_for: G4
+    review_flags:
+      - "Conditional simulation evidence only. Both openings must pass. Low hit rates can limit absolute differences."
+      - "Paired switches in percent. Primary 2.123 [0.306, 3.939]. Split 2.107 [0.290, 3.923]."
+    status: reproduced
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -8786,3 +9644,5 @@ changelog:
   - "2026-12-26 v0.2.34 registers C3g and L166 through L190 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.34 reports C3g. Fourteen predictions reproduced. L166, L167, L170, L171, L172 and L175 refuted. L168, L169, L178, L183 and L189 remain stated. All earlier claims unchanged."
   - "2026-12-26 C3g review clarifies display timing in the L166 through L190 deltas. No decision or forecast changed."
+  - "2026-12-26 v0.2.35 registers C3h and L191 through L215 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.35 reports C3h. Twenty reproduced. L204 refuted. L203, L208, L209 and L212 remain stated. All earlier records unchanged."

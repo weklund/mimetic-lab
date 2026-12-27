@@ -1,0 +1,30 @@
+{
+  "primary": {
+    "248A": {
+      "hit": 11287,
+      "incomplete": 221,
+      "opposed_only": 4137,
+      "separate_only": 739
+    },
+    "257A": {
+      "hit": 13157,
+      "incomplete": 2198,
+      "opposed_only": 0,
+      "separate_only": 1029
+    }
+  },
+  "split": {
+    "248A": {
+      "hit": 11218,
+      "incomplete": 199,
+      "opposed_only": 4274,
+      "separate_only": 693
+    },
+    "257A": {
+      "hit": 13121,
+      "incomplete": 2190,
+      "opposed_only": 0,
+      "separate_only": 1073
+    }
+  }
+}
