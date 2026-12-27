@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 540" role="img" aria-labelledby="title desc">
+<title id="title">Two decisions at 256 independent groups</title>
+<desc id="desc">Copying, the middle expert and the external signal all receive a copying label in 83.63 percent of trials. Randomizing the display yields 91.50 percent detection for copying and 3.95 percent false positives for each of those two rivals.</desc>
+<rect width="940" height="540" fill="#fbfcfe"/>
+<g font-family="system-ui, sans-serif" fill="#162840" font-size="16">
+<text x="28" y="36" font-size="24" font-weight="650">Two decisions at 256 independent groups</text>
+<rect x="28" y="61" width="23" height="12" fill="#245799"/>
+<text x="60" y="73">Ordered votes · calls copying</text>
+<rect x="457" y="61" width="23" height="12" fill="#ac4c19"/>
+<text x="489" y="73">Random display · detects influence</text>
+<path d="M238,117 V508" stroke="#dae1eb"/>
+<text x="238" y="106" text-anchor="middle">0%</text>
+<path d="M358,117 V508" stroke="#dae1eb"/>
+<text x="358" y="106" text-anchor="middle">20%</text>
+<path d="M478,117 V508" stroke="#dae1eb"/>
+<text x="478" y="106" text-anchor="middle">40%</text>
+<path d="M598,117 V508" stroke="#dae1eb"/>
+<text x="598" y="106" text-anchor="middle">60%</text>
+<path d="M718,117 V508" stroke="#dae1eb"/>
+<text x="718" y="106" text-anchor="middle">80%</text>
+<path d="M838,117 V508" stroke="#dae1eb"/>
+<text x="838" y="106" text-anchor="middle">100%</text>
+<text x="28" y="149" font-weight="550">Copying chain</text>
+<rect x="238" y="127" width="501.787" height="14" fill="#245799"/>
+<text x="747.787" y="139" font-size="15">83.63%</text>
+<rect x="238" y="148" width="548.992" height="14" fill="#ac4c19"/>
+<text x="794.992" y="160" font-size="15">91.50%</text>
+<text x="28" y="215" font-weight="550">Middle expert</text>
+<rect x="238" y="193" width="501.787" height="14" fill="#245799"/>
+<text x="747.787" y="205" font-size="15">83.63%</text>
+<rect x="238" y="214" width="23.691" height="14" fill="#ac4c19"/>
+<text x="269.691" y="226" font-size="15">3.95%</text>
+<text x="28" y="281" font-weight="550">Changing signal</text>
+<rect x="238" y="259" width="501.787" height="14" fill="#245799"/>
+<text x="747.787" y="271" font-size="15">83.63%</text>
+<rect x="238" y="280" width="23.691" height="14" fill="#ac4c19"/>
+<text x="269.691" y="292" font-size="15">3.95%</text>
+<text x="28" y="347" font-weight="550">Weaker copying</text>
+<rect x="238" y="325" width="137.145" height="14" fill="#245799"/>
+<text x="383.145" y="337" font-size="15">22.86%</text>
+<rect x="238" y="346" width="296.098" height="14" fill="#ac4c19"/>
+<text x="542.098" y="358" font-size="15">49.35%</text>
+<text x="28" y="413" font-weight="550">Shared judgment</text>
+<rect x="238" y="391" width="2.789" height="14" fill="#245799"/>
+<text x="248.789" y="403" font-size="15">0.46%</text>
+<rect x="238" y="412" width="23.970" height="14" fill="#ac4c19"/>
+<text x="269.970" y="424" font-size="15">3.99%</text>
+<text x="28" y="479" font-weight="550">Shuffled expert</text>
+<rect x="238" y="457" width="2.789" height="14" fill="#245799"/>
+<text x="248.789" y="469" font-size="15">0.46%</text>
+<rect x="238" y="478" width="23.970" height="14" fill="#ac4c19"/>
+<text x="269.970" y="490" font-size="15">3.99%</text>
+</g></svg>

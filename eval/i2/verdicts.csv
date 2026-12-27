@@ -1,0 +1,23 @@
+claim,test,bound,threshold,worst,status
+L640,forced balanced at 64,min,0.8000000000,0.8177608870,reproduced
+L641,smallest selective margin at 256,min,0.0000000000,0.0363116871,reproduced
+L642,W called C at 256,min,0.8000000000,0.2285742645,refuted
+L643,W called J at 256,max,0.0500000000,0.2279792002,refuted
+L644,C probe at 256,min,0.8000000000,0.9149864149,reproduced
+L645,W probe at 512,min,0.8000000000,0.7679654924,refuted
+L646,largest null rate,max,0.0500000000,0.0430373908,reproduced
+L647,natural U,min,0.8000000000,0.4919263862,refuted
+L648,natural W,min,0.8000000000,0.5773963294,refuted
+L649,natural R,min,0.8000000000,0.6369554802,refuted
+L650,natural V,min,0.8000000000,0.6068350932,refuted
+L651,natural T,min,0.8000000000,0.4736667040,refuted
+L652,assigned U,min,0.8000000000,0.9981950440,reproduced
+L653,assigned W,min,0.8000000000,0.9998171424,reproduced
+L654,assigned R,min,0.8000000000,0.9999816749,reproduced
+L655,assigned V,min,0.8000000000,0.9999999157,reproduced
+L656,assigned T,min,0.8000000000,0.9980489704,reproduced
+L657,gain U,min,0.1000000000,0.4790826994,reproduced
+L658,gain W,min,0.1000000000,0.3885793631,reproduced
+L659,gain R,min,0.1000000000,0.3191708813,reproduced
+L660,gain V,min,0.1000000000,0.2866992297,reproduced
+L661,gain T,min,0.1000000000,0.5065621323,reproduced
