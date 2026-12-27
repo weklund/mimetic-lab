@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.35 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.36 (2026-12-26). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -265,6 +265,14 @@ milestones:
       Compare spacing within all 58 matched strata under five responses.
       Publish both openings, every pair, signed contrasts, switch rates and the residue sensitivity.
       Verify the replay, the independent reconstruction and all decisions.
+  C3i-connectivity:
+    target: L229
+    needs: [L216, L217, L218, L219, L220, L221, L222, L223, L224, L225, L226, L227, L228, L229, L230, L231, L232, L233, L234, L235, L236, L237, L238, L239, L240, L241, L242, L243, L244, L245]
+    next: [G4]
+    done_when: >
+      Compare all sixteen cross-group routings at fixed post ages in two synchronized groups of six.
+      Distinguish the number of cross-group displays from who can indirectly reach whom.
+      Publish all openings, the C3h clock check, paired effects, uncertainty, replay and audit.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -9530,6 +9538,966 @@ claims:
       - "Paired switches in percent. Primary 2.123 [0.306, 3.939]. Split 2.107 [0.290, 3.923]."
     status: reproduced
 
+  - id: L216
+    title: One cross-group source under sign response U
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under sign response U with both the primary and split openings,
+      one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      One source from the other group recurs in each panel. Consecutive overlap changes with routing.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L217
+    title: One cross-group source under diminishing response W
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under diminishing response W with both the primary and split openings,
+      one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      One source from the other group recurs in each panel. Consecutive overlap changes with routing.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L218
+    title: One cross-group source under linear response R
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under linear response R with both the primary and split openings,
+      one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      One source from the other group recurs in each panel. Consecutive overlap changes with routing.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L219
+    title: One cross-group source under convex response V
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under convex response V with both the primary and split openings,
+      one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      One source from the other group recurs in each panel. Consecutive overlap changes with routing.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L220
+    title: One cross-group source under threshold response T
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under threshold response T with both the primary and split openings,
+      one cross-group source per panel, averaged over all four placements, raises hit probability over 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      One source from the other group recurs in each panel. Consecutive overlap changes with routing.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L221
+    title: Two sources with matched overlap under sign response U
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under sign response U with both the primary and split openings,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both comparisons preserve the two shared posts seen on successive turns within a group.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L222
+    title: Two sources with matched overlap under diminishing response W
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under diminishing response W with both the primary and split openings,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both comparisons preserve the two shared posts seen on successive turns within a group.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L223
+    title: Two sources with matched overlap under linear response R
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under linear response R with both the primary and split openings,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both comparisons preserve the two shared posts seen on successive turns within a group.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L224
+    title: Two sources with matched overlap under convex response V
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under convex response V with both the primary and split openings,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both comparisons preserve the two shared posts seen on successive turns within a group.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L225
+    title: Two sources with matched overlap under threshold response T
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under threshold response T with both the primary and split openings,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both comparisons preserve the two shared posts seen on successive turns within a group.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L226
+    title: Reachability at fixed cross-group count under sign response U
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under sign response U with both the primary and split openings,
+      the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      All four routes swap two sources per panel and share zero consecutive posts. Route 1001 leaves two disconnected components.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L227
+    title: Reachability at fixed cross-group count under diminishing response W
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under diminishing response W with both the primary and split openings,
+      the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      All four routes swap two sources per panel and share zero consecutive posts. Route 1001 leaves two disconnected components.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L228
+    title: Reachability at fixed cross-group count under linear response R
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under linear response R with both the primary and split openings,
+      the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      All four routes swap two sources per panel and share zero consecutive posts. Route 1001 leaves two disconnected components.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L229
+    title: Reachability at fixed cross-group count under convex response V
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under convex response V with both the primary and split openings,
+      the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      All four routes swap two sources per panel and share zero consecutive posts. Route 1001 leaves two disconnected components.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L230
+    title: Reachability at fixed cross-group count under threshold response T
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under threshold response T with both the primary and split openings,
+      the mean hit probability under 1010, 0101 and 0110 exceeds that under 1001 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      All four routes swap two sources per panel and share zero consecutive posts. Route 1001 leaves two disconnected components.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L231
+    title: Prevention of opposing consensus under sign response U
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under sign response U with both the primary and split openings,
+      the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Count opposition even if the same world also reaches agreement. Date zero does not count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L232
+    title: Prevention of opposing consensus under diminishing response W
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under diminishing response W with both the primary and split openings,
+      the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Count opposition even if the same world also reaches agreement. Date zero does not count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L233
+    title: Prevention of opposing consensus under linear response R
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under linear response R with both the primary and split openings,
+      the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Count opposition even if the same world also reaches agreement. Date zero does not count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L234
+    title: Prevention of opposing consensus under convex response V
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under convex response V with both the primary and split openings,
+      the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Count opposition even if the same world also reaches agreement. Date zero does not count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L235
+    title: Prevention of opposing consensus under threshold response T
+    priority: P0
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under threshold response T with both the primary and split openings,
+      the probability of ever reaching opposing named-group consensuses falls by at least five percentage points from 0000 to the average of 1100 and 0011.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both lower bounds to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Count opposition even if the same world also reaches agreement. Date zero does not count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L236
+    title: Agreement after an opposed start under sign response U
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under sign response U with the opposed opening,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both groups start internally unanimous for opposite targets. Only later states count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L237
+    title: Agreement after an opposed start under diminishing response W
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under diminishing response W with the opposed opening,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both groups start internally unanimous for opposite targets. Only later states count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L238
+    title: Agreement after an opposed start under linear response R
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under linear response R with the opposed opening,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both groups start internally unanimous for opposite targets. Only later states count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L239
+    title: Agreement after an opposed start under convex response V
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under convex response V with the opposed opening,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both groups start internally unanimous for opposite targets. Only later states count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L240
+    title: Agreement after an opposed start under threshold response T
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under threshold response T with the opposed opening,
+      the mean hit probability under 1100 and 0011 exceeds that under 0000 by at least five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require the opposed lower bound to reach five percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required upper limit is below five percentage points.
+    formalization_delta: >
+      Both groups start internally unanimous for opposite targets. Only later states count.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L241
+    title: Four versus one cross-group source under sign response U
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under sign response U with both the primary and split openings,
+      the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required interval lies wholly outside the five-point band.
+    formalization_delta: >
+      The endpoint compares full crossing with one recurring cross-group source. Intermediate rates need not be monotone.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L242
+    title: Four versus one cross-group source under diminishing response W
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under diminishing response W with both the primary and split openings,
+      the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required interval lies wholly outside the five-point band.
+    formalization_delta: >
+      The endpoint compares full crossing with one recurring cross-group source. Intermediate rates need not be monotone.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L243
+    title: Four versus one cross-group source under linear response R
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under linear response R with both the primary and split openings,
+      the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required interval lies wholly outside the five-point band.
+    formalization_delta: >
+      The endpoint compares full crossing with one recurring cross-group source. Intermediate rates need not be monotone.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L244
+    title: Four versus one cross-group source under convex response V
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under convex response V with both the primary and split openings,
+      the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required interval lies wholly outside the five-point band.
+    formalization_delta: >
+      The endpoint compares full crossing with one recurring cross-group source. Intermediate rates need not be monotone.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
+  - id: L245
+    title: Four versus one cross-group source under threshold response T
+    priority: P1
+    milestone: C3i-connectivity
+    kind: model
+    statement: >
+      In C3i under threshold response T with both the primary and split openings,
+      the hit probability under 1111 differs from the average over one-cross routes by at most five percentage points.
+    source:
+      - "Preregistration eval/models/c3i-design.md. C3h parity exception and issue 66."
+    assumptions:
+      - "Two groups of six update one person each simultaneously per tick, in cyclic order for 120 ticks. Each panel uses ages 1, 2, 4 and 5 with weight seven. A hit requires all twelve to name the same target after a tick."
+      - "Over 330 simultaneous comparisons require both intervals inside [-5,5] percentage points."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Transmission motivates the question. The group structure and vote routing are model assumptions."
+      - assumption: paired-routing
+        origin: modeling-convenience
+        role: setup
+        note: "One means display the other group's post at this age. Zero means use the local post. All groups share a latent signal direction within each world."
+    counterexample: >
+      A required interval lies wholly outside the five-point band.
+    formalization_delta: >
+      The endpoint compares full crossing with one recurring cross-group source. Intermediate rates need not be monotone.
+      This model has no reciprocal escalation of desire or growing crowd weight.
+    stands_in_for: G4
+    review_flags:
+      - "Synthetic outcomes only. Bounds cover Monte Carlo uncertainty. A shared signal can generate agreement without contact."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -9646,3 +10614,4 @@ changelog:
   - "2026-12-26 C3g review clarifies display timing in the L166 through L190 deltas. No decision or forecast changed."
   - "2026-12-26 v0.2.35 registers C3h and L191 through L215 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.35 reports C3h. Twenty reproduced. L204 refuted. L203, L208, L209 and L212 remain stated. All earlier records unchanged."
+  - "2026-12-26 v0.2.36 registers C3i and L216 through L245 before implementation or trials. All earlier claims unchanged."
