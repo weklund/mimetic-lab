@@ -1,0 +1,790 @@
+{
+  "cells": {
+    "0000": {
+      "KK": {
+        "alternative": 127,
+        "early": 21526,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 180,
+        "neither": 43706,
+        "original": 21703,
+        "sha256": "3ca29a891143b779112499f7936f2cd556bc5e9277f1b3a09f86e1131225672f"
+      },
+      "KR": {
+        "alternative": 185,
+        "early": 122,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 186,
+        "neither": 64972,
+        "original": 379,
+        "sha256": "91214bf07a947ffff4ec1c18ea4ac113b647c8c82dc5e34d70ccad9f26e8b038"
+      },
+      "KZ": {
+        "alternative": 185,
+        "early": 179,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 186,
+        "neither": 64901,
+        "original": 450,
+        "sha256": "7a8030d3fed47955eda0edca4aa44fcb2b89b20d44433926378895ba661193d3"
+      },
+      "RK": {
+        "alternative": 193,
+        "early": 159,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 194,
+        "neither": 64915,
+        "original": 428,
+        "sha256": "b0c743f0f39d5e7681a7ed8ec1ab0d5870e7c49ef5e9c92c0b00511b87c98da5"
+      },
+      "RR": {
+        "alternative": 207,
+        "early": 78,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 208,
+        "neither": 65007,
+        "original": 322,
+        "sha256": "24ff2f6432813f648f7badd4c25d85a8c7df11c36398580702a13104aa2b8579"
+      },
+      "RZ": {
+        "alternative": 200,
+        "early": 117,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 201,
+        "neither": 64961,
+        "original": 375,
+        "sha256": "f5491b763b7dd22eaf0ca5c16947eaa756570ba1df1b2a804cd0127bd021a67b"
+      },
+      "ZK": {
+        "alternative": 183,
+        "early": 204,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 184,
+        "neither": 64873,
+        "original": 480,
+        "sha256": "2df9ffc138436e8b0b7c70525e355f31b8f34be685e27eb2626a1a40a0df5912"
+      },
+      "ZR": {
+        "alternative": 191,
+        "early": 103,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 192,
+        "neither": 64991,
+        "original": 354,
+        "sha256": "ee381d3ac9de0d86113ba4bc7e8bfcd6e557e26ecf234c2a64b50d8b299f513b"
+      },
+      "ZZ": {
+        "alternative": 189,
+        "early": 148,
+        "end_minus": 4,
+        "end_plus": 7,
+        "ever": 190,
+        "neither": 64934,
+        "original": 413,
+        "sha256": "7f7997413d248dc1cc2b79fd2216442b51aa7f038c03f01a14ff06a878b4b28f"
+      }
+    },
+    "0011": {
+      "KK": {
+        "alternative": 172,
+        "early": 21533,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 258,
+        "neither": 43618,
+        "original": 21746,
+        "sha256": "c3b35a58474bf09bfddf32210a1f1d013bd598a67a484ca9e40095f962b19ca0"
+      },
+      "KR": {
+        "alternative": 266,
+        "early": 142,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 267,
+        "neither": 64829,
+        "original": 441,
+        "sha256": "456dd18d2f8fc39f3dabb91436560d81861998b7bca07c65301f9ff44b57edfb"
+      },
+      "KZ": {
+        "alternative": 262,
+        "early": 205,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 263,
+        "neither": 64756,
+        "original": 518,
+        "sha256": "43e51dbfd7c8849d6e7aebdd448229261a7d53cadf7e938a3432202944895555"
+      },
+      "RK": {
+        "alternative": 267,
+        "early": 144,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 269,
+        "neither": 64826,
+        "original": 443,
+        "sha256": "d96be9fe66e5e93839a2d85c21d9eeb50bd77f522003e66099abc3652426f4a1"
+      },
+      "RR": {
+        "alternative": 281,
+        "early": 81,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 282,
+        "neither": 64899,
+        "original": 356,
+        "sha256": "30b266e04f8346dd67f1450f2f9ab879a1b3883465fc5f3736833eb2b861e9c3"
+      },
+      "RZ": {
+        "alternative": 274,
+        "early": 120,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 275,
+        "neither": 64852,
+        "original": 410,
+        "sha256": "81bf525316970e996fabfc19af9f964c8d4aef0e9bd6994c0765d8ffe36b97ac"
+      },
+      "ZK": {
+        "alternative": 260,
+        "early": 193,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 262,
+        "neither": 64771,
+        "original": 505,
+        "sha256": "3d116b3b66e2d83c4b2503358bb94e2e500e9f215c4f108e25ee84385c6085fa"
+      },
+      "ZR": {
+        "alternative": 274,
+        "early": 115,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 275,
+        "neither": 64859,
+        "original": 403,
+        "sha256": "1c020dbfa12aa6e5bd4b8ef55168033958eabc19c7c3f6780a3a76ee79bfd4d2"
+      },
+      "ZZ": {
+        "alternative": 268,
+        "early": 159,
+        "end_minus": 11,
+        "end_plus": 10,
+        "ever": 269,
+        "neither": 64807,
+        "original": 461,
+        "sha256": "d13ec2d300162d152448410923c7ca4d2c7bc9a41ecc6517c7a99bb691861c92"
+      }
+    },
+    "1100": {
+      "KK": {
+        "alternative": 171,
+        "early": 21524,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 251,
+        "neither": 43628,
+        "original": 21737,
+        "sha256": "7ae0f2d7cc2bb2fdbef45c1b0fe8f96ef329ed44c71187d0f2d05d2ecb81ec95"
+      },
+      "KR": {
+        "alternative": 263,
+        "early": 134,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 263,
+        "neither": 64829,
+        "original": 444,
+        "sha256": "907cfd84fe5f6b42f7767ed2c0531acd291b9102de7c954e5200d72d9dabf7b8"
+      },
+      "KZ": {
+        "alternative": 256,
+        "early": 194,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 257,
+        "neither": 64761,
+        "original": 519,
+        "sha256": "e3c81b797e5427c33d86f3b648bd1f3b4ca4046e8075adf485705b196ced1859"
+      },
+      "RK": {
+        "alternative": 263,
+        "early": 143,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 264,
+        "neither": 64821,
+        "original": 452,
+        "sha256": "eb7a00ee7b23bfc80f660884a8ef9895d5f0963f556bba95daa20a12d2172250"
+      },
+      "RR": {
+        "alternative": 291,
+        "early": 83,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 291,
+        "neither": 64881,
+        "original": 364,
+        "sha256": "8764df0f6420edadac037abf2de6841fcee52cebe6a3eef040ada707309cccae"
+      },
+      "RZ": {
+        "alternative": 271,
+        "early": 122,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 272,
+        "neither": 64842,
+        "original": 423,
+        "sha256": "f8dcb702f94ea8fa56fb63ccba4da3cf26d90637aaa2e6985883689b84ffd678"
+      },
+      "ZK": {
+        "alternative": 254,
+        "early": 202,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 255,
+        "neither": 64761,
+        "original": 521,
+        "sha256": "9ae65f6e17b65bbb46ba1dc0208f9433c9b324ed5e02bf8ed1b816719e44fe7d"
+      },
+      "ZR": {
+        "alternative": 276,
+        "early": 116,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 276,
+        "neither": 64849,
+        "original": 411,
+        "sha256": "362f67e4a223ea9b01fcacd12694cbd5a23f465b620a411708129301ca1ee20f"
+      },
+      "ZZ": {
+        "alternative": 262,
+        "early": 167,
+        "end_minus": 9,
+        "end_plus": 6,
+        "ever": 263,
+        "neither": 64790,
+        "original": 484,
+        "sha256": "02032ceed51a5560a5ae7ec47d21872046347233707d403e97dfd991318c6547"
+      }
+    }
+  },
+  "claims": {
+    "L323": "refuted",
+    "L328": "refuted",
+    "L333": "refuted",
+    "L338": "refuted",
+    "L343": "refuted",
+    "L348": "refuted",
+    "L353": "refuted",
+    "L358": "reproduced"
+  },
+  "effects": [
+    {
+      "control": "RK",
+      "estimate": 0.0006866455078125,
+      "field": "early",
+      "lower": -0.015982545657080495,
+      "metric": "Early",
+      "route": "0000",
+      "side": "A",
+      "treatment": "ZK",
+      "upper": 0.017355836672705495
+    },
+    {
+      "control": "RK",
+      "estimate": 0.00079345703125,
+      "field": "original",
+      "lower": -0.015875734133642995,
+      "metric": "Loss",
+      "route": "0000",
+      "side": "A",
+      "treatment": "ZK",
+      "upper": 0.017462648196142995
+    },
+    {
+      "control": "ZK",
+      "estimate": 0.000152587890625,
+      "field": "alternative",
+      "lower": -0.016516603274267995,
+      "metric": "Redirect",
+      "route": "0000",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016821779055517995
+    },
+    {
+      "control": "ZK",
+      "estimate": 0.000640869140625,
+      "field": "neither",
+      "lower": -0.016028322024267995,
+      "metric": "Unsettled",
+      "route": "0000",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.017310060305517995
+    },
+    {
+      "control": "RK",
+      "estimate": 0.000213623046875,
+      "field": "alternative",
+      "lower": -0.016455568118017995,
+      "metric": "Second",
+      "route": "0000",
+      "side": "A",
+      "treatment": "RR",
+      "upper": 0.016882814211767995
+    },
+    {
+      "control": "KK",
+      "estimate": 0.000213623046875,
+      "field": "ever",
+      "lower": -0.016455568118017995,
+      "metric": "Ever",
+      "route": "0000",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016882814211767995
+    },
+    {
+      "control": "ZZ",
+      "estimate": 0.0002288818359375,
+      "field": "original",
+      "lower": -0.016440309328955495,
+      "metric": "Balance",
+      "route": "0000",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016898073000830495
+    },
+    {
+      "control": "KR",
+      "estimate": 0.0008697509765625,
+      "field": "early",
+      "lower": -0.015799440188330495,
+      "metric": "Early",
+      "route": "0000",
+      "side": "B",
+      "treatment": "KZ",
+      "upper": 0.017538942141455495
+    },
+    {
+      "control": "KR",
+      "estimate": 0.0010833740234375,
+      "field": "original",
+      "lower": -0.015585817141455495,
+      "metric": "Loss",
+      "route": "0000",
+      "side": "B",
+      "treatment": "KZ",
+      "upper": 0.017752565188330495
+    },
+    {
+      "control": "KZ",
+      "estimate": 0.0,
+      "field": "alternative",
+      "lower": -0.016669191164892995,
+      "metric": "Redirect",
+      "route": "0000",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016669191164892995
+    },
+    {
+      "control": "KZ",
+      "estimate": 0.0010833740234375,
+      "field": "neither",
+      "lower": -0.015585817141455495,
+      "metric": "Unsettled",
+      "route": "0000",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.017752565188330495
+    },
+    {
+      "control": "KR",
+      "estimate": 0.000335693359375,
+      "field": "alternative",
+      "lower": -0.016333497805517995,
+      "metric": "Second",
+      "route": "0000",
+      "side": "B",
+      "treatment": "RR",
+      "upper": 0.017004884524267995
+    },
+    {
+      "control": "KK",
+      "estimate": 9.1552734375e-05,
+      "field": "ever",
+      "lower": -0.016577638430517995,
+      "metric": "Ever",
+      "route": "0000",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016760743899267995
+    },
+    {
+      "control": "ZZ",
+      "estimate": -0.000518798828125,
+      "field": "original",
+      "lower": -0.017187989993017995,
+      "metric": "Balance",
+      "route": "0000",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016150392336767995
+    },
+    {
+      "control": "RK",
+      "estimate": -0.0001220703125,
+      "field": "alternative",
+      "lower": -0.016791261477392995,
+      "metric": "Alignment",
+      "route": "0000",
+      "side": "B-A",
+      "treatment": "KR",
+      "upper": 0.016547120852392995
+    },
+    {
+      "control": "RK",
+      "estimate": 0.0009002685546875,
+      "field": "early",
+      "lower": -0.015768922610205495,
+      "metric": "Early",
+      "route": "1100",
+      "side": "A",
+      "treatment": "ZK",
+      "upper": 0.017569459719580495
+    },
+    {
+      "control": "RK",
+      "estimate": 0.0010528564453125,
+      "field": "original",
+      "lower": -0.015616334719580495,
+      "metric": "Loss",
+      "route": "1100",
+      "side": "A",
+      "treatment": "ZK",
+      "upper": 0.017722047610205495
+    },
+    {
+      "control": "ZK",
+      "estimate": 0.0001373291015625,
+      "field": "alternative",
+      "lower": -0.016531862063330495,
+      "metric": "Redirect",
+      "route": "1100",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016806520266455495
+    },
+    {
+      "control": "ZK",
+      "estimate": 0.00091552734375,
+      "field": "neither",
+      "lower": -0.015753663821142995,
+      "metric": "Unsettled",
+      "route": "1100",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.017584718508642995
+    },
+    {
+      "control": "RK",
+      "estimate": 0.00042724609375,
+      "field": "alternative",
+      "lower": -0.016241945071142995,
+      "metric": "Second",
+      "route": "1100",
+      "side": "A",
+      "treatment": "RR",
+      "upper": 0.017096437258642995
+    },
+    {
+      "control": "KK",
+      "estimate": 0.0001983642578125,
+      "field": "ever",
+      "lower": -0.016470826907080495,
+      "metric": "Ever",
+      "route": "1100",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016867555422705495
+    },
+    {
+      "control": "ZZ",
+      "estimate": -0.00048828125,
+      "field": "original",
+      "lower": -0.017157472414892995,
+      "metric": "Balance",
+      "route": "1100",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016180909914892995
+    },
+    {
+      "control": "KR",
+      "estimate": 0.00091552734375,
+      "field": "early",
+      "lower": -0.015753663821142995,
+      "metric": "Early",
+      "route": "1100",
+      "side": "B",
+      "treatment": "KZ",
+      "upper": 0.017584718508642995
+    },
+    {
+      "control": "KR",
+      "estimate": 0.0011444091796875,
+      "field": "original",
+      "lower": -0.015524781985205495,
+      "metric": "Loss",
+      "route": "1100",
+      "side": "B",
+      "treatment": "KZ",
+      "upper": 0.017813600344580495
+    },
+    {
+      "control": "KZ",
+      "estimate": 0.0001068115234375,
+      "field": "alternative",
+      "lower": -0.016562379641455495,
+      "metric": "Redirect",
+      "route": "1100",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016776002688330495
+    },
+    {
+      "control": "KZ",
+      "estimate": 0.00103759765625,
+      "field": "neither",
+      "lower": -0.015631593508642995,
+      "metric": "Unsettled",
+      "route": "1100",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.017706788821142995
+    },
+    {
+      "control": "KR",
+      "estimate": 0.00042724609375,
+      "field": "alternative",
+      "lower": -0.016241945071142995,
+      "metric": "Second",
+      "route": "1100",
+      "side": "B",
+      "treatment": "RR",
+      "upper": 0.017096437258642995
+    },
+    {
+      "control": "KK",
+      "estimate": 0.00018310546875,
+      "field": "ever",
+      "lower": -0.016486085696142995,
+      "metric": "Ever",
+      "route": "1100",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016852296633642995
+    },
+    {
+      "control": "ZZ",
+      "estimate": -0.0006103515625,
+      "field": "original",
+      "lower": -0.017279542727392995,
+      "metric": "Balance",
+      "route": "1100",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016058839602392995
+    },
+    {
+      "control": "RK",
+      "estimate": 0.0,
+      "field": "alternative",
+      "lower": -0.016669191164892995,
+      "metric": "Alignment",
+      "route": "1100",
+      "side": "B-A",
+      "treatment": "KR",
+      "upper": 0.016669191164892995
+    },
+    {
+      "control": "RK",
+      "estimate": 0.0007476806640625,
+      "field": "early",
+      "lower": -0.015921510500830495,
+      "metric": "Early",
+      "route": "0011",
+      "side": "A",
+      "treatment": "ZK",
+      "upper": 0.017416871828955495
+    },
+    {
+      "control": "RK",
+      "estimate": 0.000946044921875,
+      "field": "original",
+      "lower": -0.015723146243017995,
+      "metric": "Loss",
+      "route": "0011",
+      "side": "A",
+      "treatment": "ZK",
+      "upper": 0.017615236086767995
+    },
+    {
+      "control": "ZK",
+      "estimate": 0.0001068115234375,
+      "field": "alternative",
+      "lower": -0.016562379641455495,
+      "metric": "Redirect",
+      "route": "0011",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016776002688330495
+    },
+    {
+      "control": "ZK",
+      "estimate": 0.0008392333984375,
+      "field": "neither",
+      "lower": -0.015829957766455495,
+      "metric": "Unsettled",
+      "route": "0011",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.017508424563330495
+    },
+    {
+      "control": "RK",
+      "estimate": 0.000213623046875,
+      "field": "alternative",
+      "lower": -0.016455568118017995,
+      "metric": "Second",
+      "route": "0011",
+      "side": "A",
+      "treatment": "RR",
+      "upper": 0.016882814211767995
+    },
+    {
+      "control": "KK",
+      "estimate": 0.0001678466796875,
+      "field": "ever",
+      "lower": -0.016501344485205495,
+      "metric": "Ever",
+      "route": "0011",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016837037844580495
+    },
+    {
+      "control": "ZZ",
+      "estimate": -0.000274658203125,
+      "field": "original",
+      "lower": -0.016943849368017995,
+      "metric": "Balance",
+      "route": "0011",
+      "side": "A",
+      "treatment": "RK",
+      "upper": 0.016394532961767995
+    },
+    {
+      "control": "KR",
+      "estimate": 0.0009613037109375,
+      "field": "early",
+      "lower": -0.015707887453955495,
+      "metric": "Early",
+      "route": "0011",
+      "side": "B",
+      "treatment": "KZ",
+      "upper": 0.017630494875830495
+    },
+    {
+      "control": "KR",
+      "estimate": 0.0011749267578125,
+      "field": "original",
+      "lower": -0.015494264407080495,
+      "metric": "Loss",
+      "route": "0011",
+      "side": "B",
+      "treatment": "KZ",
+      "upper": 0.017844117922705495
+    },
+    {
+      "control": "KZ",
+      "estimate": 6.103515625e-05,
+      "field": "alternative",
+      "lower": -0.016608156008642995,
+      "metric": "Redirect",
+      "route": "0011",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016730226321142995
+    },
+    {
+      "control": "KZ",
+      "estimate": 0.0011138916015625,
+      "field": "neither",
+      "lower": -0.015555299563330495,
+      "metric": "Unsettled",
+      "route": "0011",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.017783082766455495
+    },
+    {
+      "control": "KR",
+      "estimate": 0.0002288818359375,
+      "field": "alternative",
+      "lower": -0.016440309328955495,
+      "metric": "Second",
+      "route": "0011",
+      "side": "B",
+      "treatment": "RR",
+      "upper": 0.016898073000830495
+    },
+    {
+      "control": "KK",
+      "estimate": 0.0001373291015625,
+      "field": "ever",
+      "lower": -0.016531862063330495,
+      "metric": "Ever",
+      "route": "0011",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016806520266455495
+    },
+    {
+      "control": "ZZ",
+      "estimate": -0.00030517578125,
+      "field": "original",
+      "lower": -0.016974366946142995,
+      "metric": "Balance",
+      "route": "0011",
+      "side": "B",
+      "treatment": "KR",
+      "upper": 0.016364015383642995
+    },
+    {
+      "control": "RK",
+      "estimate": -1.52587890625e-05,
+      "field": "alternative",
+      "lower": -0.016684449953955495,
+      "metric": "Alignment",
+      "route": "0011",
+      "side": "B-A",
+      "treatment": "KR",
+      "upper": 0.016653932375830495
+    }
+  ],
+  "rule": "W",
+  "ticks": 60,
+  "worlds": 65536
+}
