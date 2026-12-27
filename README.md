@@ -20,7 +20,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**Next milestone · [C3j, Competing Realities](eval/models/c3j-design.md)** Can social influence bring voters together when their private evidence points in opposite directions? [Milestone 28](https://github.com/weklund/mimetic-lab/milestone/28)
+**Next milestone · [C3j, Competing Realities](eval/models/c3j.md)** Even when private evidence favored opposite targets, the two matched cross-group routes raised unanimity over local voting by 19.98 points in primary and 19.81 in split under convex response. Only 14.05% and 13.81% were unanimous at the final tick. [Preregistration](eval/models/c3j-design.md) · [Milestone 28](https://github.com/weklund/mimetic-lab/milestone/28)
 
 **[C3i, The Divided Crowd](eval/models/c3i.md)** At fixed display ages, one cross-group source per panel raised unanimity by 12.40 points under convex response in the primary opening. Only the convex rule cleared the five-point minimum for gains in unanimity. [Preregistration](eval/models/c3i-design.md) · [Milestone 27](https://github.com/weklund/mimetic-lab/milestone/27)
 

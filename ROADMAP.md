@@ -49,6 +49,10 @@ The five questions below describe possible follow-ups. None has started. Calibra
 
 The [preregistration](eval/models/c3j-design.md) asks whether voters can agree when each group receives evidence favoring a different target. Compare shared, independent and opposing directions at fixed routes, signal reliability and exposure times. Measure agreement, persistence and opposition against local voting and check agreement against a private-only control.
 
+[Results](eval/models/c3j.md) show that under opposing evidence the convex rule raised unanimity by 19.98 points in primary and 19.81 in split over local voting. Agreement still fell by more than nine points on the connected routes compared with shared evidence. The additional advantage of contact under opposing evidence did not resolve the five-point interaction test. Thirteen claims reproduced, thirty-three were refuted and four remain open.
+
+The next question for [#66](https://github.com/weklund/mimetic-lab/issues/66) concerns how agreement ends. In the primary opposing environment, 70.35% of convex worlds under the matched routes reached unanimity and 14.05% ended there. Measure how long the first agreement lasts, which group breaks it, and whether voters return to the same target. Separate loss of agreement from a late first hit and account for runs still unanimous when observation ends.
+
 **[C3i, The Divided Crowd](https://github.com/weklund/mimetic-lab/milestone/27)**
 
 The [design](eval/models/c3i-design.md) assigns one voter per group to update simultaneously. Vary which group supplies each of four posts while keeping their ages fixed. Compare disconnected and connected routes, and track both collective agreement and opposition.
@@ -175,7 +179,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | C3g-reinforcement | Does a new vote matter most on first display or through later displays? | Test L166 through L190 separately by response family. | Audit all three grids, both openings, paired decisions and complete paths. | [Registration](eval/models/c3g-design.md) after [PR #82](https://github.com/weklund/mimetic-lab/pull/82). [Results](eval/models/c3g.md) reproduce 14, refute six and leave L168, L169, L178, L183 and L189 open. |
 | C3h-spacing | Do gaps between displays matter under each response rule? | Test L191 through L215 on all 60 matched pairs. | Check every cell and both openings, the residue sensitivity, the switch rates and the 1,240 intervals. | [Registration](eval/models/c3h-design.md) after [PR #83](https://github.com/weklund/mimetic-lab/pull/83). [Results](eval/models/c3h.md) reproduce 20, refute L204 and leave L203, L208, L209 and L212 open. |
 | C3i-connectivity | What changes when votes can cross between groups at fixed display times? | Test L216 through L245 across all sixteen routes. | Verify both graphs and outcomes, three openings, the C3h clock comparison and all 330 intervals. | [Registration](eval/models/c3i-design.md) after [PR #84](https://github.com/weklund/mimetic-lab/pull/84). [Results](eval/models/c3i.md) reproduce eleven and refute nineteen predictions. |
-| C3j-evidence | Can voters converge under opposing private evidence? | Test L246 through L295 with the same routing in all three environments. | Verify all ballots, mixture identities, paired controls, 405 intervals and fifty decisions. | [Registration](eval/models/c3j-design.md) after [PR #85](https://github.com/weklund/mimetic-lab/pull/85). |
+| C3j-evidence | Can voters converge under opposing private evidence? | Test L246 through L295 with the same routing in all three environments. | Verify all ballots, mixture identities, paired controls, 405 intervals and fifty decisions. | [Registration](eval/models/c3j-design.md) after [PR #85](https://github.com/weklund/mimetic-lab/pull/85). [Results](eval/models/c3j.md) leave L272, L288, L293 and L294 open. |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L295 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -203,6 +207,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-26 v0.28 records the C3j evidence comparisons, mixture checks and all fifty decisions.
 
 - 2026-12-26 v0.28 registers C3j to test the shared evidence assumption in C3i.
 

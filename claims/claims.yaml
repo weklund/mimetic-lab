@@ -10576,6 +10576,7 @@ claims:
       under shared evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10596,7 +10597,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j shared.Matched in points. Primary 0.05 [-2.38, 2.48]. Split 0.03 [-2.40, 2.46]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L247
     title: Contact with shared evidence under diminishing W
@@ -10608,6 +10610,7 @@ claims:
       under shared evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10628,7 +10631,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j shared.Matched in points. Primary 0.35 [-2.08, 2.79]. Split 0.35 [-2.08, 2.78]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L248
     title: Contact with shared evidence under linear R
@@ -10640,6 +10644,7 @@ claims:
       under shared evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10660,7 +10665,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j shared.Matched in points. Primary 1.89 [-0.54, 4.32]. Split 1.61 [-0.83, 4.04]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L249
     title: Contact with shared evidence under convex V
@@ -10672,6 +10678,7 @@ claims:
       under shared evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10692,7 +10699,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j shared.Matched in points. Primary 11.97 [9.54, 14.41]. Split 12.76 [10.33, 15.19]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L250
     title: Contact with shared evidence under threshold T
@@ -10704,6 +10712,7 @@ claims:
       under shared evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10724,7 +10733,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j shared.Matched in points. Primary 0.10 [-2.33, 2.54]. Split 0.10 [-2.33, 2.53]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L251
     title: Contact with independent evidence under sign U
@@ -10736,6 +10746,7 @@ claims:
       under independent evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10756,7 +10767,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j independent.Matched in points. Primary 0.01 [-2.42, 2.44]. Split -0.02 [-2.45, 2.42]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L252
     title: Contact with independent evidence under diminishing W
@@ -10768,6 +10780,7 @@ claims:
       under independent evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10788,7 +10801,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j independent.Matched in points. Primary 0.28 [-2.16, 2.71]. Split 0.32 [-2.11, 2.75]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L253
     title: Contact with independent evidence under linear R
@@ -10800,6 +10814,7 @@ claims:
       under independent evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10820,7 +10835,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j independent.Matched in points. Primary 2.21 [-0.22, 4.64]. Split 1.60 [-0.83, 4.03]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L254
     title: Contact with independent evidence under convex V
@@ -10832,6 +10848,7 @@ claims:
       under independent evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10852,7 +10869,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j independent.Matched in points. Primary 16.38 [13.95, 18.82]. Split 16.04 [13.61, 18.48]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L255
     title: Contact with independent evidence under threshold T
@@ -10864,6 +10882,7 @@ claims:
       under independent evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10884,7 +10903,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j independent.Matched in points. Primary 0.09 [-2.34, 2.52]. Split -0.00 [-2.43, 2.43]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L256
     title: Contact with opposing evidence under sign U
@@ -10896,6 +10916,7 @@ claims:
       under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10916,7 +10937,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Matched in points. Primary 0.02 [-2.41, 2.45]. Split -0.02 [-2.45, 2.42]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L257
     title: Contact with opposing evidence under diminishing W
@@ -10928,6 +10950,7 @@ claims:
       under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10948,7 +10971,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Matched in points. Primary 0.29 [-2.15, 2.72]. Split 0.30 [-2.13, 2.73]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L258
     title: Contact with opposing evidence under linear R
@@ -10960,6 +10984,7 @@ claims:
       under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -10980,7 +11005,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Matched in points. Primary 2.13 [-0.30, 4.56]. Split 1.91 [-0.52, 4.35]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L259
     title: Contact with opposing evidence under convex V
@@ -10992,6 +11018,7 @@ claims:
       under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11012,7 +11039,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Matched in points. Primary 19.98 [17.54, 22.41]. Split 19.81 [17.38, 22.24]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L260
     title: Contact with opposing evidence under threshold T
@@ -11024,6 +11052,7 @@ claims:
       under opposing evidence M raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11044,7 +11073,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Matched in points. Primary 0.04 [-2.39, 2.47]. Split -0.03 [-2.46, 2.41]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L261
     title: Pressure with opposing evidence under sign U
@@ -11056,6 +11086,7 @@ claims:
       under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11076,7 +11107,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Pressure in points. Primary 0.37 [-2.06, 2.80]. Split 0.34 [-2.09, 2.77]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L262
     title: Pressure with opposing evidence under diminishing W
@@ -11088,6 +11120,7 @@ claims:
       under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11108,7 +11141,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Pressure in points. Primary 1.84 [-0.59, 4.27]. Split 1.73 [-0.70, 4.16]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L263
     title: Pressure with opposing evidence under linear R
@@ -11120,6 +11154,7 @@ claims:
       under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11140,7 +11175,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Pressure in points. Primary 9.71 [7.28, 12.14]. Split 9.60 [7.17, 12.03]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L264
     title: Pressure with opposing evidence under convex V
@@ -11152,6 +11188,7 @@ claims:
       under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11172,7 +11209,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Pressure in points. Primary 70.35 [67.92, 72.78]. Split 70.44 [68.01, 72.87]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L265
     title: Pressure with opposing evidence under threshold T
@@ -11184,6 +11222,7 @@ claims:
       under opposing evidence M raises hit probability over private voting with pressure zero by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11204,7 +11243,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Pressure in points. Primary 0.90 [-1.53, 3.34]. Split 0.92 [-1.51, 3.35]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L266
     title: Sustained agreement under sign U
@@ -11216,6 +11256,7 @@ claims:
       under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11236,7 +11277,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Sustained in points. Primary 0.00 [-2.43, 2.43]. Split 0.00 [-2.43, 2.43]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L267
     title: Sustained agreement under diminishing W
@@ -11248,6 +11290,7 @@ claims:
       under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11268,7 +11311,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Sustained in points. Primary 0.00 [-2.43, 2.43]. Split -0.01 [-2.44, 2.42]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L268
     title: Sustained agreement under linear R
@@ -11280,6 +11324,7 @@ claims:
       under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11300,7 +11345,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Sustained in points. Primary 0.04 [-2.39, 2.48]. Split 0.06 [-2.37, 2.49]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L269
     title: Sustained agreement under convex V
@@ -11312,6 +11358,7 @@ claims:
       under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11332,7 +11379,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Sustained in points. Primary 15.63 [13.19, 18.06]. Split 15.16 [12.73, 17.59]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L270
     title: Sustained agreement under threshold T
@@ -11344,6 +11392,7 @@ claims:
       under opposing evidence M raises the probability of seven consecutive unanimous ticks over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11364,7 +11413,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Sustained in points. Primary 0.00 [-2.43, 2.43]. Split 0.00 [-2.43, 2.43]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L271
     title: Named opposition under sign U
@@ -11376,6 +11426,7 @@ claims:
       under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11396,7 +11447,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Opposition in points. Primary 0.54 [-1.89, 2.98]. Split 0.48 [-1.95, 2.91]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L272
     title: Named opposition under diminishing W
@@ -11408,6 +11460,7 @@ claims:
       under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11428,6 +11481,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+      - "C3j opposing.Opposition in points. Primary 2.73 [0.29, 5.16]. Split 2.87 [0.44, 5.30]. Simultaneous 95% intervals."
     status: stated
 
   - id: L273
@@ -11440,6 +11494,7 @@ claims:
       under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11460,7 +11515,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Opposition in points. Primary 13.40 [10.97, 15.83]. Split 13.81 [11.38, 16.24]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L274
     title: Named opposition under convex V
@@ -11472,6 +11528,7 @@ claims:
       under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11492,7 +11549,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Opposition in points. Primary 67.97 [65.54, 70.40]. Split 69.40 [66.97, 71.84]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L275
     title: Named opposition under threshold T
@@ -11504,6 +11562,7 @@ claims:
       under opposing evidence M reduces the probability of ever seeing A and B internally unanimous on opposite sides relative to 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11524,7 +11583,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Opposition in points. Primary 1.62 [-0.81, 4.05]. Split 1.50 [-0.93, 3.94]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L276
     title: Disconnected mixed groups under sign U
@@ -11536,6 +11596,7 @@ claims:
       under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11556,7 +11617,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Mixing in points. Primary 0.00 [-2.43, 2.44]. Split -0.02 [-2.45, 2.42]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L277
     title: Disconnected mixed groups under diminishing W
@@ -11568,6 +11630,7 @@ claims:
       under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11588,7 +11651,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Mixing in points. Primary 0.14 [-2.29, 2.58]. Split 0.15 [-2.28, 2.58]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L278
     title: Disconnected mixed groups under linear R
@@ -11600,6 +11664,7 @@ claims:
       under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11620,7 +11685,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Mixing in points. Primary 0.82 [-1.61, 3.25]. Split 0.55 [-1.88, 2.98]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L279
     title: Disconnected mixed groups under convex V
@@ -11632,6 +11698,7 @@ claims:
       under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11652,7 +11719,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Mixing in points. Primary 7.78 [5.35, 10.21]. Split 7.56 [5.13, 9.99]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L280
     title: Disconnected mixed groups under threshold T
@@ -11664,6 +11732,7 @@ claims:
       under opposing evidence route 1001 raises hit probability over local 0000 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11684,7 +11753,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Mixing in points. Primary 0.09 [-2.34, 2.53]. Split -0.02 [-2.45, 2.42]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L281
     title: Reach with opposing evidence under sign U
@@ -11696,6 +11766,7 @@ claims:
       under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11716,7 +11787,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Reach in points. Primary 0.02 [-2.41, 2.46]. Split 0.03 [-2.41, 2.46]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L282
     title: Reach with opposing evidence under diminishing W
@@ -11728,6 +11800,7 @@ claims:
       under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11748,7 +11821,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Reach in points. Primary 0.18 [-2.25, 2.61]. Split 0.19 [-2.24, 2.62]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L283
     title: Reach with opposing evidence under linear R
@@ -11760,6 +11834,7 @@ claims:
       under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11780,7 +11855,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Reach in points. Primary 1.34 [-1.09, 3.77]. Split 1.34 [-1.09, 3.78]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L284
     title: Reach with opposing evidence under convex V
@@ -11792,6 +11868,7 @@ claims:
       under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11812,7 +11889,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Reach in points. Primary 12.38 [9.95, 14.81]. Split 12.92 [10.48, 15.35]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L285
     title: Reach with opposing evidence under threshold T
@@ -11824,6 +11902,7 @@ claims:
       under opposing evidence the equal mean hit probability for 1010, 0101 and 0110 exceeds that for 1001 by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -11844,7 +11923,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j opposing.Reach in points. Primary -0.02 [-2.45, 2.41]. Split -0.00 [-2.44, 2.43]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L286
     title: Dependence on shared direction under sign U
@@ -11856,6 +11936,7 @@ claims:
       at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
@@ -11876,7 +11957,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j MatchedLoss in points. Primary 0.35 [-2.08, 2.78]. Split 0.26 [-2.17, 2.69]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L287
     title: Dependence on shared direction under diminishing W
@@ -11888,6 +11970,7 @@ claims:
       at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
@@ -11908,7 +11991,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j MatchedLoss in points. Primary 1.49 [-0.94, 3.92]. Split 1.47 [-0.96, 3.90]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L288
     title: Dependence on shared direction under linear R
@@ -11920,6 +12004,7 @@ claims:
       at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
@@ -11940,6 +12025,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+      - "C3j MatchedLoss in points. Primary 5.67 [3.24, 8.11]. Split 5.63 [3.20, 8.06]. Simultaneous 95% intervals."
     status: stated
 
   - id: L289
@@ -11952,6 +12038,7 @@ claims:
       at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
@@ -11972,7 +12059,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j MatchedLoss in points. Primary 9.55 [7.11, 11.98]. Split 9.64 [7.21, 12.07]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L290
     title: Dependence on shared direction under threshold T
@@ -11984,6 +12072,7 @@ claims:
       at M the shared minus opposing hit probability lies within the closed band from -5 to +5 percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both intervals must lie wholly inside the band."
@@ -12004,7 +12093,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j MatchedLoss in points. Primary 0.82 [-1.61, 3.25]. Split 0.73 [-1.71, 3.16]. Simultaneous 95% intervals."
+    status: reproduced
 
   - id: L291
     title: Interaction between contact and evidence under sign U
@@ -12016,6 +12106,7 @@ claims:
       the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/U.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -12036,7 +12127,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j Interaction in points. Primary -0.03 [-4.90, 4.83]. Split -0.05 [-4.91, 4.82]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L292
     title: Interaction between contact and evidence under diminishing W
@@ -12048,6 +12140,7 @@ claims:
       the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/W.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -12068,7 +12161,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j Interaction in points. Primary -0.07 [-4.93, 4.80]. Split -0.05 [-4.92, 4.81]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: L293
     title: Interaction between contact and evidence under linear R
@@ -12080,6 +12174,7 @@ claims:
       the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/R.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -12100,6 +12195,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+      - "C3j Interaction in points. Primary 0.24 [-4.63, 5.10]. Split 0.31 [-4.56, 5.17]. Simultaneous 95% intervals."
     status: stated
 
   - id: L294
@@ -12112,6 +12208,7 @@ claims:
       the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/V.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -12132,6 +12229,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
+      - "C3j Interaction in points. Primary 8.00 [3.14, 12.87]. Split 7.05 [2.18, 11.91]. Simultaneous 95% intervals."
     status: stated
 
   - id: L295
@@ -12144,6 +12242,7 @@ claims:
       the M minus 0000 hit gain with opposing evidence exceeds the gain with shared evidence by at least five percentage points.
     source:
       - "Preregistration eval/models/c3j-design.md. C3i and issue 66."
+      - "C3j report eval/models/c3j.md and eval/c3j/T.json. Independent reconstruction eval/c3j/audit.py."
     assumptions:
       - "Two groups of six update in pairs for 120 ticks. A hit requires all twelve to name one nonzero target at a completed tick. M averages 1100 and 0011 equally."
       - "Among 405 simultaneous comparisons both lower limits must reach five percentage points."
@@ -12164,7 +12263,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Synthetic outcomes only. Independent directions mix the two extremes. Bounds measure Monte Carlo uncertainty."
-    status: stated
+      - "C3j Interaction in points. Primary -0.06 [-4.93, 4.80]. Split -0.13 [-4.99, 4.74]. Simultaneous 95% intervals."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -12285,3 +12385,4 @@ changelog:
   - "2026-12-26 v0.2.36 registers C3i and L216 through L245 before implementation or trials. All earlier claims unchanged."
   - "2026-12-26 v0.2.36 reports C3i. L219, L224, L229, L233, L234, L239 and L241 through L245 reproduced. The other nineteen minimum predictions were refuted. All earlier records unchanged."
   - "2026-12-26 v0.2.37 registers C3j and L246 through L295 before implementation or trials. All earlier claims unchanged."
+  - "2026-12-26 v0.2.37 reports C3j. Thirteen reproduced and thirty-three refuted. L272, L288, L293 and L294 remain stated. All earlier records unchanged."
