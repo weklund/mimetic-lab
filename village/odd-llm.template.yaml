@@ -1,0 +1,87 @@
+# Village study record. Copy this file and replace nulls with values or pinned references.
+# Use "NA" with a reason for an absent component and "unknown" with a reason for a missing fact.
+# Link a separate observed record to the preregistration. Preserve the frozen design.
+protocol: "https://arxiv.org/abs/2611.08932v1"
+study:
+  issue: null
+  record_phase: null  # design or observed
+  design_revision: null
+  code_revision: null
+  condition_and_overrides: null
+  comparison_revision: null  # optional, read-only mathematical reference
+  examples_and_replay: null  # state, rendered messages, raw outputs, parsed actions, public events
+  results_and_deviations: null
+
+# ODD overview and design
+purpose: null
+entities_state_variables_and_scales: null
+process_overview_and_scheduling: null
+design_concepts: null
+
+# ODD+LLM. Item IDs correspond to Appendix D of the paper.
+odd_llm:
+  A:
+    A1: null  # Information in working memory at each activation
+    A2: null  # Persistent stores, contents and lifetime
+    A3: null  # Retrieval algorithm, parameters, limits and tie resolution
+    A4: null  # When and how experience changes memory
+    A5: null  # Internal operations available to the agent
+    A6: null  # Actions the environment accepts
+    A7: null  # Decision sequence and number of actions per turn
+    A8: null  # Available tools and access limits
+    A9: null  # Communication paths, recipients and visibility
+  B:
+    B1: null  # Origin of identity information
+    B2: null  # Attributes, experiences and obligations supplied
+    B3: null  # Verbatim identity template or immutable file reference
+    B4: null  # How inhabitants differ and how differences are assigned
+    B5: null  # Constraints on behavior
+    B6: null  # Fixed attributes, mutable attributes and update procedure
+  C:
+    CS1: null  # Known serving variability and mitigation
+    CS2: null  # Parallelism, request ordering and commit order
+    roles:  # Repeat for each distinct role in generation, behavior or measurement.
+      - role_id: null
+        CR1: null  # Exact model revision or snapshot
+        CR2: null  # Build identifier or provider fingerprint
+        CR3: null  # Provider, region, endpoint, API release and date of access
+        CR4: null  # Complete decoding settings, seeds and defaults
+        CR5: null  # Numerical precision and quantization
+        CR6: null  # Adaptation history, data, objective and selection
+  D:
+    DG1: null  # Outputs carried into later turns and their representation
+    DG2: null  # Activation schedule, step length, ordering and simultaneous updates
+    calls:  # Repeat per distinct call site. Reference a role above.
+      - call_id: null
+        role_id: null
+        DS-1: null  # State fields supplied and visibility checks
+        DS-2: null  # Expected output structure
+        DB-1: null  # Exact static instructions and message templates
+        DB-2: null  # Rendering of each variable, including empty states
+        DB-3: null  # Message roles, sequence and order within messages
+        DB-4: null  # History selection, ordering and number of entries
+        DB-5: null  # Summaries, cutoffs and truncation
+        DB-6: null  # Token limits and what gets dropped first
+        DB-7: null  # Labels, ordering and randomization of choices
+        DR-1: null  # Exact extraction logic and version
+        DR-2: null  # Allowed values, invalid replies and refusal classification
+        DR-3: null  # Retry count, prompt changes and exhaustion policy
+        DR-4: null  # Final fallback, logged event and what peers observe
+        DR-5: null  # Observed failures by type, attempts, decisions and denominators
+        DF-1: null  # Version and responsibilities of any framework
+  E:
+    E1: null  # Reference behavior and source
+    E2: null  # Scope of validation and intended inference
+    E3a: null  # Replicates by condition and stopping plan
+    E3b: null  # Independent sampling unit and shared dependencies
+    E4: null  # Uncertainty estimates, contrasts and decision thresholds
+    E5: null  # Sensitivity to wording, ordering, names and presentation
+    E6: null  # Variation across agents, populations and model families
+    E7a: null  # Ablations and controls without social information
+    E7b: null  # Mathematical or human comparison and held-out cases
+    E8: null  # Stability across time, versions and repeat runs
+
+# ODD details
+initialization: null
+input_data: null
+submodels: null
