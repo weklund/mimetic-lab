@@ -79,8 +79,8 @@ def tables(data):
               "", "### Had the crowd ever agreed again, and did it agree at the end?", "",
               f"A reversal raised the probability of **no return through tick 60** by {change(60, 'unsettled')} "
               f"points. It raised the probability of **no unanimity at tick 60** by only "
-              f"{change(60, 'change_in_current_division')} points. A crowd can agree again and "
-              "subsequently break apart. The history of agreement retains a larger effect than the final snapshot.",
+              f"{change(60, 'change_in_current_division')} points. A world can regain unanimity and "
+              "lose it again by tick 60. The history of agreement retains a larger effect than the final snapshot.",
               "", "### Where did the lost original returns go?", "",
               "Restrict attention to paired worlds where the original came first under a blank "
               "and did not come first under reversal. The last column counts the reverse flow, "

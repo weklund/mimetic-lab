@@ -130,7 +130,7 @@ The gap in returns was already large at tick six. The alternative gained most of
 
 ### Had the crowd ever agreed again, and did it agree at the end?
 
-A reversal raised the probability of **no return through tick 60** by 16.18–16.97 points. It raised the probability of **no unanimity at tick 60** by only 1.07–1.23 points. A crowd can agree again and subsequently break apart. The history of agreement retains a larger effect than the final snapshot.
+A reversal raised the probability of **no return through tick 60** by 16.18–16.97 points. It raised the probability of **no unanimity at tick 60** by only 1.07–1.23 points. A world can regain unanimity and lose it again by tick 60. The history of agreement retains a larger effect than the final snapshot.
 
 ### Where did the lost original returns go?
 
