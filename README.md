@@ -82,6 +82,10 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 The [four-stage model](eval/models/minimal-model-v0.md) specifies the wider experiments. E2 stops at the first trigger. E2b and E2c keep the whole group in place. E3 follows survivors, E3b isolates one surviving accusation and E3c varies who it names. E3d checks every possible recipient and abstention. E3e changes the conditions of rivalry and social vulnerability after removal. E3f compares three rivalry rules after that same removal. E3g varies the source of imitation, memory, reciprocal feedback and proposal timing. E3h withdraws the sought object and tracks who becomes the next target under four rivalry rules. The effects of recognition and the emergence of ritual remain open.
 
+### The Village
+
+[The Village research track](ROADMAP.md#the-village-research-track) studies artificial inhabitants independently of the mathematical program. [V0a](https://github.com/weklund/mimetic-lab/issues/90) asks whether an agent distinguishes visible disagreement from abstention. For generative studies, start with the [ODD+LLM guide](village/README.md) and [study template](village/odd-llm.template.yaml).
+
 ## License
 
 MIT License, Copyright (c) 2026 Wes Eklund

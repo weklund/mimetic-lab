@@ -33,11 +33,16 @@ The issues describe the scientific questions and the evidence each needs. R1 add
 
 ### The Village research track
 
-The five questions below describe possible follow-ups. None has started. Calibration limits which human claims could be considered. M6 retains its existing scope.
+The Village and mathematical tracks proceed independently. Village studies can compare against a pinned mathematical model. Proofs, mathematical experiments, claim decisions and their CI do not depend on Village results, LLM access or this documentation standard. V2 limits any interpretation about people. M6 retains its existing scope.
+
+**Village documentation standard · 2026-12-27.** Use [ODD+LLM v1](https://arxiv.org/abs/2611.08932v1) for studies that use language models to generate inputs, act or measure outcomes. The [lab guide](village/README.md) and [study template](village/odd-llm.template.yaml) retain the ODD sections and add architecture, identity, inference, behavioral calls and validation. Record each model role and each call site so a reviewer can trace a visible event back to an intentional choice, a retry or a fallback.
+
+V0a takes a single decision from V0 and asks whether different social histories with the same net vote produce different choices. It can precede building a persistent population. Its results inform V1. The following questions are planned research.
 
 | Stage | Question |
 | --- | --- |
 | [V0 · The Village](https://github.com/weklund/mimetic-lab/issues/70) | What must the common world let us see and vary? |
+| [V0a · The Anatomy of Social Influence](https://github.com/weklund/mimetic-lab/issues/90) | Can an agent distinguish visible disagreement from abstention, and does the difference survive changes in presentation? |
 | [V1 · Artificial inhabitants](https://github.com/weklund/mimetic-lab/issues/71) | Can distinct lives yield distinct choices without assigned motives? |
 | [V2 · Behavioral calibration](https://github.com/weklund/mimetic-lab/issues/72) | Where, if anywhere, are these agents credible proxies for people? |
 | [V3 · The Girardian cycle](https://github.com/weklund/mimetic-lab/issues/73) | Which stages emerge without instructions to enact them? |
