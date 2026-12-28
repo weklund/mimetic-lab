@@ -4,6 +4,7 @@ import json
 import unittest
 
 from .portability import compare
+from .report import ROOT, check_report, equivalence_summary, platform_figures
 
 
 def bundle(n=12, result="stated", value="0.1"):
@@ -14,6 +15,16 @@ def bundle(n=12, result="stated", value="0.1"):
 
 
 class TestReplay(unittest.TestCase):
+    def test_report_drift(self):
+        counts = json.loads((ROOT/"counts.json").read_text())
+        replay = json.loads((ROOT/"linux-x86_64.json").read_text())
+        report = (ROOT.parent/"models"/"i6.md").read_text()
+        expected = (*equivalence_summary(counts), platform_figures(counts, replay))
+        check_report(report, *expected)
+        for value in ("49.73%", "0.28", "71.02%", "15.35%", "36.27%", "0.16", "1.40", "105 in 129"):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                check_report(report.replace(value, "incorrect"), *expected)
+
     def test_fingerprint(self):
         mac = bundle()
         linux = bundle(13, value="0.2")

@@ -3,6 +3,7 @@
 import argparse
 import csv
 import json
+from math import ceil
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -13,28 +14,75 @@ def read(path):
         return list(csv.DictReader(handle))
 
 
-def equivalence_table(counts):
-    """Pair two different h values in arm C, retaining each truth's forced credit."""
-    credits = {}
+def equivalence_summary(counts):
+    """Rebuild the table and accompanying figures from arm C integer counts."""
+    trials = counts["trials"]
+    rows = {}
     for row in counts["outputs"]:
         _, arm, index, side = row["seed"]
         h, e, m, k, audits = counts["designs"][index]
-        if (arm, e, m, audits) != (1, "1/10", "512", "0") or h != ("4/27", "0")[side]:
+        if (arm, e, m, audits) != (1, "1/10", "512", "0"):
             continue
-        key = int(k), row["analyst"], side
-        if key in credits:
+        key = int(k), row["analyst"], side, h
+        if key in rows:
             raise ValueError(f"duplicate equivalence row {key}")
-        credits[key] = row[("force_primary", "force_copier")[side]]
+        rows[key] = row
 
     # Forced counts are in half units. Give the two truths equal weight.
+    def accuracy(k, analyst, copier_h):
+        s = rows[k, analyst, 0, "4/27"]["force_primary"]
+        gs = rows[k, analyst, 1, copier_h]["force_copier"]
+        return (s+gs)/(4*trials)
+
     lines = []
+    gaps = []
     for k in (1, 2, 3, 5, 9):
-        rates = []
-        for analyst in ("independent", "shared"):
-            correct = sum(credits[k, analyst, side] for side in (0, 1))
-            rates.append(f"{correct/(4*counts['trials']):.2%}")
-        lines.append(f"| {k} | {rates[0]} | {rates[1]} |")
-    return "\n".join(lines)
+        rates = [accuracy(k, analyst, "0") for analyst in ("independent", "shared")]
+        gaps.extend(abs(rate-.5) for rate in rates)
+        lines.append(f"| {k} | {rates[0]:.2%} | {rates[1]:.2%} |")
+
+    # Round the bound up from unrounded rates, to hundredths of a point.
+    bound = ceil(10000*max(gaps))/100
+    s, gs = rows[9, "independent", 0, "4/27"], rows[9, "independent", 1, "0"]
+    figures = (
+        f"within {bound:.2f} percentage points of chance",
+        f"{s['force_primary']/(2*trials):.2%} of S trials and {gs['force_primary']/(2*trials):.2%} of GS trials",
+        f"{s['call_copier']/trials:.2%} of all S trials and {gs['call_copier']/trials:.2%} of all GS trials",
+        f"**{accuracy(5, 'shared', '4/27'):.2%}** when both rules used h = 4/27",
+        f"brought accuracy to **{accuracy(5, 'shared', '0'):.2%}**",
+    )
+    return "\n".join(lines), figures
+
+
+def platform_figures(counts, replay):
+    """Compare rates over all trials separately from errors among issued calls."""
+    base = {(tuple(r["seed"]), r["analyst"]): r for r in counts["outputs"]}
+    shifts, conditional = [], []
+    for linux in replay["linux_outputs"]:
+        seed = tuple(linux["seed"])
+        mac = base[seed, linux["analyst"]]
+        for field in ("force_primary", "force_copier", "call_primary", "call_copier", "abstain", "within"):
+            denominator = counts["trials"] * (2 if field.startswith("force") else 1)
+            shifts.append(abs(mac[field]-linux[field])/denominator)
+        wrong = ("call_copier", "call_primary")[seed[-1]]
+        (a, n), (b, m) = [(r[wrong], r["call_primary"]+r["call_copier"]) for r in (mac, linux)]
+        if n and m:
+            conditional.append((abs(a/n-b/m), a, n, b, m))
+    gap, a, n, b, m = max(conditional)
+    return (f"over all {counts['trials']:,} trials was {100*max(shifts):.2f} percentage points",
+            f"shift in error was {100*gap:.2f} percentage points",
+            f"{a} errors in {n} calls on macOS ({a/n:.2%}) and {b} in {m} on Linux ({b/m:.2%})")
+
+
+def check_report(report, table, figures, platforms):
+    demo = report.partition("### Numerical demonstration of observational equivalence")[2].partition("\n## ")[0]
+    if table not in demo:
+        raise ValueError("I6 equivalence table differs from archived forced counts")
+    comparison = report.partition("**Cross-platform check")[2]
+    for section, expected in ((demo, figures), (comparison, platforms)):
+        for fragment in expected:
+            if fragment not in section:
+                raise ValueError(f"I6 report expected {fragment!r} from archived counts")
 
 
 def verify(rows):
@@ -117,13 +165,14 @@ if __name__ == "__main__":
     parser.add_argument("--check", action="store_true")
     rows = read(ROOT/"recovery.csv")
     verify(rows)
-    table = equivalence_table(json.loads((ROOT/"counts.json").read_text()))
+    counts = json.loads((ROOT/"counts.json").read_text())
+    table, figures = equivalence_summary(counts)
     print(table)
     path = ROOT/"false-confidence.svg"
     chart = draw(rows)
     if parser.parse_args().check:
-        if table not in (ROOT.parent/"models"/"i6.md").read_text():
-            raise ValueError("I6 equivalence table differs from archived forced counts")
+        replay = json.loads((ROOT/"linux-x86_64.json").read_text())
+        check_report((ROOT.parent/"models"/"i6.md").read_text(), table, figures, platform_figures(counts, replay))
         if chart != path.read_text():
             raise ValueError("I6 chart changed")
     else:
