@@ -8,7 +8,7 @@ The examples use invented probabilities and deliberately matched rules. No perso
 
 ## How to read the experiment
 
-In [M6a’s workshop case](../m6a/screens.md), two coordinators could have removed a booking. An earlier reader names one of them. The observer may name either or decline to blame anyone. We assign a target even when the observer never sees that nomination.
+In [M6a’s workshop case](../m6a/screens.md), two coordinators could have removed a booking. An earlier reader names one of them. The synthetic observer may name either coordinator as responsible or say there is insufficient evidence to name either. We assign a target even when the observer never sees that nomination.
 
 | Who sees the answer? | Nomination hidden | Nomination shown | Disclosure effect |
 | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ Three implications for planning follow from the [155 comparisons](../m6b/loss.cs
 
 **Why the missingness problem cannot always be solved by adding observers.** Suppose each arm records 65 target choices, 65 alternatives, 60 explicit abstentions and ten skips per 200. Split the hidden skips evenly. Give all ten skipped VS answers to the target and all ten skipped PS answers to the alternative. The full interaction is +5 points. Reverse those two choices and it is −5 points. Every observed count remains identical. This [exact example](../m6b/exact.json) uses unrestricted completions, outside the five probabilistic loss patterns.
 
-## 2 · Did the audience change the target or the willingness to accuse?
+## 2 · Did the audience change the target or the willingness to name someone?
 
 Consider two visible groups with the same starting split of 35 target, 35 alternative and 30 abstaining per 100. Hold the confidential groups fixed.
 
@@ -53,10 +53,10 @@ Consider two visible groups with the same starting split of 35 target, 35 altern
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Starting split | 35 | 35 | 30 | 70 | 50.00% |
 | Target selection changes | 45 | 25 | 30 | 70 | 64.29% |
-| More people name someone | 45 | 45 | 10 | 90 | 50.00% |
+| More synthetic observers name someone | 45 | 45 | 10 | 90 | 50.00% |
 | Both margins change | 45 | 35 | 20 | 80 | 56.25% |
 
-**The target gain is identical in all three examples.** Retaining alternative choices and explicit abstentions lets the analyst see why the totals differ. For unconditional shares, twice the target interaction equals the sum of the any-name interaction and the target-minus-alternative interaction. Also examine the fraction choosing the target among those naming anyone. Changes in that ratio can reflect changes in who speaks.
+**The target gain is identical in all three examples.** Retaining alternative choices and explicit abstentions lets the analyst see why the totals differ. For unconditional shares, twice the target interaction equals the sum of the any-name interaction and the target-minus-alternative interaction. Also examine the fraction choosing the target among those naming anyone. In the [preregistered definition of D(q)](m6b-design.md#q2--does-the-audience-change-who-gets-named-or-whether-anyone-is-named), each group consists of the synthetic observers who named someone in that condition. Changes in the ratio can reflect changes in who speaks.
 
 These are probabilities of a **positive interaction call** at 4,800 observers. We used a two-sided 95% interval for target naming and 97.5% intervals for each of the two diagnostic margins. Both margins must be positive for the last column.
 
@@ -78,7 +78,7 @@ Two additional traps emerged in the [diagnostic grid](../m6b/choice.csv).
 * **Salience.** The target share among namers rises from 50% to 65% in both settings. Only visible naming expands from 70% to 90%. Net support for the target still shows a six-point interaction. At 12,800, net support gave a positive call in 51.09% of trials and the conditional split did so in 1.15%.
 * **Private decrease.** Only confidential target naming falls. With 4,800 observers, 91.94% of trials show a positive interaction with an unresolved visible disclosure effect. Reporting both component contrasts matters.
 
-**Can we count individual switches?** Even if we imagine both possible answers for each observer, the margins 35/35/30 and 45/25/30 allow every number from zero to 35 alternative-to-target switches per 100. Ten people could switch directly. Alternatively, ten who would have named the other person could abstain, while ten who would have abstained could name the target. The [joint tables](../m6b/exact.json) demonstrate both constructions. Each observer actually supplies only one response.
+**Can we count individual switches?** Even if we imagine both possible answers for each observer, the margins 35/35/30 and 45/25/30 allow every number from zero to 35 alternative-to-target switches per 100. Ten synthetic observers could switch directly. Alternatively, ten who would have named the other person could abstain, while ten who would have abstained could name the target. The [joint tables](../m6b/exact.json) demonstrate both constructions. Each observer actually supplies only one response.
 
 ## 3 · Would a convincing result identify hostility?
 
