@@ -33653,6 +33653,7 @@ claims:
       For any finite collection of events under the registered capped completion model, every weighted excess lies between L and U and both endpoints are attained, including when the hidden group size varies within its bounds.
     source:
       - "M6h L909 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Proof in lean/SackTheorem/MissingComparison.lean with MissingComparisonAxiomAudit.lean. See eval/models/m6h.md."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Each hidden count ranges from a through M. Every allocation is jointly feasible. Fixed nonnegative real weights."
@@ -33672,7 +33673,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
-    status: stated
+      - "Both weighted endpoints attained with every hidden group at its cap."
+    status: proved-in-lean
 
   - id: L910
     title: Width and point identification
@@ -33683,6 +33685,7 @@ claims:
       The width U minus L is the sum of w times M/(r+M). It vanishes exactly when every event with positive weight has M equal to zero.
     source:
       - "M6h L910 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Proof in lean/SackTheorem/MissingComparison.lean with MissingComparisonAxiomAudit.lean. See eval/models/m6h.md."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Same capped completion model as L909 with fixed nonnegative weights."
@@ -33702,7 +33705,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
-    status: stated
+      - "Each weighted width is wM/(r+M). Only positive weights restrict point identification."
+    status: proved-in-lean
 
   - id: L911
     title: Identification of direction
@@ -33713,6 +33717,7 @@ claims:
       All feasible excesses are strictly positive exactly when L is positive, and all are strictly negative exactly when U is negative. Both strict signs occur exactly when L < 0 < U.
     source:
       - "M6h L911 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Proof in lean/SackTheorem/MissingComparison.lean with MissingComparisonAxiomAudit.lean. See eval/models/m6h.md."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Same capped completion model as L909. Strict inequalities exclude a zero endpoint."
@@ -33732,7 +33737,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
-    status: stated
+      - "Attained endpoints decide all three strict sign tests. Interior values can be absent."
+    status: proved-in-lean
 
   - id: L912
     title: Arbitrarily large comparison groups
@@ -33743,6 +33749,7 @@ claims:
       Without finite upper caps the infimum is Y minus T and the supremum is Y. The first is attained exactly when every positive-weight event has k = r, the second exactly when each has k = 0.
     source:
       - "M6h L912 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Proof in lean/SackTheorem/MissingComparison.lean with MissingComparisonAxiomAudit.lean. See eval/models/m6h.md."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Any finite hidden size at least a is allowed in each event, with any marked count. Fixed nonnegative real weights."
@@ -33762,7 +33769,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
-    status: stated
+      - "Finite witnesses approach both limits. Positive-weight records alone determine which limits are attainable."
+    status: proved-in-lean
 
   - id: L913
     title: Value of resolving one missing marker
@@ -33773,6 +33781,7 @@ claims:
       At fixed eligible total n, revealing one previously missing binary marker b raises the event's weighted lower endpoint by w(1-b)/n and lowers its weighted upper endpoint by wb/n. The width drops by w/n.
     source:
       - "M6h L913 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Proof in lean/SackTheorem/MissingComparison.lean with MissingComparisonAxiomAudit.lean. See eval/models/m6h.md."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Fixed eligible size. One unknown becomes known without changing the selected person or weight."
@@ -33792,7 +33801,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
-    status: stated
+      - "One reveal removes w/n of width regardless of the observed bit."
+    status: proved-in-lean
 
   - id: L914
     title: Exact small frames
@@ -33803,6 +33813,7 @@ claims:
       For all registered ordered pairs of small events and weights, enumeration matches the capped bounds, width, point identification and all three sign tests. Every registered fixed-size one-marker reveal matches both endpoint changes.
     source:
       - "M6h L914 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Results in eval/models/m6h.md and eval/m6h/verdicts.csv. Replay with python -m eval.m6h --check."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Use the exact pair grid, weight choices and one-record reveals in the registration."
@@ -33822,7 +33833,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "No errors in 57600 weighted ordered pairs or 432 one-bit reveals."
+    status: reproduced
 
   - id: L915
     title: Recovery of L906 and a gap at zero
@@ -33833,6 +33845,7 @@ claims:
       The L906 completions reproduce the original four excesses. The unequal-size example admits both signs with bounds -2/15 and 7/30 but has no exact zero completion.
     source:
       - "M6h L915 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Results in eval/models/m6h.md and eval/m6h/verdicts.csv. Replay with python -m eval.m6h --check."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Equal event weights. Free binary completions of the two registered fixture pairs."
@@ -33852,7 +33865,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "All four L906 values match. The six unequal completions exclude zero."
+    status: reproduced
 
   - id: L916
     title: Weights change the comparison
@@ -33863,6 +33877,7 @@ claims:
       In the complete unequal-roster fixture, equal event weights give 1/20, roster-size weights give -1/7 and the unweighted selected share minus the pooled eligible share gives 1/14.
     source:
       - "M6h L916 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Results in eval/models/m6h.md and eval/m6h/verdicts.csv. Replay with python -m eval.m6h --check."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Complete flags and the three specified weighting rules on the two fixed rosters."
@@ -33882,7 +33897,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "Equal weighting gives 1/20, size weighting -1/7 and the mixed comparison 1/14."
+    status: reproduced
 
   - id: L917
     title: A restriction across events
@@ -33893,6 +33909,7 @@ claims:
       When exactly one of the two hidden alternatives in L906 must be marked, every admissible excess is zero, strictly inside both unrestricted extrema.
     source:
       - "M6h L917 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Results in eval/models/m6h.md and eval/m6h/verdicts.csv. Replay with python -m eval.m6h --check."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Equal weights and the registered joint quota on the two missing flags."
@@ -33912,7 +33929,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "Both permitted completions give zero. The unrestricted endpoints are unreachable."
+    status: reproduced
 
   - id: L918
     title: Finite approximation to the uncapped limits
@@ -33923,6 +33941,7 @@ claims:
       For every registered common multiplier t, the constructed lower and upper witnesses lie within T/(1+t) of the uncapped limits on the small-event grid. In the mixed observed fixture both endpoints remain strictly out of reach.
     source:
       - "M6h L918 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+      - "Results in eval/models/m6h.md and eval/m6h/verdicts.csv. Replay with python -m eval.m6h --check."
     assumptions:
       - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
       - "Use the registered multipliers and event grid, ignoring M and taking d = a + tr."
@@ -33942,7 +33961,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "All 3600 grid cases met the error bound. Both mixed-event distances stayed positive at all five multipliers."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -34106,3 +34126,4 @@ changelog:
   - "2026-12-28 v0.2.57 registers M6g after PR 107. L902 through L908 are static design checks. Q2 and Q3 are blinded reviews. No earlier claim changed."
   - "2026-12-28 v0.2.57 reports M6g. All seven exact design checks reproduced. G5, O13 and O14 gain source notes only. Neither study advances. Earlier statements and statuses including L774 are unchanged."
   - "2026-12-28 v0.2.58 preregisters M6h L909 through L918 following PR 108 before proof or enumeration. Earlier claims unchanged."
+  - "2026-12-28 v0.2.58 reports M6h. L909 through L913 proved in Lean and L914 through L918 reproduced. The 947 earlier records are unchanged. No empirical verdict."

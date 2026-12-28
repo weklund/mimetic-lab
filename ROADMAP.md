@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6h-design.md) following [#108](https://github.com/weklund/mimetic-lab/pull/108). How far can missing alternatives move the excess of a marker among those selected? What remains knowable without an upper bound on group size? How much does one recovered flag help at a known size? Extend L906 to weighted events, with Lean proofs and exact artificial cases. Preserve both M6g quarantines and the single M6 test.
 
+[Results](eval/models/m6h.md) · [Lean](lean/SackTheorem/MissingComparison.lean) · [Exact replay](eval/m6h/README.md). Five claims proved and five reproduced. With fixed weights and freely combinable completions, the width equals the weighted missing share at the maximum eligible sizes. At fixed size n, one resolved bit removes w/n of width. Without caps, limiting values can be unreachable. Of 57,600 artificial pairs, 2,144 allow either sign while excluding zero.
+
+**Next decision.** For P1, seek an empty form that establishes the eligible denominator before selection. Identify any shared constraints, bound omissions and fix the weighting rule before outcomes. Neither route to M6 is cleared.
+
 **[M6g, Who Else Could Have Been Chosen?](https://github.com/weklund/mimetic-lab/milestone/48)**
 
 [Preregistration](eval/models/m6g-design.md) following [#107](https://github.com/weklund/mimetic-lab/pull/107). Compare P1 predictions, check whether a source documents the people eligible before any targeting and compare readiness with [the audience proposal](https://github.com/weklund/mimetic-lab/issues/67). Keep outcomes closed. The one M6 test remains available.
@@ -371,7 +375,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6e-first-answer | Can controls constrain competing explanations? | Test L854 through L877 on synthetic observations. | Publish independent forecasts, withheld outcomes, audit and decisions. | [Synthetic plan](eval/models/m6e-design.md) after [PR #105](https://github.com/weklund/mimetic-lab/pull/105). [Results](eval/models/m6e.md). |
 | M6f-after-close | What does delayed assignment distinguish? | Test L878 through L901 and prove L892. | Publish all decisions, the missing-response theorem, audit and feasibility comparison. | [Synthetic plan](eval/models/m6f-design.md) after [PR #106](https://github.com/weklund/mimetic-lab/pull/106). [Results](eval/models/m6f.md). |
 | M6g-eligible-alternatives | Which opportunity sets separate rival choices? | Check L902 through L908 and audit source documentation. | Record eligibility and compare with L774 without outcomes. | [Plan](eval/models/m6g-design.md) after [PR #107](https://github.com/weklund/mimetic-lab/pull/107). [Results](eval/models/m6g.md). |
-| M6h-missing-comparison | When can incomplete rosters determine the direction of selection? | Prove L909 through L913 and replay L914 through L918. | Publish all bounds, examples and limitations. | [Plan](eval/models/m6h-design.md) after [PR #108](https://github.com/weklund/mimetic-lab/pull/108). |
+| M6h-missing-comparison | When can incomplete rosters determine the direction of selection? | Prove L909 through L913 and replay L914 through L918. | Publish all bounds, examples and limitations. | [Plan](eval/models/m6h-design.md) after [PR #108](https://github.com/weklund/mimetic-lab/pull/108). [Results](eval/models/m6h.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -397,6 +401,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.49 reports M6h. Five Lean claims proved and five exact claims reproduced. The empirical test remains available.
 
 - 2026-12-28 v0.49 registers M6h before formal proof or exact checks.
 

@@ -171,6 +171,16 @@ Publish the same pair in both histories at 48 and again at 50. These two overrid
 
 All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. The result assumes common time-indexed inputs and no state beyond the roster. The [C3p simulation](../eval/models/c3p.md) tests the case of two blank overrides and separately measures what happens without them.
 
+## M6h · The Missing Comparison Group
+
+[L909 through L913](SackTheorem/MissingComparison.lean) concern one selected person per event and a binary marker. The selected person is included in the known count. `Feasible` allows every combination of integer hidden sizes and marked counts within the bounds. The same nonnegative real weights apply to every completion.
+
+* `sharp`, `width` and `signs` prove the capped endpoints are attainable, characterize point identification and decide the strict signs.
+* `Uncapped` keeps each minimum but removes every maximum. `uncapped` gives the inequalities and finite attainment criteria. `approximate` builds finite witnesses at arbitrary precision. `limits` proves the greatest lower and least upper bound statements.
+* `reveal` moves one bit into the observed counts at fixed size and gives the two endpoint changes and the width reduction.
+
+[Eight guards](SackTheorem/MissingComparisonAxiomAudit.lean) include the event count lemma and all seven public results. The [report](../eval/models/m6h.md) separates sharp bounds from attainable interior values, with a counterexample to unrestricted sharpness under a joint quota.
+
 ## M6f · After the File Closes
 
 [L892](SackTheorem/MissingResponse.lean) uses real disclosure effects a, b, c, d in [0,1], positive C = ab − cd and s = a+b+c+d. A common missing fraction m in disjoint pairs of arms permits each retained effect x to vary independently between (1−m)x−m and (1−m)x+m. This interval box is the premise. No independence of a person's choice and their willingness to respond is inferred.
@@ -235,6 +245,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/Timing.lean` and `SackTheorem/TimingAxiomAudit.lean` contain L558 and its five guards
 - `SackTheorem/ImperfectVerification.lean` and `SackTheorem/ImperfectVerificationAxiomAudit.lean` contain L752 to L754 and their axiom guards
 - `SackTheorem/RepeatedEvidence.lean` and `SackTheorem/RepeatedEvidenceAxiomAudit.lean` contain L730 to L732 and their axiom guards
+- `SackTheorem/MissingComparison.lean` and `SackTheorem/MissingComparisonAxiomAudit.lean` contain L909 through L913 and their axiom guards
 - `SackTheorem/Identification.lean` and `SackTheorem/IdentificationAxiomAudit.lean` contain L634 to L639 and their axiom guards
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
 
