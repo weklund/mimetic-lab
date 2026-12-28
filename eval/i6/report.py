@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import json
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -10,6 +11,30 @@ ROOT = Path(__file__).parent
 def read(path):
     with path.open() as handle:
         return list(csv.DictReader(handle))
+
+
+def equivalence_table(counts):
+    """Pair two different h values in arm C, retaining each truth's forced credit."""
+    credits = {}
+    for row in counts["outputs"]:
+        _, arm, index, side = row["seed"]
+        h, e, m, k, audits = counts["designs"][index]
+        if (arm, e, m, audits) != (1, "1/10", "512", "0") or h != ("4/27", "0")[side]:
+            continue
+        key = int(k), row["analyst"], side
+        if key in credits:
+            raise ValueError(f"duplicate equivalence row {key}")
+        credits[key] = row[("force_primary", "force_copier")[side]]
+
+    # Forced counts are in half units. Give the two truths equal weight.
+    lines = []
+    for k in (1, 2, 3, 5, 9):
+        rates = []
+        for analyst in ("independent", "shared"):
+            correct = sum(credits[k, analyst, side] for side in (0, 1))
+            rates.append(f"{correct/(4*counts['trials']):.2%}")
+        lines.append(f"| {k} | {rates[0]} | {rates[1]} |")
+    return "\n".join(lines)
 
 
 def verify(rows):
@@ -92,9 +117,13 @@ if __name__ == "__main__":
     parser.add_argument("--check", action="store_true")
     rows = read(ROOT/"recovery.csv")
     verify(rows)
+    table = equivalence_table(json.loads((ROOT/"counts.json").read_text()))
+    print(table)
     path = ROOT/"false-confidence.svg"
     chart = draw(rows)
     if parser.parse_args().check:
+        if table not in (ROOT.parent/"models"/"i6.md").read_text():
+            raise ValueError("I6 equivalence table differs from archived forced counts")
         if chart != path.read_text():
             raise ValueError("I6 chart changed")
     else:
