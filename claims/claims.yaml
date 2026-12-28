@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.59 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.60 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -452,6 +452,14 @@ milestones:
       Prove the linked score, sharp constrained bounds, endpoint conditions,
       reveal law and quota results. Verify the registered finite grids and
       examples exactly. Report infeasibility separately and keep M6 unused.
+  M6j-uncertain-identity:
+    target: L938
+    needs: [L930, L931, L932, L933, L934, L935, L936, L937, L938, L939, L940, L941]
+    next: [L919, L921, L928, G5, L774]
+    done_when: >
+      Test false matches, missed links and changing markers by exact enumeration.
+      Check repairs, score coverage and sign decisions. Publish all results
+      and preserve the single M6 empirical test.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -34324,6 +34332,366 @@ claims:
       - "Under the quota, either value of the second flag removes 1/2 of width. The free gain is zero."
     status: reproduced
 
+  - id: L930
+    title: False matches restrict completions
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      For every false match, the reported assignments and scores are subsets of their reference sets. With no observed alternative flags or total, both endpoints survive, but at least one case loses the actual score inside them.
+    source:
+      - "M6j L930 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Q1. Add a single edge between previously unmatched alternatives in different events."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      A new assignment or score, a changed unrestricted endpoint, or no example of a lost interior score.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L931
+    title: False confidence from a mistaken match
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      In each evidence mode at least one false match produces a feasible strictly wrong direction. At least one produces a contradiction. A match joining equal actual flags never excludes the actual assignment.
+    source:
+      - "M6j L931 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Q1. A reversal requires every permitted score to have the opposite strict sign to the actual score."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      A missing witness in either mode or any loss of an agreeing assignment.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L932
+    title: Recovery after a possible false match
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      The union obtained by dropping at most one reported edge contains every reference assignment and score in Q1. It weakly widens every nonempty reported interval and retains the actual score in every case.
+    source:
+      - "M6j L932 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Q1. The analyst does not know which reported edge may be false."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      Any loss of a reference assignment or score, inward movement of an endpoint or failure to recover the actual score.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L933
+    title: A missed connection relaxes restrictions
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      Deleting one genuine stable link never causes a contradiction or excludes a reference assignment or score. Both original endpoints survive without flags or a total. At least one deletion adds an interior score under that condition.
+    source:
+      - "M6j L933 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Q2. Remove one true edge, keeping each event roster and all evidence fixed."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      A coverage failure, contradiction, changed endpoint under no evidence or failure to find an added interior score.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L934
+    title: Losing a strict conclusion
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      In each evidence mode at least one missed link widens the interval and at least one removes a strict direction. No missed link establishes a new strict direction or reverses the actual sign.
+    source:
+      - "M6j L934 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Q2. A strict direction means every feasible score is strictly positive or every feasible score is strictly negative."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      Missing examples of widening or lost direction in either mode, a newly strict conclusion or a reversal.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L935
+    title: Possible versus confirmed missing links
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      Allowing at most one additional edge gives exactly the reported assignment set in Q2. Requiring exactly one additional edge somewhere retains the true assignment and sometimes narrows the interval.
+    source:
+      - "M6j L935 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Q2. Enumerate all legal new edges, without revealing the missing pair to the analyst."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      A change under optional addition, exclusion under required addition or no example of strict narrowing.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L936
+    title: A changing marker can look like certainty
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      For one actual switch, imposing stability can contradict the evidence and can give a feasible reversed direction in each evidence mode. The stable scores are a subset of the scores under at most one switch.
+    source:
+      - "M6j L936 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Q3. The true matching is known. Exactly one linked pair changes, but its location is hidden."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      Failure of inclusion or a missing contradiction or reversal witness in either mode.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L937
+    title: Bounding one change
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      Allowing at most one switch retains the actual assignment and score in every Q3 case. Without observed alternative flags or a total the endpoints match stability. In each mode some nonempty stable interval is strictly narrower.
+    source:
+      - "M6j L937 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Q3. Allow zero or one unequal pair across the two events."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      A coverage failure, an endpoint discrepancy under no evidence or no strict widening witness in a mode.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L938
+    title: Matching error versus marker change
+    priority: P0
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      For every reported matching and evidence record on the grid, allowing at most one false link and allowing at most one changing marker give identical feasible flag assignments and scores. Each discordant Q1 case has a Q3 counterpart and conversely.
+    source:
+      - "M6j L938 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Compare matched observations with the same reported links, fixed appearance total if supplied, and event weights."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      Any unequal feasible set or score set, or a missing or duplicate counterpart.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L939
+    title: Complete and absent observations
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      With every alternative flag observed, discordant false matches and switches are infeasible under reported stability. Missed links and agreeing false matches yield the true singleton score. Without flags or a total no scenario gives a strict reversal.
+    source:
+      - "M6j L939 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Both selections are always known. The observation mask concerns alternative appearances only."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      Failure of a full-observation check or a strict reversal in a case with neither source of evidence.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L940
+    title: An extra total can diagnose or mislead
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      For both false matches and switches, adding the true appearance total sometimes converts a feasible strict reversal into a contradiction and sometimes converts a feasible report without a reversal into a feasible strict reversal.
+    source:
+      - "M6j L940 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Pair identical cases before and after disclosing the total over all alternative appearances."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      Either paired transition is absent for Q1 or Q3.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
+  - id: L941
+    title: Return to the two-person example
+    priority: P1
+    milestone: M6j-uncertain-identity
+    kind: model
+    statement: >
+      With one alternative per event, selections (1,0), equal weights and no observations or total, a false link between opposite flags removes the actual zero while retaining both endpoints. Missing a stable link adds zero without changing either endpoint.
+    source:
+      - "M6j L941 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+    assumptions:
+      - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
+      - "Use the two labeled alternatives and the same observed selections as L906. Check the linked and distinct assignments."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: single-link-or-marker-error
+        origin: modeling-convenience
+        role: setup
+        note: "One spurious link, one missing link or one changed marker per generated case. Observed flags and optional appearance totals are accurate."
+    counterexample: >
+      A mismatch with either score set or with the original L906 and M6i values.
+    formalization_delta: >
+      Finite labeled rosters and hypothetical reporting errors. No population error rate, motive, guilt or human outcome follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -34489,3 +34857,4 @@ changelog:
   - "2026-12-28 v0.2.58 reports M6h. L909 through L913 proved in Lean and L914 through L918 reproduced. The 947 earlier records are unchanged. No empirical verdict."
   - "2026-12-28 v0.2.59 registers M6i L919 through L929 following PR 109 before formalization and enumeration. Earlier claims unchanged."
   - "2026-12-28 v0.2.59 reports M6i. L919 through L924 proved in Lean and L925 through L929 reproduced. The 957 earlier records are unchanged. No empirical verdict."
+  - "2026-12-28 v0.2.60 registers M6j L930 through L941 following PR 110 before implementation and enumeration. Earlier claims unchanged."
