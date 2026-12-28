@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.51 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.52 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -394,6 +394,13 @@ milestones:
       Publish the proposed audience protocol, synthetic-only analysis,
       validation, power curves and decisions. L774 is an untested candidate
       outside the completion criteria. No human study or second M6 test.
+  M6b-identification:
+    target: L791
+    needs: [L789, L790, L791, L792, L793, L794, L795, L796, L797, L798, L799, L800, L801, L802, L803, L804, L805, L806, L807, L808, L809, L810, L811, L812, L813]
+    next: [L774, G4]
+    done_when: >
+      Publish all three synthetic comparisons, exact witnesses, finite
+      operating characteristics and all decisions. No empirical verdict.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -29720,6 +29727,806 @@ claims:
       - "loss bounded measured 0.0191650391, target >= 0.5000000000."
     status: refuted
 
+  - id: L789
+    title: Sharp missingness limits and opposing completions
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      All 155 Q1 rows agree with completion enumeration and the available-case formula. The equal-record 5% witness admits full interactions of both +5 and −5 points.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      Any failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6b plan."
+      - "All 155 rows match. At 5% skips identical observations permit opposite five-point interactions."
+    status: reproduced
+
+  - id: L790
+    title: What marginal ballots cannot reveal about switches
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      All six Q2 laws satisfy the signed decomposition. The identity margins admit both zero and ten O-to-T changes per 100, with sharp range zero through 35.
+    source:
+      - "M6b Q2 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q2 definitions, schedule and decision criteria."
+      - "Independent ballots. Conditional target shares can compare different groups of namers."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q2 assigns the ballot probabilities and observation process."
+    counterexample: >
+      Any failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6b plan."
+      - "All six decompositions match. The same margins permit every switch count from 0 through 35 per 100."
+    status: reproduced
+
+  - id: L791
+    title: Matched public behavior under seven accounts
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      All seven gated Q3 rules match on the entire original ballot law with D(T) = 10 points. Ungated learning gives zero. F and M agree on every probe.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      Any failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6b plan."
+      - "Seven specified rules match on the four original arms. F and M match across all extensions."
+    status: reproduced
+
+  - id: L792
+    title: Smallest distinguishing probe sets
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      Among the five departures, the four singles are a smallest separating set for the five primary rules. All five departures are required when adding R.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      Any failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6b plan."
+      - "Of 32 subsets, three four-probe sets are minimal in size for five rules. Adding R requires all five probes."
+    status: reproduced
+
+  - id: L793
+    title: Coverage and false positives under nonresponse
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      The minimum bounded coverage over all profiles and patterns is at least 92% and maximum bounded positive rate on null rows is at most 6%.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "min coverage measured 15535/16384, target >= 92%. max null positive measured 406/16384, target <= 6%."
+    status: reproduced
+
+  - id: L794
+    title: Half a percent missing at 4800
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 4,800 independent observers with 0.5% loss every pattern retains at least 80% bounded positive power.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "min independent 4800 0.5% measured 14184/16384, target >= 80%."
+    status: reproduced
+
+  - id: L795
+    title: One percent independent loss at 3200
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 3,200 independent observers with 1% random loss bounded positive power is at least 70%.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "random 3200 1% measured 10239/16384, target >= 70%."
+    status: refuted
+
+  - id: L796
+    title: Shared shocks with one percent loss
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      Under varying effects with 4,800 observers and 1% loss every pattern retains at least 80% bounded positive power.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "min varying 4800 1% measured 10970/16384, target >= 80%."
+    status: refuted
+
+  - id: L797
+    title: Two percent independent loss at 6880
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 6,880 independent observers with 2% random loss bounded positive power is at least 80%.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "random 6880 2% measured 11482/16384, target >= 80%."
+    status: refuted
+
+  - id: L798
+    title: Direction of selective loss at three percent
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 4,800 independent observers with 3% loss the bounded positive rate under inflate exceeds the rate under attenuate by at least 40 points.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "inflate minus attenuate 4800 3% measured 8383/16384, target >= 40%."
+    status: reproduced
+
+  - id: L799
+    title: False detection with selective loss at four percent
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 4% loss under inflate the naive positive rate under the null is at least 20%.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "naive null inflate 4% measured 3282/16384, target >= 20%."
+    status: stated
+
+  - id: L800
+    title: Upper limit on power at five percent loss
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 4,800 independent observers with 5% loss bounded positive power is at most 10% for every pattern.
+    source:
+      - "M6b Q1 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q1 definitions, schedule and decision criteria."
+      - "Balanced M6a slots with equal marginal loss. Preserve the assigned denominator under missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q1 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "max independent 4800 5% measured 4094/16384, target <= 10%."
+    status: refuted
+
+  - id: L801
+    title: Joint error on naming and identity
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      In flat at all four sizes the probability that either diagnostic interval excludes zero is at most 8%.
+    source:
+      - "M6b Q2 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q2 definitions, schedule and decision criteria."
+      - "Independent ballots. Conditional target shares can compare different groups of namers."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q2 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "max flat either measured 811/16384, target <= 8%."
+    status: reproduced
+
+  - id: L802
+    title: Positive recovery in pure cases
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 4,800 the positive q call rate for identity and positive A call rate for willingness both reach at least 80%.
+    source:
+      - "M6b Q2 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q2 definitions, schedule and decision criteria."
+      - "Independent ballots. Conditional target shares can compare different groups of namers."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q2 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "identity positive measured 15939/16384, target >= 80%. willingness positive measured 16384/16384, target >= 80%."
+    status: reproduced
+
+  - id: L803
+    title: Equivalence of the stable margin
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 6,880 both pure cases achieve at least 80% positive calls on the changing margin jointly with equivalence on the other.
+    source:
+      - "M6b Q2 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q2 definitions, schedule and decision criteria."
+      - "Independent ballots. Conditional target shares can compare different groups of namers."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q2 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "identity with equivalence measured 7472/16384, target >= 80%. willingness with equivalence measured 1790/16384, target >= 80%."
+    status: refuted
+
+  - id: L804
+    title: Power for simultaneous movement
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 12,800 the mixed case yields both positive margin calls at least 80% of the time.
+    source:
+      - "M6b Q2 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q2 definitions, schedule and decision criteria."
+      - "Independent ballots. Conditional target shares can compare different groups of namers."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q2 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "mixed both positive measured 12690/16384, target >= 80%."
+    status: refuted
+
+  - id: L805
+    title: Salience and the target split
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 12,800 salience yields positive D(S) at least 40% of the time and positive D(q) at most 5% of the time.
+    source:
+      - "M6b Q2 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q2 definitions, schedule and decision criteria."
+      - "Independent ballots. Conditional target shares can compare different groups of namers."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q2 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "salience signed measured 8371/16384, target >= 40%. salience conditional measured 189/16384, target <= 5%."
+    status: reproduced
+
+  - id: L806
+    title: Private decrease without a visible shift
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 4,800 private_drop gives positive D(T) with unresolved visible disclosure at least 80% of the time.
+    source:
+      - "M6b Q2 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q2 definitions, schedule and decision criteria."
+      - "Independent ballots. Conditional target shares can compare different groups of namers."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q2 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "private drop only measured 15063/16384, target >= 80%."
+    status: reproduced
+
+  - id: L807
+    title: Four probes at 400 observations
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 400 full-strength observations Singles recovers the five primary rules under the joint 80% correct and 5% wrong requirements.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "Singles 5 N400 +10 min correct measured 3067/16384, target >= 80%. Singles 5 N400 +10 max wrong measured 164/16384, target <= 5%."
+    status: refuted
+
+  - id: L808
+    title: Four probes at 1600 observations
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 1,600 full-strength observations Singles recovers the five primary rules under both requirements.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "Singles 5 N1600 +10 min correct measured 15222/16384, target >= 80%. Singles 5 N1600 +10 max wrong measured 42/16384, target <= 5%."
+    status: reproduced
+
+  - id: L809
+    title: Combined intervention at 1600 observations
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 1,600 full-strength observations Joint recovers the expanded six-rule list under both requirements.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "Joint 6 N1600 +10 min correct measured 13127/16384, target >= 80%. Joint 6 N1600 +10 max wrong measured 94/16384, target <= 5%."
+    status: stated
+
+  - id: L810
+    title: Combined intervention at 4800 observations
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 4,800 full-strength observations Joint recovers the expanded six-rule list under both requirements.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "Joint 6 N4800 +10 min correct measured 16371/16384, target >= 80%. Joint 6 N4800 +10 max wrong measured 1/16384, target <= 5%."
+    status: reproduced
+
+  - id: L811
+    title: Substitution when the analyst omits or admits it
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 1,600 full-strength observations with R generating, Singles calls M at least 80% of the time under five candidates and abstains at least 95% of the time under six.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "R called M with five measured 15251/16384, target >= 80%. R unresolved with six measured 16366/16384, target >= 95%."
+    status: reproduced
+
+  - id: L812
+    title: Recovery under weaker responses
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 1,600 half-strength observations Joint recovers the expanded six-rule list under both requirements.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "Joint 6 N1600 +5 min correct measured 507/16384, target >= 80%. Joint 6 N1600 +5 max wrong measured 4948/16384, target <= 5%."
+    status: refuted
+
+  - id: L813
+    title: Confident hostility labels under focal repetition
+    priority: P0
+    milestone: M6b-identification
+    kind: model
+    statement: >
+      At 4,800 full-strength observations Joint confidently calls M on at least 90% of F trials.
+    source:
+      - "M6b Q3 in eval/models/m6b-design.md. Builds on the M6a rehearsal in eval/models/m6a.md and issue 67."
+      - "Results in eval/models/m6b.md and eval/m6b/verdicts.csv. Replay with python -m eval.m6b --check."
+    assumptions:
+      - "Static synthetic experiment. Apply the registered Q3 definitions, schedule and decision criteria."
+      - "Calibrated public responses, stipulated interventions and known templates. No independent measure of hostility."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "Q3 assigns the ballot probabilities and observation process."
+    counterexample: >
+      An adverse simultaneous bound strictly excludes a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional decision per observer. No endogenous community polarization, proof of motive or inference about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "F called M measured 16382/16384, target >= 90%."
+    status: reproduced
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -29869,3 +30676,5 @@ changelog:
   - "2026-12-27 v0.2.50 reports I7. L752 through L754 proved in Lean. L755 and 12 finite predictions reproduced. L756, L757, L759, L763 and L773 refuted. L758 remains stated. No earlier claim changed."
   - "2026-12-27 v0.2.51 proposes L774 and registers M6a synthetic checks L775 through L788 before implementation and draws. M6 remains unspent."
   - "2026-12-27 v0.2.51 reports M6a. Four exact checks and eight power or calibration predictions reproduced. L782 and L788 refuted under the registered synthetic conditions. No earlier claim changed. L774 remains stated."
+  - "2026-12-28 v0.2.52 preregisters M6b and L789 through L813 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
+  - "2026-12-28 v0.2.52 reports M6b. Fifteen reproduced, eight refuted, L799 and L809 remain stated. The 827 prior records, including L774, are unchanged."
