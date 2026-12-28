@@ -34,3 +34,5 @@ public import SackTheorem.MissingResponse
 public import SackTheorem.MissingResponseAxiomAudit
 public import SackTheorem.MissingComparison
 public import SackTheorem.MissingComparisonAxiomAudit
+public import SackTheorem.ConnectedComparison
+public import SackTheorem.ConnectedComparisonAxiomAudit
