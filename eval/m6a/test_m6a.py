@@ -6,6 +6,7 @@ import unittest
 
 import numpy as np
 
+from .__main__ import preview
 from .analysis import analyze, contrast, critical, interval_summary
 from .checks import audit, planning
 from .design import ARMS, Reply, assign, first_reader, pool, review, screen
@@ -14,6 +15,11 @@ from .study import decision, example, example_display, summary, verdicts
 
 
 class Protocol(unittest.TestCase):
+    def test_diff_preview(self):
+        self.assertEqual(preview(["a", "b"], 3), "a\nb")
+        text = preview(["x"*1800, "tail"])
+        self.assertEqual(text, "x"*1800 + "\n[Diff truncated after 1800 of 1805 characters]")
+
     def test_gates(self):
         gates = audit()
         self.assertEqual(gates["L775"]["preview"], 960)

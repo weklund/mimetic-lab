@@ -7,6 +7,14 @@ from pathlib import Path
 from .study import evidence
 
 
+def preview(diff, limit=1800):
+    """Cap each diagnostic without hiding that some text was omitted."""
+    body = "\n".join(diff)
+    if len(body) <= limit:
+        return body
+    return body[:limit] + f"\n[Diff truncated after {limit} of {len(body)} characters]"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group(required=True)
@@ -22,7 +30,7 @@ def main():
             changed.append(name)
             diff = unified_diff(path.read_text().splitlines(), text.splitlines(),
                                 fromfile=name, tofile="replay", lineterm="")
-            print("\n".join(diff)[:1800])
+            print(preview(diff))
             continue
         print(name, "written" if args.write else "verified")
     if changed:

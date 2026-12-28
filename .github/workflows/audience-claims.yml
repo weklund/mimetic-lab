@@ -1,0 +1,29 @@
+name: Audience claim consistency
+
+# Keep claim-only edits cheap. The enumeration workflow handles full replays.
+on:
+  pull_request:
+    paths:
+      - 'claims/claims.yaml'
+      - '.github/workflows/audience-claims.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'claims/claims.yaml'
+      - '.github/workflows/audience-claims.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Check audience verdicts against the claim map
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - run: python -m eval.m6a.report --check
