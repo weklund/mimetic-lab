@@ -159,11 +159,17 @@ def example(label, scores):
     return dict(**row, lower=lo, upper=hi, width=gap)
 
 
+def survival(cost, family):
+    """L921. Only positive coefficients must be fixed at an extreme."""
+    positive = frozenset(p for p in cost if cost[p] > 0)
+    return (any(positive <= s for s in family),
+            any(positive.isdisjoint(s) for s in family))
+
+
 def overlap(failures):
     groups = frozenset("AB"), frozenset("AC")
     _, scores = direct(PAIR, groups, WEIGHTS[0])
     base, cost = regroup(PAIR, groups, WEIGHTS[0])
-    positive = frozenset(p for p in cost if cost[p] > 0)
     lo, hi = bounds(scores.values())
     rows = [dict(size=k, families=0, infeasible=0, lower_survives=0,
                  upper_survives=0, deletions=0, errors=0) for k in range(9)]
@@ -181,8 +187,7 @@ def overlap(failures):
         a, b = interval
         predicted = bounds([base - sum(cost[p] for p in s) for s in family])
         ok = (predicted == interval and signs(vals, predicted)
-              and (a == lo) == any(positive <= s for s in family)
-              and (b == hi) == any(positive.isdisjoint(s) for s in family))
+              and (a == lo, b == hi) == survival(cost, family))
         row["lower_survives"] += a == lo
         row["upper_survives"] += b == hi
         if len(family) > 1:

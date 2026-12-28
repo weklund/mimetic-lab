@@ -162,3 +162,19 @@ In the [archive](../m6i/examples.csv), each space-separated entry is one assignm
 A repeated name is useful only to the extent that the identity and the pre-selection marker really are stable. Before inspecting outcomes, document roster sizes, which people can be linked, how already observed flags propagate, and whether totals count people or appearances. Check whether those facts can coexist. A global quota, a count in each incident and a known individual flag have different consequences.
 
 The result concerns a descriptive comparison. It does not distinguish vulnerability, misconduct, coercion or weak support as causes. Uncertain matches, changing markers and unknown sizes need separate treatment. No candidate outcomes were opened. Both [M6g quarantines](../m6g/evidence.md#reading-boundary) remain in force. G5 and L774 are unchanged, and the single M6 empirical test remains available.
+
+## Supplementary analyses after review
+
+[Grok's suggestion](https://github.com/weklund/mimetic-lab/pull/110#pullrequestreview-6537880339) prompted two checks outside the registration. We repeated the overlap example with weights (1,0) and (0,0). The original equal-weight row is the baseline. The [replay](../m6i/supplement.py) checks each of the 255 nonempty families against L921. The empty family remains infeasible. The last column counts families in which requiring all people marked for the lower bound or all clear for the upper bound gets at least one decision wrong.
+
+| w₁ | w₂ | Feasible | Lower survives | Upper survives | Both survive | Errors from requiring everyone |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1/2 | 1/2 | 255 | 128 | 128 | 64 | 0 |
+| 1 | 0 | 255 | 192 | 192 | 144 | 112 |
+| 0 | 0 | 255 | 255 | 255 | 255 | 191 |
+
+**Only the first event counts.** A and B each contribute 1/3. C contributes zero. Allow only AB marked together or C marked alone. Neither the all-marked nor the all-clear assignment is available, yet the first gives 0 and the second gives 2/3. Both original endpoints survive.
+
+**Both weights are zero.** Every feasible assignment has score zero. The two endpoints coincide, so both survive in every nonempty family. This boundary case checks the implementation of positive coefficients. It has no behavioral interpretation.
+
+All [supplementary counts](../m6i/zero-weights.csv) agreed with the theorem. The five registered archives and all decisions remain unchanged.

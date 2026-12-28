@@ -6,6 +6,7 @@ from io import StringIO
 import re
 
 from .exact import ROOT, evaluate
+from .supplement import zero_weights
 
 DESIGN = ROOT.parent / "models" / "m6i-design.md"
 REPORT = ROOT.parent / "models" / "m6i.md"
@@ -49,7 +50,8 @@ def check_map(rows, design, claims, audit):
 
 
 def check_report(outputs, report):
-    for name in ("linkage.csv", "quotas.csv", "families.csv", "examples.csv", "verdicts.csv"):
+    for name in ("linkage.csv", "quotas.csv", "families.csv", "examples.csv", "verdicts.csv",
+                 "zero-weights.csv"):
         for row in outputs[name]:
             line = "| " + " | ".join(map(str, row.values())) + " |"
             if line not in report.splitlines():
@@ -63,6 +65,7 @@ def main():
     mode.add_argument("--check", action="store_true")
     args = parser.parse_args()
     outputs = evaluate()
+    outputs["zero-weights.csv"] = zero_weights()
     for name, rows in outputs.items():
         expected = encode(rows)
         if args.write:

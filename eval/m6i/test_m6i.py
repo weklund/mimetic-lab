@@ -4,11 +4,28 @@ from fractions import Fraction as F
 from unittest import TestCase
 
 from .__main__ import CLAIMS, DESIGN, REPORT, check_map, check_report
+from .supplement import zero_weights
 from .exact import (OBSERVED, PAIR, ROOT, UNIT, WEIGHTS, bounds, check_quota,
-                    direct, evaluate, pin, regroup, rosters, signs, units, width)
+                    direct, evaluate, pin, regroup, rosters, signs, survival, units, width)
 
 
 class TestBounds(TestCase):
+    def test_survival_ignores_zero_coefficients(self):
+        # Neither all-marked nor all-clear is permitted, yet both extremes survive.
+        family = (frozenset("AB"), frozenset("C"))
+        cost = {"A": 1, "B": 1, "C": 0}
+        self.assertEqual(survival(cost, family), (True, True))
+        self.assertEqual(survival(cost, family[:1]), (True, False))
+        self.assertEqual(survival(cost, family[1:]), (False, True))
+        self.assertEqual(survival(dict.fromkeys(cost, 0), (frozenset("B"),)), (True, True))
+        self.assertEqual(survival(dict.fromkeys(cost, 0), ()), (False, False))
+
+    def test_post_review_families(self):
+        self.assertEqual([(r["feasible"], r["lower"], r["upper"], r["both"], r["naive_errors"])
+                          for r in zero_weights()],
+                         [(255, 128, 128, 64, 0), (255, 192, 192, 144, 112),
+                          (255, 255, 255, 255, 191)])
+
     def test_coverage(self):
         self.assertEqual(len(set(OBSERVED)), 6)
         self.assertEqual(len(set(WEIGHTS)), 5)
@@ -81,6 +98,7 @@ class TestArchive(TestCase):
     @classmethod
     def setUpClass(cls):
         cls.results = evaluate()
+        cls.results["zero-weights.csv"] = zero_weights()
 
     def test_all_cases_including_degenerate(self):
         free, quotas = self.results["linkage.csv"], self.results["quotas.csv"]
