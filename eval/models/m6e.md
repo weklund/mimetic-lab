@@ -90,7 +90,7 @@ At 3,200, the average maximum absolute discrepancy against **observed** effects 
 
 **Exploratory analysis added after review.** We kept the same paired forecasts, clean controls and complete booking outcomes. A population hit places every forecast within two percentage points of the known effect. For an observed hit, we apply that same inclusive threshold to the seven measured differences between shown and hidden groups. Sampling variation in the booking arms can move those differences away from the underlying effects.
 
-The first three rates use all 4,096 trials at 3,200 per arm. The last column asks how often several rules still fit **among trials with an observed hit**. We score the generating rule in each trial without selecting whichever forecast came closest.
+The first three rates use all 4,096 trials at 3,200 per arm. We score the generating rule in every trial. The last column looks only at trials where its forecast met the two-point cutoff. Among those hits, how often did the registered uncertainty intervals still admit several rules? A rival can remain compatible even if its own point forecast misses the cutoff.
 
 <!-- observed -->
 | Generating rule | Population hit | Observed hit | Correct alone | Multiple fits among observed hits |
@@ -99,7 +99,7 @@ The first three rates use all 4,096 trials at 3,200 per arm. The last column ask
 | Attention (J) | 100.00% | 91.60% | 26.68% | 2,798 of 3,752 (74.57%) |
 <!-- /observed -->
 
-Attention forecasts matched the observed samples more often, yet attention was harder to distinguish from its rivals. Each forecast concerns a difference between groups. [All eight rules at three budgets](../m6e/observed-accuracy.csv) use the same archived trials. This analysis changes none of the registered decisions.
+Attention forecasts matched the observed samples more often, yet attention was harder to distinguish from its rivals. At 800 per arm, **every observed hit** for learning, own classification, attention, visibility, linkage and repair still left multiple rules compatible under the registered intervals. The [results for all eight rules at three budgets](../m6e/observed-accuracy.csv) use the original trials. This analysis changes none of the registered decisions.
 
 ### When the controls mislead
 
