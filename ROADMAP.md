@@ -52,7 +52,11 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 **[M6d, The Burden of Commitment](https://github.com/weklund/mimetic-lab/milestone/45)**
 
-[Preregistration](eval/models/m6d-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Does releasing a synthetic observer from a prior commitment change the response to contrary evidence? Does a private first judgment produce the same resistance? What happens when either coordinator can be sanctioned? Seven exact checks and 13 finite predictions. L774 stays stated.
+[Preregistration](eval/models/m6d-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Does releasing a synthetic observer from a prior commitment change the response to contrary evidence? Does a private first judgment produce the same resistance? What happens when either coordinator can be sanctioned? [Results](eval/models/m6d.md) cover 768 exact distributions and 196,608 artificial experiments. Thirteen predictions reproduced, five were refuted and two remain unresolved. [All decisions](eval/m6d/verdicts.csv). L774 stays stated.
+
+Releasing a public commitment reduced the nomination effect on paid action by 2.22 points for contingent duty and zero for persistent hostility. Under unchanged retention but weaker private uptake, the raw public advantage was detected in 92.60% of trials at 51,200 observers. After accounting for the initial shift that fell to 2.43%. The ranking of open sanctions reversed when the assumed response after retraction was exchanged.
+
+The next decision for [#67](https://github.com/weklund/mimetic-lab/issues/67) is whether a change in observable behavior would suffice. A claim about motive would need independent restrictions on who treats release as meaningful and why someone might act on an earlier name. The empirical study remains undecided. No recruitment or participant data.
 
 **[M6c, From Naming to Hostility](https://github.com/weklund/mimetic-lab/milestone/44)**
 
@@ -335,7 +339,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6a-audience | Does the audience experiment separate two disclosure effects? | Test L775 through L788 on artificial ballots. | Release the protocol, analysis, power grid and every decision. Keep L774 stated. | [Synthetic registration](eval/models/m6a-design.md) after [PR #101](https://github.com/weklund/mimetic-lab/pull/101). [Results and limitations](eval/models/m6a.md). |
 | M6b-identification | What can the M6a contrast distinguish? | Test L789 through L813 on artificial ballots. | Archive the loss, identity and recovery results with all decisions. | [Synthetic plan](eval/models/m6b-design.md) after [PR #102](https://github.com/weklund/mimetic-lab/pull/102). [Results](eval/models/m6b.md). |
 | M6c-hostility | What does following one observer from a public judgment to private action reveal? | Test L814 through L833 on synthetic records. | Archive the joint laws, finite comparisons and all decisions. | [Synthetic plan](eval/models/m6c-design.md) after [PR #103](https://github.com/weklund/mimetic-lab/pull/103). [Results](eval/models/m6c.md). |
-| M6d-commitment | Which effects of commitment can the new observations distinguish? | Test L834 through L853 on synthetic histories. | Publish all three comparisons, exact alternatives and decisions. | [Synthetic plan](eval/models/m6d-design.md) after [PR #104](https://github.com/weklund/mimetic-lab/pull/104). |
+| M6d-commitment | Which effects of commitment can the new observations distinguish? | Test L834 through L853 on synthetic histories. | Publish all three comparisons, exact alternatives and decisions. | [Synthetic plan](eval/models/m6d-design.md) after [PR #104](https://github.com/weklund/mimetic-lab/pull/104). [Results](eval/models/m6d.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -361,6 +365,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.45 reports M6d on release, different initial responses and the action menu. M6 remains available.
 
 - 2026-12-28 v0.45 registers M6d, three questions about release, privacy and action eligibility. No human prediction changes.
 

@@ -31190,6 +31190,7 @@ claims:
       The five shared rules N, F, L, D and M match M6c on all public hold limited histories at both evidence levels. Release leaves X unchanged throughout and the menu leaves X and Y unchanged.
     source:
       - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
@@ -31209,7 +31210,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6d plan."
-    status: stated
+      - "Five shared rules match the 20 relevant M6c laws. Both timing restrictions hold across the grid."
+    status: reproduced
 
   - id: L835
     title: Release sensitivity and partial reinforcement
@@ -31220,6 +31222,7 @@ claims:
       The strong limited release contrasts on Y and Z are positive for D, half as large for P and zero for M. Neutral Y has zero release contrast in every rule.
     source:
       - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
@@ -31239,7 +31242,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6d plan."
-    status: stated
+      - "The strong Y and Z effects fall by 3.60 and 2.22 points under D, half as much under P and zero under M. Neutral Y is unchanged."
+    status: reproduced
 
   - id: L836
     title: Opposite motives with equal observations
@@ -31250,6 +31254,7 @@ claims:
       I and M match on every history in every cell. S and D also match throughout.
     source:
       - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
@@ -31269,7 +31274,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6d plan."
-    status: stated
+      - "I matches M and S matches D on 27 histories in each of 96 factor combinations per rule, including repeated public controls."
+    status: reproduced
 
   - id: L837
     title: Joint detection after release at 3200
@@ -31280,6 +31286,7 @@ claims:
       At 3,200 in D, both release contrasts are detected together at least 50% of the time.
     source:
       - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
@@ -31299,7 +31306,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "D N3200 private10 release_both measured 1345/8192, target >= 50%."
+    status: refuted
 
   - id: L838
     title: Detecting each release contrast at 12800
@@ -31310,6 +31318,7 @@ claims:
       At 12,800 in D, the release contrasts on Y and Z are each detected at least 80% of the time.
     source:
       - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
@@ -31329,7 +31338,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "D N12800 private10 release_y measured 6029/8192, target >= 80%. D N12800 private10 release_z measured 7686/8192, target >= 80%."
+    status: refuted
 
   - id: L839
     title: Joint detection of partial obligation
@@ -31340,6 +31350,7 @@ claims:
       At 51,200 in P, both release contrasts are detected together at least 70% of the time.
     source:
       - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
@@ -31359,6 +31370,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+      - "P N51200 private10 release_both measured 5534/8192, target >= 70%."
     status: stated
 
   - id: L840
@@ -31370,6 +31382,7 @@ claims:
       At 51,200 in M, detection of a release contrast is at most 6% for Y and at most 6% for Z.
     source:
       - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
@@ -31389,7 +31402,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "M N51200 private10 release_y measured 213/8192, target <= 6%. M N51200 private10 release_z measured 201/8192, target <= 6%."
+    status: reproduced
 
   - id: L841
     title: Privacy and initial uptake
@@ -31400,6 +31414,7 @@ claims:
       At half private uptake the raw strong Y gap is positive for M and D, while C vanishes for M and is positive for D. At zero private uptake C vanishes in every rule.
     source:
       - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
@@ -31419,7 +31434,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6d plan."
-    status: stated
+      - "At half private uptake the M and D gaps are 2.4 and 4.2 points. C is 0 and 0.0018 respectively. All C values vanish with zero private uptake."
+    status: reproduced
 
   - id: L842
     title: Measured uptake at 12800
@@ -31430,6 +31446,7 @@ claims:
       At 12,800 in D, C detects greater public retention at least 70% of the time.
     source:
       - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
@@ -31449,6 +31466,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+      - "D N12800 private10 adjusted measured 5577/8192, target >= 70%."
     status: stated
 
   - id: L843
@@ -31460,6 +31478,7 @@ claims:
       At 51,200 in D with equal uptake, C detects greater public retention at least 90% of the time.
     source:
       - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
@@ -31479,7 +31498,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "D N51200 private10 adjusted measured 8188/8192, target >= 90%."
+    status: reproduced
 
   - id: L844
     title: Apparent privacy effect under invariant hostility
@@ -31490,6 +31510,7 @@ claims:
       At 51,200 with half private uptake in M, the raw Y gap is detected at least 80% of the time while positive C calls are at most 6%.
     source:
       - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
@@ -31509,7 +31530,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "M N51200 private5 raw_y measured 7586/8192, target >= 80%. M N51200 private5 adjusted measured 199/8192, target <= 6%."
+    status: reproduced
 
   - id: L845
     title: Measured uptake under weaker private response
@@ -31520,6 +31542,7 @@ claims:
       At 51,200 with half private uptake in D, C detects greater public retention at least 80% of the time.
     source:
       - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
@@ -31539,7 +31562,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "D N51200 private5 adjusted measured 7112/8192, target >= 80%."
+    status: reproduced
 
   - id: L846
     title: Cost of estimating initial uptake
@@ -31550,6 +31574,7 @@ claims:
       At 51,200 with half private uptake in D, the known benchmark beats C in detection by at least 15 percentage points.
     source:
       - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
@@ -31569,7 +31594,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "D N51200 private5 known minus D N51200 private5 adjusted measured 528/8192, target >= 15%."
+    status: refuted
 
   - id: L847
     title: Action with two eligible targets
@@ -31580,6 +31606,7 @@ claims:
       Under strong evidence the open target action effect stays positive in F, L, D and M. The limited effect is identical in D and M. The open effect is larger for M at the primary settings.
     source:
       - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
@@ -31599,7 +31626,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6d plan."
-    status: stated
+      - "Open effects in F, L, D and M are 2.04, 0.54, 2.16 and 2.64 points. D and M both give 2.4 points when limited."
+    status: reproduced
 
   - id: L848
     title: Ordering under alternative action rules
@@ -31610,6 +31638,7 @@ claims:
       Across the nine h pairs the strong open target effect is larger for M in three, larger for D in three and equal in three. With equal h their complete public hold open histories match.
     source:
       - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
@@ -31629,7 +31658,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6d plan."
-    status: stated
+      - "Three M leads, three D leads and three ties. Equal extra action probabilities match the entire law in each public hold open strong arm."
+    status: reproduced
 
   - id: L849
     title: Action after withholding judgment
@@ -31640,6 +31670,7 @@ claims:
       Under strong evidence the open signed effect on W is positive in M, four times as large in F and zero in D. The limited signed effect is always zero.
     source:
       - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
@@ -31659,7 +31690,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6d plan."
-    status: stated
+      - "Open W effects are 1.44 points in F, 0.36 in M and zero in D. No limited arm permits the signed event."
+    status: reproduced
 
   - id: L850
     title: Joint detection across menus
@@ -31670,6 +31702,7 @@ claims:
       At 12,800 both limited and open target action effects are detected together in at least 80% of trials for each of M and D.
     source:
       - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
@@ -31689,7 +31722,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "M N12800 private10 both_z measured 6821/8192, target >= 80%. D N12800 private10 both_z measured 5556/8192, target >= 80%."
+    status: refuted
 
   - id: L851
     title: Signed action under persistent hostility
@@ -31700,6 +31734,7 @@ claims:
       At 51,200 in M, the positive open W contrast is detected at least 50% of the time.
     source:
       - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
@@ -31719,7 +31754,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "M N51200 private10 open_w measured 2206/8192, target >= 50%."
+    status: refuted
 
   - id: L852
     title: Focal repetition after retraction
@@ -31730,6 +31766,7 @@ claims:
       At 51,200 the detection rate for positive open W in F exceeds M by at least 50 percentage points.
     source:
       - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
@@ -31749,7 +31786,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "F N51200 private10 open_w minus M N51200 private10 open_w measured 5965/8192, target >= 50%."
+    status: reproduced
 
   - id: L853
     title: Signed action under contingent duty
@@ -31760,6 +31798,7 @@ claims:
       At 51,200 in D, detection of positive open W is at most 6%.
     source:
       - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+      - "Results in eval/models/m6d.md and eval/m6d/verdicts.csv. Replay with python -m eval.m6d --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
@@ -31779,7 +31818,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
-    status: stated
+      - "D N51200 private10 open_w measured 200/8192, target <= 6%."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -31935,3 +31975,4 @@ changelog:
   - "2026-12-28 v0.2.53 preregisters M6c and L814 through L833 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
   - "2026-12-28 v0.2.53 reports M6c. Thirteen reproduced, five refuted, L819 and L825 remain stated. All 852 earlier claims including L774 are unchanged."
   - "2026-12-28 v0.2.54 preregisters M6d and L834 through L853 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
+  - "2026-12-28 v0.2.54 reports M6d. Thirteen reproduced, five refuted, L839 and L842 remain stated. All 872 earlier claims including L774 are unchanged."
