@@ -26,3 +26,5 @@ public import SackTheorem.Timing
 public import SackTheorem.TimingAxiomAudit
 public import SackTheorem.Identification
 public import SackTheorem.IdentificationAxiomAudit
+public import SackTheorem.RepeatedEvidence
+public import SackTheorem.RepeatedEvidenceAxiomAudit
