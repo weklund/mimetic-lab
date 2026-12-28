@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.55 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.56 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -422,6 +422,13 @@ milestones:
     done_when: >
       Publish the independent forecasts before evaluation. Release the three
       synthetic comparisons, calibration audit and all decisions. No empirical verdict.
+  M6f-after-close:
+    target: L892
+    needs: [L878, L879, L880, L881, L882, L883, L884, L885, L886, L887, L888, L889, L890, L891, L892, L893, L894, L895, L896, L897, L898, L899, L900, L901]
+    next: [L774, G4]
+    done_when: >
+      Prove the missing-response bound. Publish the timing and rival comparisons,
+      matched-cost study, independent audit and all decisions. No empirical verdict.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -32596,6 +32603,803 @@ claims:
       - "Q3 I n12800 correct minus shared paired correct measured 4096/4096, target >= 50%."
     status: reproduced
 
+  - id: L878
+    title: Exposure before and after instructions
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      In E and L, I has C = .0048. A has .0048 early and zero late. Their full early laws agree.
+    source:
+      - "M6f Q1 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q1 contrasts and decision rules."
+      - "Task timing, shown and hidden nominations and separate final records. Require neutral strength and precision."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6f plan."
+      - "C = 3/625 both times under I. A moves from 3/625 to zero. All 12 early arms match."
+    status: reproduced
+
+  - id: L879
+    title: Leverage in the small study
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 400 per arm at least 95% of I trials lack late leverage.
+    source:
+      - "M6f Q1 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q1 contrasts and decision rules."
+      - "Task timing, shown and hidden nominations and separate final records. Require neutral strength and precision."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "I L_weak 400 per arm gave 4096/4096 against >= 95%."
+    status: reproduced
+
+  - id: L880
+    title: Late response at intermediate size
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 1600 per arm late C detects I in at least 70% of trials.
+    source:
+      - "M6f Q1 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q1 contrasts and decision rules."
+      - "Task timing, shown and hidden nominations and separate final records. Require neutral strength and precision."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "I L_positive 1600 per arm gave 3002/4096 against >= 70%."
+    status: stated
+
+  - id: L881
+    title: Late discrimination of the two rules
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 per arm late C detects I in at least 90% and is positive in at most 8% under A.
+    source:
+      - "M6f Q1 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q1 contrasts and decision rules."
+      - "Task timing, shown and hidden nominations and separate final records. Require neutral strength and precision."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "I L_positive 6400 per arm gave 4092/4096 against >= 90%."
+      - "A L_positive 6400 per arm gave 96/4096 against <= 8%."
+    status: reproduced
+
+  - id: L882
+    title: Direct test of attenuation
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 per arm the direct early minus late test detects A in at least 85% and calls positive in at most 8% under I.
+    source:
+      - "M6f Q1 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q1 contrasts and decision rules."
+      - "Task timing, shown and hidden nominations and separate final records. Require neutral strength and precision."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "A EL 6400 per arm gave 4044/4096 against >= 85%."
+      - "I EL 6400 per arm gave 93/4096 against <= 8%."
+    status: reproduced
+
+  - id: L883
+    title: Read-only comparison under constant retention
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 per arm under A the late raw J minus R test calls positive in at least 15% of trials despite equal retention.
+    source:
+      - "M6f Q1 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q1 contrasts and decision rules."
+      - "Task timing, shown and hidden nominations and separate final records. Require neutral strength and precision."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "A JR 6400 per arm gave 874/4096 against >= 15%."
+    status: reproduced
+
+  - id: L884
+    title: Silent judgment and weak recall
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 per arm late C detects P in at least 80% and at least 90% of W trials lack late leverage.
+    source:
+      - "M6f Q1 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q1 contrasts and decision rules."
+      - "Task timing, shown and hidden nominations and separate final records. Require neutral strength and precision."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "P L_positive 6400 per arm gave 2630/4096 against >= 80%."
+      - "W L_weak 6400 per arm gave 3628/4096 against >= 90%."
+    status: refuted
+
+  - id: L885
+    title: Identical explanations and the reopening control
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      I and H agree on every response and probe. D matches I on E and L but differs on O and F. Only I and H match I across the complete experiment.
+    source:
+      - "M6f Q2 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q2 contrasts and decision rules."
+      - "Compare the registered alternatives across renewed access, memory load and separate probes."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6f plan."
+      - "I and H match in 48 arms and three probes. D agrees for the first 24 arms but differs under reopening and load."
+    status: reproduced
+
+  - id: L886
+    title: Leakage and memory probes
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      Only G has above-chance advance guesses. The no-load minus load recall gap is greatest under D. Reopening restores positive C in A and removes it in D.
+    source:
+      - "M6f Q2 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q2 contrasts and decision rules."
+      - "Compare the registered alternatives across renewed access, memory load and separate probes."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6f plan."
+      - "G alone has 62.5% correct advance guesses. D has the largest recall gap at 35 points. Reopening moves A from zero to 3/625 and D from 3/625 to zero."
+    status: reproduced
+
+  - id: L887
+    title: Detecting advance knowledge
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 1600 per arm the advance probe detects leakage in G in at least 90% and calls positive in at most 8% under A.
+    source:
+      - "M6f Q2 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q2 contrasts and decision rules."
+      - "Compare the registered alternatives across renewed access, memory load and separate probes."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "G leak 1600 per arm gave 4096/4096 against >= 90%."
+      - "A leak 1600 per arm gave 114/4096 against <= 8%."
+    status: reproduced
+
+  - id: L888
+    title: Persistence from information leakage
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 per arm at least 60% of G trials give positive late C despite no commitment.
+    source:
+      - "M6f Q2 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q2 contrasts and decision rules."
+      - "Compare the registered alternatives across renewed access, memory load and separate probes."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "G L_positive 6400 per arm gave 1629/4096 against >= 60%."
+    status: refuted
+
+  - id: L889
+    title: Renewed access and load penalties
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 per arm the reopening minus late test detects A and the late minus load test detects D in at least 85% each.
+    source:
+      - "M6f Q2 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q2 contrasts and decision rules."
+      - "Compare the registered alternatives across renewed access, memory load and separate probes."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "A OL 6400 per arm gave 4040/4096 against >= 85%."
+      - "D LF 6400 per arm gave 4035/4096 against >= 85%."
+    status: reproduced
+
+  - id: L890
+    title: Correct ambiguity under identical laws
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 per arm both I and H yield exactly their shared pair in at least 85% of trials and neither ever yields a singleton under its own label.
+    source:
+      - "M6f Q2 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q2 contrasts and decision rules."
+      - "Compare the registered alternatives across renewed access, memory load and separate probes."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component. Include the exact alias check."
+      - "I and H have identical candidate columns and cannot appear alone."
+      - "I pair 6400 per arm gave 3163/4096 against >= 85%."
+      - "H pair 6400 per arm gave 3140/4096 against >= 85%."
+    status: refuted
+
+  - id: L891
+    title: Recovery after memory controls
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 per arm A and D each receive a unique correct label in at least 80% of trials.
+    source:
+      - "M6f Q2 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q2 contrasts and decision rules."
+      - "Compare the registered alternatives across renewed access, memory load and separate probes."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "A correct 6400 per arm gave 4092/4096 against >= 80%."
+      - "D correct 6400 per arm gave 4090/4096 against >= 80%."
+    status: reproduced
+
+  - id: L892
+    title: Sharp lower bound and exact missing-response threshold
+    priority: P0
+    milestone: M6f-after-close
+    kind: theorem
+    statement: >
+      For nonnegative unit effects with C positive and common loss, the sharp lower contrast through t = C/(C+s) is (1-m)((1-m)C-ms), and zero is attainable exactly when m is at least t within the unit range.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Proof in lean/SackTheorem/MissingResponse.lean, guarded by MissingResponseAxiomAudit.lean. See eval/models/m6f.md."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Arbitrary independent completions of disjoint arms. Each unit effect v ranges from (1-m)v-m to (1-m)v+m for 0 <= m <= 1. C=ab-cd and s=a+b+c+d."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A feasible completion below the claimed minimum or an incorrect first zero.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Require both the attained minimum and the biconditional in Lean with axiom guards."
+      - "The Lean results cutoff_bounds, sharp and zero_iff establish the boundary and attainment. Three axiom guards passed."
+    status: proved-in-lean
+
+  - id: L893
+    title: Rational boundaries and prior controls
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      The rational corner checks recover the boundary for every positive panel and the M6e positive cases, including 2/117, 1/126 and 1/321, and match all 21 M6e intervals.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6f plan."
+      - "All 28 positive cases passed the three local corner checks. The 21 prior intervals match. Thresholds include 2/117, 1/126 and 1/321."
+    status: reproduced
+
+  - id: L894
+    title: Missingness across the two designs
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      The base audience threshold is 1/21. Three percent loss permits zero for timing and excludes it for the audience. Joint stress permits zero for timing.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6f plan."
+      - "The common thresholds are 2/117 for timing and 1/21 for audience. Timing minima at 3% and under joint stress are negative. The audience minimum at 3% is 0.037."
+    status: reproduced
+
+  - id: L895
+    title: Small equal budgets
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 6400 total observers the base audience test detects at least 90% and the base timing test detects at most 8%.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "base audience 6400 total gave 4031/4096 against >= 90%."
+      - "base L_positive 6400 total gave 0/4096 against <= 8%."
+    status: reproduced
+
+  - id: L896
+    title: Intermediate timing and mixtures
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 25600 total observers base timing detects at least 70% and the half-strength timing and mixture late detection rates differ by at most 10 percentage points in absolute value.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "base L_positive 25600 total gave 2955/4096 against >= 70%."
+      - "half L_positive 25600 total minus mix L_positive gave 55/4096 against <= 10%."
+      - "mix L_positive 25600 total minus half L_positive gave -55/4096 against <= 10%."
+    status: stated
+
+  - id: L897
+    title: Null and shared sources
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 25600 total observers both designs call positive in at most 8% under zero and audience detection exceeds timing detection under shared sources by at least 20 percentage points.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "source audience 25600 total minus source L_positive gave 1349/4096 against >= 20%."
+      - "zero L_positive 25600 total gave 82/4096 against <= 8%."
+      - "zero audience 25600 total gave 113/4096 against <= 8%."
+    status: reproduced
+
+  - id: L898
+    title: Loss in the largest timing study
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 102400 total observers one percent loss still permits at least 70% timing detection while three percent permits at most 8%.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "one L_positive 102400 total gave 1732/4096 against >= 70%."
+      - "three L_positive 102400 total gave 0/4096 against <= 8%."
+      - "Linux x86-64 replay measured 1698/4096 for one percent timing loss. The refutation holds on both platforms."
+    status: refuted
+
+  - id: L899
+    title: Audience under asymmetric loss
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      At 102400 total observers the audience design detects the effect in at least 80% under joint stress and at least 90% under unequal loss.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "joint audience 102400 total gave 4093/4096 against >= 80%."
+      - "unequal audience 102400 total gave 4096/4096 against >= 90%."
+    status: reproduced
+
+  - id: L900
+    title: Timing feasibility at the ceiling
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      The timing design clears every feasibility requirement at 25600 total observers.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "zero L_positive 25600 total gave 82/4096 against <= 8%."
+      - "base L_positive 25600 total gave 2955/4096 against >= 80%."
+      - "outage L_positive 25600 total gave 1909/4096 against >= 80%."
+      - "source L_positive 25600 total gave 2747/4096 against >= 80%."
+      - "one L_positive 25600 total gave 326/4096 against >= 80%."
+      - "unequal L_positive 25600 total gave 2/4096 against >= 80%."
+      - "joint L_positive 25600 total gave 1/4096 against >= 80%."
+    status: refuted
+
+  - id: L901
+    title: Audience feasibility at the ceiling
+    priority: P0
+    milestone: M6f-after-close
+    kind: model
+    statement: >
+      The audience design clears every feasibility requirement at 25600 total observers.
+    source:
+      - "M6f Q3 in eval/models/m6f-design.md. Extends M6e L854 and L855 for issue 67."
+      - "Results in eval/models/m6f.md and eval/m6f/verdicts.csv. Replay with python -m eval.m6f --check."
+    assumptions:
+      - "Synthetic probability laws only. Use the registered Q3 contrasts and decision rules."
+      - "Compare assigned timing and audience arms at equal total budgets under the stated patterns of missingness."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The response intervals and treatment timing are mathematical assumptions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
+      - "zero audience 25600 total gave 113/4096 against <= 8%."
+      - "base audience 25600 total gave 4096/4096 against >= 80%."
+      - "outage audience 25600 total gave 4096/4096 against >= 80%."
+      - "source audience 25600 total gave 4096/4096 against >= 80%."
+      - "one audience 25600 total gave 4096/4096 against >= 80%."
+      - "unequal audience 25600 total gave 4081/4096 against >= 80%."
+      - "joint audience 25600 total gave 3083/4096 against >= 80%."
+      - "Linux x86-64 replay measured 4086/4096 for unequal loss. That component passed on both platforms and combined stress still failed."
+    status: refuted
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -32753,3 +33557,5 @@ changelog:
   - "2026-12-28 v0.2.54 reports M6d. Thirteen reproduced, five refuted, L839 and L842 remain stated. All 872 earlier claims including L774 are unchanged."
   - "2026-12-28 v0.2.55 preregisters M6e and L854 through L877 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
   - "2026-12-28 v0.2.55 reports M6e. Eighteen reproduced, three refuted, L857, L860 and L864 remain stated. Correcting the cell 6 forecast after evaluation changed L867, L869 and L873. All 892 prior claims including L774 are unchanged."
+  - "2026-12-28 v0.2.56 preregisters M6f and L878 through L901 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
+  - "2026-12-28 v0.2.56 reports M6f. L892 proved in Lean, 15 reproduced, six refuted and L880 and L896 remain stated. Both designs miss their feasibility requirements. All 916 earlier claims are unchanged."
