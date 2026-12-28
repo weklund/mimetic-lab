@@ -28539,6 +28539,7 @@ claims:
       In I7 arm C with independent errors, signed agreements YZ, YA and ZA are c(1-2u), c(1-2v) and (1-2u)(1-2v) respectively. The first two multiply to c squared times the third, with c = 27/105 for S and 19/105 for GS.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Proof and guards in lean/SackTheorem/ImperfectVerification.lean and ImperfectVerificationAxiomAudit.lean."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Apply the population conditions and rates in L752 to L755."
@@ -28558,7 +28559,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require checked Lean proofs and axiom guards."
-    status: stated
+      - "moments and invariant derive the three agreements and the cancellation identity."
+    status: proved-in-lean
 
   - id: L753
     title: Identification without a trusted reference
@@ -28569,6 +28571,7 @@ claims:
       The paired C population law with independent errors identifies the rule and both unknown symmetric error rates in [0,1/2), allowing different rates under each explanation.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Proof and guards in lean/SackTheorem/ImperfectVerification.lean and ImperfectVerificationAxiomAudit.lean."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Apply the population conditions and rates in L752 to L755."
@@ -28588,7 +28591,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require checked Lean proofs and axiom guards."
-    status: stated
+      - "identifies recovers the rule and both rates from the paired C law."
+    status: proved-in-lean
 
   - id: L754
     title: Lost linkage and common mistakes
@@ -28599,6 +28603,7 @@ claims:
       In C, S at both rates t and GS at both rates 1/10 have equal single laws for each measurement. The full paired laws also agree if S uses r = q and GS uses r = 0.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Proof and guards in lean/SackTheorem/ImperfectVerification.lean and ImperfectVerificationAxiomAudit.lean."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Apply the population conditions and rates in L752 to L755."
@@ -28618,7 +28623,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require checked Lean proofs and axiom guards."
-    status: stated
+      - "unlinked and partial_sharing prove equality of the two single laws and the linked counterexample."
+    status: proved-in-lean
 
   - id: L755
     title: Exact verification grid
@@ -28629,6 +28635,7 @@ claims:
       All full signed I7 cells pass normalization, single margins, independent C moment checks, matched witnesses, independent separation at the witness and the duplicate check on the registered grid.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Apply the population conditions and rates in L752 to L755."
@@ -28648,7 +28655,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require all exact comparisons in the I7 registration."
-    status: stated
+      - "500 grid rows passed with exact fractions. All 16 witness cells checked."
+    status: reproduced
 
   - id: L756
     title: Pairing at 512 units in B
@@ -28659,6 +28667,7 @@ claims:
       Arm B. Q2, (256,64), rates 1/5,1/10. Full overlap beats disjoint accuracy by ≥ 3 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28678,7 +28687,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "overlap at 512 in B. Value -0.0122528076, target 0.0300000000, allowance 0.0320000000."
+    status: refuted
 
   - id: L757
     title: Pairing at 512 units in C
@@ -28689,6 +28699,7 @@ claims:
       Arm C. Q2, (256,64), rates 1/5,1/10. Full overlap beats disjoint accuracy by ≥ 3 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28708,7 +28719,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "overlap at 512 in C. Value -0.0215454102, target 0.0300000000, allowance 0.0320000000."
+    status: refuted
 
   - id: L758
     title: Pairing at 2048 units in B
@@ -28719,6 +28731,7 @@ claims:
       Arm B. Q2, (1024,256), rates 1/5,1/10. Full overlap beats disjoint accuracy by ≥ 3 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28738,6 +28751,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
+      - "overlap at 2048 in B. Value 0.0175628662, target 0.0300000000, allowance 0.0320000000."
     status: stated
 
   - id: L759
@@ -28749,6 +28763,7 @@ claims:
       Arm C. Q2, (1024,256), rates 1/5,1/10. Full overlap beats disjoint accuracy by ≥ 3 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28768,7 +28783,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "overlap at 2048 in C. Value -0.0097961426, target 0.0300000000, allowance 0.0320000000."
+    status: refuted
 
   - id: L760
     title: Pairing with matched errors in B
@@ -28779,6 +28795,7 @@ claims:
       Arm B. Q2, (1024,256), matched comparison. Full overlap beats disjoint accuracy by ≥ 10 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28798,7 +28815,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "matched overlap in B. Value 0.1426696777, target 0.1000000000, allowance 0.0320000000."
+    status: reproduced
 
   - id: L761
     title: Pairing with matched errors in C
@@ -28809,6 +28827,7 @@ claims:
       Arm C. Q2, (1024,256), matched comparison. Full overlap beats disjoint accuracy by ≥ 10 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28828,7 +28847,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "matched overlap in C. Value 0.3059844971, target 0.1000000000, allowance 0.0320000000."
+    status: reproduced
 
   - id: L762
     title: Partial verification in B
@@ -28839,6 +28859,7 @@ claims:
       Arm B. Q3, rates 1/5,1/10. At 2,048 reports with 512 linked checks the joint target passes.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28858,7 +28879,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "joint slack z=2048 a=512 v=1/10 in B. Value 0.0482574463, target 0.0000000000, allowance 0.0160000000."
+    status: reproduced
 
   - id: L763
     title: Partial verification in C
@@ -28869,6 +28891,7 @@ claims:
       Arm C. Q3, rates 1/5,1/10. At 2,048 reports with 512 linked checks the joint target passes.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28888,7 +28911,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "joint slack z=2048 a=512 v=1/10 in C. Value -0.0369262695, target 0.0000000000, allowance 0.0160000000."
+    status: refuted
 
   - id: L764
     title: Complete verification in B
@@ -28899,6 +28923,7 @@ claims:
       Arm B. Q3, rates 1/5,1/10. At 2,048 fully paired groups the joint target passes.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28918,7 +28943,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "joint slack z=2048 a=2048 v=1/10 in B. Value 0.0729614258, target 0.0000000000, allowance 0.0160000000."
+    status: reproduced
 
   - id: L765
     title: Complete verification in C
@@ -28929,6 +28955,7 @@ claims:
       Arm C. Q3, rates 1/5,1/10. At 2,048 fully paired groups the joint target passes.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28948,7 +28975,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "joint slack z=2048 a=2048 v=1/10 in C. Value 0.0694305420, target 0.0000000000, allowance 0.0160000000."
+    status: reproduced
 
   - id: L766
     title: Two noisy measurements in B
@@ -28959,6 +28987,7 @@ claims:
       Arm B. Q3, both rates 1/5. At 4,096 fully paired groups the joint target passes.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -28978,7 +29007,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "joint slack z=4096 a=4096 v=1/5 in B. Value 0.0894714355, target 0.0000000000, allowance 0.0160000000."
+    status: reproduced
 
   - id: L767
     title: Two noisy measurements in C
@@ -28989,6 +29019,7 @@ claims:
       Arm C. Q3, both rates 1/5. At 4,096 fully paired groups the joint target passes.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -29008,7 +29039,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "joint slack z=4096 a=4096 v=1/5 in C. Value 0.0873077393, target 0.0000000000, allowance 0.0160000000."
+    status: reproduced
 
   - id: L768
     title: Confident errors under dependence in B
@@ -29019,6 +29051,7 @@ claims:
       Arm B. Q4, both rates t. From r = 0 to q the false copier rate rises by ≥ 15 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -29038,7 +29071,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "sharing increase in B. Value 0.8147888184, target 0.1500000000, allowance 0.0320000000."
+    status: reproduced
 
   - id: L769
     title: Confident errors under dependence in C
@@ -29049,6 +29083,7 @@ claims:
       Arm C. Q4, both rates t. From r = 0 to q the false copier rate rises by ≥ 15 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -29068,7 +29103,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "sharing increase in C. Value 0.8349609375, target 0.1500000000, allowance 0.0320000000."
+    status: reproduced
 
   - id: L770
     title: Flexible fitting under dependence in B
@@ -29079,6 +29115,7 @@ claims:
       Arm B. Q4, both rates t and r = q. Flexible fitting lowers the false copier rate by ≥ 15 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -29098,7 +29135,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "flexible reduction in B. Value 0.8085021973, target 0.1500000000, allowance 0.0320000000."
+    status: reproduced
 
   - id: L771
     title: Flexible fitting under dependence in C
@@ -29109,6 +29147,7 @@ claims:
       Arm C. Q4, both rates t and r = q. Flexible fitting lowers the false copier rate by ≥ 15 points.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -29128,7 +29167,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "flexible reduction in C. Value 0.8295288086, target 0.1500000000, allowance 0.0320000000."
+    status: reproduced
 
   - id: L772
     title: Cost of caution in C
@@ -29139,6 +29179,7 @@ claims:
       Arm C. Q4, both rates t and r = q. Flexible fitting abstains on ≥ 90% of S trials.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -29158,7 +29199,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "flexible abstention in C. Value 0.9751892090, target 0.9000000000, allowance 0.0160000000."
+    status: reproduced
 
   - id: L773
     title: Partial dependence in C
@@ -29169,6 +29211,7 @@ claims:
       Arm C. Q4, both rates t and r = 1/4. Independent fitting reaches ≥ 80% balanced accuracy.
     source:
       - "I7 design in eval/models/i7-design.md. Identification issue 68. Extends I6 L730 to L732."
+      - "Results in eval/models/i7.md. Decisions in eval/i7/verdicts.csv. Replay with python -m eval.i7 --check."
     assumptions:
       - "Static I7 design. Z and A measure cue X with flip rates u and v. A common uniform draw is used with probability r. Set t = 59/270 and q = 5888/12449."
       - "Use the I7 priors and independent fitting unless specified. Matched comparisons use primary at t,t versus copier at 1/10,1/10. False copier rates use all primary trials."
@@ -29188,7 +29231,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 32768 trials per truth. Simultaneous allowance 0.016 per mean and 0.032 per difference. Joint targets require 80% balanced accuracy, 50% coverage and at most 10% error among calls under each truth."
-    status: stated
+      - "quarter accuracy in C. Value 0.5776977539, target 0.8000000000, allowance 0.0160000000."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -29336,3 +29380,4 @@ changelog:
   - "2026-12-27 v0.2.49 preregisters I6 before proof, implementation or trials. L730 through L733 cover theorems and checks. L734 through L751 are finite predictions. Earlier claims unchanged."
   - "2026-12-27 v0.2.49 reports I6. L730 through L732 proved in Lean. L733 and 14 finite predictions reproduced. L748 and L749 refuted. L750 and L751 remain stated. Earlier claims unchanged."
   - "2026-12-27 v0.2.50 registers I7 L752 through L773 after PR 100 before formalization, implementation or draws. Earlier claims unchanged."
+  - "2026-12-27 v0.2.50 reports I7. L752 through L754 proved in Lean. L755 and 12 finite predictions reproduced. L756, L757, L759, L763 and L773 refuted. L758 remains stated. No earlier claim changed."

@@ -52,7 +52,11 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 **[I7, Who Checks the Checkers?](https://github.com/weklund/mimetic-lab/milestone/41)**
 
-[I7](eval/models/i7-design.md) asks when two fallible measurements of the same cue can identify a decision rule even if neither error rate is known. Prove the paired result and counterexamples in Lean. Compare linkage at fixed cost, measure how many checks support accurate decisions at useful coverage and vary dependence at fixed individual accuracy. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) remains open.
+[I7](eval/models/i7-design.md) asks when two fallible measurements of the same cue can identify a decision rule even if neither error rate is known. The [Lean proof](lean/SackTheorem/ImperfectVerification.lean) shows that paired observations identify coordination versus selective copying in the paid coin arm under independent symmetric errors below one half. Disjoint measurement or unknown partial sharing can leave the entire observed law unchanged between accounts.
+
+[Results](eval/models/i7.md) show a 30.60-point gain from linking checks for the matched coin comparison at 2,048 units. A three-point gain at common rates failed in three of four comparisons and remains unresolved in one. With 2,048 reports at 20% error and independent checks at 10%, the independent analyst first met the joint target at 512 checks in B and 1,024 in C. At the shared-error counterexample the same analyst confidently called copying on 84.57% of coordination trials.
+
+Three claims proved and [one exact check plus 18 finite predictions](eval/i7/verdicts.csv). Twelve finite predictions reproduced, five were refuted and one remains undecided. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) remains open. A behavioral test under [#67](https://github.com/weklund/mimetic-lab/issues/67) would need to justify the independence and timing of private measurements.
 
 **[I6, When Evidence Repeats Itself](https://github.com/weklund/mimetic-lab/milestone/40)**
 
@@ -297,7 +301,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | I4-motives | Why does a participant follow a displayed choice? | Test L687 through L709 under different information and incentives. | Verify the law comparisons, recovery rates, selective imitation and augmented records. | [Preregistration](eval/models/i4-design.md) after [PR #97](https://github.com/weklund/mimetic-lab/pull/97). [Results](eval/models/i4.md). |
 | I5-evidence | What if private evidence is measured imperfectly? | Test L710 through L729 across two pairs, five coverage levels and seven error rates. | Verify unknown-error overlap, repeated reports, calibrated and naive decisions and simulation checks. | [Preregistration](eval/models/i5-design.md) after [PR #98](https://github.com/weklund/mimetic-lab/pull/98). [Results](eval/models/i5.md). |
 | I6-repetition | When do more reports supply independent evidence? | Prove L730 to L732 and test L733 to L751. | Publish exact identities, calibration, dependence, confident errors and budget comparisons. | [Preregistration](eval/models/i6-design.md) after [PR #99](https://github.com/weklund/mimetic-lab/pull/99). [Proofs and results](eval/models/i6.md). |
-| I7-verification | Can fallible checks identify the rule? | Prove L752 to L754 and test L755 to L773. | Report paired identification, linkage, coverage, dependence and every decision. | [Preregistration](eval/models/i7-design.md) after [PR #100](https://github.com/weklund/mimetic-lab/pull/100). |
+| I7-verification | Can fallible checks identify the rule? | Prove L752 to L754 and test L755 to L773. | Report paired identification, linkage, coverage, dependence and every decision. | [Preregistration](eval/models/i7-design.md) after [PR #100](https://github.com/weklund/mimetic-lab/pull/100). [Proofs and results](eval/models/i7.md). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L773 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
@@ -325,6 +329,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.41 reports the paired theorem, partial sharing counterexample and all I7 decisions.
 
 - 2026-12-27 v0.41 registers I7 before proof, implementation and sampling.
 
