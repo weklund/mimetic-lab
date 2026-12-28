@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.41, 2026-12-27. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.42, 2026-12-27. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -24,11 +24,11 @@ What the lab can establish, claim by claim:
 
 ## Research priorities
 
-The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i, C3j, C3k, C3l, C3m, C3n, C3o and C3p address initiation, spread and recovery under the second. I1 opens the fourth priority with a theorem about complete public histories. I2 tests practical recovery. I3 asks how much control the observer needs when disagreement is rare. I4 asks what a display response reveals about its cause. I5 tests recovery with imperfect reports of private evidence. I6 asks whether repeated reports carry independent evidence. I7 allows verification itself to be wrong.
+The issues describe the scientific questions and the evidence each needs. R1 addressed the first. C1, C2, C3, C3b, C3c, C3d, C3e, C3f, C3g, C3h, C3i, C3j, C3k, C3l, C3m, C3n, C3o and C3p address initiation, spread and recovery under the second. I1 opens the fourth priority with a theorem about complete public histories. I2 tests practical recovery. I3 asks how much control the observer needs when disagreement is rare. I4 asks what a display response reveals about its cause. I5 tests recovery with imperfect reports of private evidence. I6 asks whether repeated reports carry independent evidence. I7 allows verification itself to be wrong. M6a opens priority 3 with a synthetic rehearsal of a proposed human test.
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
-3. [Behavioral evidence #67](https://github.com/weklund/mimetic-lab/issues/67). Does seeing an accusation change private judgment, public alignment or both? This is a candidate for M6.
+3. [Behavioral evidence #67](https://github.com/weklund/mimetic-lab/issues/67). Does seeing an accusation change private judgment, public alignment or both? M6a rehearses a candidate for M6 without collecting responses.
 4. [Identification #68](https://github.com/weklund/mimetic-lab/issues/68). Under what assumptions can an observer infer imitation from a history of public choices?
 
 ### The Village research track
@@ -49,6 +49,14 @@ V0a takes a single decision from V0 and asks whether different social histories 
 | [V4 · Cross-population replication](https://github.com/weklund/mimetic-lab/issues/74) | Do comparable predictions survive across mathematical agents, generative agents and people? |
 
 ## Milestones
+
+**[M6a, Does an Audience Change Whom We Blame?](https://github.com/weklund/mimetic-lab/milestone/42)**
+
+[Design](eval/models/m6a-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Cross disclosure of a first reader’s accusation with whether that reader sees the observer’s ballot. [Results](eval/models/m6a.md) from 507,904 synthetic experiments give 12 reproduced checks and two refutations. L774 remains an untested empirical candidate.
+
+At 3,200 observers a ten-point interaction had 82.72% power under independent choices but 76.63% under block variation (L782). Increasing to 4,800 gave 91.23% in the latter case. With 5% independent skips at 3,200, conservative power was 1.92% (L788). Resolve missingness and the interpretation of a private response before settling on a panel size. [All decisions](eval/m6a/verdicts.csv).
+
+M6b would require a design review, source and panel feasibility, appropriate ethics review and a Lab decision between this audience question and the original P1 victim comparison. The one-dataset, one-prediction limit on M6 remains in force. No recruitment or human data access is authorized by this proposal.
 
 **[I7, Who Checks the Checkers?](https://github.com/weklund/mimetic-lab/milestone/41)**
 
@@ -303,11 +311,12 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | I6-repetition | When do more reports supply independent evidence? | Prove L730 to L732 and test L733 to L751. | Publish exact identities, calibration, dependence, confident errors and budget comparisons. | [Preregistration](eval/models/i6-design.md) after [PR #99](https://github.com/weklund/mimetic-lab/pull/99). [Proofs and results](eval/models/i6.md). |
 | I7-verification | Can fallible checks identify the rule? | Prove L752 to L754 and test L755 to L773. | Report paired identification, linkage, coverage, dependence and every decision. | [Preregistration](eval/models/i7-design.md) after [PR #100](https://github.com/weklund/mimetic-lab/pull/100). [Proofs and results](eval/models/i7.md). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
-| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L773 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L788 list their assumptions. E2 separates the first hostility from later amplification for L2. |
+| M6a-audience | Does the audience experiment separate two disclosure effects? | Test L775 through L788 on artificial ballots. | Release the protocol, analysis, power grid and every decision. Keep L774 stated. | [Synthetic registration](eval/models/m6a-design.md) after [PR #101](https://github.com/weklund/mimetic-lab/pull/101). [Results and limitations](eval/models/m6a.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. C3n separates the target of agreement from its frequency. C3o changes the recent record while holding future inputs fixed. C3p tests timing and attribution order. I1 begins identification from public records. I2 tests recovery with finite samples. I3 varies display control. I4 tests rival reasons to respond. I5 varies the quality and coverage of private evidence. I6 separates common and independent errors. I7 tests imperfect independent verification. The remaining comparisons and empirical questions stay open. M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. C3n separates the target of agreement from its frequency. C3o changes the recent record while holding future inputs fixed. C3p tests timing and attribution order. I1 begins identification from public records. I2 tests recovery with finite samples. I3 varies display control. I4 tests rival reasons to respond. I5 varies the quality and coverage of private evidence. I6 separates common and independent errors. I7 tests imperfect independent verification. M6a rehearses the audience design with synthetic ballots. The remaining comparisons and empirical questions stay open. M7 comes last.
 
 ## Process
 
@@ -329,6 +338,10 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.42 reports the M6a rehearsal, its two failed predictions and the missingness boundary. M6 remains available.
+
+- 2026-12-27 v0.42 registers M6a synthetic validation. L774 remains a candidate for later review.
 
 - 2026-12-27 v0.41 reports the paired theorem, partial sharing counterexample and all I7 decisions.
 

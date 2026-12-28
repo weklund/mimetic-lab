@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.50 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.51 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -386,6 +386,14 @@ milestones:
       Prove paired identification and its counterexamples. Report the exact
       checks, equal-cost overlap comparisons, joint reliability thresholds,
       dependence sweep and every preregistered decision with replay.
+  M6a-audience:
+    target: L776
+    needs: [L775, L776, L777, L778, L779, L780, L781, L782, L783, L784, L785, L786, L787, L788]
+    next: [L774, G4]
+    done_when: >
+      Publish the proposed audience protocol, synthetic-only analysis,
+      validation, power curves and decisions. L774 is an untested candidate
+      outside the completion criteria. No human study or second M6 test.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -29234,6 +29242,484 @@ claims:
       - "quarter accuracy in C. Value 0.5776977539, target 0.8000000000, allowance 0.0160000000."
     status: refuted
 
+  - id: L774
+    title: Audience interaction in people, candidate only
+    priority: P1
+    milestone: M6a-audience
+    kind: empirical
+    statement: >
+      In the proposed M6a workshop case, revealing an earlier nomination increases target naming more with a peer-visible answer than with a confidential answer. The sole candidate contrast is the difference in disclosure effects.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "One proposed ballot per adult observer. Preassigned target. Hold the file fixed and independently vary disclosure and whether the first reader sees the decision."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A 95% interval entirely below zero favors the reverse. An interval including zero is unresolved under the proposed rule.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Untested proposal. No recruitment, data access or empirical registration. Require a separate Lab decision and appropriate review before any human work."
+    status: stated
+
+  - id: L775
+    title: Assignment and limited disclosure
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      Exact allocation, hidden-target protection and release checks pass. Reject incomplete source pools, unbalanced assignments, duplicate identities, invalid choices and unsafe releases.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      Any failed exact comparison in this check.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Require all exact checks listed in the M6a design."
+      - "Assigned 3200 artificial observers in 100 blocks. Verified hidden screens and the 960 eligible preview records in the release fixture."
+    status: reproduced
+
+  - id: L776
+    title: Synthetic ballot recovery
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      Exact four-cell fixtures recover flat, common, audience, private_drop and less_abstention, including the alternative and abstention decomposition. A failed display stays in its assigned arm. A full observer replay matches the count analysis.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      Any failed exact comparison in this check.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Require all exact checks listed in the M6a design."
+      - "Recovered five exact fixtures and matched observer records to the count path in all 14 artificial cases."
+    status: reproduced
+
+  - id: L777
+    title: Sharp completion bounds
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      Enumerate completions of a small incomplete block design. Both extrema and skip versus abstention handling must agree with the pipeline.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      Any failed exact comparison in this check.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Require all exact checks listed in the M6a design."
+      - "Verified all 16 completions across the three contrasts. The gap ranged from -0.125 to 0.375."
+    status: reproduced
+
+  - id: L778
+    title: Planning arithmetic
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      Independent normal planning at two-sided 5%, 80% power and worst-case variance recovers 1,396, 3,140 and 12,560 observers for 15, 10 and 5 points, plus 6,852 for private equivalence alone at true zero. Check reference Student quantiles and the trial allowance.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      Any failed exact comparison in this check.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Require all exact checks listed in the M6a design."
+      - "Recovered all four independent benchmarks. Verified four Student quantiles and the simultaneous error allowance."
+    status: reproduced
+
+  - id: L779
+    title: False positives under three nulls
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      At N = 3,200 and K = 16, two-sided rejection ≤ 8% in flat, common and block_null.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "max null rejection measured 0.0513916016, target <= 0.0800000000."
+    status: reproduced
+
+  - id: L780
+    title: Block interval coverage
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      At N = 3200 and K = 16, 95% interval coverage ≥ 92% for every complete case, including outage at its assignment effect of eight points.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "min complete coverage measured 0.9477539062, target >= 0.9200000000."
+    status: reproduced
+
+  - id: L781
+    title: Power at reference size
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      At N = 3200 and K = 16, positive-direction power is at least 80% for audience.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "audience 3200 measured 0.8272094727, target >= 0.8000000000."
+    status: reproduced
+
+  - id: L782
+    title: Power with shared effects
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      At N = 3200 and K = 16, positive-direction power is at least 80% for block_gap.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "block_gap 3200 measured 0.7662963867, target >= 0.8000000000."
+    status: refuted
+
+  - id: L783
+    title: More independent blocks
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      At N = 4,800 and K = 16, block_gap power ≥ 80%.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "block_gap 4800 measured 0.9122924805, target >= 0.8000000000."
+    status: reproduced
+
+  - id: L784
+    title: Reader reuse at fixed enrollment
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      At N = 3,200, block_gap power at K = 8 exceeds that at K = 32 by at least five points.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "block_gap K8 minus K32 measured 0.1188354492, target >= 0.0500000000."
+    status: reproduced
+
+  - id: L785
+    title: Precision of private stability
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      At N = 3,200 and K = 16, audience private equivalence probability ≤ 50%.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "audience equivalence measured 0.3392944336, target <= 0.5000000000."
+    status: reproduced
+
+  - id: L786
+    title: Simultaneous precision
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      At N = 6,880 and K = 16, audience joint positive-direction and equivalence probability ≥ 80%.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "audience joint measured 0.8387451172, target >= 0.8000000000."
+    status: reproduced
+
+  - id: L787
+    title: Selective loss
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      Under selective loss at the reference size, the naive positive rate is ≥ 20% and the bounded positive rate ≤ 8%.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "selective naive measured 0.9999389648, target >= 0.2000000000. selective bounded measured 0.0240478516, target <= 0.0800000000."
+    status: reproduced
+
+  - id: L788
+    title: Unrestricted completion under skips
+    priority: P0
+    milestone: M6a-audience
+    kind: model
+    statement: >
+      With independent 5% skips at the reference size, the bounded positive rate is at least 50%.
+    source:
+      - "M6a design in eval/models/m6a-design.md. Behavioral evidence issue 67. Related synthetic comparisons in C2 and I7."
+      - "Results in eval/models/m6a.md and eval/m6a/verdicts.csv. Replay with python -m eval.m6a --check."
+    assumptions:
+      - "Static M6a design. Confidential or peer-visible response crossed with hidden or shown accusation. No feedback before lock."
+      - "Artificial observers only. Reference size N = 3200 with K = 16 observers per source. Use the registered scenarios in eval/models/m6a-design.md."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public alignment motivates the audience question."
+      - assumption: source-block
+        origin: modeling-convenience
+        role: setup
+        note: "Equal target weighting. Independent blocks of two first readers."
+    counterexample: >
+      A simultaneous bound that excludes a required target in the adverse direction.
+    formalization_delta: >
+      The measured response concerns naming one fictional target. A synthetic rehearsal cannot establish a human effect. A disclosure interaction cannot identify motive or settle G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 16384 synthetic trials per scenario, 0.020 allowance per probability and 0.040 per difference. Apply conservative bounds to every required component."
+      - "loss bounded measured 0.0191650391, target >= 0.5000000000."
+    status: refuted
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -29381,3 +29867,5 @@ changelog:
   - "2026-12-27 v0.2.49 reports I6. L730 through L732 proved in Lean. L733 and 14 finite predictions reproduced. L748 and L749 refuted. L750 and L751 remain stated. Earlier claims unchanged."
   - "2026-12-27 v0.2.50 registers I7 L752 through L773 after PR 100 before formalization, implementation or draws. Earlier claims unchanged."
   - "2026-12-27 v0.2.50 reports I7. L752 through L754 proved in Lean. L755 and 12 finite predictions reproduced. L756, L757, L759, L763 and L773 refuted. L758 remains stated. No earlier claim changed."
+  - "2026-12-27 v0.2.51 proposes L774 and registers M6a synthetic checks L775 through L788 before implementation and draws. M6 remains unspent."
+  - "2026-12-27 v0.2.51 reports M6a. Four exact checks and eight power or calibration predictions reproduced. L782 and L788 refuted under the registered synthetic conditions. No earlier claim changed. L774 remains stated."

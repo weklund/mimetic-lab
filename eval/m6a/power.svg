@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img">
+<title>Detecting a ten-point audience interaction with complete synthetic ballots</title>
+<desc>Blocked variation lowers power most for smaller samples. The private equivalence diagnostic needs more observations.</desc>
+<rect width="920" height="470" fill="#f9f8f4"/>
+<g font-family="system-ui, sans-serif" fill="#172e41">
+<text x="30" y="37" font-size="24" text-anchor="start" font-weight="700">How often does the study detect a ten-point gap?</text>
+<text x="30" y="65" font-size="15" text-anchor="start" font-weight="400">Complete synthetic ballots   ·   16 observers per first reader   ·   16,384 trials per design</text>
+<circle cx="38" cy="99" r="6" fill="#14736B"/>
+<text x="51" y="104" font-size="15" text-anchor="start" font-weight="400">Constant effect</text>
+<circle cx="266" cy="99" r="6" fill="#B85134"/>
+<text x="279" y="104" font-size="15" text-anchor="start" font-weight="400">Varying effect by block</text>
+<circle cx="538" cy="99" r="6" fill="#625695"/>
+<text x="551" y="104" font-size="15" text-anchor="start" font-weight="400">Constant effect + private equivalence</text>
+<path d="M74 389.0H893" stroke="#d3dada"/>
+<text x="62" y="394.0" font-size="14" text-anchor="end" font-weight="400">0%</text>
+<path d="M74 340.0H893" stroke="#d3dada"/>
+<text x="62" y="345.0" font-size="14" text-anchor="end" font-weight="400">20%</text>
+<path d="M74 291.0H893" stroke="#d3dada"/>
+<text x="62" y="296.0" font-size="14" text-anchor="end" font-weight="400">40%</text>
+<path d="M74 242.0H893" stroke="#d3dada"/>
+<text x="62" y="247.0" font-size="14" text-anchor="end" font-weight="400">60%</text>
+<path d="M74 193.0H893" stroke="#476276" stroke-dasharray="6 5"/>
+<text x="62" y="198.0" font-size="14" text-anchor="end" font-weight="400">80%</text>
+<path d="M74 144.0H893" stroke="#d3dada"/>
+<text x="62" y="148.99999999999997" font-size="14" text-anchor="end" font-weight="400">100%</text>
+<text x="132" y="414" font-size="14" text-anchor="middle" font-weight="600">800</text>
+<rect x="99" y="316.91" width="20" height="72.09" fill="#14736B"/>
+<rect x="122" y="326.16" width="20" height="62.84" fill="#B85134"/>
+<rect x="145" y="389.00" width="20" height="0.00" fill="#625695"/>
+<text x="249" y="414" font-size="14" text-anchor="middle" font-weight="600">1,600</text>
+<rect x="216" y="260.61" width="20" height="128.39" fill="#14736B"/>
+<rect x="239" y="273.33" width="20" height="115.67" fill="#B85134"/>
+<rect x="262" y="387.83" width="20" height="1.17" fill="#625695"/>
+<text x="366" y="414" font-size="14" text-anchor="middle" font-weight="600">3,200</text>
+<rect x="333" y="186.33" width="20" height="202.67" fill="#14736B"/>
+<rect x="356" y="201.26" width="20" height="187.74" fill="#B85134"/>
+<rect x="379" y="314.52" width="20" height="74.48" fill="#625695"/>
+<text x="483" y="414" font-size="14" text-anchor="middle" font-weight="600">3,904</text>
+<rect x="450" y="168.90" width="20" height="220.10" fill="#14736B"/>
+<rect x="473" y="182.16" width="20" height="206.84" fill="#B85134"/>
+<rect x="496" y="275.77" width="20" height="113.23" fill="#625695"/>
+<text x="600" y="414" font-size="14" text-anchor="middle" font-weight="600">4,800</text>
+<rect x="567" y="156.77" width="20" height="232.23" fill="#14736B"/>
+<rect x="590" y="165.49" width="20" height="223.51" fill="#B85134"/>
+<rect x="613" y="235.50" width="20" height="153.50" fill="#625695"/>
+<text x="717" y="414" font-size="14" text-anchor="middle" font-weight="600">6,880</text>
+<rect x="684" y="146.69" width="20" height="242.31" fill="#14736B"/>
+<rect x="707" y="149.71" width="20" height="239.29" fill="#B85134"/>
+<rect x="730" y="183.51" width="20" height="205.49" fill="#625695"/>
+<text x="834" y="414" font-size="14" text-anchor="middle" font-weight="600">12,800</text>
+<rect x="801" y="144.00" width="20" height="245.00" fill="#14736B"/>
+<rect x="824" y="144.06" width="20" height="244.94" fill="#B85134"/>
+<rect x="847" y="146.71" width="20" height="242.29" fill="#625695"/>
+<text x="482" y="448" font-size="16" text-anchor="middle" font-weight="600">Assigned observers per experiment</text>
+</g></svg>

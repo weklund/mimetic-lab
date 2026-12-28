@@ -1,0 +1,124 @@
+{
+  "description": "Synthetic example only. Independent 5% skips.",
+  "seed": 106603,
+  "result": {
+    "blocks": 25,
+    "arms": {
+      "PH": {
+        "assigned": 200,
+        "failures": 0,
+        "missing": 8,
+        "counts": {
+          "target": 76,
+          "alternative": 64,
+          "abstain": 52,
+          "skip": 8,
+          "withdraw": 0
+        },
+        "shares": {
+          "target": 0.38,
+          "alternative": 0.32,
+          "abstain": 0.26,
+          "skip": 0.04,
+          "withdraw": 0.0
+        }
+      },
+      "PS": {
+        "assigned": 200,
+        "failures": 0,
+        "missing": 12,
+        "counts": {
+          "target": 64,
+          "alternative": 62,
+          "abstain": 62,
+          "skip": 12,
+          "withdraw": 0
+        },
+        "shares": {
+          "target": 0.32,
+          "alternative": 0.31,
+          "abstain": 0.31,
+          "skip": 0.06,
+          "withdraw": 0.0
+        }
+      },
+      "VH": {
+        "assigned": 200,
+        "failures": 0,
+        "missing": 13,
+        "counts": {
+          "target": 59,
+          "alternative": 67,
+          "abstain": 61,
+          "skip": 13,
+          "withdraw": 0
+        },
+        "shares": {
+          "target": 0.295,
+          "alternative": 0.335,
+          "abstain": 0.305,
+          "skip": 0.065,
+          "withdraw": 0.0
+        }
+      },
+      "VS": {
+        "assigned": 200,
+        "failures": 0,
+        "missing": 10,
+        "counts": {
+          "target": 79,
+          "alternative": 56,
+          "abstain": 55,
+          "skip": 10,
+          "withdraw": 0
+        },
+        "shares": {
+          "target": 0.395,
+          "alternative": 0.28,
+          "abstain": 0.275,
+          "skip": 0.05,
+          "withdraw": 0.0
+        }
+      }
+    },
+    "effects": {
+      "private": {
+        "point": null,
+        "minimum": -0.1,
+        "maximum": 0.0,
+        "lower95": -0.204264334137,
+        "upper95": 0.099918059468,
+        "direction": "unresolved"
+      },
+      "visible": {
+        "point": null,
+        "minimum": 0.035,
+        "maximum": 0.15,
+        "lower95": -0.070869144815,
+        "upper95": 0.254264334137,
+        "direction": "unresolved"
+      },
+      "gap": {
+        "point": null,
+        "minimum": 0.035,
+        "maximum": 0.25,
+        "lower95": -0.109042278686,
+        "upper95": 0.392866908689,
+        "direction": "unresolved"
+      }
+    },
+    "private90": [
+      -0.186430595071,
+      0.082827722535
+    ],
+    "equivalent": false,
+    "naive": {
+      "point": 0.155689253712,
+      "minimum": 0.155689253712,
+      "maximum": 0.155689253712,
+      "lower95": 0.018866686119,
+      "upper95": 0.292511821305,
+      "direction": "positive"
+    }
+  }
+}
