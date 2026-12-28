@@ -28,3 +28,5 @@ public import SackTheorem.Identification
 public import SackTheorem.IdentificationAxiomAudit
 public import SackTheorem.RepeatedEvidence
 public import SackTheorem.RepeatedEvidenceAxiomAudit
+public import SackTheorem.ImperfectVerification
+public import SackTheorem.ImperfectVerificationAxiomAudit
