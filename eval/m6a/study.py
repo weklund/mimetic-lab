@@ -99,13 +99,22 @@ def dump(obj):
     return json.dumps(obj, indent=2, allow_nan=False) + "\n"
 
 
+def example_display(value):
+    """Limit only the worked example's printed precision, after inference."""
+    if isinstance(value, dict):
+        return {k: example_display(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [example_display(v) for v in value]
+    return round(value, 12) if isinstance(value, float) else value
+
+
 def evidence():
     checks = audit()
     with ProcessPoolExecutor(max_workers=4) as pool_workers:
         rows = list(pool_workers.map(simulate, range(len(GRID))))
     benchmarks = [planning(n, delta) for n in sorted({n for _, n, _ in GRID} |
                   {1396, 3140, 3892, 6852, 12560}) for delta in (.05, .10, .15)]
-    return {"checks.json": dump(checks), "example.json": dump(example()),
+    return {"checks.json": dump(checks), "example.json": dump(example_display(example())),
             "planning.csv": csv_text(benchmarks),
             "trials.json": dump(dict(arms=ARMS, outcomes=OUTCOMES, designs=rows)),
             "power.csv": csv_text([summary(r) for r in rows]),

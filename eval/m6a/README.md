@@ -30,6 +30,10 @@ pprint(example())
 PY
 ```
 
+### Portability of the worked example
+
+Both hosted platforms flagged the initial full-precision JSON example. The example now prints up to 12 decimal places after inference. A [regression test](test_m6a.py) compares the unrounded intervals and naive estimate to the [original example](https://github.com/weklund/mimetic-lab/blob/f5934456b849f0e993fa62607c48860e18ef5895/eval/m6a/example.json), logs the maximum absolute deviation and requires it below 10⁻¹⁴. CI still compares all six serialized files byte for byte. The draws, inference, thresholds, trial counts, planning table, power table and decisions retain their original precision.
+
 ## From assignment to decision
 
 1. [design.py](design.py) forms disjoint blocks from two eligible nominations, balances option order and shuffles observers across slots. Keep the internal seat separate from the screen. Each response has an explicit status, including skip or withdrawal. A missing record fails validation so a broken export cannot quietly shrink the denominator. The fixture assumes consent for every visible response still present at lock.

@@ -10,7 +10,7 @@ from .analysis import analyze, contrast, critical, interval_summary
 from .checks import audit, planning
 from .design import ARMS, Reply, assign, first_reader, pool, review, screen
 from .simulation import BATCH, EVENTS, GRID, TRIALS, ballots, truth
-from .study import decision, example, summary, verdicts
+from .study import decision, example, example_display, summary, verdicts
 
 
 class Protocol(unittest.TestCase):
@@ -107,6 +107,26 @@ class Inference(unittest.TestCase):
         result = contrast(target, 0*target, 4, "gap")
         self.assertEqual(interval_summary(result)["direction"], "negative")
         self.assertEqual(result[0], -.875)
+
+    def test_worked_example_precision(self):
+        # Reference endpoints from the unrounded worked example at f593445.
+        raw = example()["result"]
+        reference = [-.20426433413690176, .09991805946808466,
+                     -.07086914481455936, .25426433413690175,
+                     -.10904227868602312, .3928669086888469,
+                     -.18643059507139892, .08282772253517409,
+                     .15568925371227593, .018866686119124648, .2925118213054272]
+        actual = [raw["effects"][which][key] for which in ("private", "visible", "gap")
+                  for key in ("lower95", "upper95")]
+        actual.extend(raw["private90"])
+        actual.extend(raw["naive"][key] for key in ("point", "lower95", "upper95"))
+        error = max(abs(a-b) for a, b in zip(actual, reference, strict=True))
+        print(f"Worked example max absolute deviation from f593445 before display: {error:.3g}")
+        self.assertLess(error, 1e-14)
+        self.assertEqual(example_display(actual), example_display(reference))
+        self.assertEqual(example_display(raw)["arms"], raw["arms"])
+        self.assertEqual(raw["effects"]["gap"]["direction"], "unresolved")
+        self.assertEqual(raw["naive"]["direction"], "positive")
 
     def test_missing_denominators(self):
         out = example()["result"]
