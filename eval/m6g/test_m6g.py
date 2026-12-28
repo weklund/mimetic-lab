@@ -1,7 +1,7 @@
 """Fixtures use artificial flags and documentary ratings only."""
 
 from fractions import Fraction as Q
-from itertools import product
+from itertools import permutations, product
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -33,6 +33,22 @@ class ChoiceSets(unittest.TestCase):
             self.assertEqual(v, a)
             self.assertEqual(len({choice(v), choice(d), choice(w)}), 3)
 
+    def test_nonuniform_alias(self):
+        for n in (2, 3, 4):
+            v = a = (1,)+(0,)*(n-1)
+            d = (0, 1)+(0,)*(n-2)
+            w = (0, 0, 1, 0)[:n]
+            self.assertEqual(choice(v), choice(a))
+            self.assertEqual(choice(v)[0], 1)
+            self.assertEqual(len({choice(v), choice(d), choice(w)}), 3)
+
+    def test_separating_triples_alliance_choices(self):
+        # Six assignments of the three different sole choices, eight A columns each.
+        flags = [a for _ in permutations(range(3)) for a in product((0, 1), repeat=3)]
+        self.assertEqual(len(flags), 48)
+        self.assertEqual(sum(not any(a) for a in flags), 6)
+        self.assertEqual(sum(1 not in choice(a) for a in flags), 30)
+
     def test_deletion_changes_fallback(self):
         self.assertEqual(choice((0, 0)), (Q(1, 2), Q(1, 2)))
         self.assertEqual(mixed(choice((0, 1, 0))), (Q(1, 6), Q(2, 3), Q(1, 6)))
@@ -63,9 +79,9 @@ class Readiness(unittest.TestCase):
     def test_frozen_shortlist(self):
         with TemporaryDirectory() as tmp:
             path = Path(tmp)
-            ratings = (ROOT/"ratings.csv").read_text().splitlines()
+            ratings = (ROOT/"ratings.csv").read_text(encoding="utf-8").splitlines()
             for rows in (ratings[:-1], ratings+[ratings[1]], [r.replace("?,", "X,") for r in ratings]):
-                (path/"ratings.csv").write_text("\n".join(rows)+"\n")
+                (path/"ratings.csv").write_text("\n".join(rows)+"\n", encoding="utf-8")
                 with self.assertRaises(ValueError):
                     screen(path)
 
@@ -74,8 +90,8 @@ class Readiness(unittest.TestCase):
             path = Path(tmp)
             previous = ROOT.parent/"m6f"
             (path/"counts.jsonl").write_bytes((previous/"counts.jsonl").read_bytes())
-            text = (previous/"verdicts.csv").read_text()
-            (path/"verdicts.csv").write_text(text.replace("3083,4096", "3100,4096"))
+            text = (previous/"verdicts.csv").read_text(encoding="utf-8")
+            (path/"verdicts.csv").write_text(text.replace("3083,4096", "3100,4096"), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "M6f component joint"):
                 audience_gate(path)
 
@@ -83,7 +99,7 @@ class Readiness(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             path = Path(tmp)
             (path/"ratings.csv").write_bytes((ROOT/"ratings.csv").read_bytes())
-            text = (ROOT/"requirements.csv").read_text()
-            (path/"requirements.csv").write_text(text.replace("feasibility,N", "feasibility,Y"))
+            text = (ROOT/"requirements.csv").read_text(encoding="utf-8")
+            (path/"requirements.csv").write_text(text.replace("feasibility,N", "feasibility,Y"), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "M6f screen"):
                 screen(path)

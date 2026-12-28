@@ -33473,7 +33473,7 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every clause exactly. A counterexample refutes. Incomplete verification stays stated."
-      - "48 of 4096 triples separated all three choices. Six had no A flags."
+      - "48 of 4096 triples separated all three choices. Six had no A flags. The broader condition of no sole A choice held in 30. See the post-review clarification in eval/models/m6g.md."
     status: reproduced
 
   - id: L904

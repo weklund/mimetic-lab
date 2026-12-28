@@ -22,8 +22,8 @@ def csv_bytes(rows):
 
 
 def check_map(rows):
-    claims = CLAIMS.read_text()
-    registered = dict(re.findall(r"^\* (L\d+)\. (.+)$", DESIGN.read_text(), re.M))
+    claims = CLAIMS.read_text(encoding="utf-8")
+    registered = dict(re.findall(r"^\* (L\d+)\. (.+)$", DESIGN.read_text(encoding="utf-8"), re.M))
     if set(registered) != {r["claim"] for r in rows}:
         raise ValueError("registration coverage")
     for key, expected in [("L774", "stated"), ("O14", "locator-incomplete"),
@@ -39,7 +39,7 @@ def check_map(rows):
 
 
 def check_report(outputs):
-    body = REPORT.read_text()
+    body = REPORT.read_text(encoding="utf-8")
     ratings = read(ROOT/"ratings.csv")
     for row, result in zip(ratings, outputs["routes.csv"], strict=True):
         fields = [row["route"], *(row[g] for g in GATES), result["documentary"], result["effective"]]

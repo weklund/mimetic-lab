@@ -60,6 +60,12 @@ The [enumeration](../m6g/frames.csv) considers every ordered roster, including d
 
 **Counting check.** With n eligible people, each of four columns has 2ⁿ encodings. A nonempty proper subset occurs once and the whole group has two encodings, all flags and no flags. Let k = 2ⁿ − 2 and let P(n,r) count ordered selections without replacement, zero when r exceeds n. Three distinct distributions have [P(k,3) + 6P(k,2)] × 2ⁿ encodings. The second term chooses which rule is uniform and how its column is encoded. Three different sole choices have P(n,3) × 2ⁿ encodings, four have P(n,4), and equality of V and A leaves 2³ⁿ rosters. These counts agree with enumeration. [All decisions](../m6g/verdicts.csv)
 
+### Clarifications after review
+
+**L903.** Six of the 48 separating triples have an entirely unflagged A column. The broader condition of no sole A choice holds in 30. For each of the six ways to assign V, D and W to different people, five of the eight alliance columns give a tie. One has no flags, three have two flags, and one flags everyone. The registered count concerns just the first case.
+
+**L905.** The archived examples use uniform choice for V and A. For a nonuniform example, assign V and A to the first person alone, D to the second and W to the third. V and A put all probability on the first person. D and W each favor a different alternative. The tie between the explanations can therefore survive even when each predicts one person with certainty. [Regression checks](../m6g/test_m6g.py) cover these examples. The registration and archive remain unchanged.
+
 ## Q2. Does the documentation define who could have been selected?
 
 The [evidence log](../m6g/evidence.md#q2-candidate-documentation) gives a locator, rationale, missing information and a narrower possible use for every route. **N** is a conflict with the registered design. **?** means the full requirement could not be verified. **Y** would require affirmative documentation. A partial match, such as an author identifier or a field named immunity, is insufficient.

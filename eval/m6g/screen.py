@@ -38,7 +38,7 @@ def recommend(routes, common, audience):
 
 def audience_gate(directory):
     """Recheck the seven L901 components from frozen synthetic counts on one host."""
-    records = [json.loads(line) for line in (directory/"counts.jsonl").read_text().splitlines()]
+    records = [json.loads(line) for line in (directory/"counts.jsonl").read_text(encoding="utf-8").splitlines()]
     tests = {r["label"]: r["events"]["audience"] for r in records
              if r["stage"] == 3 and r["total"] == 25600}
     checks = [r for r in read(directory/"verdicts.csv") if r["claim"] == "L901"]
