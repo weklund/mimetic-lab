@@ -1,0 +1,29 @@
+arm,analyst,path,u,v,first,qualifying
+B,independent,checks,1/5,1/10,512,512 1024 2048
+B,independent,pairs,1/5,1/10,2048,2048 4096
+B,independent,checks,1/5,1/5,1024,1024 2048
+B,independent,pairs,1/5,1/5,2048,2048 4096
+B,independent,false copier,1/5,1/10,3/4,3/4 1
+B,independent,false copier,59/270,59/270,1/4,1/4 5888/12449 3/4 1
+B,independent,false copier,1/10,1/10,3/4,3/4 1
+B,flexible,checks,1/5,1/10,none,
+B,flexible,pairs,1/5,1/10,4096,4096
+B,flexible,checks,1/5,1/5,none,
+B,flexible,pairs,1/5,1/5,4096,4096
+B,flexible,false copier,1/5,1/10,none,
+B,flexible,false copier,59/270,59/270,none,
+B,flexible,false copier,1/10,1/10,none,
+C,independent,checks,1/5,1/10,1024,1024 2048
+C,independent,pairs,1/5,1/10,2048,2048 4096
+C,independent,checks,1/5,1/5,1024,1024 2048
+C,independent,pairs,1/5,1/5,2048,2048 4096
+C,independent,false copier,1/5,1/10,5888/12449,5888/12449 3/4 1
+C,independent,false copier,59/270,59/270,1/4,1/4 5888/12449 3/4 1
+C,independent,false copier,1/10,1/10,3/4,3/4 1
+C,flexible,checks,1/5,1/10,none,
+C,flexible,pairs,1/5,1/10,none,
+C,flexible,checks,1/5,1/5,none,
+C,flexible,pairs,1/5,1/5,none,
+C,flexible,false copier,1/5,1/10,none,
+C,flexible,false copier,59/270,59/270,none,
+C,flexible,false copier,1/10,1/10,none,

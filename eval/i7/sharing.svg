@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" role="img" aria-labelledby="title desc">
+<title id="title">Confident decisions on coordination trials</title>
+<desc id="desc">When measurements share mistakes, an analyst assuming independence often calls copying. An analyst allowing shared errors usually withholds judgment.</desc>
+<rect width="1120" height="630" fill="#faf9f5"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="32" y="48" font-size="32" fill="#16293b" font-weight="700" text-anchor="start">When two checks share a mistake</text>
+<text x="32" y="80" font-size="20" fill="#465971" font-weight="400" text-anchor="start">The voter coordinates in every trial. Each measurement is wrong 21.85% of the time.</text>
+<rect x="32.000" y="104" width="18.000" height="18" fill="#087b72"/>
+<text x="58" y="119" font-size="17" fill="#16293b" font-weight="400" text-anchor="start">Correctly calls coordination</text>
+<rect x="338.000" y="104" width="18.000" height="18" fill="#cfd9e3"/>
+<text x="364" y="119" font-size="17" fill="#16293b" font-weight="400" text-anchor="start">Withholds judgment</text>
+<rect x="604.000" y="104" width="18.000" height="18" fill="#b74626"/>
+<text x="630" y="119" font-size="17" fill="#16293b" font-weight="400" text-anchor="start">Falsely calls copying</text>
+<text x="32" y="176" font-size="16" fill="#465971" font-weight="700" text-anchor="start">Sharing</text>
+<text x="32" y="196" font-size="16" fill="#465971" font-weight="400" text-anchor="start">probability</text>
+<text x="32" y="243" font-size="18" fill="#16293b" font-weight="700" text-anchor="start">0%</text>
+<text x="32" y="306" font-size="18" fill="#16293b" font-weight="700" text-anchor="start">25%</text>
+<text x="32" y="369" font-size="18" fill="#16293b" font-weight="700" text-anchor="start">47.30%</text>
+<text x="32" y="432" font-size="18" fill="#16293b" font-weight="700" text-anchor="start">75%</text>
+<text x="32" y="495" font-size="18" fill="#16293b" font-weight="700" text-anchor="start">100%</text>
+<text x="148" y="176" font-size="21" fill="#16293b" font-weight="700" text-anchor="start">Assumes independence</text>
+<text x="586" y="198" font-size="15" fill="#b74626" font-weight="700" text-anchor="end">False calls</text>
+<rect x="148.000" y="218" width="203.182" height="37" fill="#087b72"/>
+<rect x="351.182" y="218" width="142.069" height="37" fill="#cfd9e3"/>
+<rect x="493.251" y="218" width="3.749" height="37" fill="#b74626"/>
+<text x="586" y="243" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">1.07%</text>
+<rect x="148.000" y="281" width="10.448" height="37" fill="#087b72"/>
+<rect x="158.448" y="281" width="145.072" height="37" fill="#cfd9e3"/>
+<rect x="303.521" y="281" width="193.479" height="37" fill="#b74626"/>
+<text x="586" y="306" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">55.44%</text>
+<rect x="148.000" y="344" width="1.640" height="37" fill="#087b72"/>
+<rect x="149.640" y="344" width="52.209" height="37" fill="#cfd9e3"/>
+<rect x="201.850" y="344" width="295.150" height="37" fill="#b74626"/>
+<text x="586" y="369" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">84.57%</text>
+<rect x="148.000" y="407" width="0.000" height="37" fill="#087b72"/>
+<rect x="148.000" y="407" width="3.717" height="37" fill="#cfd9e3"/>
+<rect x="151.717" y="407" width="345.283" height="37" fill="#b74626"/>
+<text x="586" y="432" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">98.93%</text>
+<rect x="148.000" y="470" width="0.000" height="37" fill="#087b72"/>
+<rect x="148.000" y="470" width="0.320" height="37" fill="#cfd9e3"/>
+<rect x="148.320" y="470" width="348.680" height="37" fill="#b74626"/>
+<text x="586" y="495" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">99.91%</text>
+<text x="636" y="176" font-size="21" fill="#16293b" font-weight="700" text-anchor="start">Allows shared errors</text>
+<text x="1074" y="198" font-size="15" fill="#b74626" font-weight="700" text-anchor="end">False calls</text>
+<rect x="636.000" y="218" width="203.896" height="37" fill="#087b72"/>
+<rect x="839.896" y="218" width="143.326" height="37" fill="#cfd9e3"/>
+<rect x="983.221" y="218" width="1.779" height="37" fill="#b74626"/>
+<text x="1074" y="243" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">0.51%</text>
+<rect x="636.000" y="281" width="57.290" height="37" fill="#087b72"/>
+<rect x="693.290" y="281" width="288.803" height="37" fill="#cfd9e3"/>
+<rect x="982.092" y="281" width="2.908" height="37" fill="#b74626"/>
+<text x="1074" y="306" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">0.83%</text>
+<rect x="636.000" y="344" width="3.014" height="37" fill="#087b72"/>
+<rect x="639.014" y="344" width="340.341" height="37" fill="#cfd9e3"/>
+<rect x="979.355" y="344" width="5.645" height="37" fill="#b74626"/>
+<text x="1074" y="369" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">1.62%</text>
+<rect x="636.000" y="407" width="0.096" height="37" fill="#087b72"/>
+<rect x="636.096" y="407" width="345.411" height="37" fill="#cfd9e3"/>
+<rect x="981.507" y="407" width="3.493" height="37" fill="#b74626"/>
+<text x="1074" y="432" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">1.00%</text>
+<rect x="636.000" y="470" width="0.298" height="37" fill="#087b72"/>
+<rect x="636.298" y="470" width="348.702" height="37" fill="#cfd9e3"/>
+<rect x="985.000" y="470" width="0.000" height="37" fill="#b74626"/>
+<text x="1074" y="495" font-size="17" fill="#b74626" font-weight="700" text-anchor="end">0.00%</text>
+<rect x="32.000" y="536" width="1056.000" height="1" fill="#bac7cf"/>
+<text x="32" y="570" font-size="17" fill="#16293b" font-weight="400" text-anchor="start">The bars include all 32,768 trials per row. Each trial has 2,048 groups with two measurements each.</text>
+<text x="32" y="598" font-size="16" fill="#465971" font-weight="400" text-anchor="start">A confident call requires odds of at least 19 to 1. Sharing changes dependence while both error rates stay fixed.</text>
+</g>
+</svg>

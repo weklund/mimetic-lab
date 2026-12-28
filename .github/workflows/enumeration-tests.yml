@@ -47,6 +47,8 @@ on:
       - 'eval/models/i5*.md'
       - 'eval/i6/**'
       - 'eval/models/i6*.md'
+      - 'eval/i7/**'
+      - 'eval/models/i7*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -103,6 +105,8 @@ on:
       - 'eval/models/i5*.md'
       - 'eval/i6/**'
       - 'eval/models/i6*.md'
+      - 'eval/i7/**'
+      - 'eval/models/i7*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -663,3 +667,20 @@ jobs:
       - run: python -m unittest eval.i6.test_i6 eval.i6.test_portability -v
       - run: python -m eval.i6 --check
       - run: python -m eval.i6.report --check
+
+  i7:
+    name: I7 imperfect verification, linked evidence and replay (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - run: python -m unittest eval.i7.test_i7 -v
+      - run: python -m eval.i7 --check
+      - run: python -m eval.i7.report --check

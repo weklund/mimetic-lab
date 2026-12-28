@@ -171,6 +171,12 @@ Publish the same pair in both histories at 48 and again at 50. These two overrid
 
 All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. The result assumes common time-indexed inputs and no state beyond the roster. The [C3p simulation](../eval/models/c3p.md) tests the case of two blank overrides and separately measures what happens without them.
 
+## I7 · Who Checks the Checkers?
+
+[L752–L754](SackTheorem/ImperfectVerification.lean) use I6's paid coin response law. `moments` computes signed agreements by summing the full paired masses. `invariant` eliminates both unknown error rates. `identifies` cancels the nonzero measurement agreement and distinguishes the two positive cue–vote agreements by their squares. Recovering the rule fixes both error rates. Only the first account needs the strict half bounds in the proof. The theorem takes equality of the entire paired law as its premise. Applying it to a representative subset also requires that the observer can identify the paired groups and that assignment to verification preserves this law.
+
+`unlinked` applies to either single reading. `partial_sharing` equates the complete paired laws at a positive sharing probability for coordination and zero sharing for selective copying. These are population probabilities. The [registered experiment](../eval/models/i7-design.md) separately asks how accurately a finite sample distinguishes the rules. All [five guards](SackTheorem/ImperfectVerificationAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`.
+
 ## I6 · When Evidence Repeats Itself
 
 [L730–L732](SackTheorem/RepeatedEvidence.lean) work with finite real-valued mass functions. `common_channel` preserves equality for any conditional distribution of a finite transcript. `witness` and `all_lengths` specialize this to the paid coin display. `sharp_boundary` characterizes intersection of the complete two-report laws even when the downstream rates can differ. `direct_separation` bypasses the shared record. See the [nine axiom guards](SackTheorem/RepeatedEvidenceAxiomAudit.lean) and [registered assumptions](../eval/models/i6-design.md).
@@ -207,6 +213,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/FirstBreak.lean` and `SackTheorem/FirstBreakAxiomAudit.lean` contain L321 and its axiom guards
 - `SackTheorem/CrowdMemory.lean` and `SackTheorem/CrowdMemoryAxiomAudit.lean` contain L482 and its four guards
 - `SackTheorem/Timing.lean` and `SackTheorem/TimingAxiomAudit.lean` contain L558 and its five guards
+- `SackTheorem/ImperfectVerification.lean` and `SackTheorem/ImperfectVerificationAxiomAudit.lean` contain L752 to L754 and their axiom guards
 - `SackTheorem/RepeatedEvidence.lean` and `SackTheorem/RepeatedEvidenceAxiomAudit.lean` contain L730 to L732 and their axiom guards
 - `SackTheorem/Identification.lean` and `SackTheorem/IdentificationAxiomAudit.lean` contain L634 to L639 and their axiom guards
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration
