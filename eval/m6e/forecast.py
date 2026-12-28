@@ -6,7 +6,7 @@ import numpy as np
 from .common import BATCH, HOLDOUT, TRIALS, csv_bytes, require, stream
 
 CANDIDATES = "FLIJVKRM"
-CELLS = ("F", "LM", "FIJRM", "LIJVKRM", "FVM", "FLIJVRM", "LVRM")
+CELLS = ("F", "LM", "FIJRM", "LIJVKRM", "FVM", "FLIJVM", "LVRM")
 MASK = np.array([[r in cell for cell in CELLS] for r in CANDIDATES])
 REGIMES = ("clean", "shared")
 SHAPE = (2, 3, TRIALS, 8, 3)

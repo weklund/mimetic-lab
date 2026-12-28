@@ -2,6 +2,7 @@
 
 from fractions import Fraction as Q
 from itertools import product
+from pathlib import Path
 import unittest
 
 import numpy as np
@@ -87,6 +88,18 @@ class Forecasts(unittest.TestCase):
         a = np.full((1, 14, 2), 64, dtype=np.int64)
         a[:, 1::2, :] += np.array(effects)[:, None]*8
         return a
+
+    def test_every_forecast_matches_public_design(self):
+        design = Path(__file__).parents[1] / "models/m6e-design.md"
+        cells = [line.split("|") for line in design.read_text().splitlines()
+                 if line.startswith("| ") and line.split("|")[1].strip().isdigit()]
+        self.assertEqual([int(row[1]) for row in cells], list(range(1, 8)))
+        self.assertEqual(tuple("".join(row[-2].split()) for row in cells), forecast.CELLS)
+        # The repaired booking in cell 6 cannot activate the repair rule.
+        self.assertEqual([int("R" in cell) for cell in forecast.CELLS], [0, 0, 1, 1, 0, 0, 1])
+        for i, rule in enumerate(forecast.CANDIDATES):
+            with self.subTest(rule=rule):
+                np.testing.assert_array_equal(forecast.MASK[i], holdout.truth(rule) > 0)
 
     def test_control_only(self):
         paired, product_estimate = forecast.predict(self.control, self.n)
