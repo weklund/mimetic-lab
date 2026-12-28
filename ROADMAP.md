@@ -52,7 +52,11 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 **[M6e, Before the First Answer](https://github.com/weklund/mimetic-lab/milestone/46)**
 
-[Preregistration](eval/models/m6e-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Does recording a judgment change how long an earlier nomination matters? Which audience sees the earlier judgment, the paid action or both? Can independently measured behavior predict unseen sanctions? Six exact checks and 18 finite predictions. L774 stays stated.
+[Preregistration](eval/models/m6e-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Does recording a judgment change how long an earlier nomination matters? Which audience sees the earlier judgment, the paid action or both? Can independently measured behavior predict unseen sanctions? [Results](eval/models/m6e.md) cover 319,488 synthetic evaluations and 24,576 calibration trials. Eighteen predictions reproduced, three were refuted and three remain unresolved. Correcting the repair forecast to the registered schedule after evaluation changed three verdicts. [Original decisions](eval/m6e/as-run-verdicts.csv) · [Corrected decisions](eval/m6e/verdicts.csv). L774 stays stated.
+
+When the proportion of influence retained was the same, a raw comparison favored giving an answer in 54.22% of trials. Adjusting for initial influence reduced this to 2.51%. A separate audience experiment distinguished five response rules that matched under the two extreme conditions. Paired control tasks could forecast an unseen sanction accurately even when two explanations still fit. An omitted rule that generated the same observations led to a uniquely wrong attribution in every trial at the largest budget.
+
+For [#67](https://github.com/weklund/mimetic-lab/issues/67), the next decision is whether the effect of asking for a judgment is worth testing on its own. A claim about motive needs independent evidence bounding changes across tasks and errors shared by the control responses. The booking comparison leaves borrowed desire and rivalry to [C1](eval/models/c1.md). The single M6 study remains undecided. No human data or recruitment.
 
 **[M6d, The Burden of Commitment](https://github.com/weklund/mimetic-lab/milestone/45)**
 
@@ -344,7 +348,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6b-identification | What can the M6a contrast distinguish? | Test L789 through L813 on artificial ballots. | Archive the loss, identity and recovery results with all decisions. | [Synthetic plan](eval/models/m6b-design.md) after [PR #102](https://github.com/weklund/mimetic-lab/pull/102). [Results](eval/models/m6b.md). |
 | M6c-hostility | What does following one observer from a public judgment to private action reveal? | Test L814 through L833 on synthetic records. | Archive the joint laws, finite comparisons and all decisions. | [Synthetic plan](eval/models/m6c-design.md) after [PR #103](https://github.com/weklund/mimetic-lab/pull/103). [Results](eval/models/m6c.md). |
 | M6d-commitment | Which effects of commitment can the new observations distinguish? | Test L834 through L853 on synthetic histories. | Publish all three comparisons, exact alternatives and decisions. | [Synthetic plan](eval/models/m6d-design.md) after [PR #104](https://github.com/weklund/mimetic-lab/pull/104). [Results](eval/models/m6d.md). |
-| M6e-first-answer | Can controls constrain competing explanations? | Test L854 through L877 on synthetic observations. | Publish independent forecasts, withheld outcomes, audit and decisions. | [Synthetic plan](eval/models/m6e-design.md) after [PR #105](https://github.com/weklund/mimetic-lab/pull/105). |
+| M6e-first-answer | Can controls constrain competing explanations? | Test L854 through L877 on synthetic observations. | Publish independent forecasts, withheld outcomes, audit and decisions. | [Synthetic plan](eval/models/m6e-design.md) after [PR #105](https://github.com/weklund/mimetic-lab/pull/105). [Results](eval/models/m6e.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -370,6 +374,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.46 reports M6e, including the first run and cell 6 correction. All prior claims are unchanged.
 
 - 2026-12-28 v0.46 registers M6e on recording an answer, audience visibility and forecasts made before evaluation. No empirical prediction changes.
 

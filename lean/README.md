@@ -179,6 +179,8 @@ All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. 
 
 The [M6a audience design](../eval/models/m6a.md) assigns confidential and peer-visible reporting to different observers. It supplies no paired measurements of a single private cue. The identification theorem therefore gives no warrant for inferring an individual motive from the audience interaction.
 
+[M6e](../eval/models/m6e.md) pairs two different behaviors on each synthetic control record. Their joint frequency constrains a forecast only under the declared assumption that it transfers to a sanction in a different setting. These responses do not measure the same private cue. The I7 theorem gives no identification guarantee here. The exact comparisons and shared-error stress test are in Python.
+
 ## I6 · When Evidence Repeats Itself
 
 [L730–L732](SackTheorem/RepeatedEvidence.lean) work with finite real-valued mass functions. `common_channel` preserves equality for any conditional distribution of a finite transcript. `witness` and `all_lengths` specialize this to the paid coin display. `sharp_boundary` characterizes intersection of the complete two-report laws even when the downstream rates can differ. `direct_separation` bypasses the shared record. See the [nine axiom guards](SackTheorem/RepeatedEvidenceAxiomAudit.lean) and [registered assumptions](../eval/models/i6-design.md).
