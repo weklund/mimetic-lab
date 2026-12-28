@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.53 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.54 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -404,6 +404,13 @@ milestones:
   M6c-hostility:
     target: L827
     needs: [L814, L815, L816, L817, L818, L819, L820, L821, L822, L823, L824, L825, L826, L827, L828, L829, L830, L831, L832, L833]
+    next: [L774, G4]
+    done_when: >
+      Release the linked synthetic histories as exact laws and aggregate
+      counts, all three comparisons, audit and decisions. No empirical verdict.
+  M6d-commitment:
+    target: L836
+    needs: [L834, L835, L836, L837, L838, L839, L840, L841, L842, L843, L844, L845, L846, L847, L848, L849, L850, L851, L852, L853]
     next: [L774, G4]
     done_when: >
       Release the linked synthetic histories as exact laws and aggregate
@@ -31174,6 +31181,606 @@ claims:
       - "M N4800 +10 simple minus M N4800 +5 simple measured 10206/16384, target >= 40%."
     status: reproduced
 
+  - id: L834
+    title: Compatibility with the earlier linked histories
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      The five shared rules N, F, L, D and M match M6c on all public hold limited histories at both evidence levels. Release leaves X unchanged throughout and the menu leaves X and Y unchanged.
+    source:
+      - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6d plan."
+    status: stated
+
+  - id: L835
+    title: Release sensitivity and partial reinforcement
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      The strong limited release contrasts on Y and Z are positive for D, half as large for P and zero for M. Neutral Y has zero release contrast in every rule.
+    source:
+      - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6d plan."
+    status: stated
+
+  - id: L836
+    title: Opposite motives with equal observations
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      I and M match on every history in every cell. S and D also match throughout.
+    source:
+      - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6d plan."
+    status: stated
+
+  - id: L837
+    title: Joint detection after release at 3200
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 3,200 in D, both release contrasts are detected together at least 50% of the time.
+    source:
+      - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L838
+    title: Detecting each release contrast at 12800
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 12,800 in D, the release contrasts on Y and Z are each detected at least 80% of the time.
+    source:
+      - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L839
+    title: Joint detection of partial obligation
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 in P, both release contrasts are detected together at least 70% of the time.
+    source:
+      - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L840
+    title: False positive release effects under persistent hostility
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 in M, detection of a release contrast is at most 6% for Y and at most 6% for Z.
+    source:
+      - "M6d Q1 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Vary release after the first judgment. Keep who saw the judgment and the evidence fixed."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L841
+    title: Privacy and initial uptake
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At half private uptake the raw strong Y gap is positive for M and D, while C vanishes for M and is positive for D. At zero private uptake C vanishes in every rule.
+    source:
+      - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6d plan."
+    status: stated
+
+  - id: L842
+    title: Measured uptake at 12800
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 12,800 in D, C detects greater public retention at least 70% of the time.
+    source:
+      - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L843
+    title: Measured uptake with equal responses
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 in D with equal uptake, C detects greater public retention at least 90% of the time.
+    source:
+      - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L844
+    title: Apparent privacy effect under invariant hostility
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 with half private uptake in M, the raw Y gap is detected at least 80% of the time while positive C calls are at most 6%.
+    source:
+      - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L845
+    title: Measured uptake under weaker private response
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 with half private uptake in D, C detects greater public retention at least 80% of the time.
+    source:
+      - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L846
+    title: Cost of estimating initial uptake
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 with half private uptake in D, the known benchmark beats C in detection by at least 15 percentage points.
+    source:
+      - "M6d Q2 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Compare public and private first judgments at specified initial uptake levels. C uses linked observations."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L847
+    title: Action with two eligible targets
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      Under strong evidence the open target action effect stays positive in F, L, D and M. The limited effect is identical in D and M. The open effect is larger for M at the primary settings.
+    source:
+      - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6d plan."
+    status: stated
+
+  - id: L848
+    title: Ordering under alternative action rules
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      Across the nine h pairs the strong open target effect is larger for M in three, larger for D in three and equal in three. With equal h their complete public hold open histories match.
+    source:
+      - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6d plan."
+    status: stated
+
+  - id: L849
+    title: Action after withholding judgment
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      Under strong evidence the open signed effect on W is positive in M, four times as large in F and zero in D. The limited signed effect is always zero.
+    source:
+      - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6d plan."
+    status: stated
+
+  - id: L850
+    title: Joint detection across menus
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 12,800 both limited and open target action effects are detected together in at least 80% of trials for each of M and D.
+    source:
+      - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L851
+    title: Signed action under persistent hostility
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 in M, the positive open W contrast is detected at least 50% of the time.
+    source:
+      - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L852
+    title: Focal repetition after retraction
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 the detection rate for positive open W in F exceeds M by at least 50 percentage points.
+    source:
+      - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
+  - id: L853
+    title: Signed action under contingent duty
+    priority: P0
+    milestone: M6d-commitment
+    kind: model
+    statement: >
+      At 51,200 in D, detection of positive open W is at most 6%.
+    source:
+      - "M6d Q3 in eval/models/m6d-design.md. Extends the M6c equivalence example in L827 for issue 67."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Vary eligibility after the second judgment. The open option reallocates mass from no action."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      One fictional observer sequence at a time. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 8192 trials per series. Apply 0.028 per probability and 0.056 per difference. Require every component."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -31327,3 +31934,4 @@ changelog:
   - "2026-12-28 v0.2.52 reports M6b. Fifteen reproduced, eight refuted, L799 and L809 remain stated. The 827 prior records, including L774, are unchanged."
   - "2026-12-28 v0.2.53 preregisters M6c and L814 through L833 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
   - "2026-12-28 v0.2.53 reports M6c. Thirteen reproduced, five refuted, L819 and L825 remain stated. All 852 earlier claims including L774 are unchanged."
+  - "2026-12-28 v0.2.54 preregisters M6d and L834 through L853 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
