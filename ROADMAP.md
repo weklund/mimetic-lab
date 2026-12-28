@@ -52,7 +52,11 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 **[M6b, Who Speaks, Who Gets Named, and Why?](https://github.com/weklund/mimetic-lab/milestone/43)**
 
-[Preregistration](eval/models/m6b-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Measure the effect of selective silence, distinguish willingness to name from agreement on a target and test whether alternatives to hostility can generate the same ballots. Four exact checks and 21 finite predictions on synthetic data. L774 stays stated. No participant study.
+[Preregistration](eval/models/m6b-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Measure the effect of selective silence, distinguish willingness to name from agreement on a target and test whether alternatives to hostility can generate the same ballots. [Results](eval/models/m6b.md) cover 1,851,392 synthetic experiments. Fifteen checks reproduced, eight were refuted and two remain unresolved. [All decisions](eval/m6b/verdicts.csv). L774 stays stated. No participant study.
+
+Power varied by 51.17 percentage points at the same 3% skip rate and 4,800 independent observers. The group margins allowed zero to 35 switches per 100. Five interventions separated six stipulated response rules. Repeating a salient name matched the hostility rule in every condition.
+
+The next design decision is whether to study expressed choices alone or require evidence about motive. The latter needs an observation on which the competing rules differ. Set meaningful effects and missingness assumptions before selecting a sample. The lab still needs to choose between the audience question and P1. [Behavioral evidence](https://github.com/weklund/mimetic-lab/issues/67) remains open.
 
 **[M6a, Does an Audience Change Whom We Blame?](https://github.com/weklund/mimetic-lab/milestone/42)**
 
@@ -317,7 +321,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L813 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6a-audience | Does the audience experiment separate two disclosure effects? | Test L775 through L788 on artificial ballots. | Release the protocol, analysis, power grid and every decision. Keep L774 stated. | [Synthetic registration](eval/models/m6a-design.md) after [PR #101](https://github.com/weklund/mimetic-lab/pull/101). [Results and limitations](eval/models/m6a.md). |
-| M6b-identification | What can the M6a contrast distinguish? | Test L789 through L813 on artificial ballots. | Archive the loss, identity and recovery results with all decisions. | [Synthetic plan](eval/models/m6b-design.md) after [PR #102](https://github.com/weklund/mimetic-lab/pull/102). |
+| M6b-identification | What can the M6a contrast distinguish? | Test L789 through L813 on artificial ballots. | Archive the loss, identity and recovery results with all decisions. | [Synthetic plan](eval/models/m6b-design.md) after [PR #102](https://github.com/weklund/mimetic-lab/pull/102). [Results](eval/models/m6b.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -343,6 +347,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.43 reports M6b on missing answers, selection and competing explanations. M6 remains available.
 
 - 2026-12-28 v0.43 registers M6b synthetic checks. No human prediction changes.
 

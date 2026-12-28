@@ -189,6 +189,8 @@ The [M6a audience design](../eval/models/m6a.md) assigns confidential and peer-v
 
 The [three-person examples and disclosure test](../eval/models/i1.md) specify where the conclusions change. The L638 witness `blend_explicit` gives the mixing measure. The post-review results `nearest_blend` and `best_one_record` prove minimum total variation and the sharp equal-prior accuracy bound for one group. The [26 guards](SackTheorem/IdentificationAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`. The [Python check](../eval/i1/exact.py) independently enumerates fixed schedules through six voters. It stores the earliest vote in the least significant bit.
 
+The [M6b probe comparison](../eval/models/m6b.md) checks different response laws on one ternary ballot per observer. The I1 theorem concerns sequential binary voting. Its visibility result does not imply that changing the audience can distinguish hostility from repeating a salient name. M6b checks that pair by exact enumeration in Python.
+
 ## Building
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The toolchain is pinned in `lean-toolchain` (Lean and Mathlib `v4.35.0`).
