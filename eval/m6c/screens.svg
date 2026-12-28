@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" role="img" aria-labelledby="t d">
+<title id="t">Which synthetic rules pass both screens?</title>
+<desc id="d">At 12,800 observers the stricter test excludes learning in these trials. It accepts fewer than half of hostility and duty trials. The report lists the trial pass rates.</desc>
+<rect width="860" height="390" rx="12" fill="#f6f8fb"/>
+<g font-family="system-ui,sans-serif" fill="#122535">
+<text x="24" y="37" font-size="22" font-weight="bold">How often did each rule pass?</text>
+<text x="24" y="64" font-size="15">12,800 synthetic observers per trial · 16,384 trials per rule · full strength</text>
+<text x="165" y="108" font-size="17" font-weight="600">Simple screen</text>
+<text x="24" y="149" font-size="16">Focal label</text>
+<rect x="165" y="132" width="228" height="22" fill="#dfe6ed"/>
+<rect x="165" y="132" width="7.626" height="22" fill="#5267a4"/>
+<text x="469" y="149" font-size="16" text-anchor="end">3.34%</text>
+<text x="24" y="202" font-size="16">Learning</text>
+<rect x="165" y="185" width="228" height="22" fill="#dfe6ed"/>
+<rect x="165" y="185" width="125.912" height="22" fill="#5267a4"/>
+<text x="469" y="202" font-size="16" text-anchor="end">55.22%</text>
+<text x="24" y="255" font-size="16">Hostility</text>
+<rect x="165" y="238" width="228" height="22" fill="#dfe6ed"/>
+<rect x="165" y="238" width="227.082" height="22" fill="#5267a4"/>
+<text x="469" y="255" font-size="16" text-anchor="end">99.60%</text>
+<text x="24" y="308" font-size="16">Duty</text>
+<rect x="165" y="291" width="228" height="22" fill="#dfe6ed"/>
+<rect x="165" y="291" width="227.318" height="22" fill="#5267a4"/>
+<text x="469" y="308" font-size="16" text-anchor="end">99.70%</text>
+<text x="519" y="108" font-size="17" font-weight="600">Strict screen</text>
+<rect x="519" y="132" width="228" height="22" fill="#dfe6ed"/>
+<rect x="519" y="132" width="0.000" height="22" fill="#067266"/>
+<text x="823" y="149" font-size="16" text-anchor="end">0.00%</text>
+<rect x="519" y="185" width="228" height="22" fill="#dfe6ed"/>
+<rect x="519" y="185" width="0.000" height="22" fill="#067266"/>
+<text x="823" y="202" font-size="16" text-anchor="end">0.00%</text>
+<rect x="519" y="238" width="228" height="22" fill="#dfe6ed"/>
+<rect x="519" y="238" width="103.424" height="22" fill="#067266"/>
+<text x="823" y="255" font-size="16" text-anchor="end">45.36%</text>
+<rect x="519" y="291" width="228" height="22" fill="#dfe6ed"/>
+<rect x="519" y="291" width="105.984" height="22" fill="#067266"/>
+<text x="823" y="308" font-size="16" text-anchor="end">46.48%</text>
+<text x="24" y="361" font-size="14">Each bar spans 0–100%. Zero passes in this run does not imply zero probability.</text>
+</g></svg>

@@ -52,7 +52,11 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 **[M6c, From Naming to Hostility](https://github.com/weklund/mimetic-lab/milestone/44)**
 
-[Preregistration](eval/models/m6c-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Do synthetic observers keep naming the same target once the audience leaves? Will they pay to sanction that person? Does the effect persist after credible contrary evidence? Four exact checks and 16 finite predictions. L774 stays stated.
+[Preregistration](eval/models/m6c-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Do synthetic observers keep naming the same target once the audience leaves? Will they pay to sanction that person? Does the effect persist after credible contrary evidence? [Results](eval/models/m6c.md) cover 384 exact laws and 491,520 artificial experiments. Thirteen predictions reproduced, five were refuted and two remain unresolved. [All decisions](eval/m6c/verdicts.csv). L774 stays stated.
+
+The delayed private target effect was six points for a focal label, learning and hostility. Charging reduced the effect on target sanctions to 0.9 points for repetition and 3 for the other two. Strong contrary evidence left 0.6 points for learning and 2.4 for hostility. A nonhostile commitment rule matched hostility in every cell. Even with 12,800 synthetic observers, the stricter screen passed only 45.36% of hostility trials.
+
+Before any human design decision, specify whether a change in action alone would answer the research question. A claim about hostility still needs an independent way to vary commitment or measure motive, plus a defense of the assumptions that make the comparison informative. Keep [#67](https://github.com/weklund/mimetic-lab/issues/67) open. No participant work or selection of an M6 dataset.
 
 **[M6b, Who Speaks, Who Gets Named, and Why?](https://github.com/weklund/mimetic-lab/milestone/43)**
 
@@ -326,7 +330,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L833 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6a-audience | Does the audience experiment separate two disclosure effects? | Test L775 through L788 on artificial ballots. | Release the protocol, analysis, power grid and every decision. Keep L774 stated. | [Synthetic registration](eval/models/m6a-design.md) after [PR #101](https://github.com/weklund/mimetic-lab/pull/101). [Results and limitations](eval/models/m6a.md). |
 | M6b-identification | What can the M6a contrast distinguish? | Test L789 through L813 on artificial ballots. | Archive the loss, identity and recovery results with all decisions. | [Synthetic plan](eval/models/m6b-design.md) after [PR #102](https://github.com/weklund/mimetic-lab/pull/102). [Results](eval/models/m6b.md). |
-| M6c-hostility | What does following one observer from a public judgment to private action reveal? | Test L814 through L833 on synthetic records. | Archive the joint laws, finite comparisons and all decisions. | [Synthetic plan](eval/models/m6c-design.md) after [PR #103](https://github.com/weklund/mimetic-lab/pull/103). |
+| M6c-hostility | What does following one observer from a public judgment to private action reveal? | Test L814 through L833 on synthetic records. | Archive the joint laws, finite comparisons and all decisions. | [Synthetic plan](eval/models/m6c-design.md) after [PR #103](https://github.com/weklund/mimetic-lab/pull/103). [Results](eval/models/m6c.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -352,6 +356,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.44 reports M6c on later judgments, costly action and resistance to contrary evidence. The empirical test remains available.
 
 - 2026-12-28 v0.44 registers M6c, three questions on persistence, costly action and disconfirming evidence. No human prediction changes.
 

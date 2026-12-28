@@ -30543,6 +30543,7 @@ claims:
       The neutral follow-up formula holds for all rules, audiences and delays. In delayed withdrawn E the linked persistence difference is strictly positive despite a zero marginal difference.
     source:
       - "M6c Q1 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "First judgment always visible. Follow-up visibility, delay and refresh follow the plan."
@@ -30562,7 +30563,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6c plan."
-    status: stated
+      - "The marginal formula holds in all neutral cells. At full strength delayed withdrawn E has a 1.4 point linked increase and zero marginal increase."
+    status: reproduced
 
   - id: L815
     title: False positives after withdrawal
@@ -30573,6 +30575,7 @@ claims:
       At 4,800 the persistence call rate is at most 5% under both the null rule N and evaluation rule E.
     source:
       - "M6c Q1 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "First judgment always visible. Follow-up visibility, delay and refresh follow the plan."
@@ -30592,7 +30595,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "N N4800 +10 persistence measured 434/16384, target <= 5%. E N4800 +10 persistence measured 395/16384, target <= 5%."
+    status: reproduced
 
   - id: L816
     title: Persistence with 1600 observers
@@ -30603,6 +30607,7 @@ claims:
       At 1,600 the persistence call rate is at least 80% in each of F, L and M.
     source:
       - "M6c Q1 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "First judgment always visible. Follow-up visibility, delay and refresh follow the plan."
@@ -30622,7 +30627,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "F N1600 +10 persistence measured 6879/16384, target >= 80%. L N1600 +10 persistence measured 6938/16384, target >= 80%. M N1600 +10 persistence measured 6971/16384, target >= 80%."
+    status: refuted
 
   - id: L817
     title: Persistence with 4800 observers
@@ -30633,6 +30639,7 @@ claims:
       At 4,800 the persistence call rate is at least 80% in each of F, L and M.
     source:
       - "M6c Q1 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "First judgment always visible. Follow-up visibility, delay and refresh follow the plan."
@@ -30652,7 +30659,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "F N4800 +10 persistence measured 14090/16384, target >= 80%. L N4800 +10 persistence measured 14143/16384, target >= 80%. M N4800 +10 persistence measured 14050/16384, target >= 80%."
+    status: reproduced
 
   - id: L818
     title: Persistence under weaker uptake
@@ -30663,6 +30671,7 @@ claims:
       At half strength and 4,800 the persistence call rate in M is at least 50%.
     source:
       - "M6c Q1 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "First judgment always visible. Follow-up visibility, delay and refresh follow the plan."
@@ -30682,7 +30691,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "M N4800 +5 persistence measured 5476/16384, target >= 50%."
+    status: refuted
 
   - id: L819
     title: Linked persistence after evaluation ends
@@ -30693,6 +30703,7 @@ claims:
       At 12,800 in E the linked persistence call rate exceeds the marginal call rate by at least 20 points.
     source:
       - "M6c Q1 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
       - "First judgment always visible. Follow-up visibility, delay and refresh follow the plan."
@@ -30712,6 +30723,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "E N12800 +10 linked minus E N12800 +10 persistence measured 3586/16384, target >= 20%."
     status: stated
 
   - id: L820
@@ -30723,6 +30735,7 @@ claims:
       With delayed private neutral judgments F, L and M agree on every free history. Charging separates F from L and M, which still agree. Paid F raises target sanctions with zero change in total sanctions.
     source:
       - "M6c Q2 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Private sanction available only against the second named coordinator. One artificial token at positive price."
@@ -30742,7 +30755,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6c plan."
-    status: stated
+      - "Free neutral histories agree for delayed private F, L and M. Full-strength paid F shifts 0.9 points toward T with total sanctions unchanged. L and M agree."
+    status: reproduced
 
   - id: L821
     title: Costly action with 1600 observers
@@ -30753,6 +30767,7 @@ claims:
       At 1,600 the action call rate in M is at least 80%.
     source:
       - "M6c Q2 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Private sanction available only against the second named coordinator. One artificial token at positive price."
@@ -30772,7 +30787,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "M N1600 +10 action measured 6561/16384, target >= 80%."
+    status: refuted
 
   - id: L822
     title: Costly action with 4800 observers
@@ -30783,6 +30799,7 @@ claims:
       At 4,800 the action call rate in each of L and M is at least 80%.
     source:
       - "M6c Q2 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Private sanction available only against the second named coordinator. One artificial token at positive price."
@@ -30802,7 +30819,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "L N4800 +10 action measured 13743/16384, target >= 80%. M N4800 +10 action measured 13734/16384, target >= 80%."
+    status: reproduced
 
   - id: L823
     title: Action gap between hostility and repetition
@@ -30813,6 +30831,7 @@ claims:
       At 4,800 the action call rate in M exceeds F by at least 50 points.
     source:
       - "M6c Q2 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Private sanction available only against the second named coordinator. One artificial token at positive price."
@@ -30832,7 +30851,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "M N4800 +10 action minus F N4800 +10 action measured 11210/16384, target >= 50%."
+    status: reproduced
 
   - id: L824
     title: Redistribution of sanctions
@@ -30843,6 +30863,7 @@ claims:
       At 12,800 in F the action call rate is at least 30% while detection of more sanctions overall is at most 5%.
     source:
       - "M6c Q2 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Private sanction available only against the second named coordinator. One artificial token at positive price."
@@ -30862,7 +30883,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "F N12800 +10 action measured 5606/16384, target >= 30%. F N12800 +10 any_action measured 418/16384, target <= 5%."
+    status: reproduced
 
   - id: L825
     title: Linked action versus marginal action
@@ -30873,6 +30895,7 @@ claims:
       At 4,800 in M the linked triple call rate exceeds the marginal action call rate by at least ten points.
     source:
       - "M6c Q2 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Private sanction available only against the second named coordinator. One artificial token at positive price."
@@ -30892,6 +30915,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
+      - "M N4800 +10 triple minus M N4800 +10 action measured 1619/16384, target >= 10%."
     status: stated
 
   - id: L826
@@ -30903,6 +30927,7 @@ claims:
       At full strength, 3% independent loss permits zero paid target effect but excludes zero follow-up effect in delayed private neutral M. At 1% loss the paid target interval excludes zero.
     source:
       - "M6c Q2 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
       - "Private sanction available only against the second named coordinator. One artificial token at positive price."
@@ -30922,7 +30947,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6c plan."
-    status: stated
+      - "At 3% loss the paid target effect admits -0.09 to 5.91 points while the judgment effect remains at least 2.82 points. At 1% loss the action lower bound is 1.97."
+    status: reproduced
 
   - id: L827
     title: Resistance and a nonhostile counterexample
@@ -30933,6 +30959,7 @@ claims:
       Under delayed private paid conditions a strong record leaves positive target action effects in F, L and M. Only M of these three has positive R. M and D agree on all histories across the entire exact grid.
     source:
       - "M6c Q3 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Compare a strong challenge to a neutral record. The resistance benchmark is half the neutral effect."
@@ -30952,7 +30979,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Exact check. Require every stated comparison in the M6c plan."
-    status: stated
+      - "The full-strength corrected target effects are 0.18, 0.6 and 2.4 points in F, L and M. Only M of these clears half. M and D agree on all 27 histories in 64 matched cells."
+    status: reproduced
 
   - id: L828
     title: Simple screen under hostility
@@ -30963,6 +30991,7 @@ claims:
       At 4,800 the simple screen passes at least 80% of M trials.
     source:
       - "M6c Q3 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Compare a strong challenge to a neutral record. The resistance benchmark is half the neutral effect."
@@ -30982,7 +31011,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "M N4800 +10 simple measured 11952/16384, target >= 80%."
+    status: refuted
 
   - id: L829
     title: Simple screen under learning
@@ -30993,6 +31023,7 @@ claims:
       At 12,800 the simple screen passes at least 20% of L trials.
     source:
       - "M6c Q3 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Compare a strong challenge to a neutral record. The resistance benchmark is half the neutral effect."
@@ -31012,7 +31043,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "L N12800 +10 simple measured 9048/16384, target >= 20%."
+    status: reproduced
 
   - id: L830
     title: Strict screen across four rivals
@@ -31023,6 +31055,7 @@ claims:
       At 12,800 the strict screen passes at most 5% of trials in each of N, E, F and L.
     source:
       - "M6c Q3 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Compare a strong challenge to a neutral record. The resistance benchmark is half the neutral effect."
@@ -31042,7 +31075,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "N N12800 +10 strict measured 0/16384, target <= 5%. E N12800 +10 strict measured 0/16384, target <= 5%. F N12800 +10 strict measured 0/16384, target <= 5%. L N12800 +10 strict measured 0/16384, target <= 5%."
+    status: reproduced
 
   - id: L831
     title: Sensitivity of the strict screen
@@ -31053,6 +31087,7 @@ claims:
       At 12,800 the strict screen passes at least 80% of M trials.
     source:
       - "M6c Q3 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Compare a strong challenge to a neutral record. The resistance benchmark is half the neutral effect."
@@ -31072,7 +31107,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "M N12800 +10 strict measured 7432/16384, target >= 80%."
+    status: refuted
 
   - id: L832
     title: Strict screen under a duty to enforce
@@ -31083,6 +31119,7 @@ claims:
       At 12,800 the strict screen passes at least 40% of D trials.
     source:
       - "M6c Q3 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Compare a strong challenge to a neutral record. The resistance benchmark is half the neutral effect."
@@ -31102,7 +31139,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "D N12800 +10 strict measured 7616/16384, target >= 40%."
+    status: reproduced
 
   - id: L833
     title: Screen sensitivity to the size of uptake
@@ -31113,6 +31151,7 @@ claims:
       At 4,800 the simple screen pass rate in M falls by at least 40 points at half strength.
     source:
       - "M6c Q3 in eval/models/m6c-design.md. Extends the M6b equivalence example in L791 for issue 67."
+      - "Results in eval/models/m6c.md and eval/m6c/verdicts.csv. Replay with python -m eval.m6c --check."
     assumptions:
       - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
       - "Compare a strong challenge to a neutral record. The resistance benchmark is half the neutral effect."
@@ -31132,7 +31171,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 16384 trials per series. Apply 0.022 per probability and 0.044 per difference. Require every component."
-    status: stated
+      - "M N4800 +10 simple minus M N4800 +5 simple measured 10206/16384, target >= 40%."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -31286,3 +31326,4 @@ changelog:
   - "2026-12-28 v0.2.52 preregisters M6b and L789 through L813 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
   - "2026-12-28 v0.2.52 reports M6b. Fifteen reproduced, eight refuted, L799 and L809 remain stated. The 827 prior records, including L774, are unchanged."
   - "2026-12-28 v0.2.53 preregisters M6c and L814 through L833 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
+  - "2026-12-28 v0.2.53 reports M6c. Thirteen reproduced, five refuted, L819 and L825 remain stated. All 852 earlier claims including L774 are unchanged."
