@@ -1,0 +1,4 @@
+n,frames,distinct3,unique3,alliance_zero,unique4,identical_flags,alias_errors,alias_distinct,deletions,deletion_errors,mixtures,mixture_errors
+2,256,48,0,0,0,64,0,12,0,0,0,0
+3,4096,2400,48,6,0,512,0,300,144,0,12,0
+4,65536,52416,384,24,24,4096,0,3276,0,0,0,0
