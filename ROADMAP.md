@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.48, 2026-12-28. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.49, 2026-12-28. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -28,7 +28,7 @@ The issues describe the scientific questions and the evidence each needs. R1 add
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
-3. [Behavioral evidence #67](https://github.com/weklund/mimetic-lab/issues/67). Does seeing an accusation change private judgment, public alignment or both? M6a through M6f rehearse a candidate for M6 without collecting responses. M6g compares readiness with victim selection using documentation alone.
+3. [Behavioral evidence #67](https://github.com/weklund/mimetic-lab/issues/67). Does seeing an accusation change private judgment, public alignment or both? M6a through M6f rehearse a candidate for M6 without collecting responses. M6g compares readiness with victim selection using documentation alone. M6h asks how much incomplete eligibility records can tell us.
 4. [Identification #68](https://github.com/weklund/mimetic-lab/issues/68). Under what assumptions can an observer infer imitation from a history of public choices?
 
 ### The Village research track
@@ -49,6 +49,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 | [V4 · Cross-population replication](https://github.com/weklund/mimetic-lab/issues/74) | Do comparable predictions survive across mathematical agents, generative agents and people? |
 
 ## Milestones
+
+**[M6h, The Missing Comparison Group](https://github.com/weklund/mimetic-lab/milestone/49)**
+
+[Preregistration](eval/models/m6h-design.md) following [#108](https://github.com/weklund/mimetic-lab/pull/108). How far can missing alternatives move the excess of a marker among those selected? What remains knowable without an upper bound on group size? How much does one recovered flag help at a known size? Extend L906 to weighted events, with Lean proofs and exact artificial cases. Preserve both M6g quarantines and the single M6 test.
 
 **[M6g, Who Else Could Have Been Chosen?](https://github.com/weklund/mimetic-lab/milestone/48)**
 
@@ -367,10 +371,11 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6e-first-answer | Can controls constrain competing explanations? | Test L854 through L877 on synthetic observations. | Publish independent forecasts, withheld outcomes, audit and decisions. | [Synthetic plan](eval/models/m6e-design.md) after [PR #105](https://github.com/weklund/mimetic-lab/pull/105). [Results](eval/models/m6e.md). |
 | M6f-after-close | What does delayed assignment distinguish? | Test L878 through L901 and prove L892. | Publish all decisions, the missing-response theorem, audit and feasibility comparison. | [Synthetic plan](eval/models/m6f-design.md) after [PR #106](https://github.com/weklund/mimetic-lab/pull/106). [Results](eval/models/m6f.md). |
 | M6g-eligible-alternatives | Which opportunity sets separate rival choices? | Check L902 through L908 and audit source documentation. | Record eligibility and compare with L774 without outcomes. | [Plan](eval/models/m6g-design.md) after [PR #107](https://github.com/weklund/mimetic-lab/pull/107). [Results](eval/models/m6g.md). |
+| M6h-missing-comparison | When can incomplete rosters determine the direction of selection? | Prove L909 through L913 and replay L914 through L918. | Publish all bounds, examples and limitations. | [Plan](eval/models/m6h-design.md) after [PR #108](https://github.com/weklund/mimetic-lab/pull/108). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
-M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. C3n separates the target of agreement from its frequency. C3o changes the recent record while holding future inputs fixed. C3p tests timing and attribution order. I1 begins identification from public records. I2 tests recovery with finite samples. I3 varies display control. I4 tests rival reasons to respond. I5 varies the quality and coverage of private evidence. I6 separates common and independent errors. I7 tests imperfect independent verification. M6a rehearses the audience design with synthetic ballots. M6b tests the limits of its interpretation. M6c links later judgments to private action. M6d varies commitment and action eligibility. M6e separates control tasks from withheld outcomes. M6f tests delayed task assignment and compares feasibility. M6g audits competing predictions and eligible alternatives before choosing a study. The remaining comparisons and empirical questions stay open. M7 comes last.
+M4b extends M4a’s fixed-point and cascade results to complete deterministic E0. M1 and M3 can continue in parallel. E2 isolates the H3 experiment. The wider M4 model still waits for human review of O8 and O11. O13 is a candidate explanation pending review. M5 follows M4b and uses its deterministic rules. M5b starts with the schedule assumption. The wider audit continues alongside M4. R1 follows E3h. C1 follows R1. C2 follows C1. C3 tests recovery. C3b isolates contagion without rivalry. C3c varies response shape and tests model fit. C3d adds memory and revision. C3e separates visibility from accumulated weight. C3f compares transmission speed and overlap. C3g separates first and later displays. C3h varies their spacing. C3i changes cross-group contact at fixed display ages. C3j changes the dependence between group directions. C3k follows the first agreement through a break and possible return. C3l assigns the departure and tests redirection. C3m measures how long its effects last. C3n separates the target of agreement from its frequency. C3o changes the recent record while holding future inputs fixed. C3p tests timing and attribution order. I1 begins identification from public records. I2 tests recovery with finite samples. I3 varies display control. I4 tests rival reasons to respond. I5 varies the quality and coverage of private evidence. I6 separates common and independent errors. I7 tests imperfect independent verification. M6a rehearses the audience design with synthetic ballots. M6b tests the limits of its interpretation. M6c links later judgments to private action. M6d varies commitment and action eligibility. M6e separates control tasks from withheld outcomes. M6f tests delayed task assignment and compares feasibility. M6g audits competing predictions and eligible alternatives before choosing a study. M6h bounds marker excess with incomplete eligibility records. The remaining comparisons and empirical questions stay open. M7 comes last.
 
 ## Process
 
@@ -392,6 +397,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.49 registers M6h before formal proof or exact checks.
 
 - 2026-12-28 v0.48 reports M6g. Neither route clears its screen. Keep M6 available.
 

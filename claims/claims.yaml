@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.57 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.58 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -436,6 +436,14 @@ milestones:
     done_when: >
       Publish all seven static checks, primary-source limits, an outcome-blind
       eligibility audit and the comparison with L774. Preserve the M6 test.
+  M6h-missing-comparison:
+    target: L909
+    needs: [L909, L910, L911, L912, L913, L914, L915, L916, L917, L918]
+    next: [L906, G5, L774]
+    done_when: >
+      Prove sharp weighted bounds, width, direction, limiting behavior and the
+      fixed-size reveal law in Lean. Replay the exact grids and examples and
+      publish all decisions without opening candidate outcomes.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -33636,6 +33644,306 @@ claims:
       - "All 12 equal-support triples gave the registered mixtures."
     status: reproduced
 
+  - id: L909
+    title: Sharp bounds with incomplete comparison groups
+    priority: P0
+    milestone: M6h-missing-comparison
+    kind: theorem
+    statement: >
+      For any finite collection of events under the registered capped completion model, every weighted excess lies between L and U and both endpoints are attained, including when the hidden group size varies within its bounds.
+    source:
+      - "M6h L909 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Each hidden count ranges from a through M. Every allocation is jointly feasible. Fixed nonnegative real weights."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      A feasible excess outside the bounds or failure to realize an endpoint.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
+    status: stated
+
+  - id: L910
+    title: Width and point identification
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: theorem
+    statement: >
+      The width U minus L is the sum of w times M/(r+M). It vanishes exactly when every event with positive weight has M equal to zero.
+    source:
+      - "M6h L910 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Same capped completion model as L909 with fixed nonnegative weights."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      A discrepancy in width, or a positive-weight event with hidden capacity in a point-identified design.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
+    status: stated
+
+  - id: L911
+    title: Identification of direction
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: theorem
+    statement: >
+      All feasible excesses are strictly positive exactly when L is positive, and all are strictly negative exactly when U is negative. Both strict signs occur exactly when L < 0 < U.
+    source:
+      - "M6h L911 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Same capped completion model as L909. Strict inequalities exclude a zero endpoint."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      Failure of any of the three equivalences under the registered capped model.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
+    status: stated
+
+  - id: L912
+    title: Arbitrarily large comparison groups
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: theorem
+    statement: >
+      Without finite upper caps the infimum is Y minus T and the supremum is Y. The first is attained exactly when every positive-weight event has k = r, the second exactly when each has k = 0.
+    source:
+      - "M6h L912 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Any finite hidden size at least a is allowed in each event, with any marked count. Fixed nonnegative real weights."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      A violation of either limiting bound, failure of arbitrary approximation or a counterexample to an attainment equivalence.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
+    status: stated
+
+  - id: L913
+    title: Value of resolving one missing marker
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: theorem
+    statement: >
+      At fixed eligible total n, revealing one previously missing binary marker b raises the event's weighted lower endpoint by w(1-b)/n and lowers its weighted upper endpoint by wb/n. The width drops by w/n.
+    source:
+      - "M6h L913 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Fixed eligible size. One unknown becomes known without changing the selected person or weight."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      A valid reveal whose endpoint movements or width change disagree.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom audit. Incomplete verification stays stated."
+    status: stated
+
+  - id: L914
+    title: Exact small frames
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: model
+    statement: >
+      For all registered ordered pairs of small events and weights, enumeration matches the capped bounds, width, point identification and all three sign tests. Every registered fixed-size one-marker reveal matches both endpoint changes.
+    source:
+      - "M6h L914 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Use the exact pair grid, weight choices and one-record reveals in the registration."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      Any mismatch on the exhaustive pair or reveal grid.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L915
+    title: Recovery of L906 and a gap at zero
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: model
+    statement: >
+      The L906 completions reproduce the original four excesses. The unequal-size example admits both signs with bounds -2/15 and 7/30 but has no exact zero completion.
+    source:
+      - "M6h L915 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Equal event weights. Free binary completions of the two registered fixture pairs."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      A different completion or boundary, or any exact zero in the unequal-size example.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L916
+    title: Weights change the comparison
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: model
+    statement: >
+      In the complete unequal-roster fixture, equal event weights give 1/20, roster-size weights give -1/7 and the unweighted selected share minus the pooled eligible share gives 1/14.
+    source:
+      - "M6h L916 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Complete flags and the three specified weighting rules on the two fixed rosters."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      Any discrepancy in the three registered comparisons.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L917
+    title: A restriction across events
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: model
+    statement: >
+      When exactly one of the two hidden alternatives in L906 must be marked, every admissible excess is zero, strictly inside both unrestricted extrema.
+    source:
+      - "M6h L917 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Equal weights and the registered joint quota on the two missing flags."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      A nonzero admissible value or attainment of an unrestricted endpoint under the restriction.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L918
+    title: Finite approximation to the uncapped limits
+    priority: P1
+    milestone: M6h-missing-comparison
+    kind: model
+    statement: >
+      For every registered common multiplier t, the constructed lower and upper witnesses lie within T/(1+t) of the uncapped limits on the small-event grid. In the mixed observed fixture both endpoints remain strictly out of reach.
+    source:
+      - "M6h L918 in eval/models/m6h-design.md, extending the static selection comparison in L906."
+    assumptions:
+      - "One selected person with a known binary flag in each observed event. Include that person in the eligible denominator. No dynamics or sampling."
+      - "Use the registered multipliers and event grid, ignoring M and taking d = a + tr."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates a descriptive comparison with eligible alternatives."
+      - assumption: comparison-group
+        origin: modeling-convenience
+        role: setup
+        note: "The registration fixes the flags, eligible counts, permitted completions and weighting rule."
+    counterexample: >
+      A witness exceeds the error bound or attains a limit in the mixed fixture.
+    formalization_delta: >
+      Static binary markers and artificial events. No inference about guilt, historical events, human behavior or motives.
+    stands_in_for: G5
+    review_flags:
+      - "Require exact agreement on every registered check. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -33797,3 +34105,4 @@ changelog:
   - "2026-12-28 v0.2.56 reports M6f. L892 proved in Lean, 15 reproduced, six refuted and L880 and L896 remain stated. Both designs miss their feasibility requirements. All 916 earlier claims are unchanged."
   - "2026-12-28 v0.2.57 registers M6g after PR 107. L902 through L908 are static design checks. Q2 and Q3 are blinded reviews. No earlier claim changed."
   - "2026-12-28 v0.2.57 reports M6g. All seven exact design checks reproduced. G5, O13 and O14 gain source notes only. Neither study advances. Earlier statements and statuses including L774 are unchanged."
+  - "2026-12-28 v0.2.58 preregisters M6h L909 through L918 following PR 108 before proof or enumeration. Earlier claims unchanged."
