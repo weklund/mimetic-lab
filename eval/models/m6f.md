@@ -116,6 +116,47 @@ The timing example first permits zero at **2/117 ≈ 1.71%**. For the linear aud
 
 [Exact thresholds and adjacent corners](../m6f/thresholds.csv) · [All stress bounds](../m6f/budgets.csv) · [Axiom checks](../../lean/SackTheorem/MissingResponseAxiomAudit.lean)
 
+## Supplementary analyses after review
+
+These three analyses interpret the [registered results](../m6f/verdicts.csv). They use the archived laws and counts. No additional trials, revised thresholds or new claim verdicts enter the comparison.
+
+### 1. Can more observations distinguish commitment from rehearsal?
+
+The [48 response distributions](../m6f/cells.csv) and [three probe probabilities](../m6f/matches.csv) coincide under commitment (I) and rehearsal (H). The design samples independent groups. Multiplying the same probabilities gives the same likelihood for every possible record, for any group sizes. This holds even for a classifier using every response category and the probes together.
+
+Suppose the rules are equally likely and a classifier must choose one. Let q be its probability of choosing commitment. Because the records have the same distribution under either rule, q is the same under both. The probability of being correct is **½q + ½(1 − q) = ½**. With unequal prior odds, observing these responses leaves those odds unchanged.
+
+This explains why L885 can hold while L890 fails. More observations can help eliminate a third candidate. Separating the final pair requires an observation for which the two rules predict different probabilities. The tie follows from how these rules were specified. Whether people use either process remains open.
+
+### 2. How close was the audience design to qualifying?
+
+Only the combined-stress component of [L901](../m6f/verdicts.csv) failed. Hold the other components and the 4,096-trial denominator fixed. With the registered four-point allowance, an 80% target is refuted below 76%, inconclusive from 76% up to 84%, and reproduced at or above 84%. The table uses the first whole count at each boundary.
+
+<!-- margin -->
+| Combined stress at 25,600 | Positive trials | Change from observed | Rate |
+| --- | ---: | ---: | ---: |
+| Observed | 3,083 | 0 | 75.27% |
+| First inconclusive count | 3,113 | +30 | 76.00% |
+| First count meeting the requirement | 3,441 | +358 | 84.01% |
+<!-- /margin -->
+
+Even the favorable end of the allowance was 79.27%, about 0.73 percentage points below the target. **Thirty more positive trials would have made the decision inconclusive. Qualifying would have required 358 more.** These are hypothetical changes to outcomes among the same 4,096 trials. They give no estimate of how many additional observers to recruit.
+
+### 3. What can a larger study resolve under combined stress?
+
+Both designs face failed displays, shared sources and unequal missing rates. The [population range](../m6f/budgets.csv) holds the retained response rates fixed and permits every completion of the missing answers. It uses separate limits for each arm because loss differs between shown and hidden records. The last two columns count positive decisions out of 4,096 at each budget.
+
+<!-- stress -->
+| Design and units | Population range | Positive at 25,600 | Positive at 102,400 |
+| --- | ---: | ---: | ---: |
+| Timing, squared probability | [-0.00192482, 0.00703478] | 1 (0.02%) | 0 (0.00%) |
+| Audience, percentage points | [3.275, 11.275] | 3,083 (75.27%) | 4,093 (99.93%) |
+<!-- /stress -->
+
+**Timing.** The range spans zero even with the retained rates known exactly. Larger groups can estimate those rates more precisely, yet the missing answers still permit either sign. Recovering the sign would require better follow-up, defensible restrictions on missing answers or a different design.
+
+**Audience.** Even the least favorable completion leaves a positive effect of 3.275 percentage points. Quadrupling the budget roughly halved the [mean sampling half-width](../m6f/estimates.csv) from 2.44 to 1.22 points. Detection reached 99.93% under the assumed response law. That larger study exceeds the registered ceiling and leaves L901 refuted. The contrast between designs concerns the sign each can establish on its own scale.
+
 ## Platform replay
 
 The report and claim map use the [first macOS ARM64 run](https://github.com/weklund/mimetic-lab/commit/8710460e6598e4f5727dfb1779cbe5294754b9ff). Ubuntu passed the exact checks and flagged a byte mismatch in the sampled rates. We replayed the frozen implementation in a Linux x86-64 container with the pinned NumPy 2.5.5. The first divergent binomial call in each affected stream produced different counts with matching input sizes, probabilities and PCG64 states. This locates the divergence before scoring. It does not identify which underlying platform operation caused it.

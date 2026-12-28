@@ -2,7 +2,9 @@
 
 import argparse
 import csv
+from fractions import Fraction as Q
 import json
+from math import ceil
 from pathlib import Path
 import re
 
@@ -94,6 +96,39 @@ def line(label, *counts):
     return "| "+label+" | "+" | ".join(pct(n) for n in counts)+" |"
 
 
+def audience_margin(series):
+    """Vary one count at fixed denominator. Locate both changes in the registered decision."""
+    observed = series[3, "joint", 25600]["events"]["audience"]
+    lines = ["| Combined stress at 25,600 | Positive trials | Change from observed | Rate |",
+             "| --- | ---: | ---: | ---: |"]
+    for label, count in (("Observed", observed),
+                         ("First inconclusive count", ceil(TRIALS*Q(76, 100))),
+                         ("First count meeting the requirement", ceil(TRIALS*Q(84, 100)))):
+        change = f"{count-observed:+,}" if count != observed else "0"
+        lines.append(f"| {label} | {count:,} | {change} | {pct(count)} |")
+    return lines
+
+
+def joint_stress(series):
+    with (ROOT/"budgets.csv").open() as f:
+        bounds = {r["design"]: (Q(r["minimum"]), Q(r["maximum"]))
+                  for r in csv.DictReader(f) if r["row"] == "joint"}
+    lines = ["| Design and units | Population range | Positive at 25,600 | Positive at 102,400 |",
+             "| --- | ---: | ---: | ---: |"]
+    for stage, name, event in ((2, "timing", "L_positive"), (3, "audience", "audience")):
+        low, high = bounds[name]
+        if name == "timing":
+            label = "Timing, squared probability"
+            interval = f"[{float(low):.8f}, {float(high):.8f}]"
+        else:
+            label = "Audience, percentage points"
+            interval = f"[{float(low*100):.3f}, {float(high*100):.3f}]"
+        counts = [series[stage, "joint", total]["events"][event] for total in (25600, 102400)]
+        values = " | ".join(f"{n:,} ({pct(n)})" for n in counts)
+        lines.append(f"| {label} | {interval} | {values} |")
+    return lines
+
+
 def tables(status, series):
     first = ["| Rule | Early | Late | Early minus late | Late gate failed | J minus read | T minus read |",
              "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
@@ -116,7 +151,7 @@ def tables(status, series):
         ids = [k for k in status if status[k] == value]
         decisions.append(f"| {value} | {len(ids)} | {', '.join(ids)} |")
     return dict(first=first, second=second, budgets=budgets, decisions=decisions,
-                platforms=platform_table())
+                platforms=platform_table(), margin=audience_margin(series), stress=joint_stress(series))
 
 
 def figure(series):

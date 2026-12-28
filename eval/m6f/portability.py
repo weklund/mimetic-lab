@@ -5,12 +5,18 @@ import platform
 
 ROOT = Path(__file__).resolve().parent
 LINUX = ROOT/"linux-x86_64"
+ORIGINAL_HOST = "Darwin arm64"
+LINUX_HOSTS = {"Linux x86_64", "Linux AMD64"}
 SEPARATE = {"counts.jsonl", "rates.csv", "estimates.csv", "verdicts.csv"}
+
+
+def host():
+    return f"{platform.system()} {platform.machine()}"
 
 
 def reference(name, linux=None):
     if linux is None:
-        linux = platform.system() == "Linux" and platform.machine() in ("x86_64", "AMD64")
+        linux = host() in LINUX_HOSTS
     return (LINUX if linux and name in SEPARATE else ROOT)/name
 
 

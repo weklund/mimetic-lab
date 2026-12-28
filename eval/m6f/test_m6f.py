@@ -1,11 +1,16 @@
-"""Unregistered fixtures only. No M6f sample seeds are used here."""
+"""Fixtures and regression checks. No registered M6f draws are generated here."""
 
+from contextlib import redirect_stderr, redirect_stdout
 from fractions import Fraction as Q
+from io import StringIO
 from itertools import product
+from pathlib import Path
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 
+from . import __main__ as cli
 from . import exact, inference, laws, portability, sample, study
 
 
@@ -122,6 +127,12 @@ class Estimation(unittest.TestCase):
             self.assertTrue((counts.sum(2) == 400).all())
             self.assertEqual(bool(counts[:,:,3].sum()), label == "joint")
 
+    def test_audience_joint_stress_boundaries(self):
+        for count, status in ((3083, "refuted"), (3112, "refuted"), (3113, "stated"),
+                              (3440, "stated"), (3441, "reproduced")):
+            with self.subTest(count=count):
+                self.assertEqual(study.decision(count, ">=", 80), status)
+
     def test_decisions(self):
         self.assertEqual(study.decision(2048, ">=", 46), "reproduced")
         self.assertEqual(study.decision(2048, "<=", 46), "stated")
@@ -166,3 +177,63 @@ class PlatformReplay(unittest.TestCase):
                 portability.changes([x], [dict(y, **{field: "changed"})])
         with self.assertRaises(ValueError):
             portability.changes([x], [])
+
+
+class ReplayCommand(unittest.TestCase):
+    def setUp(self):
+        self.files = dict.fromkeys(("cells.csv", "contrasts.csv", "matches.csv", "thresholds.csv",
+                                   "budgets.csv", "counts.jsonl", "rates.csv", "estimates.csv",
+                                   "verdicts.csv"), b"fixture")
+        self.out = self.enterContext(redirect_stdout(StringIO()))
+        self.err = self.enterContext(redirect_stderr(StringIO()))
+        self.run_study = self.enterContext(patch.object(cli, "run", return_value=self.files))
+        self.write = self.enterContext(patch.object(Path, "write_bytes", autospec=True))
+        self.read = self.enterContext(patch.object(Path, "read_bytes", autospec=True,
+                                                   return_value=b"fixture"))
+
+    def command(self, system, machine, flag):
+        with (patch("platform.system", return_value=system),
+              patch("platform.machine", return_value=machine),
+              patch("sys.argv", ["m6f", flag])):
+            cli.main()
+
+    def test_linux_actions_match_output(self):
+        self.command("Linux", "x86_64", "--write")
+        alternate = portability.SEPARATE
+        shared = self.files.keys() - alternate
+        self.assertCountEqual([c.args[0] for c in self.write.call_args_list],
+                              [portability.LINUX/name for name in alternate])
+        self.assertCountEqual([c.args[0] for c in self.read.call_args_list],
+                              [portability.ROOT/name for name in shared])
+        self.assertCountEqual(self.out.getvalue().splitlines(),
+                              [name+" verified" for name in shared]+[name+" written" for name in alternate])
+
+    def test_original_regeneration(self):
+        self.command("Darwin", "arm64", "--write")
+        self.read.assert_not_called()
+        self.assertCountEqual([c.args[0] for c in self.write.call_args_list],
+                              [portability.ROOT/name for name in self.files])
+
+    def test_untested_write_stops_before_sampling(self):
+        for system, arch in (("Linux", "aarch64"), ("Darwin", "x86_64"), ("Windows", "AMD64")):
+            with self.subTest(system=system), self.assertRaises(SystemExit) as error:
+                self.command(system, arch, "--write")
+            self.assertEqual(error.exception.code, 2)
+            self.assertIn(f"{system} {arch}", self.err.getvalue())
+        self.run_study.assert_not_called()
+        self.write.assert_not_called()
+
+    def test_untested_check_is_read_only_and_names_fallback(self):
+        self.command("Linux", "aarch64", "--check")
+        self.assertIn("Linux aarch64", self.err.getvalue())
+        self.assertIn("macOS ARM64", self.err.getvalue())
+        self.assertCountEqual([c.args[0] for c in self.read.call_args_list],
+                              [portability.ROOT/name for name in self.files])
+        self.write.assert_not_called()
+
+    def test_linux_shared_mismatch_identifies_host_and_file(self):
+        self.read.return_value = b"stale"
+        with self.assertRaisesRegex(ValueError, r"Linux x86_64.*cells\.csv"):
+            self.command("Linux", "x86_64", "--write")
+        self.write.assert_not_called()
+        self.assertEqual(self.out.getvalue(), "")

@@ -24,7 +24,7 @@ The independent reconstruction and report were added afterward. For deliberate r
 
 ## Platform-specific replay
 
-The original counts in this directory are unchanged. The first Ubuntu run differed at the binomial draws. The [comparison](../models/m6f.md#platform-replay) reports both changed decision counts. [portability.py](portability.py) directs Linux x86-64 to its [four additional files](linux-x86_64), preserving the common exact tables. Other hosts use the original macOS ARM64 reference. These are the two tested platforms. No tolerance is applied to replayed bytes.
+The original counts in this directory are unchanged. The first Ubuntu run differed at the binomial draws. The [comparison](../models/m6f.md#platform-replay) reports both changed decision counts. [portability.py](portability.py) directs Linux x86-64 to its [four additional files](linux-x86_64), preserving the common exact tables. Only macOS ARM64 and Linux x86-64 have tested archives. On any other platform, `--check` names the detected host and compares with the original macOS ARM64 reference in read-only mode. A mismatch there may reflect platform differences. On those hosts `--write` stops before sampling to protect the original files. All byte comparisons are exact.
 
 On Linux x86-64, `--write` regenerates only the four alternate files and checks the five common tables. The independent audit uses the current platform's counts. The report recomputes both sets of summaries from the corresponding archived records on every host. It requires identical designs, thresholds, component statuses and claim verdicts, and verifies the published discrepancies. The figure and the primary report tables use the original run.
 
