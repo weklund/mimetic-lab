@@ -1,0 +1,1846 @@
+{
+  "arms": [
+    "PH",
+    "PS",
+    "VH",
+    "VS"
+  ],
+  "outcomes": [
+    "target",
+    "alternative",
+    "abstain",
+    "skip",
+    "withdraw"
+  ],
+  "designs": [
+    {
+      "seed": [
+        106601,
+        0
+      ],
+      "case": "flat",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.0,
+      "trials": 16384,
+      "events": {
+        "positive": 380,
+        "negative": 438,
+        "reject": 818,
+        "coverage": 15566,
+        "equivalent": 5478,
+        "joint": 26,
+        "naive_positive": 403,
+        "naive_negative": 440,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4585916,
+          4589830,
+          3931454,
+          0,
+          0
+        ],
+        [
+          4586903,
+          4592091,
+          3928206,
+          0,
+          0
+        ],
+        [
+          4589261,
+          4586944,
+          3930995,
+          0,
+          0
+        ],
+        [
+          4584797,
+          4586198,
+          3936205,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        1
+      ],
+      "case": "common",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.0,
+      "trials": 16384,
+      "events": {
+        "positive": 425,
+        "negative": 417,
+        "reject": 842,
+        "coverage": 15542,
+        "equivalent": 2,
+        "joint": 2,
+        "naive_positive": 426,
+        "naive_negative": 430,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4589043,
+          4583593,
+          3934564,
+          0,
+          0
+        ],
+        [
+          5897353,
+          3276313,
+          3933534,
+          0,
+          0
+        ],
+        [
+          4587955,
+          4590153,
+          3929092,
+          0,
+          0
+        ],
+        [
+          5899294,
+          3275352,
+          3932554,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        2
+      ],
+      "case": "audience",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 13553,
+        "negative": 0,
+        "reject": 13553,
+        "coverage": 15556,
+        "equivalent": 5559,
+        "joint": 4981,
+        "naive_positive": 13691,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4586160,
+          4585116,
+          3935924,
+          0,
+          0
+        ],
+        [
+          4587641,
+          4586251,
+          3933308,
+          0,
+          0
+        ],
+        [
+          4584763,
+          4587785,
+          3934652,
+          0,
+          0
+        ],
+        [
+          5894445,
+          3277143,
+          3935612,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        3
+      ],
+      "case": "weak",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.05,
+      "trials": 16384,
+      "events": {
+        "positive": 5092,
+        "negative": 4,
+        "reject": 5096,
+        "coverage": 15560,
+        "equivalent": 5557,
+        "joint": 1468,
+        "naive_positive": 5122,
+        "naive_negative": 5,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4585914,
+          4589203,
+          3932083,
+          0,
+          0
+        ],
+        [
+          4585014,
+          4589150,
+          3933036,
+          0,
+          0
+        ],
+        [
+          4586377,
+          4589192,
+          3931631,
+          0,
+          0
+        ],
+        [
+          5243050,
+          3934189,
+          3929961,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        4
+      ],
+      "case": "strong",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.15,
+      "trials": 16384,
+      "events": {
+        "positive": 16234,
+        "negative": 0,
+        "reject": 16234,
+        "coverage": 15528,
+        "equivalent": 5585,
+        "joint": 5581,
+        "naive_positive": 16247,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4586799,
+          4589008,
+          3931393,
+          0,
+          0
+        ],
+        [
+          4587336,
+          4586567,
+          3933297,
+          0,
+          0
+        ],
+        [
+          4582398,
+          4590218,
+          3934584,
+          0,
+          0
+        ],
+        [
+          6554848,
+          2622724,
+          3929628,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        5
+      ],
+      "case": "private_drop",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 13916,
+        "negative": 0,
+        "reject": 13916,
+        "coverage": 15589,
+        "equivalent": 1,
+        "joint": 0,
+        "naive_positive": 14045,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4587402,
+          4587880,
+          3931918,
+          0,
+          0
+        ],
+        [
+          3278863,
+          5895724,
+          3932613,
+          0,
+          0
+        ],
+        [
+          4586635,
+          4587914,
+          3932651,
+          0,
+          0
+        ],
+        [
+          4588739,
+          4587621,
+          3930840,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        6
+      ],
+      "case": "less_abstention",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 13535,
+        "negative": 0,
+        "reject": 13535,
+        "coverage": 15546,
+        "equivalent": 5523,
+        "joint": 4993,
+        "naive_positive": 13637,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4586033,
+          4589916,
+          3931251,
+          0,
+          0
+        ],
+        [
+          4588238,
+          4585553,
+          3933409,
+          0,
+          0
+        ],
+        [
+          4585274,
+          4586078,
+          3935848,
+          0,
+          0
+        ],
+        [
+          5899569,
+          4585788,
+          2621843,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        7
+      ],
+      "case": "high_abstention",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 15751,
+        "negative": 0,
+        "reject": 15751,
+        "coverage": 15602,
+        "equivalent": 12291,
+        "joint": 12062,
+        "naive_positive": 15798,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          1966554,
+          2622492,
+          8518154,
+          0,
+          0
+        ],
+        [
+          1966558,
+          2621202,
+          8519440,
+          0,
+          0
+        ],
+        [
+          1963932,
+          2621554,
+          8521714,
+          0,
+          0
+        ],
+        [
+          3276792,
+          1309949,
+          8520459,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        8
+      ],
+      "case": "illustration",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.12,
+      "trials": 16384,
+      "events": {
+        "positive": 15404,
+        "negative": 0,
+        "reject": 15404,
+        "coverage": 15589,
+        "equivalent": 4151,
+        "joint": 3807,
+        "naive_positive": 15473,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4587588,
+          4587081,
+          3932531,
+          0,
+          0
+        ],
+        [
+          4326334,
+          4849585,
+          3931281,
+          0,
+          0
+        ],
+        [
+          4587721,
+          4587825,
+          3931654,
+          0,
+          0
+        ],
+        [
+          5899484,
+          3276725,
+          3930991,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        9
+      ],
+      "case": "block_null",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.0,
+      "trials": 16384,
+      "events": {
+        "positive": 420,
+        "negative": 370,
+        "reject": 790,
+        "coverage": 15594,
+        "equivalent": 1,
+        "joint": 1,
+        "naive_positive": 568,
+        "naive_negative": 511,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4590643,
+          4585492,
+          3931065,
+          0,
+          0
+        ],
+        [
+          5896687,
+          3277069,
+          3933444,
+          0,
+          0
+        ],
+        [
+          4588857,
+          4586159,
+          3932184,
+          0,
+          0
+        ],
+        [
+          5899954,
+          3274644,
+          3932602,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        10
+      ],
+      "case": "block_gap",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 12555,
+        "negative": 0,
+        "reject": 12555,
+        "coverage": 15587,
+        "equivalent": 5693,
+        "joint": 4683,
+        "naive_positive": 13370,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4589227,
+          4585606,
+          3932367,
+          0,
+          0
+        ],
+        [
+          4589910,
+          4586619,
+          3930671,
+          0,
+          0
+        ],
+        [
+          4588861,
+          4586163,
+          3932176,
+          0,
+          0
+        ],
+        [
+          5899153,
+          3274826,
+          3933221,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        11
+      ],
+      "case": "loss",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 314,
+        "negative": 0,
+        "reject": 314,
+        "coverage": 16384,
+        "equivalent": 0,
+        "joint": 0,
+        "naive_positive": 13474,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4359580,
+          4359291,
+          3733846,
+          654483,
+          0
+        ],
+        [
+          4355187,
+          4360924,
+          3736161,
+          654928,
+          0
+        ],
+        [
+          4360531,
+          4355967,
+          3736658,
+          654044,
+          0
+        ],
+        [
+          5603480,
+          3113207,
+          3734304,
+          656209,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        12
+      ],
+      "case": "selective",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.0,
+      "trials": 16384,
+      "events": {
+        "positive": 394,
+        "negative": 0,
+        "reject": 394,
+        "coverage": 15990,
+        "equivalent": 0,
+        "joint": 0,
+        "naive_positive": 16383,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4586690,
+          3670746,
+          3144601,
+          1705163,
+          0
+        ],
+        [
+          3670802,
+          4586337,
+          3932789,
+          917272,
+          0
+        ],
+        [
+          3672676,
+          4584026,
+          3932276,
+          918222,
+          0
+        ],
+        [
+          4590366,
+          3666620,
+          3145719,
+          1704495,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        13
+      ],
+      "case": "outage",
+      "n": 3200,
+      "k": 16,
+      "blocks": 100,
+      "truth": 0.08,
+      "trials": 16384,
+      "events": {
+        "positive": 10498,
+        "negative": 0,
+        "reject": 10498,
+        "coverage": 15568,
+        "equivalent": 5579,
+        "joint": 3899,
+        "naive_positive": 10633,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4585164,
+          4587539,
+          3934497,
+          0,
+          0
+        ],
+        [
+          4588219,
+          4588112,
+          3930869,
+          0,
+          0
+        ],
+        [
+          4587237,
+          4586395,
+          3933568,
+          0,
+          0
+        ],
+        [
+          5634906,
+          3536843,
+          3935451,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        2620774,
+        0,
+        2620683
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        14
+      ],
+      "case": "audience",
+      "n": 800,
+      "k": 16,
+      "blocks": 25,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 4821,
+        "negative": 3,
+        "reject": 4824,
+        "coverage": 15572,
+        "equivalent": 2,
+        "joint": 0,
+        "naive_positive": 5212,
+        "naive_negative": 4,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          1146948,
+          1147351,
+          982501,
+          0,
+          0
+        ],
+        [
+          1146564,
+          1147621,
+          982615,
+          0,
+          0
+        ],
+        [
+          1145788,
+          1147849,
+          983163,
+          0,
+          0
+        ],
+        [
+          1475305,
+          818573,
+          982922,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        15
+      ],
+      "case": "audience",
+      "n": 1600,
+      "k": 16,
+      "blocks": 50,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 8586,
+        "negative": 1,
+        "reject": 8587,
+        "coverage": 15511,
+        "equivalent": 130,
+        "joint": 78,
+        "naive_positive": 8905,
+        "naive_negative": 1,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          2291763,
+          2293131,
+          1968706,
+          0,
+          0
+        ],
+        [
+          2296159,
+          2295100,
+          1962341,
+          0,
+          0
+        ],
+        [
+          2294494,
+          2293678,
+          1965428,
+          0,
+          0
+        ],
+        [
+          2951095,
+          1637381,
+          1965124,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        16
+      ],
+      "case": "audience",
+      "n": 3904,
+      "k": 16,
+      "blocks": 122,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 14719,
+        "negative": 0,
+        "reject": 14719,
+        "coverage": 15572,
+        "equivalent": 7971,
+        "joint": 7572,
+        "naive_positive": 14800,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          5598560,
+          5599283,
+          4792941,
+          0,
+          0
+        ],
+        [
+          5593639,
+          5597612,
+          4799533,
+          0,
+          0
+        ],
+        [
+          5595842,
+          5599134,
+          4795808,
+          0,
+          0
+        ],
+        [
+          7197388,
+          3995708,
+          4797688,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        17
+      ],
+      "case": "audience",
+      "n": 4800,
+      "k": 16,
+      "blocks": 150,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 15530,
+        "negative": 0,
+        "reject": 15530,
+        "coverage": 15595,
+        "equivalent": 10488,
+        "joint": 10265,
+        "naive_positive": 15574,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          6884223,
+          6880554,
+          5896023,
+          0,
+          0
+        ],
+        [
+          6879764,
+          6884218,
+          5896818,
+          0,
+          0
+        ],
+        [
+          6884824,
+          6878737,
+          5897239,
+          0,
+          0
+        ],
+        [
+          8850410,
+          4914471,
+          5895919,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        18
+      ],
+      "case": "audience",
+      "n": 6880,
+      "k": 16,
+      "blocks": 215,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 16204,
+        "negative": 0,
+        "reject": 16204,
+        "coverage": 15556,
+        "equivalent": 13796,
+        "joint": 13742,
+        "naive_positive": 16218,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          9867099,
+          9861305,
+          8452076,
+          0,
+          0
+        ],
+        [
+          9867589,
+          9861302,
+          8451589,
+          0,
+          0
+        ],
+        [
+          9863085,
+          9862215,
+          8455180,
+          0,
+          0
+        ],
+        [
+          12679271,
+          7045646,
+          8455563,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        19
+      ],
+      "case": "audience",
+      "n": 12800,
+      "k": 16,
+      "blocks": 400,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 16384,
+        "negative": 0,
+        "reject": 16384,
+        "coverage": 15593,
+        "equivalent": 16203,
+        "joint": 16203,
+        "naive_positive": 16384,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          18351327,
+          18348717,
+          15728756,
+          0,
+          0
+        ],
+        [
+          18350756,
+          18351953,
+          15726091,
+          0,
+          0
+        ],
+        [
+          18345631,
+          18354514,
+          15728655,
+          0,
+          0
+        ],
+        [
+          23589669,
+          13109372,
+          15729759,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        20
+      ],
+      "case": "block_gap",
+      "n": 800,
+      "k": 16,
+      "blocks": 25,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 4202,
+        "negative": 8,
+        "reject": 4210,
+        "coverage": 15552,
+        "equivalent": 3,
+        "joint": 1,
+        "naive_positive": 5336,
+        "naive_negative": 10,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          1147703,
+          1146355,
+          982742,
+          0,
+          0
+        ],
+        [
+          1147648,
+          1146281,
+          982871,
+          0,
+          0
+        ],
+        [
+          1147246,
+          1147051,
+          982503,
+          0,
+          0
+        ],
+        [
+          1474314,
+          820206,
+          982280,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        21
+      ],
+      "case": "block_gap",
+      "n": 1600,
+      "k": 16,
+      "blocks": 50,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 7735,
+        "negative": 1,
+        "reject": 7736,
+        "coverage": 15518,
+        "equivalent": 142,
+        "joint": 76,
+        "naive_positive": 9014,
+        "naive_negative": 1,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          2292499,
+          2294889,
+          1966212,
+          0,
+          0
+        ],
+        [
+          2292347,
+          2294086,
+          1967167,
+          0,
+          0
+        ],
+        [
+          2293100,
+          2294178,
+          1966322,
+          0,
+          0
+        ],
+        [
+          2949477,
+          1637727,
+          1966396,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        22
+      ],
+      "case": "block_gap",
+      "n": 3904,
+      "k": 16,
+      "blocks": 122,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 13832,
+        "negative": 0,
+        "reject": 13832,
+        "coverage": 15557,
+        "equivalent": 7954,
+        "joint": 7178,
+        "naive_positive": 14427,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          5596321,
+          5599087,
+          4795376,
+          0,
+          0
+        ],
+        [
+          5596544,
+          5597739,
+          4796501,
+          0,
+          0
+        ],
+        [
+          5594983,
+          5598594,
+          4797207,
+          0,
+          0
+        ],
+        [
+          7194934,
+          4000268,
+          4795582,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        23
+      ],
+      "case": "block_gap",
+      "n": 4800,
+      "k": 16,
+      "blocks": 150,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 14947,
+        "negative": 0,
+        "reject": 14947,
+        "coverage": 15613,
+        "equivalent": 10578,
+        "joint": 10021,
+        "naive_positive": 15324,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          6881357,
+          6878925,
+          5900518,
+          0,
+          0
+        ],
+        [
+          6883376,
+          6879631,
+          5897793,
+          0,
+          0
+        ],
+        [
+          6882610,
+          6881181,
+          5897009,
+          0,
+          0
+        ],
+        [
+          8846223,
+          4914733,
+          5899844,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        24
+      ],
+      "case": "block_gap",
+      "n": 6880,
+      "k": 16,
+      "blocks": 215,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 16002,
+        "negative": 0,
+        "reject": 16002,
+        "coverage": 15541,
+        "equivalent": 13934,
+        "joint": 13759,
+        "naive_positive": 16113,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          9859229,
+          9866901,
+          8454350,
+          0,
+          0
+        ],
+        [
+          9857910,
+          9868290,
+          8454280,
+          0,
+          0
+        ],
+        [
+          9864426,
+          9861274,
+          8454780,
+          0,
+          0
+        ],
+        [
+          12678187,
+          7047741,
+          8454552,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        25
+      ],
+      "case": "block_gap",
+      "n": 12800,
+      "k": 16,
+      "blocks": 400,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 16380,
+        "negative": 0,
+        "reject": 16380,
+        "coverage": 15586,
+        "equivalent": 16213,
+        "joint": 16210,
+        "naive_positive": 16381,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          18354982,
+          18345194,
+          15728624,
+          0,
+          0
+        ],
+        [
+          18354062,
+          18347491,
+          15727247,
+          0,
+          0
+        ],
+        [
+          18351115,
+          18349436,
+          15728249,
+          0,
+          0
+        ],
+        [
+          23595884,
+          13101568,
+          15731348,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        26
+      ],
+      "case": "weak",
+      "n": 6880,
+      "k": 16,
+      "blocks": 215,
+      "truth": 0.05,
+      "trials": 16384,
+      "events": {
+        "positive": 9315,
+        "negative": 1,
+        "reject": 9316,
+        "coverage": 15575,
+        "equivalent": 13818,
+        "joint": 7974,
+        "naive_positive": 9397,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          9863679,
+          9863559,
+          8453242,
+          0,
+          0
+        ],
+        [
+          9865330,
+          9865527,
+          8449623,
+          0,
+          0
+        ],
+        [
+          9867736,
+          9858905,
+          8453839,
+          0,
+          0
+        ],
+        [
+          11272754,
+          8453460,
+          8454266,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        27
+      ],
+      "case": "weak",
+      "n": 12800,
+      "k": 16,
+      "blocks": 400,
+      "truth": 0.05,
+      "trials": 16384,
+      "events": {
+        "positive": 13676,
+        "negative": 0,
+        "reject": 13676,
+        "coverage": 15550,
+        "equivalent": 16207,
+        "joint": 13590,
+        "naive_positive": 13696,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          18349972,
+          18353133,
+          15725695,
+          0,
+          0
+        ],
+        [
+          18350789,
+          18356910,
+          15721101,
+          0,
+          0
+        ],
+        [
+          18349327,
+          18349837,
+          15729636,
+          0,
+          0
+        ],
+        [
+          20969191,
+          15724751,
+          15734858,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        28
+      ],
+      "case": "illustration",
+      "n": 3904,
+      "k": 16,
+      "blocks": 122,
+      "truth": 0.12,
+      "trials": 16384,
+      "events": {
+        "positive": 15904,
+        "negative": 0,
+        "reject": 15904,
+        "coverage": 15556,
+        "equivalent": 5653,
+        "joint": 5412,
+        "naive_positive": 15933,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          5597836,
+          5593985,
+          4798963,
+          0,
+          0
+        ],
+        [
+          5279507,
+          5915402,
+          4795875,
+          0,
+          0
+        ],
+        [
+          5594360,
+          5596361,
+          4800063,
+          0,
+          0
+        ],
+        [
+          7198157,
+          3996889,
+          4795738,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        29
+      ],
+      "case": "block_gap",
+      "n": 3200,
+      "k": 8,
+      "blocks": 200,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 13283,
+        "negative": 0,
+        "reject": 13283,
+        "coverage": 15600,
+        "equivalent": 5666,
+        "joint": 4981,
+        "naive_positive": 13583,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4585519,
+          4585641,
+          3936040,
+          0,
+          0
+        ],
+        [
+          4585890,
+          4587472,
+          3933838,
+          0,
+          0
+        ],
+        [
+          4586347,
+          4587072,
+          3933781,
+          0,
+          0
+        ],
+        [
+          5899376,
+          3277633,
+          3930191,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": [
+        106601,
+        30
+      ],
+      "case": "block_gap",
+      "n": 3200,
+      "k": 32,
+      "blocks": 50,
+      "truth": 0.1,
+      "trials": 16384,
+      "events": {
+        "positive": 11336,
+        "negative": 0,
+        "reject": 11336,
+        "coverage": 15604,
+        "equivalent": 5543,
+        "joint": 4146,
+        "naive_positive": 13123,
+        "naive_negative": 0,
+        "naive_undefined": 0
+      },
+      "outcomes": [
+        [
+          4587179,
+          4586372,
+          3933649,
+          0,
+          0
+        ],
+        [
+          4588903,
+          4587336,
+          3930961,
+          0,
+          0
+        ],
+        [
+          4589494,
+          4586617,
+          3931089,
+          0,
+          0
+        ],
+        [
+          5898624,
+          3274558,
+          3934018,
+          0,
+          0
+        ]
+      ],
+      "failures": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

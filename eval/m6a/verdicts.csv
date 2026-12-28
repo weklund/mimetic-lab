@@ -1,0 +1,16 @@
+claim,test,value,rule,target,allowance,status,verdict
+L775,exact,1,=,1,0,reproduced,reproduced
+L776,exact,1,=,1,0,reproduced,reproduced
+L777,exact,1,=,1,0,reproduced,reproduced
+L778,exact,1,=,1,0,reproduced,reproduced
+L779,max null rejection,0.0513916016,<=,0.0800000000,0.0200000000,reproduced,reproduced
+L780,min complete coverage,0.9477539062,>=,0.9200000000,0.0200000000,reproduced,reproduced
+L781,audience 3200,0.8272094727,>=,0.8000000000,0.0200000000,reproduced,reproduced
+L782,block_gap 3200,0.7662963867,>=,0.8000000000,0.0200000000,refuted,refuted
+L783,block_gap 4800,0.9122924805,>=,0.8000000000,0.0200000000,reproduced,reproduced
+L784,block_gap K8 minus K32,0.1188354492,>=,0.0500000000,0.0400000000,reproduced,reproduced
+L785,audience equivalence,0.3392944336,<=,0.5000000000,0.0200000000,reproduced,reproduced
+L786,audience joint,0.8387451172,>=,0.8000000000,0.0200000000,reproduced,reproduced
+L787,selective naive,0.9999389648,>=,0.2000000000,0.0200000000,reproduced,reproduced
+L787,selective bounded,0.0240478516,<=,0.0800000000,0.0200000000,reproduced,reproduced
+L788,loss bounded,0.0191650391,>=,0.5000000000,0.0200000000,refuted,refuted
