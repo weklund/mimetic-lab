@@ -171,6 +171,16 @@ Publish the same pair in both histories at 48 and again at 50. These two overrid
 
 All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. The result assumes common time-indexed inputs and no state beyond the roster. The [C3p simulation](../eval/models/c3p.md) tests the case of two blank overrides and separately measures what happens without them.
 
+## M6f · After the File Closes
+
+[L892](SackTheorem/MissingResponse.lean) uses real disclosure effects a, b, c, d in [0,1], positive C = ab − cd and s = a+b+c+d. A common missing fraction m in disjoint pairs of arms permits each retained effect x to vary independently between (1−m)x−m and (1−m)x+m. This interval box is the premise. No independence of a person's choice and their willingness to respond is inferred.
+
+* `cutoff_bounds` places t = C/(C+s) strictly between zero and one.
+* `sharp` supplies a feasible witness and proves every feasible contrast is at least (1−m)((1−m)C−ms) through t. The first product uses nonnegative lower endpoints. The other product is bounded even when one or both intervals cross zero.
+* `zero_iff` proves that zero is feasible exactly for m ≥ t in the unit range. A witness at t stays feasible in every larger box. There is no need to assume the same corner keeps minimizing.
+
+[Three axiom guards](SackTheorem/MissingResponseAxiomAudit.lean) check `propext`, `Classical.choice` and `Quot.sound`. The [research report](../eval/models/m6f.md) computes examples, unequal-loss bounds and approximate sampling intervals separately in Python. The theorem alone gives no sampling or behavioral guarantee.
+
 ## I7 · Who Checks the Checkers?
 
 [L752–L754](SackTheorem/ImperfectVerification.lean) use I6's paid coin response law. `moments` computes signed agreements by summing the full paired masses. `invariant` eliminates both unknown error rates. `identifies` cancels the nonzero measurement agreement and distinguishes the two positive cue–vote agreements by their squares. Recovering the rule fixes both error rates. Only the first account needs the strict half bounds in the proof. The theorem takes equality of the entire paired law as its premise. Applying it to a representative subset also requires that the observer can identify the paired groups and that assignment to verification preserves this law.

@@ -52,7 +52,11 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 **[M6f, After the File Closes](https://github.com/weklund/mimetic-lab/milestone/47)**
 
-[Preregistration](eval/models/m6f-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Can asking for a judgment after reading change the final response? Do attention, rehearsal or memory explain the same observations? How does feasibility compare with the audience design at equal cost? Register the sharp missing-response bound and L878 through L901. L774 stays stated.
+[Preregistration](eval/models/m6f-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Can asking for a judgment after reading change the final response? Do attention, rehearsal or memory explain the same observations? How does feasibility compare with the audience design at equal cost? [Results](eval/models/m6f.md) cover 344,064 synthetic experiments. One theorem proved in Lean, 15 reproduced, six refuted and two unresolved. [All decisions](eval/m6f/verdicts.csv). L774 stays stated.
+
+When instructions arrived after reading, a commitment rule and a rehearsal rule still matched every decision and probe. A mechanism confined to attention during initial exposure lost its effect. The [sharp bound](lean/SackTheorem/MissingResponse.lean) places the first possible zero at 2/117 missing per arm in the baseline timing example. At the assumed ceiling of 25,600 observers the timing design missed its target with complete responses. The audience design passed that condition but missed under combined stress.
+
+**Decision for [#67](https://github.com/weklund/mimetic-lab/issues/67).** Stop this series of synthetic booking studies. Neither design qualifies under the registered requirements. Before spending the single M6 test, decide whether independent evidence supports narrower loss and delivery assumptions for the audience contrast or whether to pursue [P1](eval/models/minimal-model-v0.md#8-differential-predictions). No empirical test, data access or recruitment follows from this result.
 
 **[M6e, Before the First Answer](https://github.com/weklund/mimetic-lab/milestone/46)**
 
@@ -353,7 +357,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6c-hostility | What does following one observer from a public judgment to private action reveal? | Test L814 through L833 on synthetic records. | Archive the joint laws, finite comparisons and all decisions. | [Synthetic plan](eval/models/m6c-design.md) after [PR #103](https://github.com/weklund/mimetic-lab/pull/103). [Results](eval/models/m6c.md). |
 | M6d-commitment | Which effects of commitment can the new observations distinguish? | Test L834 through L853 on synthetic histories. | Publish all three comparisons, exact alternatives and decisions. | [Synthetic plan](eval/models/m6d-design.md) after [PR #104](https://github.com/weklund/mimetic-lab/pull/104). [Results](eval/models/m6d.md). |
 | M6e-first-answer | Can controls constrain competing explanations? | Test L854 through L877 on synthetic observations. | Publish independent forecasts, withheld outcomes, audit and decisions. | [Synthetic plan](eval/models/m6e-design.md) after [PR #105](https://github.com/weklund/mimetic-lab/pull/105). [Results](eval/models/m6e.md). |
-| M6f-after-close | What does delayed assignment distinguish? | Test L878 through L901 and prove L892. | Publish all decisions, the missing-response theorem, audit and feasibility comparison. | [Synthetic plan](eval/models/m6f-design.md) after [PR #106](https://github.com/weklund/mimetic-lab/pull/106). |
+| M6f-after-close | What does delayed assignment distinguish? | Test L878 through L901 and prove L892. | Publish all decisions, the missing-response theorem, audit and feasibility comparison. | [Synthetic plan](eval/models/m6f-design.md) after [PR #106](https://github.com/weklund/mimetic-lab/pull/106). [Results](eval/models/m6f.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -379,6 +383,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.47 reports M6f and the sharp missing-response theorem. Both designs missed the planning screen. M6 remains unused.
 
 - 2026-12-28 v0.47 registers M6f on late instructions, competing explanations and equal budgets. No empirical prediction changes.
 

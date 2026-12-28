@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 464" role="img" aria-labelledby="t d">
+<title id="t">Detection at the 25,600 observer ceiling</title>
+<desc id="d">Timing falls short in every required positive scenario. Audience falls short under combined stress. Data follow in the table.</desc>
+<rect width="940" height="464" rx="12" fill="#f5f7fa"/>
+<g font-family="system-ui,sans-serif" fill="#162b40">
+<text x="24" y="38" font-size="23" font-weight="bold">How often did the study detect its assigned effect?</text>
+<text x="24" y="67" font-size="16">25,600 synthetic observers per design · 4,096 trials per condition</text>
+<text x="221" y="106" font-size="17" font-weight="bold">Delayed judgment</text>
+<text x="24" y="145" font-size="16">Reference</text>
+<rect x="221" y="127" width="240" height="24" fill="#dce5ed"/>
+<rect x="221" y="127" width="173.145" height="24" fill="#355e96"/>
+<text x="542" y="145" text-anchor="end" font-size="16">72.14%</text>
+<text x="24" y="191" font-size="16">Display failures</text>
+<rect x="221" y="173" width="240" height="24" fill="#dce5ed"/>
+<rect x="221" y="173" width="111.855" height="24" fill="#355e96"/>
+<text x="542" y="191" text-anchor="end" font-size="16">46.61%</text>
+<text x="24" y="237" font-size="16">Shared source</text>
+<rect x="221" y="219" width="240" height="24" fill="#dce5ed"/>
+<rect x="221" y="219" width="160.957" height="24" fill="#355e96"/>
+<text x="542" y="237" text-anchor="end" font-size="16">67.07%</text>
+<text x="24" y="283" font-size="16">1% loss</text>
+<rect x="221" y="265" width="240" height="24" fill="#dce5ed"/>
+<rect x="221" y="265" width="19.102" height="24" fill="#355e96"/>
+<text x="542" y="283" text-anchor="end" font-size="16">7.96%</text>
+<text x="24" y="329" font-size="16">Unequal loss</text>
+<rect x="221" y="311" width="240" height="24" fill="#dce5ed"/>
+<rect x="221" y="311" width="0.117" height="24" fill="#355e96"/>
+<text x="542" y="329" text-anchor="end" font-size="16">0.05%</text>
+<text x="24" y="375" font-size="16">Combined stress</text>
+<rect x="221" y="357" width="240" height="24" fill="#dce5ed"/>
+<rect x="221" y="357" width="0.059" height="24" fill="#355e96"/>
+<text x="542" y="375" text-anchor="end" font-size="16">0.02%</text>
+<path d="M413 119v270" stroke="#9e3d17" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="580" y="106" font-size="17" font-weight="bold">Audience interaction</text>
+<rect x="580" y="127" width="240" height="24" fill="#dce5ed"/>
+<rect x="580" y="127" width="240.000" height="24" fill="#00695b"/>
+<text x="901" y="145" text-anchor="end" font-size="16">100.00%</text>
+<rect x="580" y="173" width="240" height="24" fill="#dce5ed"/>
+<rect x="580" y="173" width="240.000" height="24" fill="#00695b"/>
+<text x="901" y="191" text-anchor="end" font-size="16">100.00%</text>
+<rect x="580" y="219" width="240" height="24" fill="#dce5ed"/>
+<rect x="580" y="219" width="240.000" height="24" fill="#00695b"/>
+<text x="901" y="237" text-anchor="end" font-size="16">100.00%</text>
+<rect x="580" y="265" width="240" height="24" fill="#dce5ed"/>
+<rect x="580" y="265" width="240.000" height="24" fill="#00695b"/>
+<text x="901" y="283" text-anchor="end" font-size="16">100.00%</text>
+<rect x="580" y="311" width="240" height="24" fill="#dce5ed"/>
+<rect x="580" y="311" width="239.121" height="24" fill="#00695b"/>
+<text x="901" y="329" text-anchor="end" font-size="16">99.63%</text>
+<rect x="580" y="357" width="240" height="24" fill="#dce5ed"/>
+<rect x="580" y="357" width="180.645" height="24" fill="#00695b"/>
+<text x="901" y="375" text-anchor="end" font-size="16">75.27%</text>
+<path d="M772 119v270" stroke="#9e3d17" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="24" y="419" font-size="15">Dashed line at 80% · Each scale runs from 0 to 100%. The registered decisions also allow for simulation uncertainty.</text>
+<text x="24" y="444" font-size="15">Each design tests its own assumed response. The targets are on different scales.</text>
+</g></svg>

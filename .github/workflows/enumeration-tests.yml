@@ -59,6 +59,8 @@ on:
       - 'eval/models/m6d*.md'
       - 'eval/m6e/**'
       - 'eval/models/m6e*.md'
+      - 'eval/m6f/**'
+      - 'eval/models/m6f*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -127,6 +129,8 @@ on:
       - 'eval/models/m6d*.md'
       - 'eval/m6e/**'
       - 'eval/models/m6e*.md'
+      - 'eval/m6f/**'
+      - 'eval/models/m6f*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -793,3 +797,21 @@ jobs:
       - run: python -m eval.m6e.audit
       - run: python -m eval.m6e.observed --check
       - run: python -m eval.m6e.report --check
+
+  m6f:
+    name: M6f delayed instructions, rivals and feasibility (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - run: python -m unittest eval.m6f.test_m6f -v
+      - run: python -m eval.m6f --check
+      - run: python -m eval.m6f.audit
+      - run: python -m eval.m6f.report --check
