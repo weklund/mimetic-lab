@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[M6g, Who Else Could Have Been Chosen?](eval/models/m6g.md)** The same selected people can look overrepresented or underrepresented depending on who else was eligible. Seven exact checks reproduced across 69,888 artificial rosters. The [source review](eval/m6g/evidence.md) and audience comparison leave the single M6 empirical test available.
+
 **[M6f, After the File Closes](eval/models/m6f.md)** Delaying the instructions separated attention during reading from a later response. Commitment and rehearsal still produced identical observations. [L892 in Lean](lean/SackTheorem/MissingResponse.lean) proves when missing judgments first allow a zero contrast. Neither synthetic design met every feasibility requirement at the same budget. [Registration](eval/models/m6f-design.md) · [Decisions](eval/m6f/verdicts.csv) · [Replay](eval/m6f/README.md) · [Milestone 47](https://github.com/weklund/mimetic-lab/milestone/47)
 
 **[M6e, Before the First Answer](eval/models/m6e.md)** A synthetic observer who pays closer attention after giving an answer can look exactly like one defending a commitment. Separating who sees each decision distinguished five audience rules. In a separate forecast test, an error shared by two control responses turned every correct unique call for commitment into a wrong one at the largest sample size. [Preregistration](eval/models/m6e-design.md) · [Decisions](eval/m6e/verdicts.csv) · [First run and correction](eval/models/m6e.md#what-changed-after-evaluation) · [Replay](eval/m6e/README.md) · [Milestone 46](https://github.com/weklund/mimetic-lab/milestone/46)
