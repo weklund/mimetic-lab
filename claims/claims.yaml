@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.58 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.59 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -444,6 +444,14 @@ milestones:
       Prove sharp weighted bounds, width, direction, limiting behavior and the
       fixed-size reveal law in Lean. Replay the exact grids and examples and
       publish all decisions without opening candidate outcomes.
+  M6i-connected-comparison:
+    target: L923
+    needs: [L919, L920, L921, L922, L923, L924, L925, L926, L927, L928, L929]
+    next: [L909, L917, G5, L774]
+    done_when: >
+      Prove the linked score, sharp constrained bounds, endpoint conditions,
+      reveal law and quota results. Verify the registered finite grids and
+      examples exactly. Report infeasibility separately and keep M6 unused.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -33964,6 +33972,336 @@ claims:
       - "All 3600 grid cases met the error bound. Both mixed-event distances stayed positive at all five multipliers."
     status: reproduced
 
+  - id: L919
+    title: From linked rosters to person weights
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: theorem
+    statement: >
+      For fixed rosters the weighted excess for a marked identity set S is B minus the sum of c over S. Each c is nonnegative and sums w/n over that person's appearances.
+    source:
+      - "M6i L919 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Use fixed nonnegative weights. Each hidden person appears at most once per event and has one stable flag."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      A valid assignment whose direct event score differs from the identity sum, or a negative coefficient.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
+    status: stated
+
+  - id: L920
+    title: Arbitrary joint restrictions
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: theorem
+    statement: >
+      Every nonempty finite family of permitted assignments has attained sharp bounds. Restricting to a nonempty subfamily can only raise the lower bound and lower the upper bound. The endpoints decide strict positivity, strict negativity and the possibility of both signs.
+    source:
+      - "M6i L920 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "The nonempty family lists exactly the joint assignments allowed. The score and weights stay fixed."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      Failure of attainment, nesting or a strict sign equivalence for a nonempty family.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
+    status: stated
+
+  - id: L921
+    title: When linkage preserves the old bounds
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: theorem
+    statement: >
+      Linking repeated unknown flags alone preserves both fixed-size M6h endpoints. Under additional restrictions the lower endpoint survives exactly when some permitted assignment marks every positive-coefficient person. The upper survives exactly when some permitted assignment marks none of them.
+    source:
+      - "M6i L921 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Repeated appearances have the same pre-existing flag. All identities are otherwise free until a family is imposed."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      A mismatch with either free endpoint or an exception to either attainment criterion.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
+    status: stated
+
+  - id: L922
+    title: Recovering one shared flag
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: theorem
+    statement: >
+      With linkage alone, revealing person p as clear raises the lower bound by c(p) and leaves the upper fixed. Revealing p as marked lowers the upper by c(p) and leaves the lower fixed. Either reveal reduces width by c(p).
+    source:
+      - "M6i L922 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "No quotas or other restrictions before the reveal. All appearances of one person are resolved together."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      A wrong endpoint or width after fixing either value of a single flag.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
+    status: stated
+
+  - id: L923
+    title: Sharp bounds with a quota on distinct people
+    priority: P0
+    milestone: M6i-connected-comparison
+    kind: theorem
+    statement: >
+      For exactly q marked identities with 0 <= q <= m, the lower endpoint subtracts the q largest coefficients from B and the upper subtracts the q smallest. An assignment attains an endpoint exactly when it has the corresponding ranking, allowing ties.
+    source:
+      - "M6i L923 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Count distinct identities once, including those with zero weight. The quota is the only restriction besides linkage."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      An unachieved ranked bound, a misranked optimizer or a ranked set that fails to optimize.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
+    status: stated
+
+  - id: L924
+    title: When a quota determines the comparison
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: theorem
+    statement: >
+      The exact-quota bounds agree exactly when q is zero, q equals m or all person coefficients are equal. This includes empty rosters, ties and zero weights.
+    source:
+      - "M6i L924 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Same unrestricted exact quota as L923. Point identification concerns the score, not the assignment."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      A nonconstant score in one of the three cases or a constant score at an interior quota with unequal coefficients.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
+    status: stated
+
+  - id: L925
+    title: Linkage and free reveals on the grid
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: model
+    statement: >
+      On every registered grid case, the direct and regrouped scores agree assignment by assignment. Linkage preserves both unrestricted endpoints, and each free reveal changes the endpoints and width as in L922.
+    source:
+      - "M6i L925 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Generate each slot separately and then enforce equality across appearances."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      Any mismatch on the registered free grid or single-identity reveals.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L926
+    title: All distinct-person quotas on the grid
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: model
+    statement: >
+      At every registered quota, enumeration agrees with both ranked endpoints, the full sets of optimizers, the three strict sign tests and the point-identification criterion.
+    source:
+      - "M6i L926 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Use each integer quota from zero through the number of distinct hidden people."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      Any disagreement on a feasible quota, including ties or an endpoint quota.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L927
+    title: Every joint family in the three-person example
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: model
+    statement: >
+      Every nonempty family in the registered overlap example satisfies the endpoint survival, sign and nesting tests. The empty family yields infeasibility. The two local quotas give exactly two assignments of score zero and are incompatible with a global quota of three.
+    source:
+      - "M6i L927 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Use all subfamilies of the eight assignments with rosters {A,B} and {A,C}. Each local quota requires one marked hidden person."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      A mismatch on any family, inclusion, local quota or infeasibility decision.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L928
+    title: Identical extremes can hide different attainable values
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: model
+    statement: >
+      The unlinked L906 pair reproduces the four archived values. Linking its two alternatives as one person removes zero and keeps both extremes. With distinct people the quota of one gives only zero.
+    source:
+      - "M6i L928 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Use the observed L906 pair and equal event weights. Apply the quota only in the distinct-person case."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      A mismatch with L906, zero retained after linkage or a nonzero value under its distinct-person quota of one.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L929
+    title: Information from a person with zero weight
+    priority: P1
+    milestone: M6i-connected-comparison
+    kind: model
+    statement: >
+      In the registered distinct-person example with weights (1,0) and quota one, revealing the zero-coefficient person's flag removes 1/2 of width for either bit. Without the quota it removes zero.
+    source:
+      - "M6i L929 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+    assumptions:
+      - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
+      - "Use the L906 rosters and resolve the second person's flag. The quota links the two hidden flags."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparing a chosen person with eligible alternatives."
+      - assumption: stable-identity
+        origin: modeling-convenience
+        role: setup
+        note: "One binary flag applies to all appearances of each hidden identity."
+    counterexample: >
+      Either reveal gives a different reduction with or without the quota.
+    formalization_delta: >
+      Fixed rosters and known joint restrictions on hypothetical markers. No evidence about motives, guilt, identity matching or human behavior.
+    stands_in_for: G5
+    review_flags:
+      - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -34127,3 +34465,4 @@ changelog:
   - "2026-12-28 v0.2.57 reports M6g. All seven exact design checks reproduced. G5, O13 and O14 gain source notes only. Neither study advances. Earlier statements and statuses including L774 are unchanged."
   - "2026-12-28 v0.2.58 preregisters M6h L909 through L918 following PR 108 before proof or enumeration. Earlier claims unchanged."
   - "2026-12-28 v0.2.58 reports M6h. L909 through L913 proved in Lean and L914 through L918 reproduced. The 947 earlier records are unchanged. No empirical verdict."
+  - "2026-12-28 v0.2.59 registers M6i L919 through L929 following PR 109 before formalization and enumeration. Earlier claims unchanged."
