@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.56 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.57 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -429,6 +429,13 @@ milestones:
     done_when: >
       Prove the missing-response bound. Publish the timing and rival comparisons,
       matched-cost study, independent audit and all decisions. No empirical verdict.
+  M6g-eligible-alternatives:
+    target: L906
+    needs: [L902, L903, L904, L905, L906, L907, L908, G5, O13, O14, L774]
+    next: [O19, G4]
+    done_when: >
+      Publish all seven static checks, primary-source limits, an outcome-blind
+      eligibility audit and the comparison with L774. Preserve the M6 test.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -33400,6 +33407,216 @@ claims:
       - "Linux x86-64 replay measured 4086/4096 for unequal loss. That component passed on both platforms and combined stress still failed."
     status: refuted
 
+  - id: L902
+    title: Two alternatives and three predictions
+    priority: P1
+    milestone: M6g-eligible-alternatives
+    kind: model
+    statement: >
+      In the 256 ordered two-person frames, V, D and W give three distinct choice distributions in exactly 48 frames and three distinct unique choices in none.
+    source:
+      - "M6g Q1 in eval/models/m6g-design.md. Exact choice rules for the P1 feasibility review."
+    assumptions:
+      - "Static artificial eligibility sets with equal exposure. No update schedule or empirical frequencies."
+      - "Use the complete registered frames and the rule for ties and empty flags in M6g Q1."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparison. V is a narrow laboratory proxy."
+      - assumption: flag-choice
+        origin: modeling-convenience
+        role: setup
+        note: "Binary flags and uniform tie resolution define the static rules."
+    counterexample: >
+      A different exact count for either event.
+    formalization_delta: >
+      Tests a property of stipulated choice rules. No guilt inference, per-person prediction, endogenous persecution or evidence for a source theory.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L903
+    title: Three rival choices
+    priority: P1
+    milestone: M6g-eligible-alternatives
+    kind: model
+    statement: >
+      Exactly 48 of the 4096 ordered three-person frames give V, D and W three different unique choices. In 6 of these frames A has no unique choice and all its flags are zero.
+    source:
+      - "M6g Q1 in eval/models/m6g-design.md. Exact choice rules for the P1 feasibility review."
+    assumptions:
+      - "Static artificial eligibility sets with equal exposure. No update schedule or empirical frequencies."
+      - "Use the complete registered frames and the rule for ties and empty flags in M6g Q1."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparison. V is a narrow laboratory proxy."
+      - assumption: flag-choice
+        origin: modeling-convenience
+        role: setup
+        note: "Binary flags and uniform tie resolution define the static rules."
+    counterexample: >
+      A different count of separated frames or of the specified A pattern within them.
+    formalization_delta: >
+      Tests a property of stipulated choice rules. No guilt inference, per-person prediction, endogenous persecution or evidence for a source theory.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L904
+    title: Weak alliance as a distinct alternative
+    priority: P1
+    milestone: M6g-eligible-alternatives
+    kind: model
+    statement: >
+      Four distinct unique choices by V, D, W and A are impossible below four people and occur in exactly 24 of the 65536 four-person frames.
+    source:
+      - "M6g Q1 in eval/models/m6g-design.md. Exact choice rules for the P1 feasibility review."
+    assumptions:
+      - "Static artificial eligibility sets with equal exposure. No update schedule or empirical frequencies."
+      - "Use the complete registered frames and the rule for ties and empty flags in M6g Q1."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparison. V is a narrow laboratory proxy."
+      - assumption: flag-choice
+        origin: modeling-convenience
+        role: setup
+        note: "Binary flags and uniform tie resolution define the static rules."
+    counterexample: >
+      A smaller separating frame or a different four-person count.
+    formalization_delta: >
+      Tests a property of stipulated choice rules. No guilt inference, per-person prediction, endogenous persecution or evidence for a source theory.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L905
+    title: A genuine observational tie
+    priority: P1
+    milestone: M6g-eligible-alternatives
+    kind: model
+    statement: >
+      In every enumerated frame where V and A have identical flags, they give identical distributions. This can hold while D and W each differ from both and from one another.
+    source:
+      - "M6g Q1 in eval/models/m6g-design.md. Exact choice rules for the P1 feasibility review."
+    assumptions:
+      - "Static artificial eligibility sets with equal exposure. No update schedule or empirical frequencies."
+      - "Use the complete registered frames and the rule for ties and empty flags in M6g Q1."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparison. V is a narrow laboratory proxy."
+      - assumption: flag-choice
+        origin: modeling-convenience
+        role: setup
+        note: "Binary flags and uniform tie resolution define the static rules."
+    counterexample: >
+      A mismatch on identical flags or no witness for the second clause.
+    formalization_delta: >
+      Tests a property of stipulated choice rules. No guilt inference, per-person prediction, endogenous persecution or evidence for a source theory.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L906
+    title: Selection without a comparison group
+    priority: P1
+    milestone: M6g-eligible-alternatives
+    kind: model
+    statement: >
+      With one flagged and one unflagged selected person in separate two-person events, the four completions of the unselected flags yield excesses of -1/4, 0, 0 and 1/4.
+    source:
+      - "M6g Q1 in eval/models/m6g-design.md. Exact choice rules for the P1 feasibility review."
+    assumptions:
+      - "Static artificial eligibility sets with equal exposure. No update schedule or empirical frequencies."
+      - "Use the complete registered frames and the rule for ties and empty flags in M6g Q1."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparison. V is a narrow laboratory proxy."
+      - assumption: flag-choice
+        origin: modeling-convenience
+        role: setup
+        note: "Binary flags and uniform tie resolution define the static rules."
+    counterexample: >
+      Any other multiset of excesses for the fixed selected records.
+    formalization_delta: >
+      Tests a property of stipulated choice rules. No guilt inference, per-person prediction, endogenous persecution or evidence for a source theory.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L907
+    title: Erasing one eligible alternative
+    priority: P1
+    milestone: M6g-eligible-alternatives
+    kind: model
+    statement: >
+      In every three-person frame with three distinct unique V, D and W choices, removing any one person leaves three different distributions but only two unique choices among these rules.
+    source:
+      - "M6g Q1 in eval/models/m6g-design.md. Exact choice rules for the P1 feasibility review."
+    assumptions:
+      - "Static artificial eligibility sets with equal exposure. No update schedule or empirical frequencies."
+      - "Use the complete registered frames and the rule for ties and empty flags in M6g Q1."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparison. V is a narrow laboratory proxy."
+      - assumption: flag-choice
+        origin: modeling-convenience
+        role: setup
+        note: "Binary flags and uniform tie resolution define the static rules."
+    counterexample: >
+      One eligible deletion that changes either count.
+    formalization_delta: >
+      Tests a property of stipulated choice rules. No guilt inference, per-person prediction, endogenous persecution or evidence for a source theory.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
+  - id: L908
+    title: A contested comparison with equal alliance support
+    priority: P1
+    milestone: M6g-eligible-alternatives
+    kind: model
+    statement: >
+      In a three-person frame where V, D and W uniquely favor different people and everyone has equal alliance support, mixing each rule equally with uniform choice gives its favorite probability 2/3 and each rival favorite 1/6. A remains uniform.
+    source:
+      - "M6g Q1 in eval/models/m6g-design.md. Exact choice rules for the P1 feasibility review."
+    assumptions:
+      - "Static artificial eligibility sets with equal exposure. No update schedule or empirical frequencies."
+      - "Use the complete registered frames and the rule for ties and empty flags in M6g Q1."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Selection motivates comparison. V is a narrow laboratory proxy."
+      - assumption: flag-choice
+        origin: modeling-convenience
+        role: setup
+        note: "Binary flags and uniform tie resolution define the static rules."
+    counterexample: >
+      One violation for any qualifying frame or no qualifying frame.
+    formalization_delta: >
+      Tests a property of stipulated choice rules. No guilt inference, per-person prediction, endogenous persecution or evidence for a source theory.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause exactly. A counterexample refutes. Incomplete verification stays stated."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -33559,3 +33776,4 @@ changelog:
   - "2026-12-28 v0.2.55 reports M6e. Eighteen reproduced, three refuted, L857, L860 and L864 remain stated. Correcting the cell 6 forecast after evaluation changed L867, L869 and L873. All 892 prior claims including L774 are unchanged."
   - "2026-12-28 v0.2.56 preregisters M6f and L878 through L901 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
   - "2026-12-28 v0.2.56 reports M6f. L892 proved in Lean, 15 reproduced, six refuted and L880 and L896 remain stated. Both designs miss their feasibility requirements. All 916 earlier claims are unchanged."
+  - "2026-12-28 v0.2.57 registers M6g after PR 107. L902 through L908 are static design checks. Q2 and Q3 are blinded reviews. No earlier claim changed."
