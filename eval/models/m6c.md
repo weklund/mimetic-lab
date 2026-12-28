@@ -2,7 +2,7 @@
 
 [Milestone 44](https://github.com/weklund/mimetic-lab/milestone/44) · [Preregistration](m6c-design.md) · [Decisions](../m6c/verdicts.csv) · [Replay](../m6c/README.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67)
 
-**A public accusation can change whom a synthetic observer later sanctions. The motive remains unidentified.** In this model, charging for action separated repeating a name from acting on information. A challenge to the accusation separated learning from the specified hostility rule. A sense of duty to uphold a public judgment produced exactly the same observations as hostility across every condition.
+**Showing an earlier reader’s nomination can change whom a synthetic observer later sanctions. The motive remains unidentified.** In this model, charging for action separated repeating a name from acting on information. Evidence challenging that nomination separated learning from the specified hostility rule. A sense of duty to uphold a public judgment produced exactly the same observations as hostility across every condition.
 
 These distinctions depend on the response rates we assigned. This is a test of the proposed measurements. We collected no human responses, imposed no real sanctions and made no inference about Girard's anthropology. The empirical candidate L774 stays stated.
 
