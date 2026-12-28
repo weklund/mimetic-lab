@@ -52,7 +52,9 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 **[M6a, Does an Audience Change Whom We Blame?](https://github.com/weklund/mimetic-lab/milestone/42)**
 
-[Design](eval/models/m6a-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Cross disclosure of a first reader’s accusation with whether that reader sees the observer’s ballot. Test assignment, privacy, missingness, interval coverage and power on synthetic data. L774 remains an untested empirical candidate. The planned checks L775 through L788 concern the rehearsal alone.
+[Design](eval/models/m6a-design.md) · [Priority 3](https://github.com/weklund/mimetic-lab/issues/67). Cross disclosure of a first reader’s accusation with whether that reader sees the observer’s ballot. [Results](eval/models/m6a.md) from 507,904 synthetic experiments give 12 reproduced checks and two refutations. L774 remains an untested empirical candidate.
+
+At 3,200 observers a ten-point interaction had 82.72% power under independent choices but 76.63% under block variation (L782). Increasing to 4,800 gave 91.23% in the latter case. With 5% independent skips at 3,200, conservative power was 1.92% (L788). Resolve missingness and the interpretation of a private response before settling on a panel size. [All decisions](eval/m6a/verdicts.csv).
 
 M6b would require a design review, source and panel feasibility, appropriate ethics review and a Lab decision between this audience question and the original P1 victim comparison. The one-dataset, one-prediction limit on M6 remains in force. No recruitment or human data access is authorized by this proposal.
 
@@ -310,7 +312,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | I7-verification | Can fallible checks identify the rule? | Prove L752 to L754 and test L755 to L773. | Report paired identification, linkage, coverage, dependence and every decision. | [Preregistration](eval/models/i7-design.md) after [PR #100](https://github.com/weklund/mimetic-lab/pull/100). [Proofs and results](eval/models/i7.md). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L788 list their assumptions. E2 separates the first hostility from later amplification for L2. |
-| M6a-audience | Does the audience experiment separate two disclosure effects? | Test L775 through L788 on artificial ballots. | Release the protocol, analysis, power grid and every decision. Keep L774 stated. | [Synthetic registration](eval/models/m6a-design.md) after [PR #101](https://github.com/weklund/mimetic-lab/pull/101). |
+| M6a-audience | Does the audience experiment separate two disclosure effects? | Test L775 through L788 on artificial ballots. | Release the protocol, analysis, power grid and every decision. Keep L774 stated. | [Synthetic registration](eval/models/m6a-design.md) after [PR #101](https://github.com/weklund/mimetic-lab/pull/101). [Results and limitations](eval/models/m6a.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -336,6 +338,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-27 v0.42 reports the M6a rehearsal, its two failed predictions and the missingness boundary. M6 remains available.
 
 - 2026-12-27 v0.42 registers M6a synthetic validation. L774 remains a candidate for later review.
 

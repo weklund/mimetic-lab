@@ -177,6 +177,8 @@ All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. 
 
 `unlinked` applies to either single reading. `partial_sharing` equates the complete paired laws at a positive sharing probability for coordination and zero sharing for selective copying. These are population probabilities. The [registered experiment](../eval/models/i7-design.md) separately asks how accurately a finite sample distinguishes the rules. All [five guards](SackTheorem/ImperfectVerificationAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`.
 
+The [M6a audience design](../eval/models/m6a.md) assigns confidential and peer-visible reporting to different observers. It supplies no paired measurements of a single private cue. The identification theorem therefore gives no warrant for inferring an individual motive from the audience interaction.
+
 ## I6 · When Evidence Repeats Itself
 
 [L730–L732](SackTheorem/RepeatedEvidence.lean) work with finite real-valued mass functions. `common_channel` preserves equality for any conditional distribution of a finite transcript. `witness` and `all_lengths` specialize this to the paid coin display. `sharp_boundary` characterizes intersection of the complete two-report laws even when the downstream rates can differ. `direct_separation` bypasses the shared record. See the [nine axiom guards](SackTheorem/RepeatedEvidenceAxiomAudit.lean) and [registered assumptions](../eval/models/i6-design.md).

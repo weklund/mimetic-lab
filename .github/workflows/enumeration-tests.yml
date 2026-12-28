@@ -49,6 +49,8 @@ on:
       - 'eval/models/i6*.md'
       - 'eval/i7/**'
       - 'eval/models/i7*.md'
+      - 'eval/m6a/**'
+      - 'eval/models/m6a*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -107,6 +109,8 @@ on:
       - 'eval/models/i6*.md'
       - 'eval/i7/**'
       - 'eval/models/i7*.md'
+      - 'eval/m6a/**'
+      - 'eval/models/m6a*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -684,3 +688,20 @@ jobs:
       - run: python -m unittest eval.i7.test_i7 -v
       - run: python -m eval.i7 --check
       - run: python -m eval.i7.report --check
+
+  m6a:
+    name: M6a audience ballots, inference and power replay (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r eval/e2/requirements.txt
+      - run: python -m unittest eval.m6a.test_m6a -v
+      - run: python -m eval.m6a --check
+      - run: python -m eval.m6a.report --check
