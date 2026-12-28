@@ -1,0 +1,9532 @@
+{
+  "designs": [
+    [
+      "0",
+      "1/20",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1/20",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "0",
+      "1/20",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "0",
+      "1/20",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "0",
+      "1/20",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "0",
+      "1/10",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1/10",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "0",
+      "1/10",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "0",
+      "1/10",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "0",
+      "1/10",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "0",
+      "1/5",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1/5",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "0",
+      "1/5",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "0",
+      "1/5",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "0",
+      "1/5",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/6",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/6",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/6",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/6",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/6",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/8",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/8",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/8",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/8",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/8",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "4/27",
+      "7/95",
+      "512",
+      "1",
+      "0"
+    ],
+    [
+      "4/27",
+      "7/95",
+      "512",
+      "2",
+      "0"
+    ],
+    [
+      "4/27",
+      "7/95",
+      "512",
+      "3",
+      "0"
+    ],
+    [
+      "4/27",
+      "7/95",
+      "512",
+      "5",
+      "0"
+    ],
+    [
+      "4/27",
+      "7/95",
+      "512",
+      "9",
+      "0"
+    ],
+    [
+      "0",
+      "1/10",
+      "256",
+      "2",
+      "0"
+    ],
+    [
+      "0",
+      "1/10",
+      "128",
+      "4",
+      "0"
+    ],
+    [
+      "0",
+      "1/10",
+      "384",
+      "1",
+      "32"
+    ],
+    [
+      "0",
+      "1/10",
+      "256",
+      "1",
+      "64"
+    ],
+    [
+      "0",
+      "1/10",
+      "128",
+      "0",
+      "128"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "256",
+      "2",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "128",
+      "4",
+      "0"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "384",
+      "1",
+      "32"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "256",
+      "1",
+      "64"
+    ],
+    [
+      "1/20",
+      "1/10",
+      "128",
+      "0",
+      "128"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "256",
+      "2",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "128",
+      "4",
+      "0"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "384",
+      "1",
+      "32"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "256",
+      "1",
+      "64"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "128",
+      "0",
+      "128"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "256",
+      "2",
+      "0"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "128",
+      "4",
+      "0"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "384",
+      "1",
+      "32"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "256",
+      "1",
+      "64"
+    ],
+    [
+      "4/27",
+      "1/10",
+      "128",
+      "0",
+      "128"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "256",
+      "2",
+      "0"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "128",
+      "4",
+      "0"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "384",
+      "1",
+      "32"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "256",
+      "1",
+      "64"
+    ],
+    [
+      "1/5",
+      "1/10",
+      "128",
+      "0",
+      "128"
+    ]
+  ],
+  "outputs": [
+    {
+      "abstain": 43176,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 22360,
+      "force_copier": 6252,
+      "force_primary": 124820,
+      "seed": [
+        106041,
+        0,
+        0,
+        0
+      ],
+      "within": 18229
+    },
+    {
+      "abstain": 64739,
+      "analyst": "independent",
+      "call_copier": 111,
+      "call_primary": 686,
+      "force_copier": 75326,
+      "force_primary": 55746,
+      "seed": [
+        106041,
+        0,
+        0,
+        1
+      ],
+      "within": 1018
+    },
+    {
+      "abstain": 40297,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 25239,
+      "force_copier": 2394,
+      "force_primary": 128678,
+      "seed": [
+        106041,
+        0,
+        0,
+        0
+      ],
+      "within": 4790
+    },
+    {
+      "abstain": 64588,
+      "analyst": "shared",
+      "call_copier": 4,
+      "call_primary": 944,
+      "force_copier": 49706,
+      "force_primary": 81366,
+      "seed": [
+        106041,
+        0,
+        0,
+        1
+      ],
+      "within": 62
+    },
+    {
+      "abstain": 44058,
+      "analyst": "independent",
+      "call_copier": 467,
+      "call_primary": 21011,
+      "force_copier": 20768,
+      "force_primary": 110304,
+      "seed": [
+        106041,
+        0,
+        1,
+        0
+      ],
+      "within": 65535
+    },
+    {
+      "abstain": 43570,
+      "analyst": "independent",
+      "call_copier": 21501,
+      "call_primary": 465,
+      "force_copier": 110076,
+      "force_primary": 20996,
+      "seed": [
+        106041,
+        0,
+        1,
+        1
+      ],
+      "within": 65535
+    },
+    {
+      "abstain": 40486,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 25050,
+      "force_copier": 6196,
+      "force_primary": 124876,
+      "seed": [
+        106041,
+        0,
+        1,
+        0
+      ],
+      "within": 25702
+    },
+    {
+      "abstain": 64497,
+      "analyst": "shared",
+      "call_copier": 307,
+      "call_primary": 732,
+      "force_copier": 77504,
+      "force_primary": 53568,
+      "seed": [
+        106041,
+        0,
+        1,
+        1
+      ],
+      "within": 2465
+    },
+    {
+      "abstain": 41623,
+      "analyst": "independent",
+      "call_copier": 441,
+      "call_primary": 23472,
+      "force_copier": 18998,
+      "force_primary": 112074,
+      "seed": [
+        106041,
+        0,
+        2,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 40893,
+      "analyst": "independent",
+      "call_copier": 24193,
+      "call_primary": 450,
+      "force_copier": 111734,
+      "force_primary": 19338,
+      "seed": [
+        106041,
+        0,
+        2,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 37407,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 28129,
+      "force_copier": 5364,
+      "force_primary": 125708,
+      "seed": [
+        106041,
+        0,
+        2,
+        0
+      ],
+      "within": 29508
+    },
+    {
+      "abstain": 64325,
+      "analyst": "shared",
+      "call_copier": 455,
+      "call_primary": 756,
+      "force_copier": 79344,
+      "force_primary": 51728,
+      "seed": [
+        106041,
+        0,
+        2,
+        1
+      ],
+      "within": 3034
+    },
+    {
+      "abstain": 40924,
+      "analyst": "independent",
+      "call_copier": 431,
+      "call_primary": 24181,
+      "force_copier": 18630,
+      "force_primary": 112442,
+      "seed": [
+        106041,
+        0,
+        3,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 40335,
+      "analyst": "independent",
+      "call_copier": 24735,
+      "call_primary": 466,
+      "force_copier": 112120,
+      "force_primary": 18952,
+      "seed": [
+        106041,
+        0,
+        3,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 36709,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 28826,
+      "force_copier": 5092,
+      "force_primary": 125980,
+      "seed": [
+        106041,
+        0,
+        3,
+        0
+      ],
+      "within": 31212
+    },
+    {
+      "abstain": 64270,
+      "analyst": "shared",
+      "call_copier": 482,
+      "call_primary": 784,
+      "force_copier": 79296,
+      "force_primary": 51776,
+      "seed": [
+        106041,
+        0,
+        3,
+        1
+      ],
+      "within": 3392
+    },
+    {
+      "abstain": 40750,
+      "analyst": "independent",
+      "call_copier": 512,
+      "call_primary": 24274,
+      "force_copier": 18736,
+      "force_primary": 112336,
+      "seed": [
+        106041,
+        0,
+        4,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 40296,
+      "analyst": "independent",
+      "call_copier": 24743,
+      "call_primary": 497,
+      "force_copier": 111830,
+      "force_primary": 19242,
+      "seed": [
+        106041,
+        0,
+        4,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 36611,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 28925,
+      "force_copier": 5268,
+      "force_primary": 125804,
+      "seed": [
+        106041,
+        0,
+        4,
+        0
+      ],
+      "within": 31312
+    },
+    {
+      "abstain": 64208,
+      "analyst": "shared",
+      "call_copier": 538,
+      "call_primary": 790,
+      "force_copier": 79008,
+      "force_primary": 52064,
+      "seed": [
+        106041,
+        0,
+        4,
+        1
+      ],
+      "within": 3429
+    },
+    {
+      "abstain": 56281,
+      "analyst": "independent",
+      "call_copier": 2,
+      "call_primary": 9253,
+      "force_copier": 17746,
+      "force_primary": 113326,
+      "seed": [
+        106041,
+        0,
+        5,
+        0
+      ],
+      "within": 50723
+    },
+    {
+      "abstain": 65236,
+      "analyst": "independent",
+      "call_copier": 117,
+      "call_primary": 183,
+      "force_copier": 90456,
+      "force_primary": 40616,
+      "seed": [
+        106041,
+        0,
+        5,
+        1
+      ],
+      "within": 24086
+    },
+    {
+      "abstain": 54239,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 11297,
+      "force_copier": 7334,
+      "force_primary": 123738,
+      "seed": [
+        106041,
+        0,
+        5,
+        0
+      ],
+      "within": 26405
+    },
+    {
+      "abstain": 65253,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 283,
+      "force_copier": 63878,
+      "force_primary": 67194,
+      "seed": [
+        106041,
+        0,
+        5,
+        1
+      ],
+      "within": 4276
+    },
+    {
+      "abstain": 48153,
+      "analyst": "independent",
+      "call_copier": 405,
+      "call_primary": 16978,
+      "force_copier": 22450,
+      "force_primary": 108622,
+      "seed": [
+        106041,
+        0,
+        6,
+        0
+      ],
+      "within": 65130
+    },
+    {
+      "abstain": 47531,
+      "analyst": "independent",
+      "call_copier": 17610,
+      "call_primary": 395,
+      "force_copier": 108266,
+      "force_primary": 22806,
+      "seed": [
+        106041,
+        0,
+        6,
+        1
+      ],
+      "within": 65114
+    },
+    {
+      "abstain": 45356,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 20180,
+      "force_copier": 7026,
+      "force_primary": 124046,
+      "seed": [
+        106041,
+        0,
+        6,
+        0
+      ],
+      "within": 27224
+    },
+    {
+      "abstain": 64779,
+      "analyst": "shared",
+      "call_copier": 158,
+      "call_primary": 599,
+      "force_copier": 76282,
+      "force_primary": 54790,
+      "seed": [
+        106041,
+        0,
+        6,
+        1
+      ],
+      "within": 4635
+    },
+    {
+      "abstain": 44327,
+      "analyst": "independent",
+      "call_copier": 460,
+      "call_primary": 20749,
+      "force_copier": 20356,
+      "force_primary": 110716,
+      "seed": [
+        106041,
+        0,
+        7,
+        0
+      ],
+      "within": 65526
+    },
+    {
+      "abstain": 43705,
+      "analyst": "independent",
+      "call_copier": 21357,
+      "call_primary": 474,
+      "force_copier": 109900,
+      "force_primary": 21172,
+      "seed": [
+        106041,
+        0,
+        7,
+        1
+      ],
+      "within": 65523
+    },
+    {
+      "abstain": 40654,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 24881,
+      "force_copier": 5920,
+      "force_primary": 125152,
+      "seed": [
+        106041,
+        0,
+        7,
+        0
+      ],
+      "within": 31323
+    },
+    {
+      "abstain": 64469,
+      "analyst": "shared",
+      "call_copier": 332,
+      "call_primary": 735,
+      "force_copier": 77534,
+      "force_primary": 53538,
+      "seed": [
+        106041,
+        0,
+        7,
+        1
+      ],
+      "within": 4871
+    },
+    {
+      "abstain": 41566,
+      "analyst": "independent",
+      "call_copier": 478,
+      "call_primary": 23492,
+      "force_copier": 18860,
+      "force_primary": 112212,
+      "seed": [
+        106041,
+        0,
+        8,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 41140,
+      "analyst": "independent",
+      "call_copier": 23901,
+      "call_primary": 495,
+      "force_copier": 111254,
+      "force_primary": 19818,
+      "seed": [
+        106041,
+        0,
+        8,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 37622,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 27913,
+      "force_copier": 5342,
+      "force_primary": 125730,
+      "seed": [
+        106041,
+        0,
+        8,
+        0
+      ],
+      "within": 34741
+    },
+    {
+      "abstain": 64325,
+      "analyst": "shared",
+      "call_copier": 407,
+      "call_primary": 804,
+      "force_copier": 78552,
+      "force_primary": 52520,
+      "seed": [
+        106041,
+        0,
+        8,
+        1
+      ],
+      "within": 5072
+    },
+    {
+      "abstain": 40795,
+      "analyst": "independent",
+      "call_copier": 499,
+      "call_primary": 24242,
+      "force_copier": 18488,
+      "force_primary": 112584,
+      "seed": [
+        106041,
+        0,
+        9,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 40209,
+      "analyst": "independent",
+      "call_copier": 24837,
+      "call_primary": 490,
+      "force_copier": 112102,
+      "force_primary": 18970,
+      "seed": [
+        106041,
+        0,
+        9,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 36527,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 29008,
+      "force_copier": 5096,
+      "force_primary": 125976,
+      "seed": [
+        106041,
+        0,
+        9,
+        0
+      ],
+      "within": 36118
+    },
+    {
+      "abstain": 64254,
+      "analyst": "shared",
+      "call_copier": 502,
+      "call_primary": 780,
+      "force_copier": 79516,
+      "force_primary": 51556,
+      "seed": [
+        106041,
+        0,
+        9,
+        1
+      ],
+      "within": 5201
+    },
+    {
+      "abstain": 64937,
+      "analyst": "independent",
+      "call_copier": 6,
+      "call_primary": 593,
+      "force_copier": 61390,
+      "force_primary": 69682,
+      "seed": [
+        106041,
+        0,
+        10,
+        0
+      ],
+      "within": 20202
+    },
+    {
+      "abstain": 65444,
+      "analyst": "independent",
+      "call_copier": 82,
+      "call_primary": 10,
+      "force_copier": 111782,
+      "force_primary": 19290,
+      "seed": [
+        106041,
+        0,
+        10,
+        1
+      ],
+      "within": 30656
+    },
+    {
+      "abstain": 64652,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 884,
+      "force_copier": 34482,
+      "force_primary": 96590,
+      "seed": [
+        106041,
+        0,
+        10,
+        0
+      ],
+      "within": 35872
+    },
+    {
+      "abstain": 65513,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 23,
+      "force_copier": 91490,
+      "force_primary": 39582,
+      "seed": [
+        106041,
+        0,
+        10,
+        1
+      ],
+      "within": 27635
+    },
+    {
+      "abstain": 57565,
+      "analyst": "independent",
+      "call_copier": 249,
+      "call_primary": 7722,
+      "force_copier": 28884,
+      "force_primary": 102188,
+      "seed": [
+        106041,
+        0,
+        11,
+        0
+      ],
+      "within": 57802
+    },
+    {
+      "abstain": 57246,
+      "analyst": "independent",
+      "call_copier": 8083,
+      "call_primary": 207,
+      "force_copier": 101086,
+      "force_primary": 29986,
+      "seed": [
+        106041,
+        0,
+        11,
+        1
+      ],
+      "within": 57180
+    },
+    {
+      "abstain": 56660,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 8876,
+      "force_copier": 11054,
+      "force_primary": 120018,
+      "seed": [
+        106041,
+        0,
+        11,
+        0
+      ],
+      "within": 34537
+    },
+    {
+      "abstain": 65238,
+      "analyst": "shared",
+      "call_copier": 22,
+      "call_primary": 276,
+      "force_copier": 71974,
+      "force_primary": 59098,
+      "seed": [
+        106041,
+        0,
+        11,
+        1
+      ],
+      "within": 12146
+    },
+    {
+      "abstain": 52933,
+      "analyst": "independent",
+      "call_copier": 347,
+      "call_primary": 12256,
+      "force_copier": 25410,
+      "force_primary": 105662,
+      "seed": [
+        106041,
+        0,
+        12,
+        0
+      ],
+      "within": 62856
+    },
+    {
+      "abstain": 52018,
+      "analyst": "independent",
+      "call_copier": 13178,
+      "call_primary": 340,
+      "force_copier": 105302,
+      "force_primary": 25770,
+      "seed": [
+        106041,
+        0,
+        12,
+        1
+      ],
+      "within": 62716
+    },
+    {
+      "abstain": 51033,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 14503,
+      "force_copier": 8736,
+      "force_primary": 122336,
+      "seed": [
+        106041,
+        0,
+        12,
+        0
+      ],
+      "within": 39057
+    },
+    {
+      "abstain": 65001,
+      "analyst": "shared",
+      "call_copier": 71,
+      "call_primary": 464,
+      "force_copier": 74306,
+      "force_primary": 56766,
+      "seed": [
+        106041,
+        0,
+        12,
+        1
+      ],
+      "within": 11335
+    },
+    {
+      "abstain": 47273,
+      "analyst": "independent",
+      "call_copier": 419,
+      "call_primary": 17844,
+      "force_copier": 21752,
+      "force_primary": 109320,
+      "seed": [
+        106041,
+        0,
+        13,
+        0
+      ],
+      "within": 65086
+    },
+    {
+      "abstain": 46450,
+      "analyst": "independent",
+      "call_copier": 18675,
+      "call_primary": 411,
+      "force_copier": 108412,
+      "force_primary": 22660,
+      "seed": [
+        106041,
+        0,
+        13,
+        1
+      ],
+      "within": 65087
+    },
+    {
+      "abstain": 44257,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 21277,
+      "force_copier": 6488,
+      "force_primary": 124584,
+      "seed": [
+        106041,
+        0,
+        13,
+        0
+      ],
+      "within": 43685
+    },
+    {
+      "abstain": 64701,
+      "analyst": "shared",
+      "call_copier": 185,
+      "call_primary": 650,
+      "force_copier": 76668,
+      "force_primary": 54404,
+      "seed": [
+        106041,
+        0,
+        13,
+        1
+      ],
+      "within": 11643
+    },
+    {
+      "abstain": 42941,
+      "analyst": "independent",
+      "call_copier": 456,
+      "call_primary": 22139,
+      "force_copier": 19920,
+      "force_primary": 111152,
+      "seed": [
+        106041,
+        0,
+        14,
+        0
+      ],
+      "within": 65501
+    },
+    {
+      "abstain": 42177,
+      "analyst": "independent",
+      "call_copier": 22919,
+      "call_primary": 440,
+      "force_copier": 111428,
+      "force_primary": 19644,
+      "seed": [
+        106041,
+        0,
+        14,
+        1
+      ],
+      "within": 65494
+    },
+    {
+      "abstain": 39158,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 26377,
+      "force_copier": 5646,
+      "force_primary": 125426,
+      "seed": [
+        106041,
+        0,
+        14,
+        0
+      ],
+      "within": 46045
+    },
+    {
+      "abstain": 64465,
+      "analyst": "shared",
+      "call_copier": 356,
+      "call_primary": 715,
+      "force_copier": 78666,
+      "force_primary": 52406,
+      "seed": [
+        106041,
+        0,
+        14,
+        1
+      ],
+      "within": 12104
+    },
+    {
+      "abstain": 61890,
+      "analyst": "independent",
+      "call_copier": 3,
+      "call_primary": 3643,
+      "force_copier": 33078,
+      "force_primary": 97994,
+      "seed": [
+        106041,
+        0,
+        15,
+        0
+      ],
+      "within": 39259
+    },
+    {
+      "abstain": 65360,
+      "analyst": "independent",
+      "call_copier": 115,
+      "call_primary": 61,
+      "force_copier": 101030,
+      "force_primary": 30042,
+      "seed": [
+        106041,
+        0,
+        15,
+        1
+      ],
+      "within": 34691
+    },
+    {
+      "abstain": 60730,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 4806,
+      "force_copier": 15152,
+      "force_primary": 115920,
+      "seed": [
+        106041,
+        0,
+        15,
+        0
+      ],
+      "within": 35282
+    },
+    {
+      "abstain": 65424,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 110,
+      "force_copier": 75464,
+      "force_primary": 55608,
+      "seed": [
+        106041,
+        0,
+        15,
+        1
+      ],
+      "within": 13181
+    },
+    {
+      "abstain": 56791,
+      "analyst": "independent",
+      "call_copier": 1856,
+      "call_primary": 6889,
+      "force_copier": 47694,
+      "force_primary": 83378,
+      "seed": [
+        106041,
+        0,
+        16,
+        0
+      ],
+      "within": 12139
+    },
+    {
+      "abstain": 38427,
+      "analyst": "independent",
+      "call_copier": 27001,
+      "call_primary": 108,
+      "force_copier": 119230,
+      "force_primary": 11842,
+      "seed": [
+        106041,
+        0,
+        16,
+        1
+      ],
+      "within": 12666
+    },
+    {
+      "abstain": 56444,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 9090,
+      "force_copier": 17080,
+      "force_primary": 113992,
+      "seed": [
+        106041,
+        0,
+        16,
+        0
+      ],
+      "within": 48566
+    },
+    {
+      "abstain": 65049,
+      "analyst": "shared",
+      "call_copier": 292,
+      "call_primary": 195,
+      "force_copier": 90042,
+      "force_primary": 41030,
+      "seed": [
+        106041,
+        0,
+        16,
+        1
+      ],
+      "within": 23615
+    },
+    {
+      "abstain": 54661,
+      "analyst": "independent",
+      "call_copier": 2328,
+      "call_primary": 8547,
+      "force_copier": 47174,
+      "force_primary": 83898,
+      "seed": [
+        106041,
+        0,
+        17,
+        0
+      ],
+      "within": 6345
+    },
+    {
+      "abstain": 32970,
+      "analyst": "independent",
+      "call_copier": 32434,
+      "call_primary": 132,
+      "force_copier": 121278,
+      "force_primary": 9794,
+      "seed": [
+        106041,
+        0,
+        17,
+        1
+      ],
+      "within": 6529
+    },
+    {
+      "abstain": 53993,
+      "analyst": "shared",
+      "call_copier": 3,
+      "call_primary": 11540,
+      "force_copier": 15680,
+      "force_primary": 115392,
+      "seed": [
+        106041,
+        0,
+        17,
+        0
+      ],
+      "within": 50769
+    },
+    {
+      "abstain": 64804,
+      "analyst": "shared",
+      "call_copier": 495,
+      "call_primary": 237,
+      "force_copier": 91856,
+      "force_primary": 39216,
+      "seed": [
+        106041,
+        0,
+        17,
+        1
+      ],
+      "within": 24770
+    },
+    {
+      "abstain": 53124,
+      "analyst": "independent",
+      "call_copier": 2602,
+      "call_primary": 9810,
+      "force_copier": 46568,
+      "force_primary": 84504,
+      "seed": [
+        106041,
+        0,
+        18,
+        0
+      ],
+      "within": 2085
+    },
+    {
+      "abstain": 29580,
+      "analyst": "independent",
+      "call_copier": 35816,
+      "call_primary": 140,
+      "force_copier": 122334,
+      "force_primary": 8738,
+      "seed": [
+        106041,
+        0,
+        18,
+        1
+      ],
+      "within": 2003
+    },
+    {
+      "abstain": 52170,
+      "analyst": "shared",
+      "call_copier": 5,
+      "call_primary": 13361,
+      "force_copier": 14736,
+      "force_primary": 116336,
+      "seed": [
+        106041,
+        0,
+        18,
+        0
+      ],
+      "within": 52241
+    },
+    {
+      "abstain": 64491,
+      "analyst": "shared",
+      "call_copier": 788,
+      "call_primary": 257,
+      "force_copier": 93102,
+      "force_primary": 37970,
+      "seed": [
+        106041,
+        0,
+        18,
+        1
+      ],
+      "within": 25545
+    },
+    {
+      "abstain": 52978,
+      "analyst": "independent",
+      "call_copier": 2612,
+      "call_primary": 9946,
+      "force_copier": 46918,
+      "force_primary": 84154,
+      "seed": [
+        106041,
+        0,
+        19,
+        0
+      ],
+      "within": 305
+    },
+    {
+      "abstain": 28523,
+      "analyst": "independent",
+      "call_copier": 36888,
+      "call_primary": 125,
+      "force_copier": 122548,
+      "force_primary": 8524,
+      "seed": [
+        106041,
+        0,
+        19,
+        1
+      ],
+      "within": 276
+    },
+    {
+      "abstain": 51832,
+      "analyst": "shared",
+      "call_copier": 7,
+      "call_primary": 13697,
+      "force_copier": 14792,
+      "force_primary": 116280,
+      "seed": [
+        106041,
+        0,
+        19,
+        0
+      ],
+      "within": 52826
+    },
+    {
+      "abstain": 64494,
+      "analyst": "shared",
+      "call_copier": 788,
+      "call_primary": 254,
+      "force_copier": 93542,
+      "force_primary": 37530,
+      "seed": [
+        106041,
+        0,
+        19,
+        1
+      ],
+      "within": 26252
+    },
+    {
+      "abstain": 64358,
+      "analyst": "independent",
+      "call_copier": 4,
+      "call_primary": 1174,
+      "force_copier": 51564,
+      "force_primary": 79508,
+      "seed": [
+        106041,
+        0,
+        20,
+        0
+      ],
+      "within": 23869
+    },
+    {
+      "abstain": 65392,
+      "analyst": "independent",
+      "call_copier": 115,
+      "call_primary": 29,
+      "force_copier": 108504,
+      "force_primary": 22568,
+      "seed": [
+        106041,
+        0,
+        20,
+        1
+      ],
+      "within": 31627
+    },
+    {
+      "abstain": 63852,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 1684,
+      "force_copier": 27032,
+      "force_primary": 104040,
+      "seed": [
+        106041,
+        0,
+        20,
+        0
+      ],
+      "within": 36602
+    },
+    {
+      "abstain": 65491,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 45,
+      "force_copier": 86050,
+      "force_primary": 45022,
+      "seed": [
+        106041,
+        0,
+        20,
+        1
+      ],
+      "within": 23121
+    },
+    {
+      "abstain": 57194,
+      "analyst": "independent",
+      "call_copier": 6258,
+      "call_primary": 2084,
+      "force_copier": 78890,
+      "force_primary": 52182,
+      "seed": [
+        106041,
+        0,
+        21,
+        0
+      ],
+      "within": 4
+    },
+    {
+      "abstain": 27866,
+      "analyst": "independent",
+      "call_copier": 37637,
+      "call_primary": 33,
+      "force_copier": 125624,
+      "force_primary": 5448,
+      "seed": [
+        106041,
+        0,
+        21,
+        1
+      ],
+      "within": 3
+    },
+    {
+      "abstain": 62387,
+      "analyst": "shared",
+      "call_copier": 8,
+      "call_primary": 3141,
+      "force_copier": 33918,
+      "force_primary": 97154,
+      "seed": [
+        106041,
+        0,
+        21,
+        0
+      ],
+      "within": 43265
+    },
+    {
+      "abstain": 64871,
+      "analyst": "shared",
+      "call_copier": 604,
+      "call_primary": 61,
+      "force_copier": 101758,
+      "force_primary": 29314,
+      "seed": [
+        106041,
+        0,
+        21,
+        1
+      ],
+      "within": 42228
+    },
+    {
+      "abstain": 55228,
+      "analyst": "independent",
+      "call_copier": 7811,
+      "call_primary": 2497,
+      "force_copier": 80238,
+      "force_primary": 50834,
+      "seed": [
+        106041,
+        0,
+        22,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 21963,
+      "analyst": "independent",
+      "call_copier": 43537,
+      "call_primary": 36,
+      "force_copier": 126942,
+      "force_primary": 4130,
+      "seed": [
+        106041,
+        0,
+        22,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 61509,
+      "analyst": "shared",
+      "call_copier": 11,
+      "call_primary": 4016,
+      "force_copier": 32488,
+      "force_primary": 98584,
+      "seed": [
+        106041,
+        0,
+        22,
+        0
+      ],
+      "within": 42744
+    },
+    {
+      "abstain": 64486,
+      "analyst": "shared",
+      "call_copier": 977,
+      "call_primary": 73,
+      "force_copier": 103630,
+      "force_primary": 27442,
+      "seed": [
+        106041,
+        0,
+        22,
+        1
+      ],
+      "within": 41968
+    },
+    {
+      "abstain": 53612,
+      "analyst": "independent",
+      "call_copier": 9135,
+      "call_primary": 2789,
+      "force_copier": 81234,
+      "force_primary": 49838,
+      "seed": [
+        106041,
+        0,
+        23,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 18764,
+      "analyst": "independent",
+      "call_copier": 46752,
+      "call_primary": 20,
+      "force_copier": 127676,
+      "force_primary": 3396,
+      "seed": [
+        106041,
+        0,
+        23,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 60874,
+      "analyst": "shared",
+      "call_copier": 17,
+      "call_primary": 4645,
+      "force_copier": 31910,
+      "force_primary": 99162,
+      "seed": [
+        106041,
+        0,
+        23,
+        0
+      ],
+      "within": 42408
+    },
+    {
+      "abstain": 64166,
+      "analyst": "shared",
+      "call_copier": 1304,
+      "call_primary": 66,
+      "force_copier": 104492,
+      "force_primary": 26580,
+      "seed": [
+        106041,
+        0,
+        23,
+        1
+      ],
+      "within": 41996
+    },
+    {
+      "abstain": 53312,
+      "analyst": "independent",
+      "call_copier": 9342,
+      "call_primary": 2882,
+      "force_copier": 81536,
+      "force_primary": 49536,
+      "seed": [
+        106041,
+        0,
+        24,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 17553,
+      "analyst": "independent",
+      "call_copier": 47955,
+      "call_primary": 28,
+      "force_copier": 127842,
+      "force_primary": 3230,
+      "seed": [
+        106041,
+        0,
+        24,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 60660,
+      "analyst": "shared",
+      "call_copier": 11,
+      "call_primary": 4865,
+      "force_copier": 30948,
+      "force_primary": 100124,
+      "seed": [
+        106041,
+        0,
+        24,
+        0
+      ],
+      "within": 42153
+    },
+    {
+      "abstain": 64099,
+      "analyst": "shared",
+      "call_copier": 1384,
+      "call_primary": 53,
+      "force_copier": 104876,
+      "force_primary": 26196,
+      "seed": [
+        106041,
+        0,
+        24,
+        1
+      ],
+      "within": 41950
+    },
+    {
+      "abstain": 65204,
+      "analyst": "independent",
+      "call_copier": 7,
+      "call_primary": 325,
+      "force_copier": 70554,
+      "force_primary": 60518,
+      "seed": [
+        106041,
+        0,
+        25,
+        0
+      ],
+      "within": 18128
+    },
+    {
+      "abstain": 65439,
+      "analyst": "independent",
+      "call_copier": 92,
+      "call_primary": 5,
+      "force_copier": 114414,
+      "force_primary": 16658,
+      "seed": [
+        106041,
+        0,
+        25,
+        1
+      ],
+      "within": 30911
+    },
+    {
+      "abstain": 65023,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 513,
+      "force_copier": 42422,
+      "force_primary": 88650,
+      "seed": [
+        106041,
+        0,
+        25,
+        0
+      ],
+      "within": 34692
+    },
+    {
+      "abstain": 65521,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 15,
+      "force_copier": 95718,
+      "force_primary": 35354,
+      "seed": [
+        106041,
+        0,
+        25,
+        1
+      ],
+      "within": 31468
+    },
+    {
+      "abstain": 49415,
+      "analyst": "independent",
+      "call_copier": 15620,
+      "call_primary": 501,
+      "force_copier": 104590,
+      "force_primary": 26482,
+      "seed": [
+        106041,
+        0,
+        26,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 18556,
+      "analyst": "independent",
+      "call_copier": 46975,
+      "call_primary": 5,
+      "force_copier": 128916,
+      "force_primary": 2156,
+      "seed": [
+        106041,
+        0,
+        26,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64605,
+      "analyst": "shared",
+      "call_copier": 35,
+      "call_primary": 896,
+      "force_copier": 55838,
+      "force_primary": 75234,
+      "seed": [
+        106041,
+        0,
+        26,
+        0
+      ],
+      "within": 30280
+    },
+    {
+      "abstain": 64286,
+      "analyst": "shared",
+      "call_copier": 1239,
+      "call_primary": 11,
+      "force_copier": 111780,
+      "force_primary": 19292,
+      "seed": [
+        106041,
+        0,
+        26,
+        1
+      ],
+      "within": 48920
+    },
+    {
+      "abstain": 45668,
+      "analyst": "independent",
+      "call_copier": 19236,
+      "call_primary": 632,
+      "force_copier": 107152,
+      "force_primary": 23920,
+      "seed": [
+        106041,
+        0,
+        27,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 13217,
+      "analyst": "independent",
+      "call_copier": 52314,
+      "call_primary": 5,
+      "force_copier": 129588,
+      "force_primary": 1484,
+      "seed": [
+        106041,
+        0,
+        27,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64335,
+      "analyst": "shared",
+      "call_copier": 44,
+      "call_primary": 1157,
+      "force_copier": 53888,
+      "force_primary": 77184,
+      "seed": [
+        106041,
+        0,
+        27,
+        0
+      ],
+      "within": 30504
+    },
+    {
+      "abstain": 63533,
+      "analyst": "shared",
+      "call_copier": 1986,
+      "call_primary": 17,
+      "force_copier": 112500,
+      "force_primary": 18572,
+      "seed": [
+        106041,
+        0,
+        27,
+        1
+      ],
+      "within": 49857
+    },
+    {
+      "abstain": 43440,
+      "analyst": "independent",
+      "call_copier": 21483,
+      "call_primary": 613,
+      "force_copier": 108318,
+      "force_primary": 22754,
+      "seed": [
+        106041,
+        0,
+        28,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 10420,
+      "analyst": "independent",
+      "call_copier": 55111,
+      "call_primary": 5,
+      "force_copier": 129982,
+      "force_primary": 1090,
+      "seed": [
+        106041,
+        0,
+        28,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64156,
+      "analyst": "shared",
+      "call_copier": 55,
+      "call_primary": 1325,
+      "force_copier": 53092,
+      "force_primary": 77980,
+      "seed": [
+        106041,
+        0,
+        28,
+        0
+      ],
+      "within": 30494
+    },
+    {
+      "abstain": 63039,
+      "analyst": "shared",
+      "call_copier": 2482,
+      "call_primary": 15,
+      "force_copier": 113718,
+      "force_primary": 17354,
+      "seed": [
+        106041,
+        0,
+        28,
+        1
+      ],
+      "within": 50543
+    },
+    {
+      "abstain": 42800,
+      "analyst": "independent",
+      "call_copier": 22110,
+      "call_primary": 626,
+      "force_copier": 108760,
+      "force_primary": 22312,
+      "seed": [
+        106041,
+        0,
+        29,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 9566,
+      "analyst": "independent",
+      "call_copier": 55963,
+      "call_primary": 7,
+      "force_copier": 130126,
+      "force_primary": 946,
+      "seed": [
+        106041,
+        0,
+        29,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64095,
+      "analyst": "shared",
+      "call_copier": 60,
+      "call_primary": 1381,
+      "force_copier": 52538,
+      "force_primary": 78534,
+      "seed": [
+        106041,
+        0,
+        29,
+        0
+      ],
+      "within": 30093
+    },
+    {
+      "abstain": 62819,
+      "analyst": "shared",
+      "call_copier": 2700,
+      "call_primary": 17,
+      "force_copier": 113754,
+      "force_primary": 17318,
+      "seed": [
+        106041,
+        0,
+        29,
+        1
+      ],
+      "within": 50793
+    },
+    {
+      "abstain": 65472,
+      "analyst": "independent",
+      "call_copier": 11,
+      "call_primary": 53,
+      "force_copier": 88484,
+      "force_primary": 42588,
+      "seed": [
+        106041,
+        0,
+        30,
+        0
+      ],
+      "within": 14269
+    },
+    {
+      "abstain": 65429,
+      "analyst": "independent",
+      "call_copier": 104,
+      "call_primary": 3,
+      "force_copier": 119376,
+      "force_primary": 11696,
+      "seed": [
+        106041,
+        0,
+        30,
+        1
+      ],
+      "within": 30347
+    },
+    {
+      "abstain": 65433,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 103,
+      "force_copier": 61410,
+      "force_primary": 69662,
+      "seed": [
+        106041,
+        0,
+        30,
+        0
+      ],
+      "within": 30111
+    },
+    {
+      "abstain": 65529,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 7,
+      "force_copier": 104668,
+      "force_primary": 26404,
+      "seed": [
+        106041,
+        0,
+        30,
+        1
+      ],
+      "within": 38233
+    },
+    {
+      "abstain": 35252,
+      "analyst": "independent",
+      "call_copier": 30189,
+      "call_primary": 95,
+      "force_copier": 121306,
+      "force_primary": 9766,
+      "seed": [
+        106041,
+        0,
+        31,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 10651,
+      "analyst": "independent",
+      "call_copier": 54884,
+      "call_primary": 1,
+      "force_copier": 130336,
+      "force_primary": 736,
+      "seed": [
+        106041,
+        0,
+        31,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65182,
+      "analyst": "shared",
+      "call_copier": 146,
+      "call_primary": 208,
+      "force_copier": 80680,
+      "force_primary": 50392,
+      "seed": [
+        106041,
+        0,
+        31,
+        0
+      ],
+      "within": 8449
+    },
+    {
+      "abstain": 62930,
+      "analyst": "shared",
+      "call_copier": 2602,
+      "call_primary": 4,
+      "force_copier": 118952,
+      "force_primary": 12120,
+      "seed": [
+        106041,
+        0,
+        31,
+        1
+      ],
+      "within": 21700
+    },
+    {
+      "abstain": 29678,
+      "analyst": "independent",
+      "call_copier": 35778,
+      "call_primary": 80,
+      "force_copier": 123302,
+      "force_primary": 7770,
+      "seed": [
+        106041,
+        0,
+        32,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 6531,
+      "analyst": "independent",
+      "call_copier": 59005,
+      "call_primary": 0,
+      "force_copier": 130642,
+      "force_primary": 430,
+      "seed": [
+        106041,
+        0,
+        32,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65122,
+      "analyst": "shared",
+      "call_copier": 184,
+      "call_primary": 230,
+      "force_copier": 79584,
+      "force_primary": 51488,
+      "seed": [
+        106041,
+        0,
+        32,
+        0
+      ],
+      "within": 9462
+    },
+    {
+      "abstain": 61330,
+      "analyst": "shared",
+      "call_copier": 4204,
+      "call_primary": 2,
+      "force_copier": 120182,
+      "force_primary": 10890,
+      "seed": [
+        106041,
+        0,
+        32,
+        1
+      ],
+      "within": 24582
+    },
+    {
+      "abstain": 26666,
+      "analyst": "independent",
+      "call_copier": 38790,
+      "call_primary": 80,
+      "force_copier": 124284,
+      "force_primary": 6788,
+      "seed": [
+        106041,
+        0,
+        33,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 4764,
+      "analyst": "independent",
+      "call_copier": 60770,
+      "call_primary": 2,
+      "force_copier": 130844,
+      "force_primary": 228,
+      "seed": [
+        106041,
+        0,
+        33,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65024,
+      "analyst": "shared",
+      "call_copier": 270,
+      "call_primary": 242,
+      "force_copier": 78568,
+      "force_primary": 52504,
+      "seed": [
+        106041,
+        0,
+        33,
+        0
+      ],
+      "within": 9634
+    },
+    {
+      "abstain": 60334,
+      "analyst": "shared",
+      "call_copier": 5198,
+      "call_primary": 4,
+      "force_copier": 120664,
+      "force_primary": 10408,
+      "seed": [
+        106041,
+        0,
+        33,
+        1
+      ],
+      "within": 25849
+    },
+    {
+      "abstain": 25365,
+      "analyst": "independent",
+      "call_copier": 40097,
+      "call_primary": 74,
+      "force_copier": 124714,
+      "force_primary": 6358,
+      "seed": [
+        106041,
+        0,
+        34,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 4093,
+      "analyst": "independent",
+      "call_copier": 61442,
+      "call_primary": 1,
+      "force_copier": 130800,
+      "force_primary": 272,
+      "seed": [
+        106041,
+        0,
+        34,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64999,
+      "analyst": "shared",
+      "call_copier": 302,
+      "call_primary": 235,
+      "force_copier": 78726,
+      "force_primary": 52346,
+      "seed": [
+        106041,
+        0,
+        34,
+        0
+      ],
+      "within": 9580
+    },
+    {
+      "abstain": 60011,
+      "analyst": "shared",
+      "call_copier": 5522,
+      "call_primary": 3,
+      "force_copier": 120974,
+      "force_primary": 10098,
+      "seed": [
+        106041,
+        0,
+        34,
+        1
+      ],
+      "within": 26169
+    },
+    {
+      "abstain": 64928,
+      "analyst": "independent",
+      "call_copier": 7,
+      "call_primary": 601,
+      "force_copier": 60850,
+      "force_primary": 70222,
+      "seed": [
+        106041,
+        0,
+        35,
+        0
+      ],
+      "within": 19922
+    },
+    {
+      "abstain": 65437,
+      "analyst": "independent",
+      "call_copier": 89,
+      "call_primary": 10,
+      "force_copier": 111888,
+      "force_primary": 19184,
+      "seed": [
+        106041,
+        0,
+        35,
+        1
+      ],
+      "within": 30773
+    },
+    {
+      "abstain": 64610,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 926,
+      "force_copier": 34200,
+      "force_primary": 96872,
+      "seed": [
+        106041,
+        0,
+        35,
+        0
+      ],
+      "within": 35764
+    },
+    {
+      "abstain": 65518,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 18,
+      "force_copier": 91328,
+      "force_primary": 39744,
+      "seed": [
+        106041,
+        0,
+        35,
+        1
+      ],
+      "within": 27454
+    },
+    {
+      "abstain": 59908,
+      "analyst": "independent",
+      "call_copier": 1287,
+      "call_primary": 4341,
+      "force_copier": 49988,
+      "force_primary": 81084,
+      "seed": [
+        106041,
+        0,
+        36,
+        0
+      ],
+      "within": 20775
+    },
+    {
+      "abstain": 47018,
+      "analyst": "independent",
+      "call_copier": 18414,
+      "call_primary": 104,
+      "force_copier": 115016,
+      "force_primary": 16056,
+      "seed": [
+        106041,
+        0,
+        36,
+        1
+      ],
+      "within": 22434
+    },
+    {
+      "abstain": 60144,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 5392,
+      "force_copier": 20660,
+      "force_primary": 110412,
+      "seed": [
+        106041,
+        0,
+        36,
+        0
+      ],
+      "within": 50837
+    },
+    {
+      "abstain": 65296,
+      "analyst": "shared",
+      "call_copier": 100,
+      "call_primary": 140,
+      "force_copier": 87566,
+      "force_primary": 43506,
+      "seed": [
+        106041,
+        0,
+        36,
+        1
+      ],
+      "within": 29678
+    },
+    {
+      "abstain": 57439,
+      "analyst": "independent",
+      "call_copier": 1858,
+      "call_primary": 6239,
+      "force_copier": 49200,
+      "force_primary": 81872,
+      "seed": [
+        106041,
+        0,
+        37,
+        0
+      ],
+      "within": 13709
+    },
+    {
+      "abstain": 39774,
+      "analyst": "independent",
+      "call_copier": 25644,
+      "call_primary": 118,
+      "force_copier": 118718,
+      "force_primary": 12354,
+      "seed": [
+        106041,
+        0,
+        37,
+        1
+      ],
+      "within": 14494
+    },
+    {
+      "abstain": 57382,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 8152,
+      "force_copier": 18306,
+      "force_primary": 112766,
+      "seed": [
+        106041,
+        0,
+        37,
+        0
+      ],
+      "within": 53633
+    },
+    {
+      "abstain": 65073,
+      "analyst": "shared",
+      "call_copier": 268,
+      "call_primary": 195,
+      "force_copier": 89940,
+      "force_primary": 41132,
+      "seed": [
+        106041,
+        0,
+        37,
+        1
+      ],
+      "within": 31079
+    },
+    {
+      "abstain": 55002,
+      "analyst": "independent",
+      "call_copier": 2263,
+      "call_primary": 8271,
+      "force_copier": 47744,
+      "force_primary": 83328,
+      "seed": [
+        106041,
+        0,
+        38,
+        0
+      ],
+      "within": 4147
+    },
+    {
+      "abstain": 33414,
+      "analyst": "independent",
+      "call_copier": 32011,
+      "call_primary": 111,
+      "force_copier": 121128,
+      "force_primary": 9944,
+      "seed": [
+        106041,
+        0,
+        38,
+        1
+      ],
+      "within": 4061
+    },
+    {
+      "abstain": 54264,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 11272,
+      "force_copier": 15954,
+      "force_primary": 115118,
+      "seed": [
+        106041,
+        0,
+        38,
+        0
+      ],
+      "within": 55930
+    },
+    {
+      "abstain": 64853,
+      "analyst": "shared",
+      "call_copier": 473,
+      "call_primary": 210,
+      "force_copier": 91726,
+      "force_primary": 39346,
+      "seed": [
+        106041,
+        0,
+        38,
+        1
+      ],
+      "within": 32476
+    },
+    {
+      "abstain": 53335,
+      "analyst": "independent",
+      "call_copier": 2529,
+      "call_primary": 9672,
+      "force_copier": 46588,
+      "force_primary": 84484,
+      "seed": [
+        106041,
+        0,
+        39,
+        0
+      ],
+      "within": 375
+    },
+    {
+      "abstain": 29934,
+      "analyst": "independent",
+      "call_copier": 35475,
+      "call_primary": 127,
+      "force_copier": 122094,
+      "force_primary": 8978,
+      "seed": [
+        106041,
+        0,
+        39,
+        1
+      ],
+      "within": 377
+    },
+    {
+      "abstain": 52270,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 13264,
+      "force_copier": 14936,
+      "force_primary": 116136,
+      "seed": [
+        106041,
+        0,
+        39,
+        0
+      ],
+      "within": 56792
+    },
+    {
+      "abstain": 64591,
+      "analyst": "shared",
+      "call_copier": 689,
+      "call_primary": 256,
+      "force_copier": 92284,
+      "force_primary": 38788,
+      "seed": [
+        106041,
+        0,
+        39,
+        1
+      ],
+      "within": 32522
+    },
+    {
+      "abstain": 64926,
+      "analyst": "independent",
+      "call_copier": 5,
+      "call_primary": 605,
+      "force_copier": 61186,
+      "force_primary": 69886,
+      "seed": [
+        106041,
+        0,
+        40,
+        0
+      ],
+      "within": 20115
+    },
+    {
+      "abstain": 65452,
+      "analyst": "independent",
+      "call_copier": 72,
+      "call_primary": 12,
+      "force_copier": 111966,
+      "force_primary": 19106,
+      "seed": [
+        106041,
+        0,
+        40,
+        1
+      ],
+      "within": 30882
+    },
+    {
+      "abstain": 64628,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 908,
+      "force_copier": 34432,
+      "force_primary": 96640,
+      "seed": [
+        106041,
+        0,
+        40,
+        0
+      ],
+      "within": 35911
+    },
+    {
+      "abstain": 65519,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 17,
+      "force_copier": 91458,
+      "force_primary": 39614,
+      "seed": [
+        106041,
+        0,
+        40,
+        1
+      ],
+      "within": 27746
+    },
+    {
+      "abstain": 58226,
+      "analyst": "independent",
+      "call_copier": 5485,
+      "call_primary": 1825,
+      "force_copier": 78166,
+      "force_primary": 52906,
+      "seed": [
+        106041,
+        0,
+        41,
+        0
+      ],
+      "within": 14
+    },
+    {
+      "abstain": 31553,
+      "analyst": "independent",
+      "call_copier": 33948,
+      "call_primary": 35,
+      "force_copier": 124872,
+      "force_primary": 6200,
+      "seed": [
+        106041,
+        0,
+        41,
+        1
+      ],
+      "within": 12
+    },
+    {
+      "abstain": 62840,
+      "analyst": "shared",
+      "call_copier": 5,
+      "call_primary": 2691,
+      "force_copier": 35360,
+      "force_primary": 95712,
+      "seed": [
+        106041,
+        0,
+        41,
+        0
+      ],
+      "within": 45831
+    },
+    {
+      "abstain": 65026,
+      "analyst": "shared",
+      "call_copier": 447,
+      "call_primary": 63,
+      "force_copier": 101396,
+      "force_primary": 29676,
+      "seed": [
+        106041,
+        0,
+        41,
+        1
+      ],
+      "within": 44290
+    },
+    {
+      "abstain": 55888,
+      "analyst": "independent",
+      "call_copier": 7286,
+      "call_primary": 2362,
+      "force_copier": 79710,
+      "force_primary": 51362,
+      "seed": [
+        106041,
+        0,
+        42,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 24351,
+      "analyst": "independent",
+      "call_copier": 41150,
+      "call_primary": 35,
+      "force_copier": 126466,
+      "force_primary": 4606,
+      "seed": [
+        106041,
+        0,
+        42,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 61772,
+      "analyst": "shared",
+      "call_copier": 7,
+      "call_primary": 3757,
+      "force_copier": 33210,
+      "force_primary": 97862,
+      "seed": [
+        106041,
+        0,
+        42,
+        0
+      ],
+      "within": 44971
+    },
+    {
+      "abstain": 64623,
+      "analyst": "shared",
+      "call_copier": 854,
+      "call_primary": 59,
+      "force_copier": 103164,
+      "force_primary": 27908,
+      "seed": [
+        106041,
+        0,
+        42,
+        1
+      ],
+      "within": 44298
+    },
+    {
+      "abstain": 54267,
+      "analyst": "independent",
+      "call_copier": 8670,
+      "call_primary": 2599,
+      "force_copier": 81298,
+      "force_primary": 49774,
+      "seed": [
+        106041,
+        0,
+        43,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 19669,
+      "analyst": "independent",
+      "call_copier": 45841,
+      "call_primary": 26,
+      "force_copier": 127604,
+      "force_primary": 3468,
+      "seed": [
+        106041,
+        0,
+        43,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 61269,
+      "analyst": "shared",
+      "call_copier": 16,
+      "call_primary": 4251,
+      "force_copier": 31808,
+      "force_primary": 99264,
+      "seed": [
+        106041,
+        0,
+        43,
+        0
+      ],
+      "within": 44744
+    },
+    {
+      "abstain": 64279,
+      "analyst": "shared",
+      "call_copier": 1201,
+      "call_primary": 56,
+      "force_copier": 104624,
+      "force_primary": 26448,
+      "seed": [
+        106041,
+        0,
+        43,
+        1
+      ],
+      "within": 44303
+    },
+    {
+      "abstain": 53294,
+      "analyst": "independent",
+      "call_copier": 9268,
+      "call_primary": 2974,
+      "force_copier": 81110,
+      "force_primary": 49962,
+      "seed": [
+        106041,
+        0,
+        44,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 18120,
+      "analyst": "independent",
+      "call_copier": 47395,
+      "call_primary": 21,
+      "force_copier": 127888,
+      "force_primary": 3184,
+      "seed": [
+        106041,
+        0,
+        44,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 60625,
+      "analyst": "shared",
+      "call_copier": 14,
+      "call_primary": 4897,
+      "force_copier": 31084,
+      "force_primary": 99988,
+      "seed": [
+        106041,
+        0,
+        44,
+        0
+      ],
+      "within": 44333
+    },
+    {
+      "abstain": 64100,
+      "analyst": "shared",
+      "call_copier": 1378,
+      "call_primary": 58,
+      "force_copier": 104556,
+      "force_primary": 26516,
+      "seed": [
+        106041,
+        0,
+        44,
+        1
+      ],
+      "within": 44469
+    },
+    {
+      "abstain": 64920,
+      "analyst": "independent",
+      "call_copier": 10,
+      "call_primary": 606,
+      "force_copier": 61092,
+      "force_primary": 69980,
+      "seed": [
+        106041,
+        0,
+        45,
+        0
+      ],
+      "within": 20246
+    },
+    {
+      "abstain": 65413,
+      "analyst": "independent",
+      "call_copier": 112,
+      "call_primary": 11,
+      "force_copier": 112170,
+      "force_primary": 18902,
+      "seed": [
+        106041,
+        0,
+        45,
+        1
+      ],
+      "within": 30591
+    },
+    {
+      "abstain": 64637,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 899,
+      "force_copier": 34350,
+      "force_primary": 96722,
+      "seed": [
+        106041,
+        0,
+        45,
+        0
+      ],
+      "within": 35740
+    },
+    {
+      "abstain": 65518,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 18,
+      "force_copier": 91430,
+      "force_primary": 39642,
+      "seed": [
+        106041,
+        0,
+        45,
+        1
+      ],
+      "within": 27527
+    },
+    {
+      "abstain": 47318,
+      "analyst": "independent",
+      "call_copier": 17737,
+      "call_primary": 481,
+      "force_copier": 106414,
+      "force_primary": 24658,
+      "seed": [
+        106041,
+        0,
+        46,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 15250,
+      "analyst": "independent",
+      "call_copier": 50278,
+      "call_primary": 8,
+      "force_copier": 129356,
+      "force_primary": 1716,
+      "seed": [
+        106041,
+        0,
+        46,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64559,
+      "analyst": "shared",
+      "call_copier": 32,
+      "call_primary": 945,
+      "force_copier": 54970,
+      "force_primary": 76102,
+      "seed": [
+        106041,
+        0,
+        46,
+        0
+      ],
+      "within": 28533
+    },
+    {
+      "abstain": 63908,
+      "analyst": "shared",
+      "call_copier": 1610,
+      "call_primary": 18,
+      "force_copier": 112372,
+      "force_primary": 18700,
+      "seed": [
+        106041,
+        0,
+        46,
+        1
+      ],
+      "within": 48061
+    },
+    {
+      "abstain": 44421,
+      "analyst": "independent",
+      "call_copier": 20509,
+      "call_primary": 606,
+      "force_copier": 107930,
+      "force_primary": 23142,
+      "seed": [
+        106041,
+        0,
+        47,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 11255,
+      "analyst": "independent",
+      "call_copier": 54273,
+      "call_primary": 8,
+      "force_copier": 129842,
+      "force_primary": 1230,
+      "seed": [
+        106041,
+        0,
+        47,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64253,
+      "analyst": "shared",
+      "call_copier": 52,
+      "call_primary": 1231,
+      "force_copier": 53288,
+      "force_primary": 77784,
+      "seed": [
+        106041,
+        0,
+        47,
+        0
+      ],
+      "within": 28402
+    },
+    {
+      "abstain": 63190,
+      "analyst": "shared",
+      "call_copier": 2326,
+      "call_primary": 20,
+      "force_copier": 113386,
+      "force_primary": 17686,
+      "seed": [
+        106041,
+        0,
+        47,
+        1
+      ],
+      "within": 48640
+    },
+    {
+      "abstain": 42969,
+      "analyst": "independent",
+      "call_copier": 21953,
+      "call_primary": 614,
+      "force_copier": 108804,
+      "force_primary": 22268,
+      "seed": [
+        106041,
+        0,
+        48,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 9757,
+      "analyst": "independent",
+      "call_copier": 55774,
+      "call_primary": 5,
+      "force_copier": 129996,
+      "force_primary": 1076,
+      "seed": [
+        106041,
+        0,
+        48,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64097,
+      "analyst": "shared",
+      "call_copier": 60,
+      "call_primary": 1379,
+      "force_copier": 52900,
+      "force_primary": 78172,
+      "seed": [
+        106041,
+        0,
+        48,
+        0
+      ],
+      "within": 28367
+    },
+    {
+      "abstain": 62974,
+      "analyst": "shared",
+      "call_copier": 2548,
+      "call_primary": 14,
+      "force_copier": 113880,
+      "force_primary": 17192,
+      "seed": [
+        106041,
+        0,
+        48,
+        1
+      ],
+      "within": 49201
+    },
+    {
+      "abstain": 42667,
+      "analyst": "independent",
+      "call_copier": 22254,
+      "call_primary": 615,
+      "force_copier": 108934,
+      "force_primary": 22138,
+      "seed": [
+        106041,
+        0,
+        49,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 9521,
+      "analyst": "independent",
+      "call_copier": 56007,
+      "call_primary": 8,
+      "force_copier": 130084,
+      "force_primary": 988,
+      "seed": [
+        106041,
+        0,
+        49,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64135,
+      "analyst": "shared",
+      "call_copier": 53,
+      "call_primary": 1348,
+      "force_copier": 52608,
+      "force_primary": 78464,
+      "seed": [
+        106041,
+        0,
+        49,
+        0
+      ],
+      "within": 28447
+    },
+    {
+      "abstain": 62872,
+      "analyst": "shared",
+      "call_copier": 2642,
+      "call_primary": 22,
+      "force_copier": 113696,
+      "force_primary": 17376,
+      "seed": [
+        106041,
+        0,
+        49,
+        1
+      ],
+      "within": 49292
+    },
+    {
+      "abstain": 61834,
+      "analyst": "independent",
+      "call_copier": 133,
+      "call_primary": 3569,
+      "force_copier": 32302,
+      "force_primary": 98770,
+      "seed": [
+        106041,
+        0,
+        50,
+        0
+      ],
+      "within": 61709
+    },
+    {
+      "abstain": 61347,
+      "analyst": "independent",
+      "call_copier": 4075,
+      "call_primary": 114,
+      "force_copier": 96980,
+      "force_primary": 34092,
+      "seed": [
+        106041,
+        0,
+        50,
+        1
+      ],
+      "within": 61491
+    },
+    {
+      "abstain": 61747,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 3789,
+      "force_copier": 14506,
+      "force_primary": 116566,
+      "seed": [
+        106041,
+        0,
+        50,
+        0
+      ],
+      "within": 13556
+    },
+    {
+      "abstain": 65406,
+      "analyst": "shared",
+      "call_copier": 5,
+      "call_primary": 125,
+      "force_copier": 70164,
+      "force_primary": 60908,
+      "seed": [
+        106041,
+        0,
+        50,
+        1
+      ],
+      "within": 2992
+    },
+    {
+      "abstain": 65014,
+      "analyst": "independent",
+      "call_copier": 31,
+      "call_primary": 491,
+      "force_copier": 39144,
+      "force_primary": 91928,
+      "seed": [
+        106041,
+        0,
+        51,
+        0
+      ],
+      "within": 63466
+    },
+    {
+      "abstain": 64722,
+      "analyst": "independent",
+      "call_copier": 793,
+      "call_primary": 21,
+      "force_copier": 90810,
+      "force_primary": 40262,
+      "seed": [
+        106041,
+        0,
+        51,
+        1
+      ],
+      "within": 63345
+    },
+    {
+      "abstain": 65149,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 387,
+      "force_copier": 21444,
+      "force_primary": 109628,
+      "seed": [
+        106041,
+        0,
+        51,
+        0
+      ],
+      "within": 6188
+    },
+    {
+      "abstain": 65518,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 18,
+      "force_copier": 68620,
+      "force_primary": 62452,
+      "seed": [
+        106041,
+        0,
+        51,
+        1
+      ],
+      "within": 1495
+    },
+    {
+      "abstain": 59218,
+      "analyst": "independent",
+      "call_copier": 72,
+      "call_primary": 6246,
+      "force_copier": 26408,
+      "force_primary": 104664,
+      "seed": [
+        106041,
+        0,
+        52,
+        0
+      ],
+      "within": 46396
+    },
+    {
+      "abstain": 62623,
+      "analyst": "independent",
+      "call_copier": 2739,
+      "call_primary": 174,
+      "force_copier": 95038,
+      "force_primary": 36034,
+      "seed": [
+        106041,
+        0,
+        52,
+        1
+      ],
+      "within": 38688
+    },
+    {
+      "abstain": 58651,
+      "analyst": "shared",
+      "call_copier": 21,
+      "call_primary": 6864,
+      "force_copier": 20246,
+      "force_primary": 110826,
+      "seed": [
+        106041,
+        0,
+        52,
+        0
+      ],
+      "within": 35310
+    },
+    {
+      "abstain": 64236,
+      "analyst": "shared",
+      "call_copier": 1087,
+      "call_primary": 213,
+      "force_copier": 86042,
+      "force_primary": 45030,
+      "seed": [
+        106041,
+        0,
+        52,
+        1
+      ],
+      "within": 22573
+    },
+    {
+      "abstain": 62774,
+      "analyst": "independent",
+      "call_copier": 69,
+      "call_primary": 2693,
+      "force_copier": 32630,
+      "force_primary": 98442,
+      "seed": [
+        106041,
+        0,
+        53,
+        0
+      ],
+      "within": 45650
+    },
+    {
+      "abstain": 63073,
+      "analyst": "independent",
+      "call_copier": 2365,
+      "call_primary": 98,
+      "force_copier": 93954,
+      "force_primary": 37118,
+      "seed": [
+        106041,
+        0,
+        53,
+        1
+      ],
+      "within": 43082
+    },
+    {
+      "abstain": 62720,
+      "analyst": "shared",
+      "call_copier": 35,
+      "call_primary": 2781,
+      "force_copier": 29542,
+      "force_primary": 101530,
+      "seed": [
+        106041,
+        0,
+        53,
+        0
+      ],
+      "within": 38174
+    },
+    {
+      "abstain": 63738,
+      "analyst": "shared",
+      "call_copier": 1696,
+      "call_primary": 102,
+      "force_copier": 90408,
+      "force_primary": 40664,
+      "seed": [
+        106041,
+        0,
+        53,
+        1
+      ],
+      "within": 33402
+    },
+    {
+      "abstain": 64870,
+      "analyst": "independent",
+      "call_copier": 41,
+      "call_primary": 625,
+      "force_copier": 38418,
+      "force_primary": 92654,
+      "seed": [
+        106041,
+        0,
+        54,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64481,
+      "analyst": "independent",
+      "call_copier": 1030,
+      "call_primary": 25,
+      "force_copier": 91730,
+      "force_primary": 39342,
+      "seed": [
+        106041,
+        0,
+        54,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64870,
+      "analyst": "shared",
+      "call_copier": 41,
+      "call_primary": 625,
+      "force_copier": 38418,
+      "force_primary": 92654,
+      "seed": [
+        106041,
+        0,
+        54,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64481,
+      "analyst": "shared",
+      "call_copier": 1030,
+      "call_primary": 25,
+      "force_copier": 91730,
+      "force_primary": 39342,
+      "seed": [
+        106041,
+        0,
+        54,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 63644,
+      "analyst": "independent",
+      "call_copier": 484,
+      "call_primary": 1408,
+      "force_copier": 52172,
+      "force_primary": 78900,
+      "seed": [
+        106041,
+        0,
+        55,
+        0
+      ],
+      "within": 20886
+    },
+    {
+      "abstain": 58545,
+      "analyst": "independent",
+      "call_copier": 6935,
+      "call_primary": 56,
+      "force_copier": 107764,
+      "force_primary": 23308,
+      "seed": [
+        106041,
+        0,
+        55,
+        1
+      ],
+      "within": 21705
+    },
+    {
+      "abstain": 64017,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 1519,
+      "force_copier": 26156,
+      "force_primary": 104916,
+      "seed": [
+        106041,
+        0,
+        55,
+        0
+      ],
+      "within": 39748
+    },
+    {
+      "abstain": 65464,
+      "analyst": "shared",
+      "call_copier": 8,
+      "call_primary": 64,
+      "force_copier": 82340,
+      "force_primary": 48732,
+      "seed": [
+        106041,
+        0,
+        55,
+        1
+      ],
+      "within": 20447
+    },
+    {
+      "abstain": 65268,
+      "analyst": "independent",
+      "call_copier": 92,
+      "call_primary": 176,
+      "force_copier": 56118,
+      "force_primary": 74954,
+      "seed": [
+        106041,
+        0,
+        56,
+        0
+      ],
+      "within": 16945
+    },
+    {
+      "abstain": 64192,
+      "analyst": "independent",
+      "call_copier": 1337,
+      "call_primary": 7,
+      "force_copier": 100354,
+      "force_primary": 30718,
+      "seed": [
+        106041,
+        0,
+        56,
+        1
+      ],
+      "within": 17011
+    },
+    {
+      "abstain": 65397,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 139,
+      "force_copier": 33964,
+      "force_primary": 97108,
+      "seed": [
+        106041,
+        0,
+        56,
+        0
+      ],
+      "within": 35467
+    },
+    {
+      "abstain": 65530,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 5,
+      "force_copier": 78856,
+      "force_primary": 52216,
+      "seed": [
+        106041,
+        0,
+        56,
+        1
+      ],
+      "within": 19534
+    },
+    {
+      "abstain": 62158,
+      "analyst": "independent",
+      "call_copier": 89,
+      "call_primary": 3289,
+      "force_copier": 33904,
+      "force_primary": 97168,
+      "seed": [
+        106041,
+        0,
+        57,
+        0
+      ],
+      "within": 38888
+    },
+    {
+      "abstain": 63322,
+      "analyst": "independent",
+      "call_copier": 2132,
+      "call_primary": 82,
+      "force_copier": 96698,
+      "force_primary": 34374,
+      "seed": [
+        106041,
+        0,
+        57,
+        1
+      ],
+      "within": 35910
+    },
+    {
+      "abstain": 61803,
+      "analyst": "shared",
+      "call_copier": 17,
+      "call_primary": 3716,
+      "force_copier": 25852,
+      "force_primary": 105220,
+      "seed": [
+        106041,
+        0,
+        57,
+        0
+      ],
+      "within": 34634
+    },
+    {
+      "abstain": 64671,
+      "analyst": "shared",
+      "call_copier": 766,
+      "call_primary": 99,
+      "force_copier": 87518,
+      "force_primary": 43554,
+      "seed": [
+        106041,
+        0,
+        57,
+        1
+      ],
+      "within": 25460
+    },
+    {
+      "abstain": 63890,
+      "analyst": "independent",
+      "call_copier": 75,
+      "call_primary": 1571,
+      "force_copier": 36008,
+      "force_primary": 95064,
+      "seed": [
+        106041,
+        0,
+        58,
+        0
+      ],
+      "within": 42629
+    },
+    {
+      "abstain": 63764,
+      "analyst": "independent",
+      "call_copier": 1710,
+      "call_primary": 62,
+      "force_copier": 94694,
+      "force_primary": 36378,
+      "seed": [
+        106041,
+        0,
+        58,
+        1
+      ],
+      "within": 41177
+    },
+    {
+      "abstain": 63884,
+      "analyst": "shared",
+      "call_copier": 50,
+      "call_primary": 1602,
+      "force_copier": 32204,
+      "force_primary": 98868,
+      "seed": [
+        106041,
+        0,
+        58,
+        0
+      ],
+      "within": 36624
+    },
+    {
+      "abstain": 64385,
+      "analyst": "shared",
+      "call_copier": 1087,
+      "call_primary": 64,
+      "force_copier": 90652,
+      "force_primary": 40420,
+      "seed": [
+        106041,
+        0,
+        58,
+        1
+      ],
+      "within": 32783
+    },
+    {
+      "abstain": 64827,
+      "analyst": "independent",
+      "call_copier": 44,
+      "call_primary": 665,
+      "force_copier": 38508,
+      "force_primary": 92564,
+      "seed": [
+        106041,
+        0,
+        59,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64521,
+      "analyst": "independent",
+      "call_copier": 991,
+      "call_primary": 24,
+      "force_copier": 91806,
+      "force_primary": 39266,
+      "seed": [
+        106041,
+        0,
+        59,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64827,
+      "analyst": "shared",
+      "call_copier": 44,
+      "call_primary": 665,
+      "force_copier": 38508,
+      "force_primary": 92564,
+      "seed": [
+        106041,
+        0,
+        59,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64521,
+      "analyst": "shared",
+      "call_copier": 991,
+      "call_primary": 24,
+      "force_copier": 91806,
+      "force_primary": 39266,
+      "seed": [
+        106041,
+        0,
+        59,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 63560,
+      "analyst": "independent",
+      "call_copier": 1481,
+      "call_primary": 495,
+      "force_copier": 74368,
+      "force_primary": 56704,
+      "seed": [
+        106041,
+        0,
+        60,
+        0
+      ],
+      "within": 157
+    },
+    {
+      "abstain": 54369,
+      "analyst": "independent",
+      "call_copier": 11151,
+      "call_primary": 16,
+      "force_copier": 116500,
+      "force_primary": 14572,
+      "seed": [
+        106041,
+        0,
+        60,
+        1
+      ],
+      "within": 193
+    },
+    {
+      "abstain": 65009,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 527,
+      "force_copier": 41994,
+      "force_primary": 89078,
+      "seed": [
+        106041,
+        0,
+        60,
+        0
+      ],
+      "within": 46815
+    },
+    {
+      "abstain": 65496,
+      "analyst": "shared",
+      "call_copier": 21,
+      "call_primary": 19,
+      "force_copier": 94046,
+      "force_primary": 37026,
+      "seed": [
+        106041,
+        0,
+        60,
+        1
+      ],
+      "within": 45694
+    },
+    {
+      "abstain": 65170,
+      "analyst": "independent",
+      "call_copier": 286,
+      "call_primary": 80,
+      "force_copier": 72980,
+      "force_primary": 58092,
+      "seed": [
+        106041,
+        0,
+        61,
+        0
+      ],
+      "within": 39
+    },
+    {
+      "abstain": 63214,
+      "analyst": "independent",
+      "call_copier": 2319,
+      "call_primary": 3,
+      "force_copier": 108280,
+      "force_primary": 22792,
+      "seed": [
+        106041,
+        0,
+        61,
+        1
+      ],
+      "within": 36
+    },
+    {
+      "abstain": 65466,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 70,
+      "force_copier": 47642,
+      "force_primary": 83430,
+      "seed": [
+        106041,
+        0,
+        61,
+        0
+      ],
+      "within": 51545
+    },
+    {
+      "abstain": 65536,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 0,
+      "force_copier": 88238,
+      "force_primary": 42834,
+      "seed": [
+        106041,
+        0,
+        61,
+        1
+      ],
+      "within": 50888
+    },
+    {
+      "abstain": 63885,
+      "analyst": "independent",
+      "call_copier": 94,
+      "call_primary": 1557,
+      "force_copier": 41796,
+      "force_primary": 89276,
+      "seed": [
+        106041,
+        0,
+        62,
+        0
+      ],
+      "within": 32039
+    },
+    {
+      "abstain": 64025,
+      "analyst": "independent",
+      "call_copier": 1473,
+      "call_primary": 38,
+      "force_copier": 98100,
+      "force_primary": 32972,
+      "seed": [
+        106041,
+        0,
+        62,
+        1
+      ],
+      "within": 32711
+    },
+    {
+      "abstain": 63757,
+      "analyst": "shared",
+      "call_copier": 25,
+      "call_primary": 1754,
+      "force_copier": 32794,
+      "force_primary": 98278,
+      "seed": [
+        106041,
+        0,
+        62,
+        0
+      ],
+      "within": 35626
+    },
+    {
+      "abstain": 64985,
+      "analyst": "shared",
+      "call_copier": 502,
+      "call_primary": 49,
+      "force_copier": 89096,
+      "force_primary": 41976,
+      "seed": [
+        106041,
+        0,
+        62,
+        1
+      ],
+      "within": 29189
+    },
+    {
+      "abstain": 64550,
+      "analyst": "independent",
+      "call_copier": 51,
+      "call_primary": 935,
+      "force_copier": 40398,
+      "force_primary": 90674,
+      "seed": [
+        106041,
+        0,
+        63,
+        0
+      ],
+      "within": 37253
+    },
+    {
+      "abstain": 64283,
+      "analyst": "independent",
+      "call_copier": 1227,
+      "call_primary": 26,
+      "force_copier": 94286,
+      "force_primary": 36786,
+      "seed": [
+        106041,
+        0,
+        63,
+        1
+      ],
+      "within": 36667
+    },
+    {
+      "abstain": 64562,
+      "analyst": "shared",
+      "call_copier": 28,
+      "call_primary": 946,
+      "force_copier": 36224,
+      "force_primary": 94848,
+      "seed": [
+        106041,
+        0,
+        63,
+        0
+      ],
+      "within": 37670
+    },
+    {
+      "abstain": 64699,
+      "analyst": "shared",
+      "call_copier": 810,
+      "call_primary": 27,
+      "force_copier": 90336,
+      "force_primary": 40736,
+      "seed": [
+        106041,
+        0,
+        63,
+        1
+      ],
+      "within": 34530
+    },
+    {
+      "abstain": 64839,
+      "analyst": "independent",
+      "call_copier": 29,
+      "call_primary": 668,
+      "force_copier": 38264,
+      "force_primary": 92808,
+      "seed": [
+        106041,
+        0,
+        64,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64479,
+      "analyst": "independent",
+      "call_copier": 1034,
+      "call_primary": 23,
+      "force_copier": 92050,
+      "force_primary": 39022,
+      "seed": [
+        106041,
+        0,
+        64,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64839,
+      "analyst": "shared",
+      "call_copier": 29,
+      "call_primary": 668,
+      "force_copier": 38264,
+      "force_primary": 92808,
+      "seed": [
+        106041,
+        0,
+        64,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64479,
+      "analyst": "shared",
+      "call_copier": 1034,
+      "call_primary": 23,
+      "force_copier": 92050,
+      "force_primary": 39022,
+      "seed": [
+        106041,
+        0,
+        64,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 61857,
+      "analyst": "independent",
+      "call_copier": 3555,
+      "call_primary": 124,
+      "force_copier": 94212,
+      "force_primary": 36860,
+      "seed": [
+        106041,
+        0,
+        65,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 49526,
+      "analyst": "independent",
+      "call_copier": 16001,
+      "call_primary": 9,
+      "force_copier": 122166,
+      "force_primary": 8906,
+      "seed": [
+        106041,
+        0,
+        65,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65393,
+      "analyst": "shared",
+      "call_copier": 6,
+      "call_primary": 137,
+      "force_copier": 60408,
+      "force_primary": 70664,
+      "seed": [
+        106041,
+        0,
+        65,
+        0
+      ],
+      "within": 29076
+    },
+    {
+      "abstain": 65470,
+      "analyst": "shared",
+      "call_copier": 55,
+      "call_primary": 11,
+      "force_copier": 103456,
+      "force_primary": 27616,
+      "seed": [
+        106041,
+        0,
+        65,
+        1
+      ],
+      "within": 44207
+    },
+    {
+      "abstain": 64835,
+      "analyst": "independent",
+      "call_copier": 665,
+      "call_primary": 36,
+      "force_copier": 88758,
+      "force_primary": 42314,
+      "seed": [
+        106041,
+        0,
+        66,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 61947,
+      "analyst": "independent",
+      "call_copier": 3587,
+      "call_primary": 2,
+      "force_copier": 115112,
+      "force_primary": 15960,
+      "seed": [
+        106041,
+        0,
+        66,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65507,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 29,
+      "force_copier": 63118,
+      "force_primary": 67954,
+      "seed": [
+        106041,
+        0,
+        66,
+        0
+      ],
+      "within": 27051
+    },
+    {
+      "abstain": 65533,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 1,
+      "force_copier": 97342,
+      "force_primary": 33730,
+      "seed": [
+        106041,
+        0,
+        66,
+        1
+      ],
+      "within": 39468
+    },
+    {
+      "abstain": 64764,
+      "analyst": "independent",
+      "call_copier": 90,
+      "call_primary": 682,
+      "force_copier": 48226,
+      "force_primary": 82846,
+      "seed": [
+        106041,
+        0,
+        67,
+        0
+      ],
+      "within": 27823
+    },
+    {
+      "abstain": 64482,
+      "analyst": "independent",
+      "call_copier": 1029,
+      "call_primary": 25,
+      "force_copier": 99684,
+      "force_primary": 31388,
+      "seed": [
+        106041,
+        0,
+        67,
+        1
+      ],
+      "within": 30385
+    },
+    {
+      "abstain": 64737,
+      "analyst": "shared",
+      "call_copier": 26,
+      "call_primary": 773,
+      "force_copier": 39186,
+      "force_primary": 91886,
+      "seed": [
+        106041,
+        0,
+        67,
+        0
+      ],
+      "within": 35862
+    },
+    {
+      "abstain": 65111,
+      "analyst": "shared",
+      "call_copier": 397,
+      "call_primary": 28,
+      "force_copier": 92002,
+      "force_primary": 39070,
+      "seed": [
+        106041,
+        0,
+        67,
+        1
+      ],
+      "within": 33387
+    },
+    {
+      "abstain": 64947,
+      "analyst": "independent",
+      "call_copier": 48,
+      "call_primary": 541,
+      "force_copier": 42790,
+      "force_primary": 88282,
+      "seed": [
+        106041,
+        0,
+        68,
+        0
+      ],
+      "within": 30967
+    },
+    {
+      "abstain": 64652,
+      "analyst": "independent",
+      "call_copier": 867,
+      "call_primary": 17,
+      "force_copier": 94126,
+      "force_primary": 36946,
+      "seed": [
+        106041,
+        0,
+        68,
+        1
+      ],
+      "within": 31406
+    },
+    {
+      "abstain": 64961,
+      "analyst": "shared",
+      "call_copier": 28,
+      "call_primary": 547,
+      "force_copier": 38988,
+      "force_primary": 92084,
+      "seed": [
+        106041,
+        0,
+        68,
+        0
+      ],
+      "within": 38024
+    },
+    {
+      "abstain": 64945,
+      "analyst": "shared",
+      "call_copier": 573,
+      "call_primary": 18,
+      "force_copier": 90912,
+      "force_primary": 40160,
+      "seed": [
+        106041,
+        0,
+        68,
+        1
+      ],
+      "within": 36505
+    },
+    {
+      "abstain": 64831,
+      "analyst": "independent",
+      "call_copier": 39,
+      "call_primary": 666,
+      "force_copier": 38308,
+      "force_primary": 92764,
+      "seed": [
+        106041,
+        0,
+        69,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64460,
+      "analyst": "independent",
+      "call_copier": 1048,
+      "call_primary": 28,
+      "force_copier": 91842,
+      "force_primary": 39230,
+      "seed": [
+        106041,
+        0,
+        69,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64831,
+      "analyst": "shared",
+      "call_copier": 39,
+      "call_primary": 666,
+      "force_copier": 38308,
+      "force_primary": 92764,
+      "seed": [
+        106041,
+        0,
+        69,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64460,
+      "analyst": "shared",
+      "call_copier": 1048,
+      "call_primary": 28,
+      "force_copier": 91842,
+      "force_primary": 39230,
+      "seed": [
+        106041,
+        0,
+        69,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 57467,
+      "analyst": "independent",
+      "call_copier": 8042,
+      "call_primary": 27,
+      "force_copier": 110738,
+      "force_primary": 20334,
+      "seed": [
+        106041,
+        0,
+        70,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 42919,
+      "analyst": "independent",
+      "call_copier": 22615,
+      "call_primary": 2,
+      "force_copier": 126222,
+      "force_primary": 4850,
+      "seed": [
+        106041,
+        0,
+        70,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65493,
+      "analyst": "shared",
+      "call_copier": 8,
+      "call_primary": 35,
+      "force_copier": 80420,
+      "force_primary": 50652,
+      "seed": [
+        106041,
+        0,
+        70,
+        0
+      ],
+      "within": 4517
+    },
+    {
+      "abstain": 65440,
+      "analyst": "shared",
+      "call_copier": 94,
+      "call_primary": 2,
+      "force_copier": 112078,
+      "force_primary": 18994,
+      "seed": [
+        106041,
+        0,
+        70,
+        1
+      ],
+      "within": 10278
+    },
+    {
+      "abstain": 63928,
+      "analyst": "independent",
+      "call_copier": 1603,
+      "call_primary": 5,
+      "force_copier": 102924,
+      "force_primary": 28148,
+      "seed": [
+        106041,
+        0,
+        71,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 59919,
+      "analyst": "independent",
+      "call_copier": 5617,
+      "call_primary": 0,
+      "force_copier": 120252,
+      "force_primary": 10820,
+      "seed": [
+        106041,
+        0,
+        71,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65532,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 4,
+      "force_copier": 79200,
+      "force_primary": 51872,
+      "seed": [
+        106041,
+        0,
+        71,
+        0
+      ],
+      "within": 1900
+    },
+    {
+      "abstain": 65533,
+      "analyst": "shared",
+      "call_copier": 3,
+      "call_primary": 0,
+      "force_copier": 105554,
+      "force_primary": 25518,
+      "seed": [
+        106041,
+        0,
+        71,
+        1
+      ],
+      "within": 4031
+    },
+    {
+      "abstain": 65227,
+      "analyst": "independent",
+      "call_copier": 68,
+      "call_primary": 241,
+      "force_copier": 56608,
+      "force_primary": 74464,
+      "seed": [
+        106041,
+        0,
+        72,
+        0
+      ],
+      "within": 32613
+    },
+    {
+      "abstain": 64827,
+      "analyst": "independent",
+      "call_copier": 700,
+      "call_primary": 9,
+      "force_copier": 101054,
+      "force_primary": 30018,
+      "seed": [
+        106041,
+        0,
+        72,
+        1
+      ],
+      "within": 39711
+    },
+    {
+      "abstain": 65256,
+      "analyst": "shared",
+      "call_copier": 15,
+      "call_primary": 265,
+      "force_copier": 48168,
+      "force_primary": 82904,
+      "seed": [
+        106041,
+        0,
+        72,
+        0
+      ],
+      "within": 36282
+    },
+    {
+      "abstain": 65273,
+      "analyst": "shared",
+      "call_copier": 253,
+      "call_primary": 10,
+      "force_copier": 94324,
+      "force_primary": 36748,
+      "seed": [
+        106041,
+        0,
+        72,
+        1
+      ],
+      "within": 37473
+    },
+    {
+      "abstain": 65231,
+      "analyst": "independent",
+      "call_copier": 28,
+      "call_primary": 277,
+      "force_copier": 46178,
+      "force_primary": 84894,
+      "seed": [
+        106041,
+        0,
+        73,
+        0
+      ],
+      "within": 39436
+    },
+    {
+      "abstain": 64929,
+      "analyst": "independent",
+      "call_copier": 600,
+      "call_primary": 7,
+      "force_copier": 94434,
+      "force_primary": 36638,
+      "seed": [
+        106041,
+        0,
+        73,
+        1
+      ],
+      "within": 42375
+    },
+    {
+      "abstain": 65232,
+      "analyst": "shared",
+      "call_copier": 17,
+      "call_primary": 287,
+      "force_copier": 43174,
+      "force_primary": 87898,
+      "seed": [
+        106041,
+        0,
+        73,
+        0
+      ],
+      "within": 38980
+    },
+    {
+      "abstain": 65118,
+      "analyst": "shared",
+      "call_copier": 411,
+      "call_primary": 7,
+      "force_copier": 91550,
+      "force_primary": 39522,
+      "seed": [
+        106041,
+        0,
+        73,
+        1
+      ],
+      "within": 39501
+    },
+    {
+      "abstain": 64864,
+      "analyst": "independent",
+      "call_copier": 45,
+      "call_primary": 627,
+      "force_copier": 38448,
+      "force_primary": 92624,
+      "seed": [
+        106041,
+        0,
+        74,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64499,
+      "analyst": "independent",
+      "call_copier": 1017,
+      "call_primary": 20,
+      "force_copier": 91360,
+      "force_primary": 39712,
+      "seed": [
+        106041,
+        0,
+        74,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64864,
+      "analyst": "shared",
+      "call_copier": 45,
+      "call_primary": 627,
+      "force_copier": 38448,
+      "force_primary": 92624,
+      "seed": [
+        106041,
+        0,
+        74,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64499,
+      "analyst": "shared",
+      "call_copier": 1017,
+      "call_primary": 20,
+      "force_copier": 91360,
+      "force_primary": 39712,
+      "seed": [
+        106041,
+        0,
+        74,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 45469,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 20067,
+      "force_copier": 3984,
+      "force_primary": 127088,
+      "seed": [
+        106041,
+        1,
+        0,
+        0
+      ],
+      "within": 12064
+    },
+    {
+      "abstain": 64918,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 618,
+      "force_copier": 63694,
+      "force_primary": 67378,
+      "seed": [
+        106041,
+        1,
+        0,
+        1
+      ],
+      "within": 208
+    },
+    {
+      "abstain": 42467,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 23069,
+      "force_copier": 400,
+      "force_primary": 130672,
+      "seed": [
+        106041,
+        1,
+        0,
+        0
+      ],
+      "within": 2133
+    },
+    {
+      "abstain": 64666,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 870,
+      "force_copier": 23696,
+      "force_primary": 107376,
+      "seed": [
+        106041,
+        1,
+        0,
+        1
+      ],
+      "within": 5
+    },
+    {
+      "abstain": 45526,
+      "analyst": "independent",
+      "call_copier": 430,
+      "call_primary": 19580,
+      "force_copier": 20916,
+      "force_primary": 110156,
+      "seed": [
+        106041,
+        1,
+        1,
+        0
+      ],
+      "within": 65534
+    },
+    {
+      "abstain": 44984,
+      "analyst": "independent",
+      "call_copier": 20122,
+      "call_primary": 430,
+      "force_copier": 109060,
+      "force_primary": 22012,
+      "seed": [
+        106041,
+        1,
+        1,
+        1
+      ],
+      "within": 65535
+    },
+    {
+      "abstain": 42127,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 23409,
+      "force_copier": 3006,
+      "force_primary": 128066,
+      "seed": [
+        106041,
+        1,
+        1,
+        0
+      ],
+      "within": 19512
+    },
+    {
+      "abstain": 64889,
+      "analyst": "shared",
+      "call_copier": 13,
+      "call_primary": 634,
+      "force_copier": 64532,
+      "force_primary": 66540,
+      "seed": [
+        106041,
+        1,
+        1,
+        1
+      ],
+      "within": 453
+    },
+    {
+      "abstain": 43391,
+      "analyst": "independent",
+      "call_copier": 426,
+      "call_primary": 21719,
+      "force_copier": 19756,
+      "force_primary": 111316,
+      "seed": [
+        106041,
+        1,
+        2,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 42690,
+      "analyst": "independent",
+      "call_copier": 22374,
+      "call_primary": 472,
+      "force_copier": 110552,
+      "force_primary": 20520,
+      "seed": [
+        106041,
+        1,
+        2,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 39497,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 26039,
+      "force_copier": 2374,
+      "force_primary": 128698,
+      "seed": [
+        106041,
+        1,
+        2,
+        0
+      ],
+      "within": 22630
+    },
+    {
+      "abstain": 64746,
+      "analyst": "shared",
+      "call_copier": 10,
+      "call_primary": 780,
+      "force_copier": 64256,
+      "force_primary": 66816,
+      "seed": [
+        106041,
+        1,
+        2,
+        1
+      ],
+      "within": 558
+    },
+    {
+      "abstain": 42643,
+      "analyst": "independent",
+      "call_copier": 463,
+      "call_primary": 22430,
+      "force_copier": 19350,
+      "force_primary": 111722,
+      "seed": [
+        106041,
+        1,
+        3,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 41452,
+      "analyst": "independent",
+      "call_copier": 23590,
+      "call_primary": 494,
+      "force_copier": 111646,
+      "force_primary": 19426,
+      "seed": [
+        106041,
+        1,
+        3,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 38544,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 26992,
+      "force_copier": 2406,
+      "force_primary": 128666,
+      "seed": [
+        106041,
+        1,
+        3,
+        0
+      ],
+      "within": 24177
+    },
+    {
+      "abstain": 64732,
+      "analyst": "shared",
+      "call_copier": 18,
+      "call_primary": 786,
+      "force_copier": 65280,
+      "force_primary": 65792,
+      "seed": [
+        106041,
+        1,
+        3,
+        1
+      ],
+      "within": 602
+    },
+    {
+      "abstain": 42381,
+      "analyst": "independent",
+      "call_copier": 449,
+      "call_primary": 22706,
+      "force_copier": 19160,
+      "force_primary": 111912,
+      "seed": [
+        106041,
+        1,
+        4,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 41337,
+      "analyst": "independent",
+      "call_copier": 23750,
+      "call_primary": 449,
+      "force_copier": 111298,
+      "force_primary": 19774,
+      "seed": [
+        106041,
+        1,
+        4,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 38215,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 27321,
+      "force_copier": 2308,
+      "force_primary": 128764,
+      "seed": [
+        106041,
+        1,
+        4,
+        0
+      ],
+      "within": 24682
+    },
+    {
+      "abstain": 64765,
+      "analyst": "shared",
+      "call_copier": 18,
+      "call_primary": 753,
+      "force_copier": 65204,
+      "force_primary": 65868,
+      "seed": [
+        106041,
+        1,
+        4,
+        1
+      ],
+      "within": 562
+    },
+    {
+      "abstain": 58044,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 7492,
+      "force_copier": 15692,
+      "force_primary": 115380,
+      "seed": [
+        106041,
+        1,
+        5,
+        0
+      ],
+      "within": 49399
+    },
+    {
+      "abstain": 65359,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 177,
+      "force_copier": 87954,
+      "force_primary": 43118,
+      "seed": [
+        106041,
+        1,
+        5,
+        1
+      ],
+      "within": 12077
+    },
+    {
+      "abstain": 56298,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 9238,
+      "force_copier": 2470,
+      "force_primary": 128602,
+      "seed": [
+        106041,
+        1,
+        5,
+        0
+      ],
+      "within": 19806
+    },
+    {
+      "abstain": 65274,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 262,
+      "force_copier": 43974,
+      "force_primary": 87098,
+      "seed": [
+        106041,
+        1,
+        5,
+        1
+      ],
+      "within": 1110
+    },
+    {
+      "abstain": 49602,
+      "analyst": "independent",
+      "call_copier": 336,
+      "call_primary": 15598,
+      "force_copier": 22520,
+      "force_primary": 108552,
+      "seed": [
+        106041,
+        1,
+        6,
+        0
+      ],
+      "within": 65175
+    },
+    {
+      "abstain": 49064,
+      "analyst": "independent",
+      "call_copier": 16087,
+      "call_primary": 385,
+      "force_copier": 106826,
+      "force_primary": 24246,
+      "seed": [
+        106041,
+        1,
+        6,
+        1
+      ],
+      "within": 65110
+    },
+    {
+      "abstain": 47057,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 18479,
+      "force_copier": 4044,
+      "force_primary": 127028,
+      "seed": [
+        106041,
+        1,
+        6,
+        0
+      ],
+      "within": 21345
+    },
+    {
+      "abstain": 64970,
+      "analyst": "shared",
+      "call_copier": 10,
+      "call_primary": 556,
+      "force_copier": 64658,
+      "force_primary": 66414,
+      "seed": [
+        106041,
+        1,
+        6,
+        1
+      ],
+      "within": 1197
+    },
+    {
+      "abstain": 45945,
+      "analyst": "independent",
+      "call_copier": 425,
+      "call_primary": 19166,
+      "force_copier": 21054,
+      "force_primary": 110018,
+      "seed": [
+        106041,
+        1,
+        7,
+        0
+      ],
+      "within": 65532
+    },
+    {
+      "abstain": 45338,
+      "analyst": "independent",
+      "call_copier": 19757,
+      "call_primary": 441,
+      "force_copier": 108944,
+      "force_primary": 22128,
+      "seed": [
+        106041,
+        1,
+        7,
+        1
+      ],
+      "within": 65523
+    },
+    {
+      "abstain": 42576,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 22960,
+      "force_copier": 3076,
+      "force_primary": 127996,
+      "seed": [
+        106041,
+        1,
+        7,
+        0
+      ],
+      "within": 24557
+    },
+    {
+      "abstain": 64845,
+      "analyst": "shared",
+      "call_copier": 9,
+      "call_primary": 682,
+      "force_copier": 64330,
+      "force_primary": 66742,
+      "seed": [
+        106041,
+        1,
+        7,
+        1
+      ],
+      "within": 992
+    },
+    {
+      "abstain": 43577,
+      "analyst": "independent",
+      "call_copier": 446,
+      "call_primary": 21513,
+      "force_copier": 19774,
+      "force_primary": 111298,
+      "seed": [
+        106041,
+        1,
+        8,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 42374,
+      "analyst": "independent",
+      "call_copier": 22712,
+      "call_primary": 450,
+      "force_copier": 110948,
+      "force_primary": 20124,
+      "seed": [
+        106041,
+        1,
+        8,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 39711,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 25825,
+      "force_copier": 2448,
+      "force_primary": 128624,
+      "seed": [
+        106041,
+        1,
+        8,
+        0
+      ],
+      "within": 27412
+    },
+    {
+      "abstain": 64821,
+      "analyst": "shared",
+      "call_copier": 13,
+      "call_primary": 702,
+      "force_copier": 65022,
+      "force_primary": 66050,
+      "seed": [
+        106041,
+        1,
+        8,
+        1
+      ],
+      "within": 902
+    },
+    {
+      "abstain": 42634,
+      "analyst": "independent",
+      "call_copier": 502,
+      "call_primary": 22400,
+      "force_copier": 19660,
+      "force_primary": 111412,
+      "seed": [
+        106041,
+        1,
+        9,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 41460,
+      "analyst": "independent",
+      "call_copier": 23617,
+      "call_primary": 459,
+      "force_copier": 110948,
+      "force_primary": 20124,
+      "seed": [
+        106041,
+        1,
+        9,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 38558,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 26978,
+      "force_copier": 2448,
+      "force_primary": 128624,
+      "seed": [
+        106041,
+        1,
+        9,
+        0
+      ],
+      "within": 28762
+    },
+    {
+      "abstain": 64785,
+      "analyst": "shared",
+      "call_copier": 20,
+      "call_primary": 731,
+      "force_copier": 64746,
+      "force_primary": 66326,
+      "seed": [
+        106041,
+        1,
+        9,
+        1
+      ],
+      "within": 895
+    },
+    {
+      "abstain": 65192,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 344,
+      "force_copier": 75450,
+      "force_primary": 55622,
+      "seed": [
+        106041,
+        1,
+        10,
+        0
+      ],
+      "within": 15598
+    },
+    {
+      "abstain": 65532,
+      "analyst": "independent",
+      "call_copier": 2,
+      "call_primary": 2,
+      "force_copier": 120236,
+      "force_primary": 10836,
+      "seed": [
+        106041,
+        1,
+        10,
+        1
+      ],
+      "within": 35984
+    },
+    {
+      "abstain": 65054,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 482,
+      "force_copier": 32400,
+      "force_primary": 98672,
+      "seed": [
+        106041,
+        1,
+        10,
+        0
+      ],
+      "within": 39457
+    },
+    {
+      "abstain": 65528,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 8,
+      "force_copier": 91690,
+      "force_primary": 39382,
+      "seed": [
+        106041,
+        1,
+        10,
+        1
+      ],
+      "within": 25122
+    },
+    {
+      "abstain": 59054,
+      "analyst": "independent",
+      "call_copier": 189,
+      "call_primary": 6293,
+      "force_copier": 29272,
+      "force_primary": 101800,
+      "seed": [
+        106041,
+        1,
+        11,
+        0
+      ],
+      "within": 57556
+    },
+    {
+      "abstain": 58387,
+      "analyst": "independent",
+      "call_copier": 6945,
+      "call_primary": 204,
+      "force_copier": 99768,
+      "force_primary": 31304,
+      "seed": [
+        106041,
+        1,
+        11,
+        1
+      ],
+      "within": 56967
+    },
+    {
+      "abstain": 58329,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 7207,
+      "force_copier": 8722,
+      "force_primary": 122350,
+      "seed": [
+        106041,
+        1,
+        11,
+        0
+      ],
+      "within": 29147
+    },
+    {
+      "abstain": 65285,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 250,
+      "force_copier": 64582,
+      "force_primary": 66490,
+      "seed": [
+        106041,
+        1,
+        11,
+        1
+      ],
+      "within": 6124
+    },
+    {
+      "abstain": 54495,
+      "analyst": "independent",
+      "call_copier": 339,
+      "call_primary": 10702,
+      "force_copier": 26870,
+      "force_primary": 104202,
+      "seed": [
+        106041,
+        1,
+        12,
+        0
+      ],
+      "within": 62882
+    },
+    {
+      "abstain": 53318,
+      "analyst": "independent",
+      "call_copier": 11945,
+      "call_primary": 273,
+      "force_copier": 104182,
+      "force_primary": 26890,
+      "seed": [
+        106041,
+        1,
+        12,
+        1
+      ],
+      "within": 62770
+    },
+    {
+      "abstain": 52845,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 12691,
+      "force_copier": 6310,
+      "force_primary": 124762,
+      "seed": [
+        106041,
+        1,
+        12,
+        0
+      ],
+      "within": 32939
+    },
+    {
+      "abstain": 65167,
+      "analyst": "shared",
+      "call_copier": 7,
+      "call_primary": 362,
+      "force_copier": 64996,
+      "force_primary": 66076,
+      "seed": [
+        106041,
+        1,
+        12,
+        1
+      ],
+      "within": 4332
+    },
+    {
+      "abstain": 49103,
+      "analyst": "independent",
+      "call_copier": 373,
+      "call_primary": 16060,
+      "force_copier": 22692,
+      "force_primary": 108380,
+      "seed": [
+        106041,
+        1,
+        13,
+        0
+      ],
+      "within": 65059
+    },
+    {
+      "abstain": 47724,
+      "analyst": "independent",
+      "call_copier": 17414,
+      "call_primary": 398,
+      "force_copier": 107434,
+      "force_primary": 23638,
+      "seed": [
+        106041,
+        1,
+        13,
+        1
+      ],
+      "within": 65056
+    },
+    {
+      "abstain": 46328,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 19208,
+      "force_copier": 3764,
+      "force_primary": 127308,
+      "seed": [
+        106041,
+        1,
+        13,
+        0
+      ],
+      "within": 36675
+    },
+    {
+      "abstain": 64937,
+      "analyst": "shared",
+      "call_copier": 11,
+      "call_primary": 588,
+      "force_copier": 65190,
+      "force_primary": 65882,
+      "seed": [
+        106041,
+        1,
+        13,
+        1
+      ],
+      "within": 3256
+    },
+    {
+      "abstain": 44652,
+      "analyst": "independent",
+      "call_copier": 452,
+      "call_primary": 20432,
+      "force_copier": 20740,
+      "force_primary": 110332,
+      "seed": [
+        106041,
+        1,
+        14,
+        0
+      ],
+      "within": 65502
+    },
+    {
+      "abstain": 43662,
+      "analyst": "independent",
+      "call_copier": 21455,
+      "call_primary": 419,
+      "force_copier": 110134,
+      "force_primary": 20938,
+      "seed": [
+        106041,
+        1,
+        14,
+        1
+      ],
+      "within": 65488
+    },
+    {
+      "abstain": 41070,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 24466,
+      "force_copier": 2836,
+      "force_primary": 128236,
+      "seed": [
+        106041,
+        1,
+        14,
+        0
+      ],
+      "within": 39537
+    },
+    {
+      "abstain": 64850,
+      "analyst": "shared",
+      "call_copier": 12,
+      "call_primary": 674,
+      "force_copier": 64748,
+      "force_primary": 66324,
+      "seed": [
+        106041,
+        1,
+        14,
+        1
+      ],
+      "within": 2783
+    },
+    {
+      "abstain": 62888,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 2648,
+      "force_copier": 34924,
+      "force_primary": 96148,
+      "seed": [
+        106041,
+        1,
+        15,
+        0
+      ],
+      "within": 44363
+    },
+    {
+      "abstain": 65484,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 52,
+      "force_copier": 104074,
+      "force_primary": 26998,
+      "seed": [
+        106041,
+        1,
+        15,
+        1
+      ],
+      "within": 32559
+    },
+    {
+      "abstain": 62117,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 3419,
+      "force_copier": 8872,
+      "force_primary": 122200,
+      "seed": [
+        106041,
+        1,
+        15,
+        0
+      ],
+      "within": 32083
+    },
+    {
+      "abstain": 65463,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 73,
+      "force_copier": 63094,
+      "force_primary": 67978,
+      "seed": [
+        106041,
+        1,
+        15,
+        1
+      ],
+      "within": 5727
+    },
+    {
+      "abstain": 57652,
+      "analyst": "independent",
+      "call_copier": 1891,
+      "call_primary": 5993,
+      "force_copier": 49892,
+      "force_primary": 81180,
+      "seed": [
+        106041,
+        1,
+        16,
+        0
+      ],
+      "within": 11971
+    },
+    {
+      "abstain": 39447,
+      "analyst": "independent",
+      "call_copier": 25954,
+      "call_primary": 135,
+      "force_copier": 118654,
+      "force_primary": 12418,
+      "seed": [
+        106041,
+        1,
+        16,
+        1
+      ],
+      "within": 13066
+    },
+    {
+      "abstain": 57964,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 7571,
+      "force_copier": 14296,
+      "force_primary": 116776,
+      "seed": [
+        106041,
+        1,
+        16,
+        0
+      ],
+      "within": 48129
+    },
+    {
+      "abstain": 65284,
+      "analyst": "shared",
+      "call_copier": 44,
+      "call_primary": 208,
+      "force_copier": 86374,
+      "force_primary": 44698,
+      "seed": [
+        106041,
+        1,
+        16,
+        1
+      ],
+      "within": 13144
+    },
+    {
+      "abstain": 55706,
+      "analyst": "independent",
+      "call_copier": 2352,
+      "call_primary": 7478,
+      "force_copier": 49310,
+      "force_primary": 81762,
+      "seed": [
+        106041,
+        1,
+        17,
+        0
+      ],
+      "within": 6143
+    },
+    {
+      "abstain": 34242,
+      "analyst": "independent",
+      "call_copier": 31173,
+      "call_primary": 121,
+      "force_copier": 120928,
+      "force_primary": 10144,
+      "seed": [
+        106041,
+        1,
+        17,
+        1
+      ],
+      "within": 6568
+    },
+    {
+      "abstain": 55864,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 9672,
+      "force_copier": 12718,
+      "force_primary": 118354,
+      "seed": [
+        106041,
+        1,
+        17,
+        0
+      ],
+      "within": 50793
+    },
+    {
+      "abstain": 65269,
+      "analyst": "shared",
+      "call_copier": 77,
+      "call_primary": 190,
+      "force_copier": 87478,
+      "force_primary": 43594,
+      "seed": [
+        106041,
+        1,
+        17,
+        1
+      ],
+      "within": 12304
+    },
+    {
+      "abstain": 54685,
+      "analyst": "independent",
+      "call_copier": 2585,
+      "call_primary": 8266,
+      "force_copier": 48848,
+      "force_primary": 82224,
+      "seed": [
+        106041,
+        1,
+        18,
+        0
+      ],
+      "within": 1992
+    },
+    {
+      "abstain": 30681,
+      "analyst": "independent",
+      "call_copier": 34760,
+      "call_primary": 95,
+      "force_copier": 122086,
+      "force_primary": 8986,
+      "seed": [
+        106041,
+        1,
+        18,
+        1
+      ],
+      "within": 1988
+    },
+    {
+      "abstain": 54619,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 10917,
+      "force_copier": 11478,
+      "force_primary": 119594,
+      "seed": [
+        106041,
+        1,
+        18,
+        0
+      ],
+      "within": 52744
+    },
+    {
+      "abstain": 65280,
+      "analyst": "shared",
+      "call_copier": 73,
+      "call_primary": 183,
+      "force_copier": 89070,
+      "force_primary": 42002,
+      "seed": [
+        106041,
+        1,
+        18,
+        1
+      ],
+      "within": 11898
+    },
+    {
+      "abstain": 53970,
+      "analyst": "independent",
+      "call_copier": 2731,
+      "call_primary": 8835,
+      "force_copier": 48190,
+      "force_primary": 82882,
+      "seed": [
+        106041,
+        1,
+        19,
+        0
+      ],
+      "within": 297
+    },
+    {
+      "abstain": 29619,
+      "analyst": "independent",
+      "call_copier": 35796,
+      "call_primary": 121,
+      "force_copier": 122254,
+      "force_primary": 8818,
+      "seed": [
+        106041,
+        1,
+        19,
+        1
+      ],
+      "within": 291
+    },
+    {
+      "abstain": 53890,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 11646,
+      "force_copier": 11044,
+      "force_primary": 120028,
+      "seed": [
+        106041,
+        1,
+        19,
+        0
+      ],
+      "within": 53778
+    },
+    {
+      "abstain": 65226,
+      "analyst": "shared",
+      "call_copier": 100,
+      "call_primary": 210,
+      "force_copier": 88860,
+      "force_primary": 42212,
+      "seed": [
+        106041,
+        1,
+        19,
+        1
+      ],
+      "within": 12105
+    },
+    {
+      "abstain": 64798,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 738,
+      "force_copier": 61512,
+      "force_primary": 69560,
+      "seed": [
+        106041,
+        1,
+        20,
+        0
+      ],
+      "within": 22303
+    },
+    {
+      "abstain": 65527,
+      "analyst": "independent",
+      "call_copier": 1,
+      "call_primary": 8,
+      "force_copier": 115768,
+      "force_primary": 15304,
+      "seed": [
+        106041,
+        1,
+        20,
+        1
+      ],
+      "within": 37911
+    },
+    {
+      "abstain": 64557,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 979,
+      "force_copier": 22580,
+      "force_primary": 108492,
+      "seed": [
+        106041,
+        1,
+        20,
+        0
+      ],
+      "within": 39508
+    },
+    {
+      "abstain": 65521,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 15,
+      "force_copier": 82242,
+      "force_primary": 48830,
+      "seed": [
+        106041,
+        1,
+        20,
+        1
+      ],
+      "within": 17373
+    },
+    {
+      "abstain": 57169,
+      "analyst": "independent",
+      "call_copier": 6688,
+      "call_primary": 1679,
+      "force_copier": 81412,
+      "force_primary": 49660,
+      "seed": [
+        106041,
+        1,
+        21,
+        0
+      ],
+      "within": 1
+    },
+    {
+      "abstain": 28864,
+      "analyst": "independent",
+      "call_copier": 36651,
+      "call_primary": 21,
+      "force_copier": 125480,
+      "force_primary": 5592,
+      "seed": [
+        106041,
+        1,
+        21,
+        1
+      ],
+      "within": 3
+    },
+    {
+      "abstain": 63214,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 2321,
+      "force_copier": 35708,
+      "force_primary": 95364,
+      "seed": [
+        106041,
+        1,
+        21,
+        0
+      ],
+      "within": 48626
+    },
+    {
+      "abstain": 65321,
+      "analyst": "shared",
+      "call_copier": 184,
+      "call_primary": 31,
+      "force_copier": 104192,
+      "force_primary": 26880,
+      "seed": [
+        106041,
+        1,
+        21,
+        1
+      ],
+      "within": 47562
+    },
+    {
+      "abstain": 55090,
+      "analyst": "independent",
+      "call_copier": 8330,
+      "call_primary": 2116,
+      "force_copier": 83050,
+      "force_primary": 48022,
+      "seed": [
+        106041,
+        1,
+        22,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 22747,
+      "analyst": "independent",
+      "call_copier": 42769,
+      "call_primary": 20,
+      "force_copier": 126876,
+      "force_primary": 4196,
+      "seed": [
+        106041,
+        1,
+        22,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 62566,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 2968,
+      "force_copier": 34038,
+      "force_primary": 97034,
+      "seed": [
+        106041,
+        1,
+        22,
+        0
+      ],
+      "within": 48701
+    },
+    {
+      "abstain": 65178,
+      "analyst": "shared",
+      "call_copier": 314,
+      "call_primary": 44,
+      "force_copier": 106380,
+      "force_primary": 24692,
+      "seed": [
+        106041,
+        1,
+        22,
+        1
+      ],
+      "within": 47866
+    },
+    {
+      "abstain": 53839,
+      "analyst": "independent",
+      "call_copier": 9473,
+      "call_primary": 2224,
+      "force_copier": 83720,
+      "force_primary": 47352,
+      "seed": [
+        106041,
+        1,
+        23,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 19224,
+      "analyst": "independent",
+      "call_copier": 46285,
+      "call_primary": 27,
+      "force_copier": 127604,
+      "force_primary": 3468,
+      "seed": [
+        106041,
+        1,
+        23,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 62304,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 3232,
+      "force_copier": 32864,
+      "force_primary": 98208,
+      "seed": [
+        106041,
+        1,
+        23,
+        0
+      ],
+      "within": 48459
+    },
+    {
+      "abstain": 65045,
+      "analyst": "shared",
+      "call_copier": 436,
+      "call_primary": 55,
+      "force_copier": 107950,
+      "force_primary": 23122,
+      "seed": [
+        106041,
+        1,
+        23,
+        1
+      ],
+      "within": 48107
+    },
+    {
+      "abstain": 53275,
+      "analyst": "independent",
+      "call_copier": 9989,
+      "call_primary": 2272,
+      "force_copier": 84680,
+      "force_primary": 46392,
+      "seed": [
+        106041,
+        1,
+        24,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 18129,
+      "analyst": "independent",
+      "call_copier": 47380,
+      "call_primary": 27,
+      "force_copier": 127922,
+      "force_primary": 3150,
+      "seed": [
+        106041,
+        1,
+        24,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 62117,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 3419,
+      "force_copier": 32692,
+      "force_primary": 98380,
+      "seed": [
+        106041,
+        1,
+        24,
+        0
+      ],
+      "within": 48361
+    },
+    {
+      "abstain": 65091,
+      "analyst": "shared",
+      "call_copier": 405,
+      "call_primary": 40,
+      "force_copier": 108374,
+      "force_primary": 22698,
+      "seed": [
+        106041,
+        1,
+        24,
+        1
+      ],
+      "within": 48528
+    },
+    {
+      "abstain": 65361,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 175,
+      "force_copier": 88368,
+      "force_primary": 42704,
+      "seed": [
+        106041,
+        1,
+        25,
+        0
+      ],
+      "within": 11911
+    },
+    {
+      "abstain": 65534,
+      "analyst": "independent",
+      "call_copier": 1,
+      "call_primary": 1,
+      "force_copier": 123100,
+      "force_primary": 7972,
+      "seed": [
+        106041,
+        1,
+        25,
+        1
+      ],
+      "within": 33210
+    },
+    {
+      "abstain": 65295,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 241,
+      "force_copier": 44578,
+      "force_primary": 86494,
+      "seed": [
+        106041,
+        1,
+        25,
+        0
+      ],
+      "within": 37276
+    },
+    {
+      "abstain": 65531,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 5,
+      "force_copier": 98488,
+      "force_primary": 32584,
+      "seed": [
+        106041,
+        1,
+        25,
+        1
+      ],
+      "within": 32418
+    },
+    {
+      "abstain": 48899,
+      "analyst": "independent",
+      "call_copier": 16257,
+      "call_primary": 380,
+      "force_copier": 106678,
+      "force_primary": 24394,
+      "seed": [
+        106041,
+        1,
+        26,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 19104,
+      "analyst": "independent",
+      "call_copier": 46430,
+      "call_primary": 2,
+      "force_copier": 128930,
+      "force_primary": 2142,
+      "seed": [
+        106041,
+        1,
+        26,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64942,
+      "analyst": "shared",
+      "call_copier": 4,
+      "call_primary": 590,
+      "force_copier": 64562,
+      "force_primary": 66510,
+      "seed": [
+        106041,
+        1,
+        26,
+        0
+      ],
+      "within": 22357
+    },
+    {
+      "abstain": 64963,
+      "analyst": "shared",
+      "call_copier": 568,
+      "call_primary": 5,
+      "force_copier": 116388,
+      "force_primary": 14684,
+      "seed": [
+        106041,
+        1,
+        26,
+        1
+      ],
+      "within": 50466
+    },
+    {
+      "abstain": 44902,
+      "analyst": "independent",
+      "call_copier": 20204,
+      "call_primary": 430,
+      "force_copier": 109618,
+      "force_primary": 21454,
+      "seed": [
+        106041,
+        1,
+        27,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 13678,
+      "analyst": "independent",
+      "call_copier": 51852,
+      "call_primary": 6,
+      "force_copier": 129576,
+      "force_primary": 1496,
+      "seed": [
+        106041,
+        1,
+        27,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64870,
+      "analyst": "shared",
+      "call_copier": 10,
+      "call_primary": 656,
+      "force_copier": 65046,
+      "force_primary": 66026,
+      "seed": [
+        106041,
+        1,
+        27,
+        0
+      ],
+      "within": 21005
+    },
+    {
+      "abstain": 64568,
+      "analyst": "shared",
+      "call_copier": 958,
+      "call_primary": 10,
+      "force_copier": 118404,
+      "force_primary": 12668,
+      "seed": [
+        106041,
+        1,
+        27,
+        1
+      ],
+      "within": 51650
+    },
+    {
+      "abstain": 42560,
+      "analyst": "independent",
+      "call_copier": 22542,
+      "call_primary": 434,
+      "force_copier": 110692,
+      "force_primary": 20380,
+      "seed": [
+        106041,
+        1,
+        28,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 10782,
+      "analyst": "independent",
+      "call_copier": 54752,
+      "call_primary": 2,
+      "force_copier": 129924,
+      "force_primary": 1148,
+      "seed": [
+        106041,
+        1,
+        28,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64814,
+      "analyst": "shared",
+      "call_copier": 8,
+      "call_primary": 714,
+      "force_copier": 64874,
+      "force_primary": 66198,
+      "seed": [
+        106041,
+        1,
+        28,
+        0
+      ],
+      "within": 19606
+    },
+    {
+      "abstain": 64312,
+      "analyst": "shared",
+      "call_copier": 1220,
+      "call_primary": 4,
+      "force_copier": 119968,
+      "force_primary": 11104,
+      "seed": [
+        106041,
+        1,
+        28,
+        1
+      ],
+      "within": 52349
+    },
+    {
+      "abstain": 41297,
+      "analyst": "independent",
+      "call_copier": 23768,
+      "call_primary": 471,
+      "force_copier": 111210,
+      "force_primary": 19862,
+      "seed": [
+        106041,
+        1,
+        29,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 9740,
+      "analyst": "independent",
+      "call_copier": 55791,
+      "call_primary": 5,
+      "force_copier": 130054,
+      "force_primary": 1018,
+      "seed": [
+        106041,
+        1,
+        29,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64726,
+      "analyst": "shared",
+      "call_copier": 14,
+      "call_primary": 796,
+      "force_copier": 65304,
+      "force_primary": 65768,
+      "seed": [
+        106041,
+        1,
+        29,
+        0
+      ],
+      "within": 19220
+    },
+    {
+      "abstain": 64122,
+      "analyst": "shared",
+      "call_copier": 1408,
+      "call_primary": 6,
+      "force_copier": 120434,
+      "force_primary": 10638,
+      "seed": [
+        106041,
+        1,
+        29,
+        1
+      ],
+      "within": 52542
+    },
+    {
+      "abstain": 65510,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 26,
+      "force_copier": 110296,
+      "force_primary": 20776,
+      "seed": [
+        106041,
+        1,
+        30,
+        0
+      ],
+      "within": 5071
+    },
+    {
+      "abstain": 65515,
+      "analyst": "independent",
+      "call_copier": 21,
+      "call_primary": 0,
+      "force_copier": 127468,
+      "force_primary": 3604,
+      "seed": [
+        106041,
+        1,
+        30,
+        1
+      ],
+      "within": 20856
+    },
+    {
+      "abstain": 65491,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 45,
+      "force_copier": 72670,
+      "force_primary": 58402,
+      "seed": [
+        106041,
+        1,
+        30,
+        0
+      ],
+      "within": 27165
+    },
+    {
+      "abstain": 65536,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 0,
+      "force_copier": 112260,
+      "force_primary": 18812,
+      "seed": [
+        106041,
+        1,
+        30,
+        1
+      ],
+      "within": 41657
+    },
+    {
+      "abstain": 34207,
+      "analyst": "independent",
+      "call_copier": 31268,
+      "call_primary": 61,
+      "force_copier": 122530,
+      "force_primary": 8542,
+      "seed": [
+        106041,
+        1,
+        31,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 10656,
+      "analyst": "independent",
+      "call_copier": 54880,
+      "call_primary": 0,
+      "force_copier": 130370,
+      "force_primary": 702,
+      "seed": [
+        106041,
+        1,
+        31,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65357,
+      "analyst": "shared",
+      "call_copier": 79,
+      "call_primary": 100,
+      "force_copier": 95686,
+      "force_primary": 35386,
+      "seed": [
+        106041,
+        1,
+        31,
+        0
+      ],
+      "within": 1720
+    },
+    {
+      "abstain": 63827,
+      "analyst": "shared",
+      "call_copier": 1709,
+      "call_primary": 0,
+      "force_copier": 124664,
+      "force_primary": 6408,
+      "seed": [
+        106041,
+        1,
+        31,
+        1
+      ],
+      "within": 10789
+    },
+    {
+      "abstain": 28462,
+      "analyst": "independent",
+      "call_copier": 37016,
+      "call_primary": 58,
+      "force_copier": 124248,
+      "force_primary": 6824,
+      "seed": [
+        106041,
+        1,
+        32,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 6731,
+      "analyst": "independent",
+      "call_copier": 58805,
+      "call_primary": 0,
+      "force_copier": 130640,
+      "force_primary": 432,
+      "seed": [
+        106041,
+        1,
+        32,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65295,
+      "analyst": "shared",
+      "call_copier": 144,
+      "call_primary": 97,
+      "force_copier": 97626,
+      "force_primary": 33446,
+      "seed": [
+        106041,
+        1,
+        32,
+        0
+      ],
+      "within": 1510
+    },
+    {
+      "abstain": 62738,
+      "analyst": "shared",
+      "call_copier": 2798,
+      "call_primary": 0,
+      "force_copier": 125942,
+      "force_primary": 5130,
+      "seed": [
+        106041,
+        1,
+        32,
+        1
+      ],
+      "within": 12282
+    },
+    {
+      "abstain": 25274,
+      "analyst": "independent",
+      "call_copier": 40223,
+      "call_primary": 39,
+      "force_copier": 125298,
+      "force_primary": 5774,
+      "seed": [
+        106041,
+        1,
+        33,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 4860,
+      "analyst": "independent",
+      "call_copier": 60676,
+      "call_primary": 0,
+      "force_copier": 130810,
+      "force_primary": 262,
+      "seed": [
+        106041,
+        1,
+        33,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65263,
+      "analyst": "shared",
+      "call_copier": 191,
+      "call_primary": 82,
+      "force_copier": 98126,
+      "force_primary": 32946,
+      "seed": [
+        106041,
+        1,
+        33,
+        0
+      ],
+      "within": 1417
+    },
+    {
+      "abstain": 62020,
+      "analyst": "shared",
+      "call_copier": 3516,
+      "call_primary": 0,
+      "force_copier": 126724,
+      "force_primary": 4348,
+      "seed": [
+        106041,
+        1,
+        33,
+        1
+      ],
+      "within": 12624
+    },
+    {
+      "abstain": 23946,
+      "analyst": "independent",
+      "call_copier": 41545,
+      "call_primary": 45,
+      "force_copier": 125498,
+      "force_primary": 5574,
+      "seed": [
+        106041,
+        1,
+        34,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 4242,
+      "analyst": "independent",
+      "call_copier": 61293,
+      "call_primary": 1,
+      "force_copier": 130838,
+      "force_primary": 234,
+      "seed": [
+        106041,
+        1,
+        34,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65232,
+      "analyst": "shared",
+      "call_copier": 210,
+      "call_primary": 94,
+      "force_copier": 99072,
+      "force_primary": 32000,
+      "seed": [
+        106041,
+        1,
+        34,
+        0
+      ],
+      "within": 1324
+    },
+    {
+      "abstain": 61583,
+      "analyst": "shared",
+      "call_copier": 3951,
+      "call_primary": 2,
+      "force_copier": 126918,
+      "force_primary": 4154,
+      "seed": [
+        106041,
+        1,
+        34,
+        1
+      ],
+      "within": 12729
+    },
+    {
+      "abstain": 65223,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 313,
+      "force_copier": 75810,
+      "force_primary": 55262,
+      "seed": [
+        106041,
+        1,
+        35,
+        0
+      ],
+      "within": 15747
+    },
+    {
+      "abstain": 65533,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 3,
+      "force_copier": 120288,
+      "force_primary": 10784,
+      "seed": [
+        106041,
+        1,
+        35,
+        1
+      ],
+      "within": 35912
+    },
+    {
+      "abstain": 65077,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 459,
+      "force_copier": 32768,
+      "force_primary": 98304,
+      "seed": [
+        106041,
+        1,
+        35,
+        0
+      ],
+      "within": 39412
+    },
+    {
+      "abstain": 65525,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 11,
+      "force_copier": 91350,
+      "force_primary": 39722,
+      "seed": [
+        106041,
+        1,
+        35,
+        1
+      ],
+      "within": 25090
+    },
+    {
+      "abstain": 60775,
+      "analyst": "independent",
+      "call_copier": 1276,
+      "call_primary": 3485,
+      "force_copier": 51834,
+      "force_primary": 79238,
+      "seed": [
+        106041,
+        1,
+        36,
+        0
+      ],
+      "within": 20622
+    },
+    {
+      "abstain": 48073,
+      "analyst": "independent",
+      "call_copier": 17388,
+      "call_primary": 75,
+      "force_copier": 115062,
+      "force_primary": 16010,
+      "seed": [
+        106041,
+        1,
+        36,
+        1
+      ],
+      "within": 22226
+    },
+    {
+      "abstain": 61286,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 4250,
+      "force_copier": 18554,
+      "force_primary": 112518,
+      "seed": [
+        106041,
+        1,
+        36,
+        0
+      ],
+      "within": 51238
+    },
+    {
+      "abstain": 65406,
+      "analyst": "shared",
+      "call_copier": 26,
+      "call_primary": 104,
+      "force_copier": 84322,
+      "force_primary": 46750,
+      "seed": [
+        106041,
+        1,
+        36,
+        1
+      ],
+      "within": 22146
+    },
+    {
+      "abstain": 58462,
+      "analyst": "independent",
+      "call_copier": 1793,
+      "call_primary": 5281,
+      "force_copier": 51240,
+      "force_primary": 79832,
+      "seed": [
+        106041,
+        1,
+        37,
+        0
+      ],
+      "within": 13384
+    },
+    {
+      "abstain": 41002,
+      "analyst": "independent",
+      "call_copier": 24432,
+      "call_primary": 102,
+      "force_copier": 118424,
+      "force_primary": 12648,
+      "seed": [
+        106041,
+        1,
+        37,
+        1
+      ],
+      "within": 14376
+    },
+    {
+      "abstain": 58919,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 6617,
+      "force_copier": 15580,
+      "force_primary": 115492,
+      "seed": [
+        106041,
+        1,
+        37,
+        0
+      ],
+      "within": 54833
+    },
+    {
+      "abstain": 65325,
+      "analyst": "shared",
+      "call_copier": 45,
+      "call_primary": 166,
+      "force_copier": 86306,
+      "force_primary": 44766,
+      "seed": [
+        106041,
+        1,
+        37,
+        1
+      ],
+      "within": 22012
+    },
+    {
+      "abstain": 56166,
+      "analyst": "independent",
+      "call_copier": 2319,
+      "call_primary": 7051,
+      "force_copier": 49498,
+      "force_primary": 81574,
+      "seed": [
+        106041,
+        1,
+        38,
+        0
+      ],
+      "within": 4118
+    },
+    {
+      "abstain": 34462,
+      "analyst": "independent",
+      "call_copier": 30950,
+      "call_primary": 124,
+      "force_copier": 120652,
+      "force_primary": 10420,
+      "seed": [
+        106041,
+        1,
+        38,
+        1
+      ],
+      "within": 4225
+    },
+    {
+      "abstain": 56337,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 9199,
+      "force_copier": 12988,
+      "force_primary": 118084,
+      "seed": [
+        106041,
+        1,
+        38,
+        0
+      ],
+      "within": 57703
+    },
+    {
+      "abstain": 65280,
+      "analyst": "shared",
+      "call_copier": 62,
+      "call_primary": 194,
+      "force_copier": 88010,
+      "force_primary": 43062,
+      "seed": [
+        106041,
+        1,
+        38,
+        1
+      ],
+      "within": 21442
+    },
+    {
+      "abstain": 54417,
+      "analyst": "independent",
+      "call_copier": 2674,
+      "call_primary": 8445,
+      "force_copier": 48586,
+      "force_primary": 82486,
+      "seed": [
+        106041,
+        1,
+        39,
+        0
+      ],
+      "within": 378
+    },
+    {
+      "abstain": 30684,
+      "analyst": "independent",
+      "call_copier": 34735,
+      "call_primary": 117,
+      "force_copier": 121900,
+      "force_primary": 9172,
+      "seed": [
+        106041,
+        1,
+        39,
+        1
+      ],
+      "within": 399
+    },
+    {
+      "abstain": 54428,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 11108,
+      "force_copier": 11416,
+      "force_primary": 119656,
+      "seed": [
+        106041,
+        1,
+        39,
+        0
+      ],
+      "within": 58778
+    },
+    {
+      "abstain": 65244,
+      "analyst": "shared",
+      "call_copier": 89,
+      "call_primary": 203,
+      "force_copier": 88616,
+      "force_primary": 42456,
+      "seed": [
+        106041,
+        1,
+        39,
+        1
+      ],
+      "within": 20138
+    },
+    {
+      "abstain": 65202,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 334,
+      "force_copier": 76110,
+      "force_primary": 54962,
+      "seed": [
+        106041,
+        1,
+        40,
+        0
+      ],
+      "within": 15686
+    },
+    {
+      "abstain": 65522,
+      "analyst": "independent",
+      "call_copier": 1,
+      "call_primary": 13,
+      "force_copier": 120290,
+      "force_primary": 10782,
+      "seed": [
+        106041,
+        1,
+        40,
+        1
+      ],
+      "within": 35930
+    },
+    {
+      "abstain": 65061,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 475,
+      "force_copier": 32718,
+      "force_primary": 98354,
+      "seed": [
+        106041,
+        1,
+        40,
+        0
+      ],
+      "within": 39431
+    },
+    {
+      "abstain": 65517,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 19,
+      "force_copier": 91438,
+      "force_primary": 39634,
+      "seed": [
+        106041,
+        1,
+        40,
+        1
+      ],
+      "within": 25274
+    },
+    {
+      "abstain": 58333,
+      "analyst": "independent",
+      "call_copier": 5698,
+      "call_primary": 1505,
+      "force_copier": 80788,
+      "force_primary": 50284,
+      "seed": [
+        106041,
+        1,
+        41,
+        0
+      ],
+      "within": 5
+    },
+    {
+      "abstain": 32336,
+      "analyst": "independent",
+      "call_copier": 33167,
+      "call_primary": 33,
+      "force_copier": 124488,
+      "force_primary": 6584,
+      "seed": [
+        106041,
+        1,
+        41,
+        1
+      ],
+      "within": 13
+    },
+    {
+      "abstain": 63576,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 1960,
+      "force_copier": 36620,
+      "force_primary": 94452,
+      "seed": [
+        106041,
+        1,
+        41,
+        0
+      ],
+      "within": 50172
+    },
+    {
+      "abstain": 65349,
+      "analyst": "shared",
+      "call_copier": 133,
+      "call_primary": 54,
+      "force_copier": 102650,
+      "force_primary": 28422,
+      "seed": [
+        106041,
+        1,
+        41,
+        1
+      ],
+      "within": 49046
+    },
+    {
+      "abstain": 56050,
+      "analyst": "independent",
+      "call_copier": 7590,
+      "call_primary": 1896,
+      "force_copier": 82194,
+      "force_primary": 48878,
+      "seed": [
+        106041,
+        1,
+        42,
+        0
+      ],
+      "within": 1
+    },
+    {
+      "abstain": 25209,
+      "analyst": "independent",
+      "call_copier": 40306,
+      "call_primary": 21,
+      "force_copier": 126406,
+      "force_primary": 4666,
+      "seed": [
+        106041,
+        1,
+        42,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 62917,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 2617,
+      "force_copier": 34682,
+      "force_primary": 96390,
+      "seed": [
+        106041,
+        1,
+        42,
+        0
+      ],
+      "within": 50141
+    },
+    {
+      "abstain": 65267,
+      "analyst": "shared",
+      "call_copier": 230,
+      "call_primary": 39,
+      "force_copier": 105546,
+      "force_primary": 25526,
+      "seed": [
+        106041,
+        1,
+        42,
+        1
+      ],
+      "within": 50003
+    },
+    {
+      "abstain": 54204,
+      "analyst": "independent",
+      "call_copier": 9159,
+      "call_primary": 2173,
+      "force_copier": 83826,
+      "force_primary": 47246,
+      "seed": [
+        106041,
+        1,
+        43,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 20373,
+      "analyst": "independent",
+      "call_copier": 45143,
+      "call_primary": 20,
+      "force_copier": 127476,
+      "force_primary": 3596,
+      "seed": [
+        106041,
+        1,
+        43,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 62422,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 3114,
+      "force_copier": 33484,
+      "force_primary": 97588,
+      "seed": [
+        106041,
+        1,
+        43,
+        0
+      ],
+      "within": 50390
+    },
+    {
+      "abstain": 65174,
+      "analyst": "shared",
+      "call_copier": 321,
+      "call_primary": 41,
+      "force_copier": 107528,
+      "force_primary": 23544,
+      "seed": [
+        106041,
+        1,
+        43,
+        1
+      ],
+      "within": 50321
+    },
+    {
+      "abstain": 53308,
+      "analyst": "independent",
+      "call_copier": 9898,
+      "call_primary": 2330,
+      "force_copier": 84690,
+      "force_primary": 46382,
+      "seed": [
+        106041,
+        1,
+        44,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 18232,
+      "analyst": "independent",
+      "call_copier": 47285,
+      "call_primary": 19,
+      "force_copier": 127964,
+      "force_primary": 3108,
+      "seed": [
+        106041,
+        1,
+        44,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 62192,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 3343,
+      "force_copier": 32864,
+      "force_primary": 98208,
+      "seed": [
+        106041,
+        1,
+        44,
+        0
+      ],
+      "within": 50333
+    },
+    {
+      "abstain": 65092,
+      "analyst": "shared",
+      "call_copier": 408,
+      "call_primary": 36,
+      "force_copier": 108594,
+      "force_primary": 22478,
+      "seed": [
+        106041,
+        1,
+        44,
+        1
+      ],
+      "within": 50631
+    },
+    {
+      "abstain": 65190,
+      "analyst": "independent",
+      "call_copier": 0,
+      "call_primary": 346,
+      "force_copier": 76206,
+      "force_primary": 54866,
+      "seed": [
+        106041,
+        1,
+        45,
+        0
+      ],
+      "within": 15704
+    },
+    {
+      "abstain": 65531,
+      "analyst": "independent",
+      "call_copier": 1,
+      "call_primary": 4,
+      "force_copier": 120282,
+      "force_primary": 10790,
+      "seed": [
+        106041,
+        1,
+        45,
+        1
+      ],
+      "within": 35850
+    },
+    {
+      "abstain": 65045,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 491,
+      "force_copier": 32720,
+      "force_primary": 98352,
+      "seed": [
+        106041,
+        1,
+        45,
+        0
+      ],
+      "within": 39621
+    },
+    {
+      "abstain": 65526,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 10,
+      "force_copier": 91036,
+      "force_primary": 40036,
+      "seed": [
+        106041,
+        1,
+        45,
+        1
+      ],
+      "within": 25316
+    },
+    {
+      "abstain": 46591,
+      "analyst": "independent",
+      "call_copier": 18551,
+      "call_primary": 394,
+      "force_copier": 108730,
+      "force_primary": 22342,
+      "seed": [
+        106041,
+        1,
+        46,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 15658,
+      "analyst": "independent",
+      "call_copier": 49874,
+      "call_primary": 4,
+      "force_copier": 129270,
+      "force_primary": 1802,
+      "seed": [
+        106041,
+        1,
+        46,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64940,
+      "analyst": "shared",
+      "call_copier": 10,
+      "call_primary": 586,
+      "force_copier": 65024,
+      "force_primary": 66048,
+      "seed": [
+        106041,
+        1,
+        46,
+        0
+      ],
+      "within": 19208
+    },
+    {
+      "abstain": 64728,
+      "analyst": "shared",
+      "call_copier": 802,
+      "call_primary": 6,
+      "force_copier": 117888,
+      "force_primary": 13184,
+      "seed": [
+        106041,
+        1,
+        46,
+        1
+      ],
+      "within": 49198
+    },
+    {
+      "abstain": 43292,
+      "analyst": "independent",
+      "call_copier": 21779,
+      "call_primary": 465,
+      "force_copier": 110198,
+      "force_primary": 20874,
+      "seed": [
+        106041,
+        1,
+        47,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 11686,
+      "analyst": "independent",
+      "call_copier": 53843,
+      "call_primary": 7,
+      "force_copier": 129744,
+      "force_primary": 1328,
+      "seed": [
+        106041,
+        1,
+        47,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64797,
+      "analyst": "shared",
+      "call_copier": 13,
+      "call_primary": 726,
+      "force_copier": 65070,
+      "force_primary": 66002,
+      "seed": [
+        106041,
+        1,
+        47,
+        0
+      ],
+      "within": 17902
+    },
+    {
+      "abstain": 64444,
+      "analyst": "shared",
+      "call_copier": 1082,
+      "call_primary": 10,
+      "force_copier": 119396,
+      "force_primary": 11676,
+      "seed": [
+        106041,
+        1,
+        47,
+        1
+      ],
+      "within": 50029
+    },
+    {
+      "abstain": 41936,
+      "analyst": "independent",
+      "call_copier": 23153,
+      "call_primary": 447,
+      "force_copier": 110926,
+      "force_primary": 20146,
+      "seed": [
+        106041,
+        1,
+        48,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 10133,
+      "analyst": "independent",
+      "call_copier": 55402,
+      "call_primary": 1,
+      "force_copier": 130010,
+      "force_primary": 1062,
+      "seed": [
+        106041,
+        1,
+        48,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64823,
+      "analyst": "shared",
+      "call_copier": 14,
+      "call_primary": 699,
+      "force_copier": 64566,
+      "force_primary": 66506,
+      "seed": [
+        106041,
+        1,
+        48,
+        0
+      ],
+      "within": 17095
+    },
+    {
+      "abstain": 64230,
+      "analyst": "shared",
+      "call_copier": 1301,
+      "call_primary": 5,
+      "force_copier": 120154,
+      "force_primary": 10918,
+      "seed": [
+        106041,
+        1,
+        48,
+        1
+      ],
+      "within": 50536
+    },
+    {
+      "abstain": 41657,
+      "analyst": "independent",
+      "call_copier": 23442,
+      "call_primary": 437,
+      "force_copier": 111320,
+      "force_primary": 19752,
+      "seed": [
+        106041,
+        1,
+        49,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 9604,
+      "analyst": "independent",
+      "call_copier": 55930,
+      "call_primary": 2,
+      "force_copier": 130104,
+      "force_primary": 968,
+      "seed": [
+        106041,
+        1,
+        49,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64781,
+      "analyst": "shared",
+      "call_copier": 23,
+      "call_primary": 732,
+      "force_copier": 64758,
+      "force_primary": 66314,
+      "seed": [
+        106041,
+        1,
+        49,
+        0
+      ],
+      "within": 16636
+    },
+    {
+      "abstain": 64177,
+      "analyst": "shared",
+      "call_copier": 1351,
+      "call_primary": 8,
+      "force_copier": 120466,
+      "force_primary": 10606,
+      "seed": [
+        106041,
+        1,
+        49,
+        1
+      ],
+      "within": 50732
+    },
+    {
+      "abstain": 62540,
+      "analyst": "independent",
+      "call_copier": 119,
+      "call_primary": 2877,
+      "force_copier": 32532,
+      "force_primary": 98540,
+      "seed": [
+        106041,
+        1,
+        50,
+        0
+      ],
+      "within": 61834
+    },
+    {
+      "abstain": 61630,
+      "analyst": "independent",
+      "call_copier": 3806,
+      "call_primary": 100,
+      "force_copier": 95876,
+      "force_primary": 35196,
+      "seed": [
+        106041,
+        1,
+        50,
+        1
+      ],
+      "within": 61672
+    },
+    {
+      "abstain": 62588,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 2948,
+      "force_copier": 12292,
+      "force_primary": 118780,
+      "seed": [
+        106041,
+        1,
+        50,
+        0
+      ],
+      "within": 9593
+    },
+    {
+      "abstain": 65429,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 107,
+      "force_copier": 65168,
+      "force_primary": 65904,
+      "seed": [
+        106041,
+        1,
+        50,
+        1
+      ],
+      "within": 1135
+    },
+    {
+      "abstain": 65219,
+      "analyst": "independent",
+      "call_copier": 23,
+      "call_primary": 294,
+      "force_copier": 39638,
+      "force_primary": 91434,
+      "seed": [
+        106041,
+        1,
+        51,
+        0
+      ],
+      "within": 63491
+    },
+    {
+      "abstain": 64764,
+      "analyst": "independent",
+      "call_copier": 760,
+      "call_primary": 12,
+      "force_copier": 90324,
+      "force_primary": 40748,
+      "seed": [
+        106041,
+        1,
+        51,
+        1
+      ],
+      "within": 63419
+    },
+    {
+      "abstain": 65311,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 225,
+      "force_copier": 20448,
+      "force_primary": 110624,
+      "seed": [
+        106041,
+        1,
+        51,
+        0
+      ],
+      "within": 3871
+    },
+    {
+      "abstain": 65527,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 9,
+      "force_copier": 65750,
+      "force_primary": 65322,
+      "seed": [
+        106041,
+        1,
+        51,
+        1
+      ],
+      "within": 617
+    },
+    {
+      "abstain": 60359,
+      "analyst": "independent",
+      "call_copier": 41,
+      "call_primary": 5136,
+      "force_copier": 26706,
+      "force_primary": 104366,
+      "seed": [
+        106041,
+        1,
+        52,
+        0
+      ],
+      "within": 46456
+    },
+    {
+      "abstain": 63627,
+      "analyst": "independent",
+      "call_copier": 1767,
+      "call_primary": 142,
+      "force_copier": 93346,
+      "force_primary": 37726,
+      "seed": [
+        106041,
+        1,
+        52,
+        1
+      ],
+      "within": 37637
+    },
+    {
+      "abstain": 59898,
+      "analyst": "shared",
+      "call_copier": 10,
+      "call_primary": 5628,
+      "force_copier": 19722,
+      "force_primary": 111350,
+      "seed": [
+        106041,
+        1,
+        52,
+        0
+      ],
+      "within": 33853
+    },
+    {
+      "abstain": 64781,
+      "analyst": "shared",
+      "call_copier": 581,
+      "call_primary": 174,
+      "force_copier": 82918,
+      "force_primary": 48154,
+      "seed": [
+        106041,
+        1,
+        52,
+        1
+      ],
+      "within": 20441
+    },
+    {
+      "abstain": 63400,
+      "analyst": "independent",
+      "call_copier": 65,
+      "call_primary": 2071,
+      "force_copier": 32718,
+      "force_primary": 98354,
+      "seed": [
+        106041,
+        1,
+        53,
+        0
+      ],
+      "within": 45690
+    },
+    {
+      "abstain": 63476,
+      "analyst": "independent",
+      "call_copier": 1972,
+      "call_primary": 88,
+      "force_copier": 93142,
+      "force_primary": 37930,
+      "seed": [
+        106041,
+        1,
+        53,
+        1
+      ],
+      "within": 42532
+    },
+    {
+      "abstain": 63384,
+      "analyst": "shared",
+      "call_copier": 38,
+      "call_primary": 2114,
+      "force_copier": 29354,
+      "force_primary": 101718,
+      "seed": [
+        106041,
+        1,
+        53,
+        0
+      ],
+      "within": 38122
+    },
+    {
+      "abstain": 64073,
+      "analyst": "shared",
+      "call_copier": 1370,
+      "call_primary": 93,
+      "force_copier": 89240,
+      "force_primary": 41832,
+      "seed": [
+        106041,
+        1,
+        53,
+        1
+      ],
+      "within": 32403
+    },
+    {
+      "abstain": 65050,
+      "analyst": "independent",
+      "call_copier": 37,
+      "call_primary": 449,
+      "force_copier": 38882,
+      "force_primary": 92190,
+      "seed": [
+        106041,
+        1,
+        54,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64580,
+      "analyst": "independent",
+      "call_copier": 939,
+      "call_primary": 17,
+      "force_copier": 90718,
+      "force_primary": 40354,
+      "seed": [
+        106041,
+        1,
+        54,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65050,
+      "analyst": "shared",
+      "call_copier": 37,
+      "call_primary": 449,
+      "force_copier": 38882,
+      "force_primary": 92190,
+      "seed": [
+        106041,
+        1,
+        54,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64580,
+      "analyst": "shared",
+      "call_copier": 939,
+      "call_primary": 17,
+      "force_copier": 90718,
+      "force_primary": 40354,
+      "seed": [
+        106041,
+        1,
+        54,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 63933,
+      "analyst": "independent",
+      "call_copier": 444,
+      "call_primary": 1159,
+      "force_copier": 53800,
+      "force_primary": 77272,
+      "seed": [
+        106041,
+        1,
+        55,
+        0
+      ],
+      "within": 20684
+    },
+    {
+      "abstain": 58889,
+      "analyst": "independent",
+      "call_copier": 6607,
+      "call_primary": 40,
+      "force_copier": 107494,
+      "force_primary": 23578,
+      "seed": [
+        106041,
+        1,
+        55,
+        1
+      ],
+      "within": 22123
+    },
+    {
+      "abstain": 64340,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 1196,
+      "force_copier": 25658,
+      "force_primary": 105414,
+      "seed": [
+        106041,
+        1,
+        55,
+        0
+      ],
+      "within": 38316
+    },
+    {
+      "abstain": 65491,
+      "analyst": "shared",
+      "call_copier": 2,
+      "call_primary": 43,
+      "force_copier": 80224,
+      "force_primary": 50848,
+      "seed": [
+        106041,
+        1,
+        55,
+        1
+      ],
+      "within": 14844
+    },
+    {
+      "abstain": 65348,
+      "analyst": "independent",
+      "call_copier": 90,
+      "call_primary": 98,
+      "force_copier": 56264,
+      "force_primary": 74808,
+      "seed": [
+        106041,
+        1,
+        56,
+        0
+      ],
+      "within": 16835
+    },
+    {
+      "abstain": 64304,
+      "analyst": "independent",
+      "call_copier": 1230,
+      "call_primary": 2,
+      "force_copier": 99728,
+      "force_primary": 31344,
+      "seed": [
+        106041,
+        1,
+        56,
+        1
+      ],
+      "within": 17105
+    },
+    {
+      "abstain": 65460,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 76,
+      "force_copier": 32868,
+      "force_primary": 98204,
+      "seed": [
+        106041,
+        1,
+        56,
+        0
+      ],
+      "within": 33711
+    },
+    {
+      "abstain": 65535,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 1,
+      "force_copier": 77008,
+      "force_primary": 54064,
+      "seed": [
+        106041,
+        1,
+        56,
+        1
+      ],
+      "within": 15377
+    },
+    {
+      "abstain": 63010,
+      "analyst": "independent",
+      "call_copier": 59,
+      "call_primary": 2467,
+      "force_copier": 35124,
+      "force_primary": 95948,
+      "seed": [
+        106041,
+        1,
+        57,
+        0
+      ],
+      "within": 37987
+    },
+    {
+      "abstain": 64023,
+      "analyst": "independent",
+      "call_copier": 1445,
+      "call_primary": 68,
+      "force_copier": 95814,
+      "force_primary": 35258,
+      "seed": [
+        106041,
+        1,
+        57,
+        1
+      ],
+      "within": 34926
+    },
+    {
+      "abstain": 62767,
+      "analyst": "shared",
+      "call_copier": 16,
+      "call_primary": 2753,
+      "force_copier": 25986,
+      "force_primary": 105086,
+      "seed": [
+        106041,
+        1,
+        57,
+        0
+      ],
+      "within": 33458
+    },
+    {
+      "abstain": 65045,
+      "analyst": "shared",
+      "call_copier": 412,
+      "call_primary": 79,
+      "force_copier": 85240,
+      "force_primary": 45832,
+      "seed": [
+        106041,
+        1,
+        57,
+        1
+      ],
+      "within": 23513
+    },
+    {
+      "abstain": 64278,
+      "analyst": "independent",
+      "call_copier": 61,
+      "call_primary": 1197,
+      "force_copier": 37380,
+      "force_primary": 93692,
+      "seed": [
+        106041,
+        1,
+        58,
+        0
+      ],
+      "within": 42253
+    },
+    {
+      "abstain": 64050,
+      "analyst": "independent",
+      "call_copier": 1449,
+      "call_primary": 37,
+      "force_copier": 93234,
+      "force_primary": 37838,
+      "seed": [
+        106041,
+        1,
+        58,
+        1
+      ],
+      "within": 40664
+    },
+    {
+      "abstain": 64289,
+      "analyst": "shared",
+      "call_copier": 35,
+      "call_primary": 1212,
+      "force_copier": 33432,
+      "force_primary": 97640,
+      "seed": [
+        106041,
+        1,
+        58,
+        0
+      ],
+      "within": 36362
+    },
+    {
+      "abstain": 64564,
+      "analyst": "shared",
+      "call_copier": 933,
+      "call_primary": 39,
+      "force_copier": 88974,
+      "force_primary": 42098,
+      "seed": [
+        106041,
+        1,
+        58,
+        1
+      ],
+      "within": 32268
+    },
+    {
+      "abstain": 65018,
+      "analyst": "independent",
+      "call_copier": 43,
+      "call_primary": 475,
+      "force_copier": 38872,
+      "force_primary": 92200,
+      "seed": [
+        106041,
+        1,
+        59,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64559,
+      "analyst": "independent",
+      "call_copier": 958,
+      "call_primary": 19,
+      "force_copier": 91092,
+      "force_primary": 39980,
+      "seed": [
+        106041,
+        1,
+        59,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 65018,
+      "analyst": "shared",
+      "call_copier": 43,
+      "call_primary": 475,
+      "force_copier": 38872,
+      "force_primary": 92200,
+      "seed": [
+        106041,
+        1,
+        59,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64559,
+      "analyst": "shared",
+      "call_copier": 958,
+      "call_primary": 19,
+      "force_copier": 91092,
+      "force_primary": 39980,
+      "seed": [
+        106041,
+        1,
+        59,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 63728,
+      "analyst": "independent",
+      "call_copier": 1482,
+      "call_primary": 326,
+      "force_copier": 76174,
+      "force_primary": 54898,
+      "seed": [
+        106041,
+        1,
+        60,
+        0
+      ],
+      "within": 156
+    },
+    {
+      "abstain": 54651,
+      "analyst": "independent",
+      "call_copier": 10872,
+      "call_primary": 13,
+      "force_copier": 116338,
+      "force_primary": 14734,
+      "seed": [
+        106041,
+        1,
+        60,
+        1
+      ],
+      "within": 181
+    },
+    {
+      "abstain": 65193,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 343,
+      "force_copier": 44104,
+      "force_primary": 86968,
+      "seed": [
+        106041,
+        1,
+        60,
+        0
+      ],
+      "within": 50767
+    },
+    {
+      "abstain": 65520,
+      "analyst": "shared",
+      "call_copier": 3,
+      "call_primary": 13,
+      "force_copier": 94384,
+      "force_primary": 36688,
+      "seed": [
+        106041,
+        1,
+        60,
+        1
+      ],
+      "within": 49577
+    },
+    {
+      "abstain": 65216,
+      "analyst": "independent",
+      "call_copier": 286,
+      "call_primary": 34,
+      "force_copier": 73448,
+      "force_primary": 57624,
+      "seed": [
+        106041,
+        1,
+        61,
+        0
+      ],
+      "within": 39
+    },
+    {
+      "abstain": 63274,
+      "analyst": "independent",
+      "call_copier": 2259,
+      "call_primary": 3,
+      "force_copier": 108178,
+      "force_primary": 22894,
+      "seed": [
+        106041,
+        1,
+        61,
+        1
+      ],
+      "within": 38
+    },
+    {
+      "abstain": 65508,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 28,
+      "force_copier": 48294,
+      "force_primary": 82778,
+      "seed": [
+        106041,
+        1,
+        61,
+        0
+      ],
+      "within": 54850
+    },
+    {
+      "abstain": 65533,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 3,
+      "force_copier": 88258,
+      "force_primary": 42814,
+      "seed": [
+        106041,
+        1,
+        61,
+        1
+      ],
+      "within": 54709
+    },
+    {
+      "abstain": 64437,
+      "analyst": "independent",
+      "call_copier": 45,
+      "call_primary": 1054,
+      "force_copier": 43050,
+      "force_primary": 88022,
+      "seed": [
+        106041,
+        1,
+        62,
+        0
+      ],
+      "within": 31558
+    },
+    {
+      "abstain": 64511,
+      "analyst": "independent",
+      "call_copier": 999,
+      "call_primary": 26,
+      "force_copier": 97294,
+      "force_primary": 33778,
+      "seed": [
+        106041,
+        1,
+        62,
+        1
+      ],
+      "within": 31732
+    },
+    {
+      "abstain": 64342,
+      "analyst": "shared",
+      "call_copier": 10,
+      "call_primary": 1184,
+      "force_copier": 32764,
+      "force_primary": 98308,
+      "seed": [
+        106041,
+        1,
+        62,
+        0
+      ],
+      "within": 34417
+    },
+    {
+      "abstain": 65217,
+      "analyst": "shared",
+      "call_copier": 285,
+      "call_primary": 34,
+      "force_copier": 87414,
+      "force_primary": 43658,
+      "seed": [
+        106041,
+        1,
+        62,
+        1
+      ],
+      "within": 27858
+    },
+    {
+      "abstain": 64877,
+      "analyst": "independent",
+      "call_copier": 48,
+      "call_primary": 611,
+      "force_copier": 40972,
+      "force_primary": 90100,
+      "seed": [
+        106041,
+        1,
+        63,
+        0
+      ],
+      "within": 36823
+    },
+    {
+      "abstain": 64482,
+      "analyst": "independent",
+      "call_copier": 1034,
+      "call_primary": 20,
+      "force_copier": 92756,
+      "force_primary": 38316,
+      "seed": [
+        106041,
+        1,
+        63,
+        1
+      ],
+      "within": 36298
+    },
+    {
+      "abstain": 64896,
+      "analyst": "shared",
+      "call_copier": 25,
+      "call_primary": 615,
+      "force_copier": 36814,
+      "force_primary": 94258,
+      "seed": [
+        106041,
+        1,
+        63,
+        0
+      ],
+      "within": 37050
+    },
+    {
+      "abstain": 64896,
+      "analyst": "shared",
+      "call_copier": 620,
+      "call_primary": 20,
+      "force_copier": 88608,
+      "force_primary": 42464,
+      "seed": [
+        106041,
+        1,
+        63,
+        1
+      ],
+      "within": 34035
+    },
+    {
+      "abstain": 65074,
+      "analyst": "independent",
+      "call_copier": 36,
+      "call_primary": 426,
+      "force_copier": 38286,
+      "force_primary": 92786,
+      "seed": [
+        106041,
+        1,
+        64,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64576,
+      "analyst": "independent",
+      "call_copier": 943,
+      "call_primary": 17,
+      "force_copier": 90358,
+      "force_primary": 40714,
+      "seed": [
+        106041,
+        1,
+        64,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 65074,
+      "analyst": "shared",
+      "call_copier": 36,
+      "call_primary": 426,
+      "force_copier": 38286,
+      "force_primary": 92786,
+      "seed": [
+        106041,
+        1,
+        64,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64576,
+      "analyst": "shared",
+      "call_copier": 943,
+      "call_primary": 17,
+      "force_copier": 90358,
+      "force_primary": 40714,
+      "seed": [
+        106041,
+        1,
+        64,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 61737,
+      "analyst": "independent",
+      "call_copier": 3685,
+      "call_primary": 114,
+      "force_copier": 96176,
+      "force_primary": 34896,
+      "seed": [
+        106041,
+        1,
+        65,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 49591,
+      "analyst": "independent",
+      "call_copier": 15938,
+      "call_primary": 7,
+      "force_copier": 122080,
+      "force_primary": 8992,
+      "seed": [
+        106041,
+        1,
+        65,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65417,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 118,
+      "force_copier": 64780,
+      "force_primary": 66292,
+      "seed": [
+        106041,
+        1,
+        65,
+        0
+      ],
+      "within": 24926
+    },
+    {
+      "abstain": 65507,
+      "analyst": "shared",
+      "call_copier": 22,
+      "call_primary": 7,
+      "force_copier": 105754,
+      "force_primary": 25318,
+      "seed": [
+        106041,
+        1,
+        65,
+        1
+      ],
+      "within": 44152
+    },
+    {
+      "abstain": 64840,
+      "analyst": "independent",
+      "call_copier": 690,
+      "call_primary": 6,
+      "force_copier": 89794,
+      "force_primary": 41278,
+      "seed": [
+        106041,
+        1,
+        66,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 61946,
+      "analyst": "independent",
+      "call_copier": 3589,
+      "call_primary": 1,
+      "force_copier": 114666,
+      "force_primary": 16406,
+      "seed": [
+        106041,
+        1,
+        66,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65531,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 5,
+      "force_copier": 65398,
+      "force_primary": 65674,
+      "seed": [
+        106041,
+        1,
+        66,
+        0
+      ],
+      "within": 23662
+    },
+    {
+      "abstain": 65536,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 0,
+      "force_copier": 98106,
+      "force_primary": 32966,
+      "seed": [
+        106041,
+        1,
+        66,
+        1
+      ],
+      "within": 38313
+    },
+    {
+      "abstain": 65057,
+      "analyst": "independent",
+      "call_copier": 56,
+      "call_primary": 423,
+      "force_copier": 50738,
+      "force_primary": 80334,
+      "seed": [
+        106041,
+        1,
+        67,
+        0
+      ],
+      "within": 27407
+    },
+    {
+      "abstain": 64784,
+      "analyst": "independent",
+      "call_copier": 744,
+      "call_primary": 8,
+      "force_copier": 99568,
+      "force_primary": 31504,
+      "seed": [
+        106041,
+        1,
+        67,
+        1
+      ],
+      "within": 30491
+    },
+    {
+      "abstain": 65047,
+      "analyst": "shared",
+      "call_copier": 11,
+      "call_primary": 478,
+      "force_copier": 40486,
+      "force_primary": 90586,
+      "seed": [
+        106041,
+        1,
+        67,
+        0
+      ],
+      "within": 35635
+    },
+    {
+      "abstain": 65323,
+      "analyst": "shared",
+      "call_copier": 203,
+      "call_primary": 10,
+      "force_copier": 90764,
+      "force_primary": 40308,
+      "seed": [
+        106041,
+        1,
+        67,
+        1
+      ],
+      "within": 32672
+    },
+    {
+      "abstain": 65177,
+      "analyst": "independent",
+      "call_copier": 45,
+      "call_primary": 314,
+      "force_copier": 43718,
+      "force_primary": 87354,
+      "seed": [
+        106041,
+        1,
+        68,
+        0
+      ],
+      "within": 30574
+    },
+    {
+      "abstain": 64808,
+      "analyst": "independent",
+      "call_copier": 708,
+      "call_primary": 20,
+      "force_copier": 92766,
+      "force_primary": 38306,
+      "seed": [
+        106041,
+        1,
+        68,
+        1
+      ],
+      "within": 31356
+    },
+    {
+      "abstain": 65205,
+      "analyst": "shared",
+      "call_copier": 23,
+      "call_primary": 308,
+      "force_copier": 39802,
+      "force_primary": 91270,
+      "seed": [
+        106041,
+        1,
+        68,
+        0
+      ],
+      "within": 37636
+    },
+    {
+      "abstain": 65063,
+      "analyst": "shared",
+      "call_copier": 454,
+      "call_primary": 19,
+      "force_copier": 89208,
+      "force_primary": 41864,
+      "seed": [
+        106041,
+        1,
+        68,
+        1
+      ],
+      "within": 36198
+    },
+    {
+      "abstain": 65092,
+      "analyst": "independent",
+      "call_copier": 29,
+      "call_primary": 415,
+      "force_copier": 38634,
+      "force_primary": 92438,
+      "seed": [
+        106041,
+        1,
+        69,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64534,
+      "analyst": "independent",
+      "call_copier": 986,
+      "call_primary": 16,
+      "force_copier": 90754,
+      "force_primary": 40318,
+      "seed": [
+        106041,
+        1,
+        69,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65092,
+      "analyst": "shared",
+      "call_copier": 29,
+      "call_primary": 415,
+      "force_copier": 38634,
+      "force_primary": 92438,
+      "seed": [
+        106041,
+        1,
+        69,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64534,
+      "analyst": "shared",
+      "call_copier": 986,
+      "call_primary": 16,
+      "force_copier": 90754,
+      "force_primary": 40318,
+      "seed": [
+        106041,
+        1,
+        69,
+        1
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 57320,
+      "analyst": "independent",
+      "call_copier": 8194,
+      "call_primary": 22,
+      "force_copier": 112184,
+      "force_primary": 18888,
+      "seed": [
+        106041,
+        1,
+        70,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 43067,
+      "analyst": "independent",
+      "call_copier": 22466,
+      "call_primary": 3,
+      "force_copier": 126032,
+      "force_primary": 5040,
+      "seed": [
+        106041,
+        1,
+        70,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65510,
+      "analyst": "shared",
+      "call_copier": 4,
+      "call_primary": 22,
+      "force_copier": 87192,
+      "force_primary": 43880,
+      "seed": [
+        106041,
+        1,
+        70,
+        0
+      ],
+      "within": 1487
+    },
+    {
+      "abstain": 65487,
+      "analyst": "shared",
+      "call_copier": 46,
+      "call_primary": 3,
+      "force_copier": 114482,
+      "force_primary": 16590,
+      "seed": [
+        106041,
+        1,
+        70,
+        1
+      ],
+      "within": 4969
+    },
+    {
+      "abstain": 63782,
+      "analyst": "independent",
+      "call_copier": 1749,
+      "call_primary": 5,
+      "force_copier": 104024,
+      "force_primary": 27048,
+      "seed": [
+        106041,
+        1,
+        71,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 59919,
+      "analyst": "independent",
+      "call_copier": 5617,
+      "call_primary": 0,
+      "force_copier": 120208,
+      "force_primary": 10864,
+      "seed": [
+        106041,
+        1,
+        71,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65534,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 2,
+      "force_copier": 82742,
+      "force_primary": 48330,
+      "seed": [
+        106041,
+        1,
+        71,
+        0
+      ],
+      "within": 512
+    },
+    {
+      "abstain": 65535,
+      "analyst": "shared",
+      "call_copier": 1,
+      "call_primary": 0,
+      "force_copier": 107126,
+      "force_primary": 23946,
+      "seed": [
+        106041,
+        1,
+        71,
+        1
+      ],
+      "within": 1520
+    },
+    {
+      "abstain": 65363,
+      "analyst": "independent",
+      "call_copier": 48,
+      "call_primary": 125,
+      "force_copier": 59460,
+      "force_primary": 71612,
+      "seed": [
+        106041,
+        1,
+        72,
+        0
+      ],
+      "within": 30345
+    },
+    {
+      "abstain": 65042,
+      "analyst": "independent",
+      "call_copier": 491,
+      "call_primary": 3,
+      "force_copier": 101892,
+      "force_primary": 29180,
+      "seed": [
+        106041,
+        1,
+        72,
+        1
+      ],
+      "within": 38696
+    },
+    {
+      "abstain": 65388,
+      "analyst": "shared",
+      "call_copier": 5,
+      "call_primary": 143,
+      "force_copier": 49656,
+      "force_primary": 81416,
+      "seed": [
+        106041,
+        1,
+        72,
+        0
+      ],
+      "within": 35372
+    },
+    {
+      "abstain": 65389,
+      "analyst": "shared",
+      "call_copier": 143,
+      "call_primary": 4,
+      "force_copier": 94272,
+      "force_primary": 36800,
+      "seed": [
+        106041,
+        1,
+        72,
+        1
+      ],
+      "within": 37416
+    },
+    {
+      "abstain": 65352,
+      "analyst": "independent",
+      "call_copier": 26,
+      "call_primary": 158,
+      "force_copier": 47390,
+      "force_primary": 83682,
+      "seed": [
+        106041,
+        1,
+        73,
+        0
+      ],
+      "within": 39099
+    },
+    {
+      "abstain": 65039,
+      "analyst": "independent",
+      "call_copier": 492,
+      "call_primary": 5,
+      "force_copier": 93186,
+      "force_primary": 37886,
+      "seed": [
+        106041,
+        1,
+        73,
+        1
+      ],
+      "within": 41741
+    },
+    {
+      "abstain": 65361,
+      "analyst": "shared",
+      "call_copier": 14,
+      "call_primary": 161,
+      "force_copier": 43978,
+      "force_primary": 87094,
+      "seed": [
+        106041,
+        1,
+        73,
+        0
+      ],
+      "within": 38602
+    },
+    {
+      "abstain": 65215,
+      "analyst": "shared",
+      "call_copier": 318,
+      "call_primary": 3,
+      "force_copier": 90204,
+      "force_primary": 40868,
+      "seed": [
+        106041,
+        1,
+        73,
+        1
+      ],
+      "within": 38773
+    },
+    {
+      "abstain": 65064,
+      "analyst": "independent",
+      "call_copier": 37,
+      "call_primary": 435,
+      "force_copier": 38762,
+      "force_primary": 92310,
+      "seed": [
+        106041,
+        1,
+        74,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64580,
+      "analyst": "independent",
+      "call_copier": 938,
+      "call_primary": 18,
+      "force_copier": 90050,
+      "force_primary": 41022,
+      "seed": [
+        106041,
+        1,
+        74,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 65064,
+      "analyst": "shared",
+      "call_copier": 37,
+      "call_primary": 435,
+      "force_copier": 38762,
+      "force_primary": 92310,
+      "seed": [
+        106041,
+        1,
+        74,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64580,
+      "analyst": "shared",
+      "call_copier": 938,
+      "call_primary": 18,
+      "force_copier": 90050,
+      "force_primary": 41022,
+      "seed": [
+        106041,
+        1,
+        74,
+        1
+      ],
+      "within": 0
+    }
+  ],
+  "trials": 65536
+}
