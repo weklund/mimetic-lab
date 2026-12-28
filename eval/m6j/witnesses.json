@@ -1,0 +1,1271 @@
+{
+  "failures": {},
+  "witnesses": {
+    "L930 interior loss": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/4",
+      "corrected_scores": [
+        "-1/2",
+        "-1/4",
+        "0"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        null,
+        null
+      ],
+      "question": "Q1",
+      "reference_scores": [
+        "-1/2",
+        "-1/4",
+        "0"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [
+        "-1/2",
+        "0"
+      ],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L931 flags contradiction": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/4",
+      "corrected_scores": [
+        "-1/4"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        0,
+        1
+      ],
+      "question": "Q1",
+      "reference_scores": [
+        "-1/4"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L931 flags reversal": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/6",
+      "corrected_scores": [
+        "-1/6",
+        "1/6"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        0,
+        null
+      ],
+      "question": "Q1",
+      "reference_scores": [
+        "-1/6",
+        "1/6"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [
+        "1/6"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [],
+      "weights": [
+        "1/3",
+        "2/3"
+      ]
+    },
+    "L931 total contradiction": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/4",
+      "corrected_scores": [
+        "-1/4"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "total",
+      "observed": [
+        null,
+        null
+      ],
+      "question": "Q1",
+      "reference_scores": [
+        "-1/4"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": 1,
+      "truth": [],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L931 total reversal": {
+      "actual_flags": [
+        0,
+        0,
+        1
+      ],
+      "actual_score": "-1/9",
+      "corrected_scores": [
+        "-1/9",
+        "1/9"
+      ],
+      "edge": [
+        0,
+        2
+      ],
+      "mode": "total",
+      "observed": [
+        null,
+        null,
+        null
+      ],
+      "question": "Q1",
+      "reference_scores": [
+        "-1/9",
+        "1/9"
+      ],
+      "report": [
+        [
+          0,
+          2
+        ]
+      ],
+      "reported_scores": [
+        "1/9"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        2,
+        1
+      ],
+      "total": 1,
+      "truth": [],
+      "weights": [
+        "1/3",
+        "2/3"
+      ]
+    },
+    "L933 interior gain": {
+      "actual_flags": [
+        0,
+        0
+      ],
+      "actual_score": "0",
+      "corrected_scores": [
+        "-1/2",
+        "0"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        null,
+        null
+      ],
+      "question": "Q2",
+      "reference_scores": [
+        "-1/2",
+        "0"
+      ],
+      "report": [],
+      "reported_scores": [
+        "-1/2",
+        "-1/4",
+        "0"
+      ],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L934 flags lost sign": {
+      "actual_flags": [
+        0,
+        0
+      ],
+      "actual_score": "1/4",
+      "corrected_scores": [
+        "1/4"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        null,
+        0
+      ],
+      "question": "Q2",
+      "reference_scores": [
+        "1/4"
+      ],
+      "report": [],
+      "reported_scores": [
+        "0",
+        "1/4"
+      ],
+      "selected": [
+        0,
+        1
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L934 flags wider": {
+      "actual_flags": [
+        0,
+        0
+      ],
+      "actual_score": "0",
+      "corrected_scores": [
+        "0"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        null,
+        0
+      ],
+      "question": "Q2",
+      "reference_scores": [
+        "0"
+      ],
+      "report": [],
+      "reported_scores": [
+        "-1/4",
+        "0"
+      ],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L934 total lost sign": {
+      "actual_flags": [
+        0,
+        0,
+        1
+      ],
+      "actual_score": "1/12",
+      "corrected_scores": [
+        "1/12"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "total",
+      "observed": [
+        null,
+        null,
+        null
+      ],
+      "question": "Q2",
+      "reference_scores": [
+        "1/12"
+      ],
+      "report": [],
+      "reported_scores": [
+        "0",
+        "1/12"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        1,
+        2
+      ],
+      "total": 1,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L934 total wider": {
+      "actual_flags": [
+        0,
+        0,
+        1
+      ],
+      "actual_score": "-1/6",
+      "corrected_scores": [
+        "-1/6"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "total",
+      "observed": [
+        null,
+        null,
+        null
+      ],
+      "question": "Q2",
+      "reference_scores": [
+        "-1/6"
+      ],
+      "report": [],
+      "reported_scores": [
+        "-1/4",
+        "-1/6"
+      ],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        2
+      ],
+      "total": 1,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L935 confirmed narrowing": {
+      "actual_flags": [
+        0,
+        0
+      ],
+      "actual_score": "0",
+      "corrected_scores": [
+        "0"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        null,
+        0
+      ],
+      "question": "Q2",
+      "reference_scores": [
+        "0"
+      ],
+      "report": [],
+      "reported_scores": [
+        "-1/4",
+        "0"
+      ],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L936 flags contradiction": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/4",
+      "corrected_scores": [
+        "-1/4"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        0,
+        1
+      ],
+      "question": "Q3",
+      "reference_scores": [
+        "-1/4"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L936 flags reversal": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/6",
+      "corrected_scores": [
+        "-1/6",
+        "1/6"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        0,
+        null
+      ],
+      "question": "Q3",
+      "reference_scores": [
+        "-1/6",
+        "1/6"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [
+        "1/6"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/3",
+        "2/3"
+      ]
+    },
+    "L936 total contradiction": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/4",
+      "corrected_scores": [
+        "-1/4"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "total",
+      "observed": [
+        null,
+        null
+      ],
+      "question": "Q3",
+      "reference_scores": [
+        "-1/4"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": 1,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L936 total reversal": {
+      "actual_flags": [
+        0,
+        0,
+        1
+      ],
+      "actual_score": "-1/9",
+      "corrected_scores": [
+        "-1/9",
+        "1/9"
+      ],
+      "edge": [
+        0,
+        2
+      ],
+      "mode": "total",
+      "observed": [
+        null,
+        null,
+        null
+      ],
+      "question": "Q3",
+      "reference_scores": [
+        "-1/9",
+        "1/9"
+      ],
+      "report": [
+        [
+          0,
+          2
+        ]
+      ],
+      "reported_scores": [
+        "1/9"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        2,
+        1
+      ],
+      "total": 1,
+      "truth": [
+        [
+          0,
+          2
+        ]
+      ],
+      "weights": [
+        "1/3",
+        "2/3"
+      ]
+    },
+    "L937 flags wider": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/4",
+      "corrected_scores": [
+        "-1/2",
+        "-1/4"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        null,
+        1
+      ],
+      "question": "Q3",
+      "reference_scores": [
+        "-1/2",
+        "-1/4"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [
+        "-1/2"
+      ],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L937 total wider": {
+      "actual_flags": [
+        0,
+        1,
+        0
+      ],
+      "actual_score": "-1/6",
+      "corrected_scores": [
+        "-1/4",
+        "-1/6"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "total",
+      "observed": [
+        null,
+        null,
+        null
+      ],
+      "question": "Q3",
+      "reference_scores": [
+        "-1/4",
+        "-1/6"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [
+        "-1/6"
+      ],
+      "selected": [
+        0,
+        0
+      ],
+      "sizes": [
+        1,
+        2
+      ],
+      "total": 1,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    "L940 Q1 diagnosed": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/6",
+      "corrected_scores": [
+        "-1/6",
+        "1/6"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        0,
+        null
+      ],
+      "question": "Q1",
+      "reference_scores": [
+        "-1/6",
+        "1/6"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [
+        "1/6"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [],
+      "weights": [
+        "1/3",
+        "2/3"
+      ],
+      "with_total": {
+        "actual_flags": [
+          0,
+          1
+        ],
+        "actual_score": "-1/6",
+        "corrected_scores": [
+          "-1/6"
+        ],
+        "edge": [
+          0,
+          1
+        ],
+        "mode": "total",
+        "observed": [
+          0,
+          null
+        ],
+        "question": "Q1",
+        "reference_scores": [
+          "-1/6"
+        ],
+        "report": [
+          [
+            0,
+            1
+          ]
+        ],
+        "reported_scores": [],
+        "selected": [
+          1,
+          0
+        ],
+        "sizes": [
+          1,
+          1
+        ],
+        "total": 1,
+        "truth": [],
+        "weights": [
+          "1/3",
+          "2/3"
+        ]
+      }
+    },
+    "L940 Q1 induced": {
+      "actual_flags": [
+        0,
+        0,
+        1
+      ],
+      "actual_score": "-1/9",
+      "corrected_scores": [
+        "-1/3",
+        "-2/9",
+        "-1/9",
+        "0",
+        "1/9",
+        "2/9"
+      ],
+      "edge": [
+        0,
+        2
+      ],
+      "mode": "flags",
+      "observed": [
+        null,
+        null,
+        null
+      ],
+      "question": "Q1",
+      "reference_scores": [
+        "-1/3",
+        "-2/9",
+        "-1/9",
+        "0",
+        "1/9",
+        "2/9"
+      ],
+      "report": [
+        [
+          0,
+          2
+        ]
+      ],
+      "reported_scores": [
+        "-1/3",
+        "-2/9",
+        "1/9",
+        "2/9"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        2,
+        1
+      ],
+      "total": null,
+      "truth": [],
+      "weights": [
+        "1/3",
+        "2/3"
+      ],
+      "with_total": {
+        "actual_flags": [
+          0,
+          0,
+          1
+        ],
+        "actual_score": "-1/9",
+        "corrected_scores": [
+          "-1/9",
+          "1/9"
+        ],
+        "edge": [
+          0,
+          2
+        ],
+        "mode": "total",
+        "observed": [
+          null,
+          null,
+          null
+        ],
+        "question": "Q1",
+        "reference_scores": [
+          "-1/9",
+          "1/9"
+        ],
+        "report": [
+          [
+            0,
+            2
+          ]
+        ],
+        "reported_scores": [
+          "1/9"
+        ],
+        "selected": [
+          1,
+          0
+        ],
+        "sizes": [
+          2,
+          1
+        ],
+        "total": 1,
+        "truth": [],
+        "weights": [
+          "1/3",
+          "2/3"
+        ]
+      }
+    },
+    "L940 Q3 diagnosed": {
+      "actual_flags": [
+        0,
+        1
+      ],
+      "actual_score": "-1/6",
+      "corrected_scores": [
+        "-1/6",
+        "1/6"
+      ],
+      "edge": [
+        0,
+        1
+      ],
+      "mode": "flags",
+      "observed": [
+        0,
+        null
+      ],
+      "question": "Q3",
+      "reference_scores": [
+        "-1/6",
+        "1/6"
+      ],
+      "report": [
+        [
+          0,
+          1
+        ]
+      ],
+      "reported_scores": [
+        "1/6"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        1,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weights": [
+        "1/3",
+        "2/3"
+      ],
+      "with_total": {
+        "actual_flags": [
+          0,
+          1
+        ],
+        "actual_score": "-1/6",
+        "corrected_scores": [
+          "-1/6"
+        ],
+        "edge": [
+          0,
+          1
+        ],
+        "mode": "total",
+        "observed": [
+          0,
+          null
+        ],
+        "question": "Q3",
+        "reference_scores": [
+          "-1/6"
+        ],
+        "report": [
+          [
+            0,
+            1
+          ]
+        ],
+        "reported_scores": [],
+        "selected": [
+          1,
+          0
+        ],
+        "sizes": [
+          1,
+          1
+        ],
+        "total": 1,
+        "truth": [
+          [
+            0,
+            1
+          ]
+        ],
+        "weights": [
+          "1/3",
+          "2/3"
+        ]
+      }
+    },
+    "L940 Q3 induced": {
+      "actual_flags": [
+        0,
+        0,
+        1
+      ],
+      "actual_score": "-1/9",
+      "corrected_scores": [
+        "-1/3",
+        "-2/9",
+        "-1/9",
+        "0",
+        "1/9",
+        "2/9"
+      ],
+      "edge": [
+        0,
+        2
+      ],
+      "mode": "flags",
+      "observed": [
+        null,
+        null,
+        null
+      ],
+      "question": "Q3",
+      "reference_scores": [
+        "-1/3",
+        "-2/9",
+        "-1/9",
+        "0",
+        "1/9",
+        "2/9"
+      ],
+      "report": [
+        [
+          0,
+          2
+        ]
+      ],
+      "reported_scores": [
+        "-1/3",
+        "-2/9",
+        "1/9",
+        "2/9"
+      ],
+      "selected": [
+        1,
+        0
+      ],
+      "sizes": [
+        2,
+        1
+      ],
+      "total": null,
+      "truth": [
+        [
+          0,
+          2
+        ]
+      ],
+      "weights": [
+        "1/3",
+        "2/3"
+      ],
+      "with_total": {
+        "actual_flags": [
+          0,
+          0,
+          1
+        ],
+        "actual_score": "-1/9",
+        "corrected_scores": [
+          "-1/9",
+          "1/9"
+        ],
+        "edge": [
+          0,
+          2
+        ],
+        "mode": "total",
+        "observed": [
+          null,
+          null,
+          null
+        ],
+        "question": "Q3",
+        "reference_scores": [
+          "-1/9",
+          "1/9"
+        ],
+        "report": [
+          [
+            0,
+            2
+          ]
+        ],
+        "reported_scores": [
+          "1/9"
+        ],
+        "selected": [
+          1,
+          0
+        ],
+        "sizes": [
+          2,
+          1
+        ],
+        "total": 1,
+        "truth": [
+          [
+            0,
+            2
+          ]
+        ],
+        "weights": [
+          "1/3",
+          "2/3"
+        ]
+      }
+    }
+  }
+}

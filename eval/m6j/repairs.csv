@@ -1,0 +1,9 @@
+question,mode,repair,cases,covered,recovered_empty,wider,narrower,strict
+Q1,flags,optional deletion,21696,21696,2712,10128,0,9626
+Q1,total,optional deletion,21696,21696,7968,2336,0,16374
+Q2,flags,optional addition,10848,10848,0,0,0,4934
+Q2,flags,required addition,10848,10848,0,0,2120,5452
+Q2,total,optional addition,10848,10848,0,0,0,8168
+Q2,total,required addition,10848,10848,0,0,640,8432
+Q3,flags,optional change,10848,10848,2712,4904,0,4868
+Q3,total,optional change,10848,10848,7968,1440,0,8206
