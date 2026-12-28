@@ -54,7 +54,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6h-design.md) following [#108](https://github.com/weklund/mimetic-lab/pull/108). How far can missing alternatives move the excess of a marker among those selected? What remains knowable without an upper bound on group size? How much does one recovered flag help at a known size? Extend L906 to weighted events, with Lean proofs and exact artificial cases. Preserve both M6g quarantines and the single M6 test.
 
-[Results](eval/models/m6h.md) · [Lean](lean/SackTheorem/MissingComparison.lean) · [Exact replay](eval/m6h/README.md). Five claims proved and five reproduced. With fixed weights and freely combinable completions, the width equals the weighted missing share at the maximum eligible sizes. At fixed size n, one resolved bit removes w/n of width. Without caps, limiting values can be unreachable. Of 57,600 artificial pairs, 2,144 allow either sign while excluding zero.
+[Results](eval/models/m6h.md) · [Lean](lean/SackTheorem/MissingComparison.lean) · [Exact replay](eval/m6h/README.md). Five claims proved and five reproduced. With fixed weights and freely combinable completions, the width equals the weighted missing share at the maximum eligible sizes. At fixed size n, one resolved bit removes w/n of width. Without caps, limiting values can be unreachable. Of 57,600 artificial pairs, 2,144 allow both signs while excluding zero.
 
 **Next decision.** For P1, seek an empty form that establishes the eligible denominator before selection. Identify any shared constraints, bound omissions and fix the weighting rule before outcomes. Neither route to M6 is cleared.
 

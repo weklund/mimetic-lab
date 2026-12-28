@@ -55,7 +55,7 @@ For example, with one marked selection and one known unmarked alternative, the e
 
 ## 3. Which record should we recover?
 
-When n is fixed, learning one more flag shrinks the width by **w/n**. An unmarked flag raises the lower endpoint by that amount. A marked flag lowers the upper endpoint by that amount. The other endpoint stays fixed.
+At fixed size n and a nonnegative weight w, learning one more flag reduces the width by **w/n**. The Lean theorem `reveal` proves the algebraic identities for every real weight. Interpreting the two expressions as ordered lower and upper bounds uses w ≥ 0. An unmarked flag raises the lower endpoint by that amount. A marked flag lowers the upper endpoint by that amount. The other endpoint stays fixed.
 
 In the unequal-size example, recovering the unknown flag in the group of three removes 1/6 of uncertainty. Recovering either missing flag in the group of five removes 1/10. At equal cost, start with the group of three to reduce width fastest. If that flag is clear, the lower endpoint rises from −2/15 to +1/30. If marked, the upper endpoint falls from 7/30 to +1/15 and both signs remain possible. Ranking by width reduction alone cannot promise a decision.
 
