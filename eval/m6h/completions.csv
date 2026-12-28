@@ -1,0 +1,11 @@
+example,x1,x2,excess,quota_allowed
+L906,0,0,1/4,0
+L906,0,1,0,1
+L906,1,0,0,1
+L906,1,1,-1/4,0
+unequal,0,0,7/30,
+unequal,0,1,2/15,
+unequal,0,2,1/30,
+unequal,1,0,1/15,
+unequal,1,1,-1/30,
+unequal,1,2,-2/15,
