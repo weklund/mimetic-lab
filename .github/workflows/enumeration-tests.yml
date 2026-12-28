@@ -791,4 +791,5 @@ jobs:
       - run: python -m unittest eval.m6e.test_m6e -v
       - run: python -m eval.m6e --check
       - run: python -m eval.m6e.audit
+      - run: python -m eval.m6e.observed --check
       - run: python -m eval.m6e.report --check

@@ -2,15 +2,15 @@
 
 [Milestone 46](https://github.com/weklund/mimetic-lab/milestone/46) · [Behavioral evidence #67](https://github.com/weklund/mimetic-lab/issues/67) · [Preregistered design](m6e-design.md) · [Decisions](../m6e/verdicts.csv) · [Replay](../m6e/README.md)
 
-**What would we learn by asking someone to take a position?** In [M6d](m6d.md) everyone gave an initial answer. That act may help create the persistence we want to explain. In this synthetic study, asking for a judgment can make an earlier accusation more influential even when the observer simply pays closer attention. Separating who sees each decision resolves some of the ambiguity. A second, independent task helps only to the extent that its results carry over to the booking case.
+**What would we learn by asking someone to take a position?** In [M6d](m6d.md) everyone gave an initial answer. That act may help create the persistence we want to explain. In this synthetic study, asking for a judgment can make an earlier nomination more influential even when the observer simply pays closer attention. Separating who sees each decision resolves some of the ambiguity. A second, independent task helps only to the extent that its results carry over to the booking case.
 
-The most informative failure came from the forecasts. At 3,200 observations per arm, two rules predicted all seven sanction effects within two percentage points in 99.78% and 100% of their respective trials. They were uniquely identifiable among the candidates in **59.91% and 26.68%**. With enough observations, a shared measurement error could make the analysis consistently choose the wrong rule.
+The most informative failure came from the forecasts. At 3,200 observations per arm, two rules predicted all seven population effects on sanctions within two percentage points in 99.78% and 100% of their respective trials. They were uniquely identifiable among the candidates in **59.91% and 26.68%**. At 12,800 per arm, a shared measurement error made the analysis consistently choose the wrong rule for own classification.
 
 All probabilities were assigned. No participants, recordings of people, actual sanctions or empirical verdicts. The results below use the published design, with [one correction to the implementation after evaluation](#what-changed-after-evaluation).
 
-## 1. Does giving an answer make an accusation stick?
+## 1. Does giving an answer make a nomination stick?
 
-A booking disappears. An earlier reader nominates one of two coordinators. Each observer either sees that nomination or receives a hidden marker. In separate private tasks they read, transcribe the earlier selection or give their own judgment. A fourth task rehearses a random label without any accusation. After a delay, a record is neutral or strongly favors the nominee's innocence. All observers can name either coordinator or withhold judgment.
+A booking disappears. An earlier reader nominates one of two coordinators. Each observer either sees that nomination or receives a hidden marker. In separate private tasks they read, transcribe the earlier selection or give their own judgment. A fourth task rehearses a random label without a nomination. After a delay, a record is neutral or strongly favors the nominee's innocence. All observers can name either coordinator or withhold judgment.
 
 For each task, measure the change in final naming when the nomination is shown. Use everyone assigned, including those who withhold. Write **N** for this change under neutral evidence and **S** for the change after the challenge. The neutral arm measures how much influence survives an ordinary delay without requiring readers to give an earlier answer.
 
@@ -85,6 +85,21 @@ Accuracy uses the generating rule's predicted effects against synthetic populati
 <!-- /accuracy -->
 
 At 3,200, the average maximum absolute discrepancy against **observed** effects is 1.53 points for own classification and 1.35 for attention, versus 4.74 and 6.65 using products of marginals. Accurate magnitude predictions still leave rival rules plausible (L871). At 12,800, paired controls separate all eight listed rules in every trial. That comparison consumes **281,600** synthetic observations per trial for one calibration regime and one world, spread across eight probes and fourteen action arms. These budgets illustrate an identification problem. They do not establish feasible human sample sizes.
+
+### How often did the forecasts match the observed samples?
+
+**Exploratory analysis added after review.** We kept the same paired forecasts, clean controls and complete booking outcomes. A population hit places every forecast within two percentage points of the known effect. For an observed hit, we apply that same inclusive threshold to the seven measured differences between shown and hidden groups. Sampling variation in the booking arms can move those differences away from the underlying effects.
+
+The first three rates use all 4,096 trials at 3,200 per arm. The last column asks how often several rules still fit **among trials with an observed hit**. We score the generating rule in each trial without selecting whichever forecast came closest.
+
+<!-- observed -->
+| Generating rule | Population hit | Observed hit | Correct alone | Multiple fits among observed hits |
+| --- | ---: | ---: | ---: | ---: |
+| Own classification (I) | 99.78% | 82.28% | 59.91% | 1,445 of 3,370 (42.88%) |
+| Attention (J) | 100.00% | 91.60% | 26.68% | 2,798 of 3,752 (74.57%) |
+<!-- /observed -->
+
+Attention forecasts matched the observed samples more often, yet attention was harder to distinguish from its rivals. Each forecast concerns a difference between groups. [All eight rules at three budgets](../m6e/observed-accuracy.csv) use the same archived trials. This analysis changes none of the registered decisions.
 
 ### When the controls mislead
 

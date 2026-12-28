@@ -7,7 +7,7 @@ import unittest
 
 import numpy as np
 
-from . import exact, forecast, holdout, study, tasks
+from . import exact, forecast, holdout, observed, study, tasks
 from .common import HOLDOUT, TRIALS
 
 
@@ -77,6 +77,27 @@ class Estimation(unittest.TestCase):
         self.assertEqual(out["link_both"].tolist(), [False, True, False])
         self.assertTrue(out["endpoints"].all())
         self.assertEqual(out["booking_joint"].tolist(), [False, False, True])
+
+
+class ObservedAccuracy(unittest.TestCase):
+    def test_all_cells_including_inactive_and_signed_differences(self):
+        # Cell 3 predicts 16 points. Other cells predict zero. The second
+        # count channel is deliberately different from complete outcomes.
+        counts = np.full((4, 14, 2), 400, dtype=np.uint16)
+        counts[:, 5, 0] = [976, 848, 977, 912]
+        counts[:, :, 1] = 0
+        counts[3, 13, 0] -= 65
+        paired = np.zeros((4, 7), dtype=int)
+        paired[:, 2] = 512
+        errors = observed.max_error(paired, counts)
+        np.testing.assert_array_equal(errors, [64, 64, 65, 65])
+        np.testing.assert_array_equal(observed.hits(errors, 3200), [True, True, False, False])
+
+    def test_two_point_boundary_at_each_budget(self):
+        for n in HOLDOUT:
+            limit = n//50
+            errors = np.array([0, limit-1, limit, limit+1])
+            np.testing.assert_array_equal(observed.hits(errors, n), [True, True, True, False])
 
 
 class Forecasts(unittest.TestCase):

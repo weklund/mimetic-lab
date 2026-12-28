@@ -7,8 +7,8 @@ import json
 from pathlib import Path
 import re
 
-from .common import TRIALS, require
-from .forecast import DATA, forecast_files, read_controls
+from .common import HOLDOUT, TRIALS, require
+from .forecast import CANDIDATES, DATA, forecast_files, read_controls
 from .study import archive
 
 ROOT = Path(__file__).resolve().parent
@@ -80,6 +80,28 @@ def row(label, *values):
     return "| "+label+" | "+" | ".join(pct(v) for v in values)+" |"
 
 
+def observed_table(rates):
+    records = csv_rows("observed-accuracy.csv")
+    lookup = {(r["rule"], int(r["n"])): r for r in records}
+    expected = {(r, n) for r in CANDIDATES for n in HOLDOUT}
+    require(len(records) == len(expected) and set(lookup) == expected, "observed accuracy series")
+    for (rule, n), r in lookup.items():
+        hits, ties = int(r["accurate"]), int(r["accurate_and_multiple"])
+        multiple = rates[3, rule, n, "clean", "paired"]["multiple"]
+        require(int(r["trials"]) == TRIALS and 0 <= hits <= TRIALS
+                and max(0, hits+multiple-TRIALS) <= ties <= min(hits, multiple)
+                and r["rate"] == f"{hits/TRIALS:.10f}", "inconsistent observed accuracy")
+    lines = ["| Generating rule | Population hit | Observed hit | Correct alone | Multiple fits among observed hits |",
+             "| --- | ---: | ---: | ---: | ---: |"]
+    for rule, label in (("I", "Own classification (I)"), ("J", "Attention (J)")):
+        e = rates[3, rule, 3200, "clean", "paired"]
+        r = lookup[rule, 3200]
+        hits, ties = int(r["accurate"]), int(r["accurate_and_multiple"])
+        conditional = f"{ties:,} of {hits:,} ({ties/hits:.2%})" if hits else "No hits"
+        lines.append(row(label, e["paired_accurate"], hits, e["correct"])+" "+conditional+" |")
+    return lines
+
+
 def tables(status, rates):
     first = ["| Initial response rule | Low leverage | Raw gap | Adjusted, gated | Transcribe vs read | Highlight |",
              "| --- | ---: | ---: | ---: | ---: | ---: |"]
@@ -109,7 +131,8 @@ def tables(status, rates):
     for v in ("reproduced", "refuted", "stated"):
         ids = [k for k in status if status[k] == v]
         decisions.append(f"| {v.capitalize()} | {len(ids)} | {', '.join(ids)} |")
-    return dict(first=first, audience=audience, accuracy=accuracy, transfer=transfer, decisions=decisions)
+    return dict(first=first, audience=audience, accuracy=accuracy, observed=observed_table(rates),
+                transfer=transfer, decisions=decisions)
 
 
 SCENARIOS = (("clean", "paired", "Paired responses"), ("clean", "marginal", "Marginals alone"),
