@@ -32,3 +32,4 @@ jobs:
       - run: python -m eval.m6d.report --check
       - run: python -m eval.m6e.report --check
       - run: python -m eval.m6f.report --check
+      - run: python -m eval.m6g --check
