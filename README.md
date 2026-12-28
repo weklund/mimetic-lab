@@ -20,7 +20,7 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
-**[I5, Imperfect Private Evidence](eval/models/i5.md)** With 512 groups and a known 5% reporting error, an analyst distinguished learning and coordination from their respective copiers with over 82% balanced forced-choice accuracy. At 10% both comparisons missed 80%. With unknown error, coordination can generate exactly the same observations as copying. [Preregistration](eval/models/i5-design.md) · [Decisions](eval/i5/verdicts.csv) · [Milestone 39](https://github.com/weklund/mimetic-lab/milestone/39)
+**[I5, Imperfect Private Evidence](eval/models/i5.md)** With reports from all 512 groups and a known 5% reporting error rate, balanced forced-choice accuracy exceeded 82% for both learning versus selective copying and coordination versus selective copying. At 10% error, both comparisons fell below 80%. When the error rate is unknown, coordination can generate exactly the same observations as copying in the paid coin arm. [Preregistration](eval/models/i5-design.md) · [Decisions](eval/i5/verdicts.csv) · [Milestone 39](https://github.com/weklund/mimetic-lab/milestone/39)
 
 **[I4, Why Do People Follow?](eval/models/i4.md)** Varying source reliability and matching incentives separated three specified rules in over 97% of trials at 256 independent groups. Selective imitators could still reproduce the learner's and coordinator's public records exactly. Recording private evidence broke those ties in the model. [Preregistration](eval/models/i4-design.md) · [Decisions](eval/i4/verdicts.csv) · [Milestone 38](https://github.com/weklund/mimetic-lab/milestone/38)
 
