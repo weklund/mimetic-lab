@@ -1,0 +1,370 @@
+{
+  "changed_estimates": [
+    {
+      "claim": "L748",
+      "linux_x86_64": "0.0034179688",
+      "macos_arm64": "0.0033798218"
+    }
+  ],
+  "linux_outputs": [
+    {
+      "abstain": 56293,
+      "analyst": "independent",
+      "call_copier": 2,
+      "call_primary": 9241,
+      "force_copier": 17730,
+      "force_primary": 113342,
+      "seed": [
+        106041,
+        0,
+        5,
+        0
+      ],
+      "within": 50709
+    },
+    {
+      "abstain": 54245,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 11291,
+      "force_copier": 7324,
+      "force_primary": 123748,
+      "seed": [
+        106041,
+        0,
+        5,
+        0
+      ],
+      "within": 26400
+    },
+    {
+      "abstain": 57554,
+      "analyst": "independent",
+      "call_copier": 254,
+      "call_primary": 7728,
+      "force_copier": 28828,
+      "force_primary": 102244,
+      "seed": [
+        106041,
+        0,
+        11,
+        0
+      ],
+      "within": 57840
+    },
+    {
+      "abstain": 57247,
+      "analyst": "independent",
+      "call_copier": 8076,
+      "call_primary": 213,
+      "force_copier": 101048,
+      "force_primary": 30024,
+      "seed": [
+        106041,
+        0,
+        11,
+        1
+      ],
+      "within": 57163
+    },
+    {
+      "abstain": 56656,
+      "analyst": "shared",
+      "call_copier": 0,
+      "call_primary": 8880,
+      "force_copier": 11010,
+      "force_primary": 120062,
+      "seed": [
+        106041,
+        0,
+        11,
+        0
+      ],
+      "within": 34550
+    },
+    {
+      "abstain": 65230,
+      "analyst": "shared",
+      "call_copier": 23,
+      "call_primary": 283,
+      "force_copier": 71928,
+      "force_primary": 59144,
+      "seed": [
+        106041,
+        0,
+        11,
+        1
+      ],
+      "within": 12186
+    },
+    {
+      "abstain": 10639,
+      "analyst": "independent",
+      "call_copier": 54896,
+      "call_primary": 1,
+      "force_copier": 130358,
+      "force_primary": 714,
+      "seed": [
+        106041,
+        0,
+        31,
+        1
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 62944,
+      "analyst": "shared",
+      "call_copier": 2589,
+      "call_primary": 3,
+      "force_copier": 118928,
+      "force_primary": 12144,
+      "seed": [
+        106041,
+        0,
+        31,
+        1
+      ],
+      "within": 21677
+    },
+    {
+      "abstain": 62841,
+      "analyst": "shared",
+      "call_copier": 5,
+      "call_primary": 2690,
+      "force_copier": 35360,
+      "force_primary": 95712,
+      "seed": [
+        106041,
+        0,
+        41,
+        0
+      ],
+      "within": 45831
+    },
+    {
+      "abstain": 59225,
+      "analyst": "independent",
+      "call_copier": 78,
+      "call_primary": 6233,
+      "force_copier": 26548,
+      "force_primary": 104524,
+      "seed": [
+        106041,
+        0,
+        52,
+        0
+      ],
+      "within": 46476
+    },
+    {
+      "abstain": 58664,
+      "analyst": "shared",
+      "call_copier": 24,
+      "call_primary": 6848,
+      "force_copier": 20300,
+      "force_primary": 110772,
+      "seed": [
+        106041,
+        0,
+        52,
+        0
+      ],
+      "within": 35270
+    },
+    {
+      "abstain": 64877,
+      "analyst": "independent",
+      "call_copier": 41,
+      "call_primary": 618,
+      "force_copier": 38626,
+      "force_primary": 92446,
+      "seed": [
+        106041,
+        0,
+        54,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64877,
+      "analyst": "shared",
+      "call_copier": 41,
+      "call_primary": 618,
+      "force_copier": 38626,
+      "force_primary": 92446,
+      "seed": [
+        106041,
+        0,
+        54,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64835,
+      "analyst": "independent",
+      "call_copier": 42,
+      "call_primary": 659,
+      "force_copier": 38498,
+      "force_primary": 92574,
+      "seed": [
+        106041,
+        0,
+        59,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64835,
+      "analyst": "shared",
+      "call_copier": 42,
+      "call_primary": 659,
+      "force_copier": 38498,
+      "force_primary": 92574,
+      "seed": [
+        106041,
+        0,
+        59,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64846,
+      "analyst": "independent",
+      "call_copier": 28,
+      "call_primary": 662,
+      "force_copier": 38220,
+      "force_primary": 92852,
+      "seed": [
+        106041,
+        0,
+        64,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64846,
+      "analyst": "shared",
+      "call_copier": 28,
+      "call_primary": 662,
+      "force_copier": 38220,
+      "force_primary": 92852,
+      "seed": [
+        106041,
+        0,
+        64,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64841,
+      "analyst": "independent",
+      "call_copier": 38,
+      "call_primary": 657,
+      "force_copier": 38308,
+      "force_primary": 92764,
+      "seed": [
+        106041,
+        0,
+        69,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64841,
+      "analyst": "shared",
+      "call_copier": 38,
+      "call_primary": 657,
+      "force_copier": 38308,
+      "force_primary": 92764,
+      "seed": [
+        106041,
+        0,
+        69,
+        0
+      ],
+      "within": 65536
+    },
+    {
+      "abstain": 64847,
+      "analyst": "independent",
+      "call_copier": 43,
+      "call_primary": 646,
+      "force_copier": 38430,
+      "force_primary": 92642,
+      "seed": [
+        106041,
+        0,
+        74,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 64847,
+      "analyst": "shared",
+      "call_copier": 43,
+      "call_primary": 646,
+      "force_copier": 38430,
+      "force_primary": 92642,
+      "seed": [
+        106041,
+        0,
+        74,
+        0
+      ],
+      "within": 0
+    },
+    {
+      "abstain": 48149,
+      "analyst": "independent",
+      "call_copier": 17312,
+      "call_primary": 75,
+      "force_copier": 115048,
+      "force_primary": 16024,
+      "seed": [
+        106041,
+        1,
+        36,
+        1
+      ],
+      "within": 22251
+    },
+    {
+      "abstain": 65407,
+      "analyst": "shared",
+      "call_copier": 24,
+      "call_primary": 105,
+      "force_copier": 84306,
+      "force_primary": 46766,
+      "seed": [
+        106041,
+        1,
+        36,
+        1
+      ],
+      "within": 22136
+    }
+  ],
+  "sha256": {
+    "counts.json": {
+      "linux_x86_64": "16ca1787deaf72317f54e61179f272d5849b8b1129de162952e6ee10f97d596e",
+      "macos_arm64": "a9519a83bcf78c18e8d31ff01eef6a4b06a17ce0a587b0a7fdcd77256bd7892c"
+    },
+    "recovery.csv": {
+      "linux_x86_64": "3b05996fd64a79d510cfe591c6301bba8a7ef046e22b4cc488f1c02c75f90e14",
+      "macos_arm64": "31b81e738ebfb6d570a6bd49e449ddf6a4535884557196f2cd378cc48963a8a0"
+    },
+    "verdicts.csv": {
+      "linux_x86_64": "9668618cf14e9d17882c9020bce3c051a14019368a6a2ffab1bf64bbeead665d",
+      "macos_arm64": "55350e0530396e17e7cfe2401c1faf8dbdb507a1a5c72a66566f83c4303b3f35"
+    }
+  }
+}

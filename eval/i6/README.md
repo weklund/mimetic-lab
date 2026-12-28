@@ -5,13 +5,19 @@
 Use Python 3.12 with the [pinned packages](../e2/requirements.txt). Run from the repository root.
 
 ```sh
-python -m unittest eval.i6.test_i6 -v
+python -m unittest eval.i6.test_i6 eval.i6.test_portability -v
 python -m eval.i6 --check
 python -m eval.i6.report --check
 (cd lean && lake build)
 ```
 
-The evidence check recomputes the study with up to four worker processes. It compares files byte for byte. Use `python -m eval.i6 --write` to replace them. Running the report without its flag regenerates the SVG. The Lean build includes the [axiom audit](../../lean/SackTheorem/RepeatedEvidenceAxiomAudit.lean). The [numerical decisions](verdicts.csv) begin at L733. L730–L732 are proved in Lean.
+The evidence check recomputes the study with up to four worker processes. Use `python -m eval.i6 --write` on macOS ARM64 to replace the original files. On Linux x86-64 that command writes only the portability comparison. Running the checks never changes evidence. Running the report without its flag regenerates the SVG. The Lean build includes the [axiom audit](../../lean/SackTheorem/RepeatedEvidenceAxiomAudit.lean). The [numerical decisions](verdicts.csv) begin at L733. L730–L732 are proved in Lean.
+
+## Cross-platform replay
+
+The first Linux CI run passed the rational checks and forward audit but found a difference in the counts. We replayed the locked code in an x86-64 Linux container. Comparing the actual multinomial draws before classification found different count vectors in 12 of 300 streams under NumPy 2.5.5. Both runs used the registered PCG64 seeds, trial counts and cell probabilities. The [original macOS ARM64 results](https://github.com/weklund/mimetic-lab/commit/4cf6076f7012e846f869f7d676a54c1a2feb3105) remain the reported evidence. No pooling, replacement or selection across platforms.
+
+CI runs both platforms. The macOS job compares all six files byte for byte. On Linux x86-64 the [comparison](portability.py) requires identical exact checks, forward audit and crossings. It also requires unchanged experiment design, stream identity, claim metadata and verdicts. It computes the SHA-256 of all three remaining files on each platform, lists the complete Linux integer outputs wherever they differ and reports every changed claim estimate. This must reproduce the [frozen Linux comparison](linux-x86_64.json) exactly. No numerical tolerance is added. Other platforms attempt the original replay.
 
 ## Reading and checking the archive
 
