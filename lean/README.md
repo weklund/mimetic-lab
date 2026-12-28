@@ -173,7 +173,7 @@ All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. 
 
 ## I7 · Who Checks the Checkers?
 
-[L752–L754](SackTheorem/ImperfectVerification.lean) use I6's paid coin response law. `moments` computes signed agreements by summing the full paired masses. `invariant` eliminates both unknown error rates. `identifies` cancels the nonzero measurement agreement and distinguishes the two positive cue–vote agreements by their squares. Recovering the rule fixes both error rates. Only the first account needs the strict half bounds in the proof.
+[L752–L754](SackTheorem/ImperfectVerification.lean) use I6's paid coin response law. `moments` computes signed agreements by summing the full paired masses. `invariant` eliminates both unknown error rates. `identifies` cancels the nonzero measurement agreement and distinguishes the two positive cue–vote agreements by their squares. Recovering the rule fixes both error rates. Only the first account needs the strict half bounds in the proof. The theorem takes equality of the entire paired law as its premise. Applying it to a representative subset also requires that the observer can identify the paired groups and that assignment to verification preserves this law.
 
 `unlinked` applies to either single reading. `partial_sharing` equates the complete paired laws at a positive sharing probability for coordination and zero sharing for selective copying. These are population probabilities. The [registered experiment](../eval/models/i7-design.md) separately asks how accurately a finite sample distinguishes the rules. All [five guards](SackTheorem/ImperfectVerificationAxiomAudit.lean) pin `propext`, `Classical.choice` and `Quot.sound`.
 
