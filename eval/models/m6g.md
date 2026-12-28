@@ -64,7 +64,7 @@ The [enumeration](../m6g/frames.csv) considers every ordered roster, including d
 
 **L903.** Six of the 48 separating triples have an entirely unflagged A column. The broader condition of no sole A choice holds in 30. For each of the six ways to assign V, D and W to different people, five of the eight alliance columns give a tie. One has no flags, three have two flags, and one flags everyone. The registered count concerns just the first case.
 
-**L905.** The archived examples use uniform choice for V and A. For a nonuniform example, assign V and A to the first person alone, D to the second and W to the third. V and A put all probability on the first person. D and W each favor a different alternative. The tie between the explanations can therefore survive even when each predicts one person with certainty. [Regression checks](../m6g/test_m6g.py) cover these examples. The registration and archive remain unchanged.
+**L905.** The archived examples use uniform choice for V and A. For a nonuniform example, assign V and A to the first person alone, D to the second and W to the third. With only two people, give nobody the W flag, so W splits evenly. V and A put all probability on the first person. D and W both differ from that prediction and from each other. The tie between the explanations can therefore survive even when each predicts one person with certainty. [Regression checks](../m6g/test_m6g.py) cover these examples. The registration and archive remain unchanged.
 
 ## Q2. Does the documentation define who could have been selected?
 
@@ -111,3 +111,39 @@ P1 also requires at least one eligible source. Even completing human review toda
 2. **Audience.** Seek independent operational evidence for a specific delivery system on display reliability, missing responses by assignment and shared-source dependence, without examining naming choices. If that evidence warrants a different stress envelope, register a new feasibility test before scoring it. Preserve L901 under its original assumptions.
 
 The lab still has one M6 empirical test. This milestone supplies no evidence about which rule people use, authorizes no collection and makes no change to G5, O13, O14 or L774 verdicts.
+
+## Supplementary analyses after review
+
+These calculations use the original rules and [frozen ratings](../m6g/ratings.csv). They leave all registered decisions intact. [Replay code](../m6g/supplement.py)
+
+### How often do V and A imply the same choice?
+
+L905 starts from identical flags. Counting equal **distributions** also admits two different flag columns that both yield uniform choice. One flags everybody, the other nobody. With n people this adds two ordered pairs of columns for each of the 4ⁿ ways to assign D and W.
+
+| People | Same flags | Extra uniform matches | All equal distributions | Of these, nonuniform |
+| --- | ---: | ---: | ---: | ---: |
+| 2 | 64 | 32 | 96 | 32 |
+| 3 | 512 | 128 | 640 | 384 |
+| 4 | 4,096 | 512 | 4,608 | 3,584 |
+| Total | 4,672 | 672 | 5,344 | 4,000 |
+
+The final column counts matches that favor a proper subset. Even a sharp prediction about one person can leave two explanations equally compatible. These are counts of artificial inputs, with no population interpretation.
+
+### What if the comparison groups have different sizes?
+
+For event i let y be the selected person's marker, n the known eligible total including that person, k the number known marked including any marked selection, and m the number whose marker is missing. The event excess is y − (k + x)/n for unknown marked count x between 0 and m. Completing every missing marker as present gives the smallest excess, y − (k + m)/n. Completing them all as absent gives the largest, y − k/n. With independent completions the endpoints can be reached together across events. For equal event weights average each endpoint separately. The width is the **mean missing share**. Pooling people would change the weights.
+
+For example take (y,n,k,m) = (1,3,1,1) and (0,5,1,2). The six possible pairs of counts give endpoints **−2/15 and 7/30**, a width of 11/30. These bounds describe extremes. Integer completions can leave gaps inside them. This is an arithmetic extension of L906 to motivate a general theorem. No new formal claim is scored here.
+
+### Can favorable documentation alone reverse the decision?
+
+Replace every question mark with Y, including the human and operational prerequisites, while retaining all documented failures. Separately lift both quarantines for sensitivity only.
+
+| Missing evidence | Quarantines | Eligible P1 sources | Recommendation |
+| --- | --- | --- | --- |
+| Unknown | Kept | none | neither |
+| Unknown | Lifted | none | neither |
+| Favorable | Kept | none | neither |
+| Favorable | Lifted | voting | P1 |
+
+Only the joint hypothetical change advances a proposal. Organized voting has no recorded N because all ten gates remain unknown. This gives it no positive evidence of suitability. The result identifies how much would have to be demonstrated before that route could advance. Both quarantines remain in force. The audience feasibility failure survives every row.

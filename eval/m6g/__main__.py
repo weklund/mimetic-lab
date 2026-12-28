@@ -6,6 +6,7 @@ from io import StringIO
 import re
 
 from .exact import evaluate
+from .supplement import check as check_supplement
 from .screen import GATES, ROOT, read, screen
 
 REPORT = ROOT.parent/"models"/"m6g.md"
@@ -76,6 +77,7 @@ def main():
     if args.check:
         check_map(outputs["verdicts.csv"])
         check_report(outputs)
+        check_supplement()
         print("Registration, claim statuses and report tables verified")
 
 
