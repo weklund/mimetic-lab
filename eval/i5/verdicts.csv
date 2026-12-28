@@ -1,0 +1,21 @@
+claim,test,arm,value,comparison,threshold,status
+L710,attenuation,,1,>=,1,reproduced
+L711,unknown error B,,1,>=,1,reproduced
+L712,unknown error C,,1,>=,1,reproduced
+L713,two reports,,1,>=,1,reproduced
+L714,forced M=512 e=1/20,B,0.8292849812,>=,0.8000000000,reproduced
+L715,forced M=512 e=1/20,C,0.8218122304,>=,0.8000000000,reproduced
+L716,forced M=512 e=1/10,B,0.7995385010,>=,0.8000000000,refuted
+L717,forced M=512 e=1/10,C,0.7909190196,>=,0.8000000000,refuted
+L718,forced M=384 e=0,B,0.8218581565,>=,0.8000000000,reproduced
+L719,forced M=384 e=0,C,0.8160849712,>=,0.8000000000,reproduced
+L720,forced M=384 e=1/20,B,0.7950023801,>=,0.8000000000,refuted
+L721,forced M=384 e=1/20,C,0.7877802598,>=,0.8000000000,refuted
+L722,clean minus noisy,B,0.0068234317,>=,0.0200000000,refuted
+L723,clean minus noisy,C,0.0106062303,>=,0.0200000000,refuted
+L724,calibrated minus naive,B,0.2102038912,>=,0.0500000000,reproduced
+L725,calibrated minus naive,C,0.2041831890,>=,0.0500000000,reproduced
+L726,worst conditional error,B,0.0264704045,<=,0.1000000000,reproduced
+L727,worst conditional error,C,0.0281588414,<=,0.1000000000,reproduced
+L728,naive confident copier under primary,B,0.6147444204,>=,0.2000000000,reproduced
+L729,naive confident copier under primary,C,0.6361050986,>=,0.2000000000,reproduced

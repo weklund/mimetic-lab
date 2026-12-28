@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[I5, Imperfect Private Evidence](eval/models/i5.md)** With reports from all 512 groups and a known 5% reporting error rate, balanced forced-choice accuracy exceeded 82% for both learning versus selective copying and coordination versus selective copying. At 10% error, both comparisons fell below 80%. When the error rate is unknown, coordination can generate exactly the same observations as copying in the paid coin arm. [Preregistration](eval/models/i5-design.md) · [Decisions](eval/i5/verdicts.csv) · [Milestone 39](https://github.com/weklund/mimetic-lab/milestone/39)
+
 **[I4, Why Do People Follow?](eval/models/i4.md)** Varying source reliability and matching incentives separated three specified rules in over 97% of trials at 256 independent groups. Selective imitators could still reproduce the learner's and coordinator's public records exactly. Recording private evidence broke those ties in the model. [Preregistration](eval/models/i4-design.md) · [Decisions](eval/i4/verdicts.csv) · [Milestone 38](https://github.com/weklund/mimetic-lab/milestone/38)
 
 **[I3, Partial Display Control](eval/models/i3.md)** At 512 independent worlds, uniform offers to 21% of worlds without opposing votes gave at least 80% power in all 40 settings with reliable delivery. At half delivery the requirement rose to 94%. An added display can reduce detection when it cannot change the response. [Preregistration](eval/models/i3-design.md) · [Decisions](eval/i3/verdicts.csv) · [Milestone 37](https://github.com/weklund/mimetic-lab/milestone/37)
