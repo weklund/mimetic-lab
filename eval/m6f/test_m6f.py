@@ -6,7 +6,7 @@ import unittest
 
 import numpy as np
 
-from . import exact, inference, laws, sample, study
+from . import exact, inference, laws, portability, sample, study
 
 
 class Populations(unittest.TestCase):
@@ -146,3 +146,23 @@ class Estimation(unittest.TestCase):
         self.assertEqual(len(archive["rates.csv"].splitlines()), 817)
         self.assertEqual(len(archive["verdicts.csv"].splitlines()), 52)
         self.assertIn(b"L900,base L_positive", archive["verdicts.csv"])
+
+
+class PlatformReplay(unittest.TestCase):
+    def test_reference_split(self):
+        for name in ("counts.jsonl", "estimates.csv", "rates.csv", "verdicts.csv"):
+            self.assertEqual(portability.reference(name, False).parent, portability.ROOT)
+            self.assertEqual(portability.reference(name, True).parent, portability.LINUX)
+        for name in ("cells.csv", "budgets.csv", "thresholds.csv", "matches.csv", "contrasts.csv"):
+            self.assertEqual(portability.reference(name, True), portability.reference(name, False))
+
+    def test_changed_verdict_or_threshold_is_rejected(self):
+        x = dict(claim="L898", test="fixture", count="1732", trials="4096", target=".7",
+                 result="refuted", verdict="refuted")
+        y = dict(x, count="1698")
+        self.assertEqual(portability.changes([x], [y]), [("L898", "fixture", 1732, 1698)])
+        for field in ("target", "result", "verdict", "test", "trials", "claim"):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                portability.changes([x], [dict(y, **{field: "changed"})])
+        with self.assertRaises(ValueError):
+            portability.changes([x], [])

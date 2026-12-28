@@ -1,9 +1,9 @@
 """Generate or byte-check the entire M6f synthetic archive."""
 
 import argparse
-from pathlib import Path
 
 from .laws import require
+from .portability import LINUX, ROOT, reference
 from .study import run
 
 
@@ -14,8 +14,10 @@ def main():
     mode.add_argument("--check", action="store_true")
     args = parser.parse_args()
     for name, data in run().items():
-        path = Path(__file__).parent/name
-        if args.write:
+        path = reference(name)
+        # Linux regeneration must never overwrite the original observations
+        # or replace a common exact table with platform-specific results.
+        if args.write and (reference("counts.jsonl").parent == ROOT or path.parent == LINUX):
             path.write_bytes(data)
         else:
             require(data == path.read_bytes(), "replay mismatch "+name)

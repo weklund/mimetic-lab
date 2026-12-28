@@ -116,6 +116,21 @@ The timing example first permits zero at **2/117 ≈ 1.71%**. For the linear aud
 
 [Exact thresholds and adjacent corners](../m6f/thresholds.csv) · [All stress bounds](../m6f/budgets.csv) · [Axiom checks](../../lean/SackTheorem/MissingResponseAxiomAudit.lean)
 
+## Platform replay
+
+The report and claim map use the [first macOS ARM64 run](https://github.com/weklund/mimetic-lab/commit/8710460e6598e4f5727dfb1779cbe5294754b9ff). Ubuntu passed the exact checks and flagged a byte mismatch in the sampled rates. We replayed the frozen implementation in a Linux x86-64 container with the pinned NumPy 2.5.5. The first divergent binomial call in each affected stream produced different counts with matching input sizes, probabilities and PCG64 states. This locates the divergence before scoring. It does not identify which underlying platform operation caused it.
+
+The five population tables matched exactly. Across 84 streams, 30 draw digests differed and 46 of 816 event counts moved. The largest change was 53 of 4,096 trials (1.29 percentage points), in the retrieval rule's judgment-minus-read comparison at 400 per arm. Two of 51 decision components had different counts.
+
+<!-- platforms -->
+| Component | Original macOS ARM64 | Linux x86-64 |
+| --- | ---: | ---: |
+| L898 · Timing at 1% loss, 102,400 total | 1,732 (42.29%) | 1,698 (41.46%) |
+| L901 · Audience at unequal loss, 25,600 total | 4,081 (99.63%) | 4,086 (99.76%) |
+<!-- /platforms -->
+
+The 1% loss prediction still failed and the unequal-loss component still passed. Every component status and all 24 claim verdicts agree. We retain a [separate Linux archive](../m6f/linux-x86_64) and require exact native replay for both systems. Both draws use the same registered seeds. They cannot be pooled as independent replications.
+
 ## Verdicts and decision
 
 <!-- decisions -->

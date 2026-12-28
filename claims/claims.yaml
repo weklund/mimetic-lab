@@ -33287,6 +33287,7 @@ claims:
       - "Use 4096 trials per series. Apply 0.04 per probability and 0.08 per difference. Require every component."
       - "one L_positive 102400 total gave 1732/4096 against >= 70%."
       - "three L_positive 102400 total gave 0/4096 against <= 8%."
+      - "Linux x86-64 replay measured 1698/4096 for one percent timing loss. The refutation holds on both platforms."
     status: refuted
 
   - id: L899
@@ -33396,6 +33397,7 @@ claims:
       - "one audience 25600 total gave 4096/4096 against >= 80%."
       - "unequal audience 25600 total gave 4081/4096 against >= 80%."
       - "joint audience 25600 total gave 3083/4096 against >= 80%."
+      - "Linux x86-64 replay measured 4086/4096 for unequal loss. That component passed on both platforms and combined stress still failed."
     status: refuted
 
   - id: W1

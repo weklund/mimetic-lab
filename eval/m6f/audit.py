@@ -9,6 +9,8 @@ from pathlib import Path
 
 import numpy as np
 
+from .portability import reference
+
 ROOT = Path(__file__).parent
 RULES = "IAHGDPWN"
 STRESS = "base half zero mix outage source one three unequal joint".split()
@@ -153,7 +155,7 @@ def main():
         check(row["rule"] == r and values == [t, 1000000-t-a, a], (r,k))
     jobs = [(s,i,j,label) for s,labels in enumerate((RULES,STRESS,STRESS),1)
             for i,label in enumerate(labels) for j in range(3)]
-    records = [json.loads(line) for line in (ROOT/"counts.jsonl").read_text().splitlines()]
+    records = [json.loads(line) for line in reference("counts.jsonl").read_text().splitlines()]
     events = summaries = 0
     for row, (stage, i, j, label) in zip(records, jobs, strict=True):
         h = 400*4**j*(4 if stage == 3 else 1)

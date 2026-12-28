@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 
 from .laws import ROWS, SIZES, TRIALS, WORLDS, require
+from .portability import changes, reference
 from .study import archive
 
 ROOT = Path(__file__).resolve().parent
@@ -19,10 +20,42 @@ LABELS = dict(base="Reference", half="Half effect", zero="Null", mix="Mixture", 
               joint="Combined stress")
 
 
+def platform_table():
+    # Reconstruct every output file on both sides from the two frozen sets
+    # of counts. CI checks native generation separately via --check and audit.
+    ledgers, streams = [], []
+    for linux in (False, True):
+        rows = [json.loads(r) for r in reference("counts.jsonl", linux).read_text().splitlines()]
+        for name, data in archive(rows).items():
+            require(reference(name, linux).read_bytes() == data, "stale "+name)
+        with reference("verdicts.csv", linux).open() as f:
+            ledgers.append(list(csv.DictReader(f)))
+        streams.append(rows)
+    changed = []
+    rates = []
+    for x, y in zip(*streams, strict=True):
+        for field in ("stage", "label", "h", "total", "seed"):
+            require(x[field] == y[field], "platform design drift "+field)
+        require(x["events"].keys() == y["events"].keys(), "different events")
+        if x["digest"] != y["digest"]:
+            changed.append(x["seed"])
+        else:
+            require(x == y, "same draws, different summaries")
+        rates.extend(abs(v-y["events"][k]) for k, v in x["events"].items() if v != y["events"][k])
+    require((len(changed), len(rates), max(rates, default=0)) == (30, 46, 53), "platform counts")
+    differences = changes(*ledgers)
+    require(differences == [("L898", "one L_positive 102400 total", 1732, 1698),
+                            ("L901", "unequal audience 25600 total", 4081, 4086)], "changed components")
+    lines = ["| Component | Original macOS ARM64 | Linux x86-64 |",
+             "| --- | ---: | ---: |"]
+    for (key, _, a, b), name in zip(differences, ("Timing at 1% loss, 102,400 total",
+                                                 "Audience at unequal loss, 25,600 total"), strict=True):
+        lines.append(f"| {key} · {name} | {a:,} ({pct(a)}) | {b:,} ({pct(b)}) |")
+    return lines
+
+
 def verify():
     rows = [json.loads(line) for line in (ROOT/"counts.jsonl").read_text().splitlines()]
-    for name, payload in archive(rows).items():
-        require((ROOT/name).read_bytes() == payload, "archive differs "+name)
     with (ROOT/"verdicts.csv").open() as f:
         status = {r["claim"]: r["verdict"] for r in csv.DictReader(f)}
     design = (REPORT.parent/"m6f-design.md").read_text()
@@ -82,7 +115,8 @@ def tables(status, series):
     for value in ("proved-in-lean", "reproduced", "refuted", "stated"):
         ids = [k for k in status if status[k] == value]
         decisions.append(f"| {value} | {len(ids)} | {', '.join(ids)} |")
-    return dict(first=first, second=second, budgets=budgets, decisions=decisions)
+    return dict(first=first, second=second, budgets=budgets, decisions=decisions,
+                platforms=platform_table())
 
 
 def figure(series):

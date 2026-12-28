@@ -22,6 +22,19 @@ Run `lake build` in [lean](../../lean/README.md) with the pinned toolchain and M
 
 The independent reconstruction and report were added afterward. For deliberate regeneration in a scratch checkout use `python -m eval.m6f --write` and `python -m eval.m6f.report --write`. The normal checks compare the files byte for byte. Every sample comes from the specified synthetic laws.
 
+## Platform-specific replay
+
+The original counts in this directory are unchanged. The first Ubuntu run differed at the binomial draws. The [comparison](../models/m6f.md#platform-replay) reports both changed decision counts. [portability.py](portability.py) directs Linux x86-64 to its [four additional files](linux-x86_64), preserving the common exact tables. Other hosts use the original macOS ARM64 reference. These are the two tested platforms. No tolerance is applied to replayed bytes.
+
+On Linux x86-64, `--write` regenerates only the four alternate files and checks the five common tables. The independent audit uses the current platform's counts. The report recomputes both sets of summaries from the corresponding archived records on every host. It requires identical designs, thresholds, component statuses and claim verdicts, and verifies the published discrepancies. The figure and the primary report tables use the original run.
+
+To check where the draws diverge, run the first command on each system with a different output filename and bring the two files together for the second command. [The diagnostic](trace_draws.py) verifies each native digest and lists the first differing call per stream, counting from one. It stops with an error if the generator state, input counts or probability already differ at that call.
+
+```sh
+python -m eval.m6f.trace_draws --write /tmp/mac.json  # use /tmp/linux.json on Linux
+python -m eval.m6f.trace_draws --compare /tmp/mac.json /tmp/linux.json
+```
+
 ## How to read the archive
 
 * [laws.py](laws.py) supplies the eight synthetic response rules, four timing panels and ten planning scenarios. In [cells.csv](cells.csv) the probabilities are exact fractions. Read the final answer as target, other or insufficient. Hidden does not reveal which coordinator was assigned as the target.
