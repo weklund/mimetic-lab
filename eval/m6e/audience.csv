@@ -1,0 +1,8 @@
+rule,booking_past,booking_current,booking_joint,booking_link,benign_past,benign_current,benign_joint,benign_link,link_gap,endpoints
+N,0,0,0,0,0,0,0,0,0,0
+E,1/25,0,0,0,1/25,0,0,0,0,1/25
+V,0,1/25,0,0,0,1/25,0,0,0,1/25
+K,0,0,0,1/25,0,0,0,1/25,0,1/25
+H,0,0,0,1/25,0,0,0,0,1/25,1/25
+B,1/50,1/50,1/25,0,1/50,1/50,1/25,0,0,1/25
+X,0,1/25,0,0,0,1/25,0,0,0,1/25

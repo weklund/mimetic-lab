@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.54 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.55 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -415,6 +415,13 @@ milestones:
     done_when: >
       Release the linked synthetic histories as exact laws and aggregate
       counts, all three comparisons, audit and decisions. No empirical verdict.
+  M6e-first-answer:
+    target: L867
+    needs: [L854, L855, L856, L857, L858, L859, L860, L861, L862, L863, L864, L865, L866, L867, L868, L869, L870, L871, L872, L873, L874, L875, L876, L877]
+    next: [L774, G4]
+    done_when: >
+      Publish the independent forecasts before evaluation. Release the three
+      synthetic comparisons, calibration audit and all decisions. No empirical verdict.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -31821,6 +31828,774 @@ claims:
       - "D N51200 private10 open_w measured 200/8192, target <= 6%."
     status: reproduced
 
+  - id: L854
+    title: Equivalent explanations for final judgments
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      I and A agree on every final judgment distribution, as do M and S. C is positive in I and P, zero in M and F. Only F has a positive neutral H effect.
+    source:
+      - "M6e Q1 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Different recording tasks precede a private answer. Use the specified delay, neutral effects and leverage gate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6e plan."
+      - "I and A match on all 16 arms. M and S also match. C is 0.0048 in I, 0.0024 in P and zero in M and F. H responds only in F."
+    status: reproduced
+
+  - id: L855
+    title: Missing judgments and the commitment contrast
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      Under I the sharp lower bound for C is positive at 1% loss but the interval includes zero at 3% loss.
+    source:
+      - "M6e Q1 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Different recording tasks precede a private answer. Use the specified delay, neutral effects and leverage gate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6e plan."
+      - "The lower bound in I is 0.00197208 at 1% loss and −0.00351528 at 3% loss. Both upper bounds are positive."
+    status: reproduced
+
+  - id: L856
+    title: Leverage at small budgets
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 400 the gate records insufficient leverage in at least 95% of I trials.
+    source:
+      - "M6e Q1 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Different recording tasks precede a private answer. Use the specified delay, neutral effects and leverage gate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q1 I n400 no_leverage measured 4096/4096, target >= 95%."
+    status: reproduced
+
+  - id: L857
+    title: Recorded judgment versus transcription
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 1600 gated C detects an effect in at least 70% of I trials.
+    source:
+      - "M6e Q1 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Different recording tasks precede a private answer. Use the specified delay, neutral effects and leverage gate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q1 I n1600 gated measured 3008/4096, target >= 70%."
+    status: stated
+
+  - id: L858
+    title: Partial silent commitment
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 6400 gated C detects an effect in at least 80% of P trials.
+    source:
+      - "M6e Q1 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Different recording tasks precede a private answer. Use the specified delay, neutral effects and leverage gate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q1 P n6400 gated measured 2633/4096, target >= 80%."
+    status: refuted
+
+  - id: L859
+    title: Raw and adjusted gaps under exposure alone
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 6400 in M the raw strong gap is positive by the test in at least 40% of trials and gated C calls positive in at most 8%.
+    source:
+      - "M6e Q1 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Different recording tasks precede a private answer. Use the specified delay, neutral effects and leverage gate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q1 M n6400 raw measured 2221/4096, target >= 40%. Q1 M n6400 gated measured 103/4096, target <= 8%."
+    status: reproduced
+
+  - id: L860
+    title: Weak transcription and neutral label rehearsal
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 6400 at least 90% of W trials lack leverage while N_H is detected in at least 90% of F trials.
+    source:
+      - "M6e Q1 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q1 contrasts and decision rules."
+      - "Different recording tasks precede a private answer. Use the specified delay, neutral effects and leverage gate."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q1 W n6400 no_leverage measured 3612/4096, target >= 90%. Q1 F n6400 highlight measured 4096/4096, target >= 90%."
+    status: stated
+
+  - id: L861
+    title: What separate audiences distinguish
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      The P and K panels alone in booking give identical distributions across E, V, K, H and B. The full two-context design separates those five, while V and X match everywhere.
+    source:
+      - "M6e Q2 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Vary passive earlier and current audiences, linkage and context. Effects concern final actions only."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6e plan."
+      - "Five rules agree on the four booking endpoint arms and differ across the 20 full arms. V and X match throughout."
+    status: reproduced
+
+  - id: L862
+    title: Specificity of the linkage contrast
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      Only K and H have a positive booking link contrast. Only H has a positive difference in link contrasts. Only B has a positive booking joint contrast.
+    source:
+      - "M6e Q2 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Vary passive earlier and current audiences, linkage and context. Effects concern final actions only."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6e plan."
+      - "Booking linkage adds four points in K and H. Only H has a four-point link difference and only B a positive joint effect."
+    status: reproduced
+
+  - id: L863
+    title: Detecting prior and current audiences
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 1600 booking past in E and booking current in V are each detected in at least 80% of trials.
+    source:
+      - "M6e Q2 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Vary passive earlier and current audiences, linkage and context. Effects concern final actions only."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q2 E n1600 booking_past measured 3854/4096, target >= 80%. Q2 V n1600 booking_current measured 3838/4096, target >= 80%."
+    status: reproduced
+
+  - id: L864
+    title: Detecting a visible inconsistency
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 1600 the booking link effect in K is detected in at least 70% of trials.
+    source:
+      - "M6e Q2 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Vary passive earlier and current audiences, linkage and context. Effects concern final actions only."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q2 K n1600 booking_link measured 2797/4096, target >= 70%."
+    status: stated
+
+  - id: L865
+    title: Linkage across two contexts
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 6400 in H the booking link and link difference are jointly detected in at least 80% of trials.
+    source:
+      - "M6e Q2 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Vary passive earlier and current audiences, linkage and context. Effects concern final actions only."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q2 H n6400 link_both measured 3881/4096, target >= 80%."
+    status: reproduced
+
+  - id: L866
+    title: Seeing both actions without linking records
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 6400 in B the booking K minus P contrast is detected in at least 90% of trials and a positive booking link is called in at most 8%.
+    source:
+      - "M6e Q2 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q2 contrasts and decision rules."
+      - "Vary passive earlier and current audiences, linkage and context. Effects concern final actions only."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q2 B n6400 endpoints measured 4094/4096, target >= 90%. Q2 B n6400 booking_link measured 89/4096, target <= 8%."
+    status: reproduced
+
+  - id: L867
+    title: Pairing and observational equivalence
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      Clean population marginals alone leave I and J tied for either generator. Paired controls yield the correct singleton in all eight on-list worlds. U matches M and D matches J in the complete observable experiment.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6e plan."
+      - "Both I and J fit either profile using marginals alone. Each of eight rules is unique given clean paired controls. U matches M and D matches J. Original run refuted this claim. Correcting R in cell 6 to the registered schedule after evaluation changed this verdict."
+    status: reproduced
+
+  - id: L868
+    title: Transfer thresholds and omitted rules
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      With clean paired population controls I and J first become compatible with one another at ten points of transfer tolerance. Neither Z nor X has an exact on-list match.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A failed exact comparison under the registered laws.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Exact check. Require every stated comparison in the M6e plan."
+      - "I and J enter each other’s sets at ten points. Z and X need at least eight and twelve points respectively for any fit."
+    status: reproduced
+
+  - id: L869
+    title: Forecast accuracy across all cells
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 3200 paired forecasts achieve at most two points of magnitude error in at least 85% of trials for each on-list rule.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 F n3200 paired_accurate measured 4083/4096, target >= 85%. Q3 L n3200 paired_accurate measured 4095/4096, target >= 85%. Q3 I n3200 paired_accurate measured 4087/4096, target >= 85%. Q3 J n3200 paired_accurate measured 4096/4096, target >= 85%. Q3 V n3200 paired_accurate measured 4095/4096, target >= 85%. Q3 K n3200 paired_accurate measured 4081/4096, target >= 85%. Q3 R n3200 paired_accurate measured 4093/4096, target >= 85%. Q3 M n3200 paired_accurate measured 4085/4096, target >= 85%. Original run refuted this claim. Correcting R in cell 6 to the registered schedule after evaluation changed this verdict."
+    status: reproduced
+
+  - id: L870
+    title: Paired versus product prediction
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 12800 for I the paired forecast beats the product forecast by at least 80 percentage points in the chance of meeting the two-point magnitude criterion.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 I n12800 paired_accurate minus clean paired product_accurate measured 4096/4096, target >= 80%."
+    status: reproduced
+
+  - id: L871
+    title: Discrimination at moderate budgets
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 3200 I and J each receive correct unique calls in at least 70% of trials.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 I n3200 correct measured 2454/4096, target >= 70%. Q3 J n3200 correct measured 1093/4096, target >= 70%. Original J count 1085. Correcting R in cell 6 changed eight calls and left the verdict unchanged."
+    status: refuted
+
+  - id: L872
+    title: Paired versus marginal discrimination
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 12800 I and J each receive correct unique calls in at least 90% of trials and each receives a correct singleton in at most 8% with marginal controls alone.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 I n12800 correct measured 4096/4096, target >= 90%. Q3 I n12800 correct marginal measured 0/4096, target <= 8%. Q3 J n12800 correct measured 4096/4096, target >= 90%. Q3 J n12800 correct marginal measured 0/4096, target <= 8%."
+    status: reproduced
+
+  - id: L873
+    title: Unique recovery across all candidates
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 12800 every on-list rule receives a correct unique call in at least 80% of trials.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 F n12800 correct measured 4096/4096, target >= 80%. Q3 L n12800 correct measured 4096/4096, target >= 80%. Q3 I n12800 correct measured 4096/4096, target >= 80%. Q3 J n12800 correct measured 4096/4096, target >= 80%. Q3 V n12800 correct measured 4096/4096, target >= 80%. Q3 K n12800 correct measured 4096/4096, target >= 80%. Q3 R n12800 correct measured 4096/4096, target >= 80%. Q3 M n12800 correct measured 4096/4096, target >= 80%. Original run refuted this claim. Correcting R in cell 6 to the registered schedule after evaluation changed this verdict."
+    status: reproduced
+
+  - id: L874
+    title: False attribution of exact alternatives
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 12800 U and D each receive a false unique attribution in at least 90% of trials.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 U n12800 wrong measured 4096/4096, target >= 90%. Q3 D n12800 wrong measured 4096/4096, target >= 90%."
+    status: reproduced
+
+  - id: L875
+    title: Rejecting unmatched alternatives
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 12800 Z and X each leave an empty compatible set in at least 80% of trials.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 Z n12800 empty measured 4096/4096, target >= 80%. Q3 X n12800 empty measured 4096/4096, target >= 80%."
+    status: reproduced
+
+  - id: L876
+    title: Sensitivity to transfer and missing actions
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 12800 in I allowing five points of transfer changes reduces the correct unique rate by at least 40 percentage points. Three percent missing outcomes reduce it by at least 20 points.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 I n12800 correct minus clean drift5 correct measured 1592/4096, target >= 40%. Q3 I n12800 correct minus clean loss3 correct measured 0/4096, target >= 20%."
+    status: refuted
+
+  - id: L877
+    title: Contamination of calibration responses
+    priority: P0
+    milestone: M6e-first-answer
+    kind: model
+    statement: >
+      At 12800 shared measurement error reduces the correct unique rate in I by at least 50 percentage points.
+    source:
+      - "M6e Q3 in eval/models/m6e-design.md. Extends the M6d comparisons in L836 for issue 67."
+      - "Results in eval/models/m6e.md and eval/m6e/verdicts.csv. Replay with python -m eval.m6e --check."
+    assumptions:
+      - "Independent synthetic observers. Use the registered Q3 contrasts and decision rules."
+      - "Separate control tasks and unseen outcome cells. Compare the registered masks and transport assumptions."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Convergence of hostility motivates the measurement question."
+      - assumption: synthetic-response-law
+        origin: modeling-convenience
+        role: setup
+        note: "The specified laws assign judgments, revisions and private actions."
+    counterexample: >
+      A favorable simultaneous bound strictly misses a required threshold on the registered grid.
+    formalization_delta: >
+      Synthetic behavior with assigned response probabilities. No endogenous polarization, identification of motive or evidence about people.
+    stands_in_for: G4
+    review_flags:
+      - "Use 4096 trials per series. Apply 0.042 per probability and 0.084 per difference. Require every component."
+      - "Q3 I n12800 correct minus shared paired correct measured 4096/4096, target >= 50%."
+    status: reproduced
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -31976,3 +32751,5 @@ changelog:
   - "2026-12-28 v0.2.53 reports M6c. Thirteen reproduced, five refuted, L819 and L825 remain stated. All 852 earlier claims including L774 are unchanged."
   - "2026-12-28 v0.2.54 preregisters M6d and L834 through L853 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
   - "2026-12-28 v0.2.54 reports M6d. Thirteen reproduced, five refuted, L839 and L842 remain stated. All 872 earlier claims including L774 are unchanged."
+  - "2026-12-28 v0.2.55 preregisters M6e and L854 through L877 before implementation and trials. Earlier claims unchanged. L774 is outside the decision set."
+  - "2026-12-28 v0.2.55 reports M6e. Eighteen reproduced, three refuted, L857, L860 and L864 remain stated. Correcting the cell 6 forecast after evaluation changed L867, L869 and L873. All 892 prior claims including L774 are unchanged."
