@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[M6h, The Missing Comparison Group](eval/models/m6h.md)** With known group sizes the weighted share of missing markers gives the exact width of the selection bounds. Five [Lean results](lean/SackTheorem/MissingComparison.lean) cover incomplete rosters and the value of one recovered record. Five exact checks reproduced. [Registration](eval/models/m6h-design.md) · [Replay](eval/m6h/README.md) · [Milestone 49](https://github.com/weklund/mimetic-lab/milestone/49)
+
 **[M6g, Who Else Could Have Been Chosen?](eval/models/m6g.md)** The same selected people can look overrepresented or underrepresented depending on who else was eligible. Seven exact checks reproduced across 69,888 artificial rosters. The [source review](eval/m6g/evidence.md) and audience comparison leave the single M6 empirical test available.
 
 **[M6f, After the File Closes](eval/models/m6f.md)** Delaying the instructions separated attention during reading from a later response. Commitment and rehearsal still produced identical observations. [L892 in Lean](lean/SackTheorem/MissingResponse.lean) proves when missing judgments first allow a zero contrast. Neither synthetic design met every feasibility requirement at the same budget. [Registration](eval/models/m6f-design.md) · [Decisions](eval/m6f/verdicts.csv) · [Replay](eval/m6f/README.md) · [Milestone 47](https://github.com/weklund/mimetic-lab/milestone/47)
