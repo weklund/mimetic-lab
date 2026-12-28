@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 610" role="img" aria-labelledby="title description">
+<title id="title">False confidence from repeated evidence</title>
+<desc id="description">With nine reports, ignoring shared error leads to false copier labels on 61.18% of learning trials and 63.39% of coordination trials. Modeling shared error brings each below 0.5% with over 99% abstention.</desc>
+<rect width="1100" height="610" fill="#f7f9fb"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="34" y="45" font-size="29" fill="#122f3e" font-weight="700" text-anchor="start">When repeated reports make the wrong answer look convincing</text>
+<text x="34" y="78" font-size="19" fill="#122f3e" font-weight="400" text-anchor="start">Share of all trials under the named rule confidently labeled copying at odds of at least 19 to 1</text>
+<rect x="34" y="102" width="18.000" height="12" rx="2" fill="#bc492c"/>
+<text x="60" y="114" font-size="17" fill="#bc492c" font-weight="700" text-anchor="start">Assumes independent errors</text>
+<rect x="342" y="102" width="18.000" height="12" rx="2" fill="#00766c"/>
+<text x="368" y="114" font-size="17" fill="#00766c" font-weight="700" text-anchor="start">Allows a shared error</text>
+<text x="1064" y="114" font-size="17" fill="#445e70" font-weight="400" text-anchor="end">512 groups per trial</text>
+<rect x="24" y="143" width="514.000" height="390" rx="2" fill="#ffffff"/>
+<text x="43" y="178" font-size="23" fill="#122f3e" font-weight="700" text-anchor="start">Learning</text>
+<text x="43" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="start">Reports</text>
+<text x="119.0" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="middle">0%</text>
+<rect x="119.0" y="220" width="1.000" height="293" rx="2" fill="#d6e0e7"/>
+<text x="223.0" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="middle">20%</text>
+<rect x="223.0" y="220" width="1.000" height="293" rx="2" fill="#d6e0e7"/>
+<text x="327.0" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="middle">40%</text>
+<rect x="327.0" y="220" width="1.000" height="293" rx="2" fill="#d6e0e7"/>
+<text x="431.0" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="middle">60%</text>
+<rect x="431.0" y="220" width="1.000" height="293" rx="2" fill="#d6e0e7"/>
+<text x="70" y="252" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">1</text>
+<rect x="119" y="229" width="0.087" height="13" rx="2" fill="#bc492c"/>
+<text x="127.087280284" y="241" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">0.02%</text>
+<rect x="119" y="250" width="0.000" height="13" rx="2" fill="#00766c"/>
+<text x="127.0" y="262" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.00%</text>
+<text x="70" y="312" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">2</text>
+<rect x="119" y="289" width="239.537" height="13" rx="2" fill="#bc492c"/>
+<text x="366.53674316" y="301" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">46.06%</text>
+<rect x="119" y="310" width="1.158" height="13" rx="2" fill="#00766c"/>
+<text x="128.15844726400002" y="322" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.22%</text>
+<text x="70" y="372" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">3</text>
+<rect x="119" y="349" width="283.883" height="13" rx="2" fill="#bc492c"/>
+<text x="410.883056652" y="361" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">54.59%</text>
+<rect x="119" y="370" width="1.460" height="13" rx="2" fill="#00766c"/>
+<text x="128.459960944" y="382" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.28%</text>
+<text x="70" y="432" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">5</text>
+<rect x="119" y="409" width="307.782" height="13" rx="2" fill="#bc492c"/>
+<text x="434.781982404" y="421" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">59.19%</text>
+<rect x="119" y="430" width="2.142" height="13" rx="2" fill="#00766c"/>
+<text x="129.14233396" y="442" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.41%</text>
+<text x="70" y="492" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">9</text>
+<rect x="119" y="469" width="318.152" height="13" rx="2" fill="#bc492c"/>
+<text x="445.15246579999996" y="481" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">61.18%</text>
+<rect x="119" y="490" width="2.396" height="13" rx="2" fill="#00766c"/>
+<text x="129.39624023599998" y="502" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.46%</text>
+<rect x="562" y="143" width="514.000" height="390" rx="2" fill="#ffffff"/>
+<text x="581" y="178" font-size="23" fill="#122f3e" font-weight="700" text-anchor="start">Coordination</text>
+<text x="581" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="start">Reports</text>
+<text x="657.0" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="middle">0%</text>
+<rect x="657.0" y="220" width="1.000" height="293" rx="2" fill="#d6e0e7"/>
+<text x="761.0" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="middle">20%</text>
+<rect x="761.0" y="220" width="1.000" height="293" rx="2" fill="#d6e0e7"/>
+<text x="865.0" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="middle">40%</text>
+<rect x="865.0" y="220" width="1.000" height="293" rx="2" fill="#d6e0e7"/>
+<text x="969.0" y="208" font-size="15" fill="#445e70" font-weight="400" text-anchor="middle">60%</text>
+<rect x="969.0" y="220" width="1.000" height="293" rx="2" fill="#d6e0e7"/>
+<text x="608" y="252" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">1</text>
+<rect x="657" y="229" width="0.000" height="13" rx="2" fill="#bc492c"/>
+<text x="665.0" y="241" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">0.00%</text>
+<rect x="657" y="250" width="0.000" height="13" rx="2" fill="#00766c"/>
+<text x="665.0" y="262" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.00%</text>
+<text x="608" y="312" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">2</text>
+<rect x="657" y="289" width="248.098" height="13" rx="2" fill="#bc492c"/>
+<text x="913.098144528" y="301" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">47.71%</text>
+<rect x="657" y="310" width="0.627" height="13" rx="2" fill="#00766c"/>
+<text x="665.626831036" y="322" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.12%</text>
+<text x="608" y="372" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">3</text>
+<rect x="657" y="349" width="293.706" height="13" rx="2" fill="#bc492c"/>
+<text x="958.706054668" y="361" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">56.48%</text>
+<rect x="657" y="370" width="1.143" height="13" rx="2" fill="#00766c"/>
+<text x="666.142578112" y="382" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.22%</text>
+<text x="608" y="432" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">5</text>
+<rect x="657" y="409" width="319.152" height="13" rx="2" fill="#bc492c"/>
+<text x="984.1522217" y="421" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">61.38%</text>
+<rect x="657" y="430" width="1.516" height="13" rx="2" fill="#00766c"/>
+<text x="666.515502924" y="442" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.29%</text>
+<text x="608" y="492" font-size="18" fill="#122f3e" font-weight="700" text-anchor="middle">9</text>
+<rect x="657" y="469" width="329.642" height="13" rx="2" fill="#bc492c"/>
+<text x="994.641723632" y="481" font-size="16" fill="#bc492c" font-weight="700" text-anchor="start">63.39%</text>
+<rect x="657" y="490" width="1.666" height="13" rx="2" fill="#00766c"/>
+<text x="666.666259764" y="502" font-size="16" fill="#00766c" font-weight="700" text-anchor="start">0.32%</text>
+<text x="34" y="566" font-size="17" fill="#445e70" font-weight="400" text-anchor="start">Each original record has a 20% chance of error. Each reading independently flips that record 10% of the time.</text>
+<text x="34" y="593" font-size="17" fill="#122f3e" font-weight="700" text-anchor="start">With nine reports, the analyst allowing a shared error withheld judgment in over 99% of these trials.</text>
+</g>
+</svg>

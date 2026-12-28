@@ -658,3 +658,4 @@ jobs:
       - run: python -m pip install -r eval/e2/requirements.txt
       - run: python -m unittest eval.i6.test_i6 -v
       - run: python -m eval.i6 --check
+      - run: python -m eval.i6.report --check

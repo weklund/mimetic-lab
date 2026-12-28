@@ -27827,6 +27827,7 @@ claims:
       For any finite transcript length, two equal joint laws of the original record and public observations give equal laws of the transcript and public observations under a common reporting channel. This includes S with shared flip 4/27 and GS with no shared flip in C.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. Proof and guards in lean/SackTheorem/RepeatedEvidence.lean and RepeatedEvidenceAxiomAudit.lean."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "For population claims use the channel and rate restrictions in L730 to L733 of the design."
@@ -27846,7 +27847,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require a checked Lean proof and axiom guards."
-    status: stated
+      - "common_channel, witness and all_lengths prove persistence for any finite transcript."
+    status: proved-in-lean
 
   - id: L731
     title: Sharp bound on shared error
@@ -27857,6 +27859,7 @@ claims:
       In C, two conditionally independent repeats from R identify the downstream rate below one half by disagreement. With the rate thus fixed, the first common upper bound on shared error allowing the S and GS contrasts to coincide is 4/27.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. Proof and guards in lean/SackTheorem/RepeatedEvidence.lean and RepeatedEvidenceAxiomAudit.lean."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "For population claims use the channel and rate restrictions in L730 to L733 of the design."
@@ -27876,7 +27879,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require a checked Lean proof and axiom guards."
-    status: stated
+      - "disagreement, identifies_rate, conditioning_mass, attenuation and sharp_boundary characterize the complete C pair laws."
+    status: proved-in-lean
 
   - id: L732
     title: An independent source breaks the tie
@@ -27887,6 +27891,7 @@ claims:
       A direct reading of X with common independent error below one half distinguishes the C accounts in population, including a perfect audit.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. Proof and guards in lean/SackTheorem/RepeatedEvidence.lean and RepeatedEvidenceAxiomAudit.lean."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "For population claims use the channel and rate restrictions in L730 to L733 of the design."
@@ -27906,7 +27911,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require a checked Lean proof and axiom guards."
-    status: stated
+      - "direct_separation distinguishes rules using a separate reading of X."
+    status: proved-in-lean
 
   - id: L733
     title: Exact channel checks
@@ -27917,6 +27923,7 @@ claims:
       The C witness agrees on every ordered transcript through six reports at the registered audit rates. Revealing X separates the accounts. All registered channel identities hold in both arms.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "For population claims use the channel and rate restrictions in L730 to L733 of the design."
@@ -27936,7 +27943,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require every exact comparison in the registered grid."
-    status: stated
+      - "All 2032 ordered cells matched. Auditing broke every coincidence. All 180 moment and I5 checks passed."
+    status: reproduced
 
   - id: L734
     title: Estimating error from pairs in B
@@ -27947,6 +27955,7 @@ claims:
       Arm B. With independent fitting, h = 0, e = 10% and two reports per group, the chance of estimating u within 0.03 is at least 90% under each truth.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -27966,7 +27975,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "pairs estimate in B. Value 0.9935607910, allowance 0.0110000000, minimum 0.9000000000."
+    status: reproduced
 
   - id: L735
     title: Estimating error from pairs in C
@@ -27977,6 +27987,7 @@ claims:
       Arm C. With independent fitting, h = 0, e = 10% and two reports per group, the chance of estimating u within 0.03 is at least 90% under each truth.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -27996,7 +28007,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "pairs estimate in C. Value 0.9934997559, allowance 0.0110000000, minimum 0.9000000000."
+    status: reproduced
 
   - id: L736
     title: Recovering the rule from pairs in B
@@ -28007,6 +28019,7 @@ claims:
       Arm B. With independent fitting, h = 0, e = 10% and two reports per group, balanced forced accuracy reaches 80%.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28026,7 +28039,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "pairs accuracy in B. Value 0.8273620605, allowance 0.0110000000, minimum 0.8000000000."
+    status: reproduced
 
   - id: L737
     title: Recovering the rule from pairs in C
@@ -28037,6 +28051,7 @@ claims:
       Arm C. With independent fitting, h = 0, e = 10% and two reports per group, balanced forced accuracy reaches 80%.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28056,7 +28071,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "pairs accuracy in C. Value 0.8216018677, allowance 0.0110000000, minimum 0.8000000000."
+    status: reproduced
 
   - id: L738
     title: Five independent reports in B
@@ -28067,6 +28083,7 @@ claims:
       Arm B. With independent fitting, h = 0, e = 20% and five reports per group, balanced forced accuracy reaches 80%.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28086,7 +28103,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "five accuracy in B. Value 0.8305816650, allowance 0.0110000000, minimum 0.8000000000."
+    status: reproduced
 
   - id: L739
     title: Five independent reports in C
@@ -28097,6 +28115,7 @@ claims:
       Arm C. With independent fitting, h = 0, e = 20% and five reports per group, balanced forced accuracy reaches 80%.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28116,7 +28135,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "five accuracy in C. Value 0.8232650757, allowance 0.0110000000, minimum 0.8000000000."
+    status: reproduced
 
   - id: L740
     title: Recovery with shared mistakes in B
@@ -28127,6 +28147,7 @@ claims:
       Arm B. With shared fitting, h = e = 10% and five reports per group, balanced forced accuracy reaches 75%.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28146,7 +28167,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "shared accuracy in B. Value 0.7768783569, allowance 0.0110000000, minimum 0.7500000000."
+    status: reproduced
 
   - id: L741
     title: Recovery with shared mistakes in C
@@ -28157,6 +28179,7 @@ claims:
       Arm C. With shared fitting, h = e = 10% and five reports per group, balanced forced accuracy reaches 75%.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28176,7 +28199,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "shared accuracy in C. Value 0.7864303589, allowance 0.0110000000, minimum 0.7500000000."
+    status: reproduced
 
   - id: L742
     title: False confidence from repetition in B
@@ -28187,6 +28211,7 @@ claims:
       Arm B. With independent fitting, h = 20% and e = 10%, the false copier rate at nine reports exceeds that at one by at least 15 points.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28206,7 +28231,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "false nine minus one in B. Value 0.6116638184, allowance 0.0220000000, minimum 0.1500000000."
+    status: reproduced
 
   - id: L743
     title: False confidence from repetition in C
@@ -28217,6 +28243,7 @@ claims:
       Arm C. With independent fitting, h = 20% and e = 10%, the false copier rate at nine reports exceeds that at one by at least 15 points.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28236,7 +28263,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "false nine minus one in C. Value 0.6339263916, allowance 0.0220000000, minimum 0.1500000000."
+    status: reproduced
 
   - id: L744
     title: Matched marginal error in B
@@ -28247,6 +28275,7 @@ claims:
       Arm B. With independent fitting, five reports and u = 20%, the false copier rate at h = 4/27 exceeds that at h = 0 by at least 15 points.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28266,7 +28295,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "false matched error in B. Value 0.3285827637, allowance 0.0220000000, minimum 0.1500000000."
+    status: reproduced
 
   - id: L745
     title: Matched marginal error in C
@@ -28277,6 +28307,7 @@ claims:
       Arm C. With independent fitting, five reports and u = 20%, the false copier rate at h = 4/27 exceeds that at h = 0 by at least 15 points.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28296,7 +28327,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "false matched error in C. Value 0.3475952148, allowance 0.0220000000, minimum 0.1500000000."
+    status: reproduced
 
   - id: L746
     title: Allowing for a shared mistake in B
@@ -28307,6 +28339,7 @@ claims:
       Arm B. With nine reports, h = 20% and e = 10%, the independent analyst's false copier rate exceeds the shared analyst's by at least 15 points.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28326,7 +28359,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "false independent minus shared in B. Value 0.6072235107, allowance 0.0220000000, minimum 0.1500000000."
+    status: reproduced
 
   - id: L747
     title: Allowing for a shared mistake in C
@@ -28337,6 +28371,7 @@ claims:
       Arm C. With nine reports, h = 20% and e = 10%, the independent analyst's false copier rate exceeds the shared analyst's by at least 15 points.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28356,7 +28391,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "false independent minus shared in C. Value 0.6307220459, allowance 0.0220000000, minimum 0.1500000000."
+    status: reproduced
 
   - id: L748
     title: Breadth versus pairs in B
@@ -28367,6 +28403,7 @@ claims:
       Arm B. With shared fitting, h = 0 and e = 10%, 512 singles beat 256 pairs by at least three points in balanced forced accuracy.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28386,7 +28423,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "singles minus pairs in B. Value 0.0033798218, allowance 0.0220000000, minimum 0.0300000000."
+    status: refuted
 
   - id: L749
     title: Breadth versus pairs in C
@@ -28397,6 +28435,7 @@ claims:
       Arm C. With shared fitting, h = 0 and e = 10%, 512 singles beat 256 pairs by at least three points in balanced forced accuracy.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28416,7 +28455,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
-    status: stated
+      - "singles minus pairs in C. Value -0.0433807373, allowance 0.0220000000, minimum 0.0300000000."
+    status: refuted
 
   - id: L750
     title: Paying for verification in B
@@ -28427,6 +28467,7 @@ claims:
       Arm B. With shared fitting, h = 20% and e = 10%, 256 singles with 64 audits beat both 512 singles and 256 pairs by at least three points in balanced forced accuracy.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28446,6 +28487,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+      - "audited minus better unaudited in B. Value 0.0195236206, allowance 0.0220000000, minimum 0.0300000000."
     status: stated
 
   - id: L751
@@ -28457,6 +28499,7 @@ claims:
       Arm C. With shared fitting, h = 20% and e = 10%, 256 singles with 64 audits beat both 512 singles and 256 pairs by at least three points in balanced forced accuracy.
     source:
       - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+      - "Results in eval/models/i6.md. See eval/i6/verdicts.csv and replay with python -m eval.i6 --check."
     assumptions:
       - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
       - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
@@ -28476,6 +28519,7 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+      - "audited minus better unaudited in C. Value 0.0253143311, allowance 0.0220000000, minimum 0.0300000000."
     status: stated
 
   - id: W1
@@ -28622,3 +28666,4 @@ changelog:
   - "2026-12-27 v0.2.48 preregisters I5 before implementation. L710 through L713 check algebra. L714 through L729 predict finite recovery. Earlier claims unchanged."
   - "2026-12-27 v0.2.48 reports I5. Four algebraic checks and ten of 16 predictions reproduced. Six predictions were refuted. Earlier claims unchanged."
   - "2026-12-27 v0.2.49 preregisters I6 before proof, implementation or trials. L730 through L733 cover theorems and checks. L734 through L751 are finite predictions. Earlier claims unchanged."
+  - "2026-12-27 v0.2.49 reports I6. L730 through L732 proved in Lean. L733 and 14 finite predictions reproduced. L748 and L749 refuted. L750 and L751 remain stated. Earlier claims unchanged."

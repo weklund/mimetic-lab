@@ -52,7 +52,11 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 **[I6, When Evidence Repeats Itself](https://github.com/weklund/mimetic-lab/milestone/40)**
 
-[I6](eval/models/i6-design.md) asks when repeated reports identify a decision rule, how much shared error can prevent identification, whether repetition increases false confidence and how an observer should spend a fixed budget on independent checks. Prove the population claims in Lean and test the finite predictions separately. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) remains open.
+[I6](eval/models/i6-design.md) asks when repeated reports identify a decision rule, how much shared error can prevent identification, whether repetition increases false confidence and how an observer should spend a fixed budget on independent checks. The [Lean proof](lean/SackTheorem/RepeatedEvidence.lean) shows that in the paid coin arm two readings identify the downstream error rate below one half. If the shared error can reach 4/27, coordination and copying can coincide for every finite number of readings. A separate reading of the original cue at a common error rate below one half breaks the tie.
+
+[Results](eval/models/i6.md) show that with independent errors of 10%, two readings per group cleared both recovery and estimation targets at 512 groups. With 20% shared and 10% downstream error, nine readings led an analyst assuming independence to confidently label copying in 61.18% of learning and 63.39% of coordination trials. Under a shared-error model the analyst withheld judgment in over 99% of those trials.
+
+Three proofs and [one exact check plus 18 finite predictions](eval/i6/verdicts.csv). Fourteen predictions reproduced, two were refuted and two remain undecided. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) stays open. How much independent verification would support reliable decisions at useful coverage if the reference measurement could also be wrong?
 
 **[I5, Imperfect Private Evidence](https://github.com/weklund/mimetic-lab/milestone/39)**
 
@@ -60,7 +64,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Results](eval/models/i5.md) show that 512 reports with 5% error or 384 perfect reports cleared 80% balanced accuracy in both pairs. Combining those losses missed in both. At 20% error, treating reports as perfect led to confident copier labels in 61.47% of learner trials and 63.61% of coordinator trials. With uncalibrated error, a coordinator with a 4/27 flip rate exactly matches a copier with perfect reports in the coin arm. A second independent report separates those accounts in the population.
 
-[Four algebraic checks and ten of 16 predictions reproduced](eval/i5/verdicts.csv). Six predictions were refuted. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) stays open. How many independent repeat measurements would let an analyst estimate reporting quality and still recover a response rule? What if the mistakes are correlated?
+[Four algebraic checks and ten of 16 predictions reproduced](eval/i5/verdicts.csv). Six predictions were refuted. [Priority 4](https://github.com/weklund/mimetic-lab/issues/68) stays open. I6 takes up finite estimation and correlated mistakes.
 
 **[I4, Why Do People Follow?](https://github.com/weklund/mimetic-lab/milestone/38)**
 
@@ -92,7 +96,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Lean proves L634–L639](lean/SackTheorem/Identification.lean), including the result under random assignment, the exceptions for heterogeneous evidence and lost order, and a two-vote disclosure test. [Exact enumeration](eval/i1/results.json) covers all 33,866 schedules for two through six voters. The [verification plan](eval/models/i1-design.md) records the earlier exploration.
 
-**Open identification questions.** I3 studies the cost of identifying a display response. I4 asks which display experiments separate three proposed explanations. I5 tests how well imperfect cue records resolve the remaining ambiguity. I1 supplies neither a verdict on human motives nor a behavioral test of G4.
+**Open identification questions.** I3 studies the cost of identifying a display response. I4 asks which display experiments separate three proposed explanations. I5 tests how well imperfect cue records resolve the remaining ambiguity. I6 distinguishes repeated readings of one record from independent verification. I1 supplies neither a verdict on human motives nor a behavioral test of G4.
 
 **[C3p, The Timing of Influence](https://github.com/weklund/mimetic-lab/milestone/34)**
 
@@ -288,7 +292,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | I3-display | How much control suffices when disagreement is rare? | Test L662 through L686 in 40 settings under three policies. | Verify the power curves, I2 endpoints, shams and fresh simulations. | [Preregistration](eval/models/i3-design.md) after [PR #96](https://github.com/weklund/mimetic-lab/pull/96). [Results](eval/models/i3.md). |
 | I4-motives | Why does a participant follow a displayed choice? | Test L687 through L709 under different information and incentives. | Verify the law comparisons, recovery rates, selective imitation and augmented records. | [Preregistration](eval/models/i4-design.md) after [PR #97](https://github.com/weklund/mimetic-lab/pull/97). [Results](eval/models/i4.md). |
 | I5-evidence | What if private evidence is measured imperfectly? | Test L710 through L729 across two pairs, five coverage levels and seven error rates. | Verify unknown-error overlap, repeated reports, calibrated and naive decisions and simulation checks. | [Preregistration](eval/models/i5-design.md) after [PR #98](https://github.com/weklund/mimetic-lab/pull/98). [Results](eval/models/i5.md). |
-| I6-repetition | When do more reports supply independent evidence? | Prove L730 to L732 and test L733 to L751. | Publish exact identities, calibration, dependence, confident errors and budget comparisons. | [Preregistration](eval/models/i6-design.md) after [PR #99](https://github.com/weklund/mimetic-lab/pull/99). |
+| I6-repetition | When do more reports supply independent evidence? | Prove L730 to L732 and test L733 to L751. | Publish exact identities, calibration, dependence, confident errors and budget comparisons. | [Preregistration](eval/models/i6-design.md) after [PR #99](https://github.com/weklund/mimetic-lab/pull/99). [Proofs and results](eval/models/i6.md). |
 | M4-minimal-model | In the smallest model with all four stages, which rules let the cycle emerge? | (1) `eval/models/minimal-model-v0.md` implemented with every ablation switch; (2) E0 reports the H1 and H2 attractors and checks the applicable L1 statements; (3) experiment E2 settles L2; (4) one of T1, T2 proved in Lean; (5) docked to Black on one figure (E1). | Fill the ablation table, then stop. No mechanism is added unless a claim on the map needs it. | L1 proved for H1, including both T1 and T2. E0 results in M4b. E2 refuted L2 at the registered settings. The remaining switches and E1 docking are open. |
 | M5b-assumption-audit | For every model on the map, which Girardian claims are inputs and which are outputs? | Every `model` and `theorem` claim (B, S, O, L) has `depends_on` with origin and role. | Table filled. | B claims done (PR #27). Sack, Paes and O8 to O21 remain to review. L1 to L709 list their assumptions. E2 separates the first hostility from later amplification for L2. |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
