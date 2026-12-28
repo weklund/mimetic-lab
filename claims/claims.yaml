@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.48 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.49 (2026-12-27). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -370,6 +370,14 @@ milestones:
       Check population equivalence with unknown error and recovery with partial
       coverage, noisy reports and a mistaken likelihood. Release every verdict,
       the exact output probabilities and an independent simulation audit.
+  I6-repetition:
+    target: L730
+    needs: [L730, L731, L732, L733, L734, L735, L736, L737, L738, L739, L740, L741, L742, L743, L744, L745, L746, L747, L748, L749, L750, L751]
+    next: [G4]
+    done_when: >
+      Register all four questions. Prove persistence, the sharp C boundary
+      and independent separation in Lean. Release exact checks, calibrated
+      recovery, false calls, budget comparisons, all decisions and replay.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -27810,6 +27818,666 @@ claims:
       - "naive confident copier under primary C. Value 0.6361050986. Minimum 0.2000000000."
     status: reproduced
 
+  - id: L730
+    title: Persistence under a common channel
+    priority: P0
+    milestone: I6-repetition
+    kind: theorem
+    statement: >
+      For any finite transcript length, two equal joint laws of the original record and public observations give equal laws of the transcript and public observations under a common reporting channel. This includes S with shared flip 4/27 and GS with no shared flip in C.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "For population claims use the channel and rate restrictions in L730 to L733 of the design."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      A differing observable cell under one common channel.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Require a checked Lean proof and axiom guards."
+    status: stated
+
+  - id: L731
+    title: Sharp bound on shared error
+    priority: P0
+    milestone: I6-repetition
+    kind: theorem
+    statement: >
+      In C, two conditionally independent repeats from R identify the downstream rate below one half by disagreement. With the rate thus fixed, the first common upper bound on shared error allowing the S and GS contrasts to coincide is 4/27.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "For population claims use the channel and rate restrictions in L730 to L733 of the design."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      Equal disagreement at unequal downstream rates below one half, or matching contrasts below the proposed shared bound.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Require a checked Lean proof and axiom guards."
+    status: stated
+
+  - id: L732
+    title: An independent source breaks the tie
+    priority: P0
+    milestone: I6-repetition
+    kind: theorem
+    statement: >
+      A direct reading of X with common independent error below one half distinguishes the C accounts in population, including a perfect audit.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "For population claims use the channel and rate restrictions in L730 to L733 of the design."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      Equal direct-report contrasts under the two rules.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Require a checked Lean proof and axiom guards."
+    status: stated
+
+  - id: L733
+    title: Exact channel checks
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      The C witness agrees on every ordered transcript through six reports at the registered audit rates. Revealing X separates the accounts. All registered channel identities hold in both arms.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "For population claims use the channel and rate restrictions in L730 to L733 of the design."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      Any failed exact check in I6 design L733.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Require every exact comparison in the registered grid."
+    status: stated
+
+  - id: L734
+    title: Estimating error from pairs in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With independent fitting, h = 0, e = 10% and two reports per group, the chance of estimating u within 0.03 is at least 90% under each truth.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L735
+    title: Estimating error from pairs in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With independent fitting, h = 0, e = 10% and two reports per group, the chance of estimating u within 0.03 is at least 90% under each truth.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L736
+    title: Recovering the rule from pairs in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With independent fitting, h = 0, e = 10% and two reports per group, balanced forced accuracy reaches 80%.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L737
+    title: Recovering the rule from pairs in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With independent fitting, h = 0, e = 10% and two reports per group, balanced forced accuracy reaches 80%.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L738
+    title: Five independent reports in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With independent fitting, h = 0, e = 20% and five reports per group, balanced forced accuracy reaches 80%.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L739
+    title: Five independent reports in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With independent fitting, h = 0, e = 20% and five reports per group, balanced forced accuracy reaches 80%.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L740
+    title: Recovery with shared mistakes in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With shared fitting, h = e = 10% and five reports per group, balanced forced accuracy reaches 75%.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L741
+    title: Recovery with shared mistakes in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With shared fitting, h = e = 10% and five reports per group, balanced forced accuracy reaches 75%.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L742
+    title: False confidence from repetition in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With independent fitting, h = 20% and e = 10%, the false copier rate at nine reports exceeds that at one by at least 15 points.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L743
+    title: False confidence from repetition in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With independent fitting, h = 20% and e = 10%, the false copier rate at nine reports exceeds that at one by at least 15 points.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L744
+    title: Matched marginal error in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With independent fitting, five reports and u = 20%, the false copier rate at h = 4/27 exceeds that at h = 0 by at least 15 points.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L745
+    title: Matched marginal error in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With independent fitting, five reports and u = 20%, the false copier rate at h = 4/27 exceeds that at h = 0 by at least 15 points.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L746
+    title: Allowing for a shared mistake in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With nine reports, h = 20% and e = 10%, the independent analyst's false copier rate exceeds the shared analyst's by at least 15 points.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L747
+    title: Allowing for a shared mistake in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With nine reports, h = 20% and e = 10%, the independent analyst's false copier rate exceeds the shared analyst's by at least 15 points.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L748
+    title: Breadth versus pairs in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With shared fitting, h = 0 and e = 10%, 512 singles beat 256 pairs by at least three points in balanced forced accuracy.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L749
+    title: Breadth versus pairs in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With shared fitting, h = 0 and e = 10%, 512 singles beat 256 pairs by at least three points in balanced forced accuracy.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L750
+    title: Paying for verification in B
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm B. With shared fitting, h = 20% and e = 10%, 256 singles with 64 audits beat both 512 singles and 256 pairs by at least three points in balanced forced accuracy.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
+  - id: L751
+    title: Paying for verification in C
+    priority: P0
+    milestone: I6-repetition
+    kind: model
+    statement: >
+      Arm C. With shared fitting, h = 20% and e = 10%, 256 singles with 64 audits beat both 512 singles and 256 pairs by at least three points in balanced forced accuracy.
+    source:
+      - "I6 design in eval/models/i6-design.md. Identification issue 68. I5 L712 and L713."
+    assumptions:
+      - "I6 static design. A shared flip h of the cue X gives R. Repeats independently flip R at rate e. Audits read X. No behavioral feedback."
+      - "Use 512 groups and the registered discrete priors. False copier rates count confident copier labels over all primary trials."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Public agreement motivates the identification question."
+      - assumption: shared-record
+        origin: modeling-convenience
+        role: setup
+        note: "One record per group. No dependence between groups."
+    counterexample: >
+      The simultaneous upper bound for any required comparison is below the registered minimum.
+    formalization_delta: >
+      Distinguishing specified binary rules under measurement error cannot establish an individual motive or test G4.
+    stands_in_for: G4
+    review_flags:
+      - "Use 65536 trials per truth and the registered simultaneous bounds. Allow 0.011 per rate and 0.022 per difference."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -27953,3 +28621,4 @@ changelog:
   - "2026-12-27 v0.2.47 reports I4. Seven calibrated checks reproduced. Six of 16 finite sample predictions reproduced and ten were refuted. Earlier claims unchanged."
   - "2026-12-27 v0.2.48 preregisters I5 before implementation. L710 through L713 check algebra. L714 through L729 predict finite recovery. Earlier claims unchanged."
   - "2026-12-27 v0.2.48 reports I5. Four algebraic checks and ten of 16 predictions reproduced. Six predictions were refuted. Earlier claims unchanged."
+  - "2026-12-27 v0.2.49 preregisters I6 before proof, implementation or trials. L730 through L733 cover theorems and checks. L734 through L751 are finite predictions. Earlier claims unchanged."
