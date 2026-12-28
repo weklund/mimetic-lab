@@ -1,0 +1,1878 @@
+{
+  "identities": [
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "0",
+      "rule": "L",
+      "u": "1/20"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "0",
+      "rule": "L",
+      "u": "7/95"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "0",
+      "rule": "L",
+      "u": "1/10"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "0",
+      "rule": "L",
+      "u": "1/8"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "0",
+      "rule": "L",
+      "u": "3/20"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "0",
+      "rule": "L",
+      "u": "1/6"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "0",
+      "rule": "L",
+      "u": "1/5"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "0",
+      "rule": "L",
+      "u": "1/4"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "0",
+      "rule": "L",
+      "u": "3/10"
+    },
+    {
+      "arm": "B",
+      "covariance": "1539/40000",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/20",
+      "rule": "L",
+      "u": "19/200"
+    },
+    {
+      "arm": "B",
+      "covariance": "6561/190000",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/20",
+      "rule": "L",
+      "u": "221/1900"
+    },
+    {
+      "arm": "B",
+      "covariance": "19/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/20",
+      "rule": "L",
+      "u": "7/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "171/6400",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/20",
+      "rule": "L",
+      "u": "13/80"
+    },
+    {
+      "arm": "B",
+      "covariance": "931/40000",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/20",
+      "rule": "L",
+      "u": "37/200"
+    },
+    {
+      "arm": "B",
+      "covariance": "19/900",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/20",
+      "rule": "L",
+      "u": "1/5"
+    },
+    {
+      "arm": "B",
+      "covariance": "171/10000",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/20",
+      "rule": "L",
+      "u": "23/100"
+    },
+    {
+      "arm": "B",
+      "covariance": "19/1600",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/20",
+      "rule": "L",
+      "u": "11/40"
+    },
+    {
+      "arm": "B",
+      "covariance": "19/2500",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/20",
+      "rule": "L",
+      "u": "8/25"
+    },
+    {
+      "arm": "B",
+      "covariance": "729/10000",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/10",
+      "rule": "L",
+      "u": "7/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "59049/902500",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/10",
+      "rule": "L",
+      "u": "151/950"
+    },
+    {
+      "arm": "B",
+      "covariance": "36/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/10",
+      "rule": "L",
+      "u": "9/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "81/1600",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/10",
+      "rule": "L",
+      "u": "1/5"
+    },
+    {
+      "arm": "B",
+      "covariance": "441/10000",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/10",
+      "rule": "L",
+      "u": "11/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "1/25",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/10",
+      "rule": "L",
+      "u": "7/30"
+    },
+    {
+      "arm": "B",
+      "covariance": "81/2500",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/10",
+      "rule": "L",
+      "u": "13/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "9/400",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/10",
+      "rule": "L",
+      "u": "3/10"
+    },
+    {
+      "arm": "B",
+      "covariance": "9/625",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/10",
+      "rule": "L",
+      "u": "17/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "23/225",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "4/27",
+      "rule": "L",
+      "u": "11/60"
+    },
+    {
+      "arm": "B",
+      "covariance": "828/9025",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "4/27",
+      "rule": "L",
+      "u": "1/5"
+    },
+    {
+      "arm": "B",
+      "covariance": "1472/18225",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "4/27",
+      "rule": "L",
+      "u": "59/270"
+    },
+    {
+      "arm": "B",
+      "covariance": "23/324",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "4/27",
+      "rule": "L",
+      "u": "17/72"
+    },
+    {
+      "arm": "B",
+      "covariance": "1127/18225",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "4/27",
+      "rule": "L",
+      "u": "137/540"
+    },
+    {
+      "arm": "B",
+      "covariance": "368/6561",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "4/27",
+      "rule": "L",
+      "u": "43/162"
+    },
+    {
+      "arm": "B",
+      "covariance": "92/2025",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "4/27",
+      "rule": "L",
+      "u": "13/45"
+    },
+    {
+      "arm": "B",
+      "covariance": "23/729",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "4/27",
+      "rule": "L",
+      "u": "35/108"
+    },
+    {
+      "arm": "B",
+      "covariance": "368/18225",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "4/27",
+      "rule": "L",
+      "u": "97/270"
+    },
+    {
+      "arm": "B",
+      "covariance": "81/625",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/5",
+      "rule": "L",
+      "u": "23/100"
+    },
+    {
+      "arm": "B",
+      "covariance": "26244/225625",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/5",
+      "rule": "L",
+      "u": "116/475"
+    },
+    {
+      "arm": "B",
+      "covariance": "64/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/5",
+      "rule": "L",
+      "u": "13/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "9/100",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/5",
+      "rule": "L",
+      "u": "11/40"
+    },
+    {
+      "arm": "B",
+      "covariance": "49/625",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/5",
+      "rule": "L",
+      "u": "29/100"
+    },
+    {
+      "arm": "B",
+      "covariance": "16/225",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/5",
+      "rule": "L",
+      "u": "3/10"
+    },
+    {
+      "arm": "B",
+      "covariance": "36/625",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/5",
+      "rule": "L",
+      "u": "8/25"
+    },
+    {
+      "arm": "B",
+      "covariance": "1/25",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/5",
+      "rule": "L",
+      "u": "7/20"
+    },
+    {
+      "arm": "B",
+      "covariance": "16/625",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/5",
+      "rule": "L",
+      "u": "19/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "0",
+      "rule": "GL",
+      "u": "1/20"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "0",
+      "rule": "GL",
+      "u": "7/95"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "0",
+      "rule": "GL",
+      "u": "1/10"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "0",
+      "rule": "GL",
+      "u": "1/8"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "0",
+      "rule": "GL",
+      "u": "3/20"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "0",
+      "rule": "GL",
+      "u": "1/6"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "0",
+      "rule": "GL",
+      "u": "1/5"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "0",
+      "rule": "GL",
+      "u": "1/4"
+    },
+    {
+      "arm": "B",
+      "covariance": "0",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "0",
+      "rule": "GL",
+      "u": "3/10"
+    },
+    {
+      "arm": "B",
+      "covariance": "1539/40000",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "19/200"
+    },
+    {
+      "arm": "B",
+      "covariance": "6561/190000",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "221/1900"
+    },
+    {
+      "arm": "B",
+      "covariance": "19/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "7/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "171/6400",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "13/80"
+    },
+    {
+      "arm": "B",
+      "covariance": "931/40000",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "37/200"
+    },
+    {
+      "arm": "B",
+      "covariance": "19/900",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "1/5"
+    },
+    {
+      "arm": "B",
+      "covariance": "171/10000",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "23/100"
+    },
+    {
+      "arm": "B",
+      "covariance": "19/1600",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "11/40"
+    },
+    {
+      "arm": "B",
+      "covariance": "19/2500",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/20",
+      "rule": "GL",
+      "u": "8/25"
+    },
+    {
+      "arm": "B",
+      "covariance": "729/10000",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "7/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "59049/902500",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "151/950"
+    },
+    {
+      "arm": "B",
+      "covariance": "36/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "9/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "81/1600",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "1/5"
+    },
+    {
+      "arm": "B",
+      "covariance": "441/10000",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "11/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "1/25",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "7/30"
+    },
+    {
+      "arm": "B",
+      "covariance": "81/2500",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "13/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "9/400",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "3/10"
+    },
+    {
+      "arm": "B",
+      "covariance": "9/625",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/10",
+      "rule": "GL",
+      "u": "17/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "23/225",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "11/60"
+    },
+    {
+      "arm": "B",
+      "covariance": "828/9025",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "1/5"
+    },
+    {
+      "arm": "B",
+      "covariance": "1472/18225",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "59/270"
+    },
+    {
+      "arm": "B",
+      "covariance": "23/324",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "17/72"
+    },
+    {
+      "arm": "B",
+      "covariance": "1127/18225",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "137/540"
+    },
+    {
+      "arm": "B",
+      "covariance": "368/6561",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "43/162"
+    },
+    {
+      "arm": "B",
+      "covariance": "92/2025",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "13/45"
+    },
+    {
+      "arm": "B",
+      "covariance": "23/729",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "35/108"
+    },
+    {
+      "arm": "B",
+      "covariance": "368/18225",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "4/27",
+      "rule": "GL",
+      "u": "97/270"
+    },
+    {
+      "arm": "B",
+      "covariance": "81/625",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "23/100"
+    },
+    {
+      "arm": "B",
+      "covariance": "26244/225625",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "116/475"
+    },
+    {
+      "arm": "B",
+      "covariance": "64/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "13/50"
+    },
+    {
+      "arm": "B",
+      "covariance": "9/100",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "11/40"
+    },
+    {
+      "arm": "B",
+      "covariance": "49/625",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "29/100"
+    },
+    {
+      "arm": "B",
+      "covariance": "16/225",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "3/10"
+    },
+    {
+      "arm": "B",
+      "covariance": "36/625",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "8/25"
+    },
+    {
+      "arm": "B",
+      "covariance": "1/25",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "7/20"
+    },
+    {
+      "arm": "B",
+      "covariance": "16/625",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/5",
+      "rule": "GL",
+      "u": "19/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "0",
+      "rule": "S",
+      "u": "1/20"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "0",
+      "rule": "S",
+      "u": "7/95"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "0",
+      "rule": "S",
+      "u": "1/10"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "0",
+      "rule": "S",
+      "u": "1/8"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "0",
+      "rule": "S",
+      "u": "3/20"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "0",
+      "rule": "S",
+      "u": "1/6"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "0",
+      "rule": "S",
+      "u": "1/5"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "0",
+      "rule": "S",
+      "u": "1/4"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "0",
+      "rule": "S",
+      "u": "3/10"
+    },
+    {
+      "arm": "C",
+      "covariance": "1539/40000",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/20",
+      "rule": "S",
+      "u": "19/200"
+    },
+    {
+      "arm": "C",
+      "covariance": "6561/190000",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/20",
+      "rule": "S",
+      "u": "221/1900"
+    },
+    {
+      "arm": "C",
+      "covariance": "19/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/20",
+      "rule": "S",
+      "u": "7/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "171/6400",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/20",
+      "rule": "S",
+      "u": "13/80"
+    },
+    {
+      "arm": "C",
+      "covariance": "931/40000",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/20",
+      "rule": "S",
+      "u": "37/200"
+    },
+    {
+      "arm": "C",
+      "covariance": "19/900",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/20",
+      "rule": "S",
+      "u": "1/5"
+    },
+    {
+      "arm": "C",
+      "covariance": "171/10000",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/20",
+      "rule": "S",
+      "u": "23/100"
+    },
+    {
+      "arm": "C",
+      "covariance": "19/1600",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/20",
+      "rule": "S",
+      "u": "11/40"
+    },
+    {
+      "arm": "C",
+      "covariance": "19/2500",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/20",
+      "rule": "S",
+      "u": "8/25"
+    },
+    {
+      "arm": "C",
+      "covariance": "729/10000",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/10",
+      "rule": "S",
+      "u": "7/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "59049/902500",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/10",
+      "rule": "S",
+      "u": "151/950"
+    },
+    {
+      "arm": "C",
+      "covariance": "36/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/10",
+      "rule": "S",
+      "u": "9/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "81/1600",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/10",
+      "rule": "S",
+      "u": "1/5"
+    },
+    {
+      "arm": "C",
+      "covariance": "441/10000",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/10",
+      "rule": "S",
+      "u": "11/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "1/25",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/10",
+      "rule": "S",
+      "u": "7/30"
+    },
+    {
+      "arm": "C",
+      "covariance": "81/2500",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/10",
+      "rule": "S",
+      "u": "13/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "9/400",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/10",
+      "rule": "S",
+      "u": "3/10"
+    },
+    {
+      "arm": "C",
+      "covariance": "9/625",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/10",
+      "rule": "S",
+      "u": "17/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "23/225",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "4/27",
+      "rule": "S",
+      "u": "11/60"
+    },
+    {
+      "arm": "C",
+      "covariance": "828/9025",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "4/27",
+      "rule": "S",
+      "u": "1/5"
+    },
+    {
+      "arm": "C",
+      "covariance": "1472/18225",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "4/27",
+      "rule": "S",
+      "u": "59/270"
+    },
+    {
+      "arm": "C",
+      "covariance": "23/324",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "4/27",
+      "rule": "S",
+      "u": "17/72"
+    },
+    {
+      "arm": "C",
+      "covariance": "1127/18225",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "4/27",
+      "rule": "S",
+      "u": "137/540"
+    },
+    {
+      "arm": "C",
+      "covariance": "368/6561",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "4/27",
+      "rule": "S",
+      "u": "43/162"
+    },
+    {
+      "arm": "C",
+      "covariance": "92/2025",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "4/27",
+      "rule": "S",
+      "u": "13/45"
+    },
+    {
+      "arm": "C",
+      "covariance": "23/729",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "4/27",
+      "rule": "S",
+      "u": "35/108"
+    },
+    {
+      "arm": "C",
+      "covariance": "368/18225",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "4/27",
+      "rule": "S",
+      "u": "97/270"
+    },
+    {
+      "arm": "C",
+      "covariance": "81/625",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/5",
+      "rule": "S",
+      "u": "23/100"
+    },
+    {
+      "arm": "C",
+      "covariance": "26244/225625",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/5",
+      "rule": "S",
+      "u": "116/475"
+    },
+    {
+      "arm": "C",
+      "covariance": "64/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/5",
+      "rule": "S",
+      "u": "13/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "9/100",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/5",
+      "rule": "S",
+      "u": "11/40"
+    },
+    {
+      "arm": "C",
+      "covariance": "49/625",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/5",
+      "rule": "S",
+      "u": "29/100"
+    },
+    {
+      "arm": "C",
+      "covariance": "16/225",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/5",
+      "rule": "S",
+      "u": "3/10"
+    },
+    {
+      "arm": "C",
+      "covariance": "36/625",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/5",
+      "rule": "S",
+      "u": "8/25"
+    },
+    {
+      "arm": "C",
+      "covariance": "1/25",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/5",
+      "rule": "S",
+      "u": "7/20"
+    },
+    {
+      "arm": "C",
+      "covariance": "16/625",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/5",
+      "rule": "S",
+      "u": "19/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "0",
+      "rule": "GS",
+      "u": "1/20"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "0",
+      "rule": "GS",
+      "u": "7/95"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "0",
+      "rule": "GS",
+      "u": "1/10"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "0",
+      "rule": "GS",
+      "u": "1/8"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "0",
+      "rule": "GS",
+      "u": "3/20"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "0",
+      "rule": "GS",
+      "u": "1/6"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "0",
+      "rule": "GS",
+      "u": "1/5"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "0",
+      "rule": "GS",
+      "u": "1/4"
+    },
+    {
+      "arm": "C",
+      "covariance": "0",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "0",
+      "rule": "GS",
+      "u": "3/10"
+    },
+    {
+      "arm": "C",
+      "covariance": "1539/40000",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "19/200"
+    },
+    {
+      "arm": "C",
+      "covariance": "6561/190000",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "221/1900"
+    },
+    {
+      "arm": "C",
+      "covariance": "19/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "7/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "171/6400",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "13/80"
+    },
+    {
+      "arm": "C",
+      "covariance": "931/40000",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "37/200"
+    },
+    {
+      "arm": "C",
+      "covariance": "19/900",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "1/5"
+    },
+    {
+      "arm": "C",
+      "covariance": "171/10000",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "23/100"
+    },
+    {
+      "arm": "C",
+      "covariance": "19/1600",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "11/40"
+    },
+    {
+      "arm": "C",
+      "covariance": "19/2500",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/20",
+      "rule": "GS",
+      "u": "8/25"
+    },
+    {
+      "arm": "C",
+      "covariance": "729/10000",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "7/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "59049/902500",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "151/950"
+    },
+    {
+      "arm": "C",
+      "covariance": "36/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "9/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "81/1600",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "1/5"
+    },
+    {
+      "arm": "C",
+      "covariance": "441/10000",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "11/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "1/25",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "7/30"
+    },
+    {
+      "arm": "C",
+      "covariance": "81/2500",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "13/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "9/400",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "3/10"
+    },
+    {
+      "arm": "C",
+      "covariance": "9/625",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/10",
+      "rule": "GS",
+      "u": "17/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "23/225",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "11/60"
+    },
+    {
+      "arm": "C",
+      "covariance": "828/9025",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "1/5"
+    },
+    {
+      "arm": "C",
+      "covariance": "1472/18225",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "59/270"
+    },
+    {
+      "arm": "C",
+      "covariance": "23/324",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "17/72"
+    },
+    {
+      "arm": "C",
+      "covariance": "1127/18225",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "137/540"
+    },
+    {
+      "arm": "C",
+      "covariance": "368/6561",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "43/162"
+    },
+    {
+      "arm": "C",
+      "covariance": "92/2025",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "13/45"
+    },
+    {
+      "arm": "C",
+      "covariance": "23/729",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "35/108"
+    },
+    {
+      "arm": "C",
+      "covariance": "368/18225",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "4/27",
+      "rule": "GS",
+      "u": "97/270"
+    },
+    {
+      "arm": "C",
+      "covariance": "81/625",
+      "disagreement": "19/200",
+      "e": "1/20",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "23/100"
+    },
+    {
+      "arm": "C",
+      "covariance": "26244/225625",
+      "disagreement": "1232/9025",
+      "e": "7/95",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "116/475"
+    },
+    {
+      "arm": "C",
+      "covariance": "64/625",
+      "disagreement": "9/50",
+      "e": "1/10",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "13/50"
+    },
+    {
+      "arm": "C",
+      "covariance": "9/100",
+      "disagreement": "7/32",
+      "e": "1/8",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "11/40"
+    },
+    {
+      "arm": "C",
+      "covariance": "49/625",
+      "disagreement": "51/200",
+      "e": "3/20",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "29/100"
+    },
+    {
+      "arm": "C",
+      "covariance": "16/225",
+      "disagreement": "5/18",
+      "e": "1/6",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "3/10"
+    },
+    {
+      "arm": "C",
+      "covariance": "36/625",
+      "disagreement": "8/25",
+      "e": "1/5",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "8/25"
+    },
+    {
+      "arm": "C",
+      "covariance": "1/25",
+      "disagreement": "3/8",
+      "e": "1/4",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "7/20"
+    },
+    {
+      "arm": "C",
+      "covariance": "16/625",
+      "disagreement": "21/50",
+      "e": "3/10",
+      "h": "1/5",
+      "rule": "GS",
+      "u": "19/50"
+    }
+  ],
+  "witnesses": [
+    {
+      "audited_tv": "4/105",
+      "cells": 4,
+      "e": "0",
+      "identical": true,
+      "k": 0,
+      "rho_GS": "None",
+      "rho_S": "1"
+    },
+    {
+      "audited_tv": "4/27",
+      "cells": 8,
+      "e": "0",
+      "identical": true,
+      "k": 1,
+      "rho_GS": "None",
+      "rho_S": "1"
+    },
+    {
+      "audited_tv": "4/27",
+      "cells": 16,
+      "e": "0",
+      "identical": true,
+      "k": 2,
+      "rho_GS": "None",
+      "rho_S": "1"
+    },
+    {
+      "audited_tv": "4/27",
+      "cells": 32,
+      "e": "0",
+      "identical": true,
+      "k": 3,
+      "rho_GS": "None",
+      "rho_S": "1"
+    },
+    {
+      "audited_tv": "4/27",
+      "cells": 64,
+      "e": "0",
+      "identical": true,
+      "k": 4,
+      "rho_GS": "None",
+      "rho_S": "1"
+    },
+    {
+      "audited_tv": "4/27",
+      "cells": 128,
+      "e": "0",
+      "identical": true,
+      "k": 5,
+      "rho_GS": "None",
+      "rho_S": "1"
+    },
+    {
+      "audited_tv": "4/27",
+      "cells": 256,
+      "e": "0",
+      "identical": true,
+      "k": 6,
+      "rho_GS": "None",
+      "rho_S": "1"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 4,
+      "e": "1/10",
+      "identical": true,
+      "k": 0,
+      "rho_GS": "0",
+      "rho_S": "5888/12449"
+    },
+    {
+      "audited_tv": "16/135",
+      "cells": 8,
+      "e": "1/10",
+      "identical": true,
+      "k": 1,
+      "rho_GS": "0",
+      "rho_S": "5888/12449"
+    },
+    {
+      "audited_tv": "2962/23625",
+      "cells": 16,
+      "e": "1/10",
+      "identical": true,
+      "k": 2,
+      "rho_GS": "0",
+      "rho_S": "5888/12449"
+    },
+    {
+      "audited_tv": "472/3375",
+      "cells": 32,
+      "e": "1/10",
+      "identical": true,
+      "k": 3,
+      "rho_GS": "0",
+      "rho_S": "5888/12449"
+    },
+    {
+      "audited_tv": "167387/1181250",
+      "cells": 64,
+      "e": "1/10",
+      "identical": true,
+      "k": 4,
+      "rho_GS": "0",
+      "rho_S": "5888/12449"
+    },
+    {
+      "audited_tv": "12286/84375",
+      "cells": 128,
+      "e": "1/10",
+      "identical": true,
+      "k": 5,
+      "rho_GS": "0",
+      "rho_S": "5888/12449"
+    },
+    {
+      "audited_tv": "1726601/11812500",
+      "cells": 256,
+      "e": "1/10",
+      "identical": true,
+      "k": 6,
+      "rho_GS": "0",
+      "rho_S": "5888/12449"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 4,
+      "e": "1/5",
+      "identical": true,
+      "k": 0,
+      "rho_GS": "0",
+      "rho_S": "23/104"
+    },
+    {
+      "audited_tv": "4/45",
+      "cells": 8,
+      "e": "1/5",
+      "identical": true,
+      "k": 1,
+      "rho_GS": "0",
+      "rho_S": "23/104"
+    },
+    {
+      "audited_tv": "796/7875",
+      "cells": 16,
+      "e": "1/5",
+      "identical": true,
+      "k": 2,
+      "rho_GS": "0",
+      "rho_S": "23/104"
+    },
+    {
+      "audited_tv": "44/375",
+      "cells": 32,
+      "e": "1/5",
+      "identical": true,
+      "k": 3,
+      "rho_GS": "0",
+      "rho_S": "23/104"
+    },
+    {
+      "audited_tv": "8084/65625",
+      "cells": 64,
+      "e": "1/5",
+      "identical": true,
+      "k": 4,
+      "rho_GS": "0",
+      "rho_S": "23/104"
+    },
+    {
+      "audited_tv": "1228/9375",
+      "cells": 128,
+      "e": "1/5",
+      "identical": true,
+      "k": 5,
+      "rho_GS": "0",
+      "rho_S": "23/104"
+    },
+    {
+      "audited_tv": "14668/109375",
+      "cells": 256,
+      "e": "1/5",
+      "identical": true,
+      "k": 6,
+      "rho_GS": "0",
+      "rho_S": "23/104"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 4,
+      "e": "1/2",
+      "identical": true,
+      "k": 0,
+      "rho_GS": "0",
+      "rho_S": "0"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 8,
+      "e": "1/2",
+      "identical": true,
+      "k": 1,
+      "rho_GS": "0",
+      "rho_S": "0"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 16,
+      "e": "1/2",
+      "identical": true,
+      "k": 2,
+      "rho_GS": "0",
+      "rho_S": "0"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 32,
+      "e": "1/2",
+      "identical": true,
+      "k": 3,
+      "rho_GS": "0",
+      "rho_S": "0"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 64,
+      "e": "1/2",
+      "identical": true,
+      "k": 4,
+      "rho_GS": "0",
+      "rho_S": "0"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 128,
+      "e": "1/2",
+      "identical": true,
+      "k": 5,
+      "rho_GS": "0",
+      "rho_S": "0"
+    },
+    {
+      "audited_tv": "4/105",
+      "cells": 256,
+      "e": "1/2",
+      "identical": true,
+      "k": 6,
+      "rho_GS": "0",
+      "rho_S": "0"
+    }
+  ]
+}

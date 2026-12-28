@@ -1,0 +1,20 @@
+claim,arm,test,value,allowance,minimum,status
+L733,,exact identities,1.0000000000,0.0000000000,1.0000000000,reproduced
+L734,B,pairs estimate,0.9935607910,0.0110000000,0.9000000000,reproduced
+L735,C,pairs estimate,0.9934997559,0.0110000000,0.9000000000,reproduced
+L736,B,pairs accuracy,0.8273620605,0.0110000000,0.8000000000,reproduced
+L737,C,pairs accuracy,0.8216018677,0.0110000000,0.8000000000,reproduced
+L738,B,five accuracy,0.8305816650,0.0110000000,0.8000000000,reproduced
+L739,C,five accuracy,0.8232650757,0.0110000000,0.8000000000,reproduced
+L740,B,shared accuracy,0.7768783569,0.0110000000,0.7500000000,reproduced
+L741,C,shared accuracy,0.7864303589,0.0110000000,0.7500000000,reproduced
+L742,B,false nine minus one,0.6116638184,0.0220000000,0.1500000000,reproduced
+L743,C,false nine minus one,0.6339263916,0.0220000000,0.1500000000,reproduced
+L744,B,false matched error,0.3285827637,0.0220000000,0.1500000000,reproduced
+L745,C,false matched error,0.3475952148,0.0220000000,0.1500000000,reproduced
+L746,B,false independent minus shared,0.6072235107,0.0220000000,0.1500000000,reproduced
+L747,C,false independent minus shared,0.6307220459,0.0220000000,0.1500000000,reproduced
+L748,B,singles minus pairs,0.0033798218,0.0220000000,0.0300000000,refuted
+L749,C,singles minus pairs,-0.0433807373,0.0220000000,0.0300000000,refuted
+L750,B,audited minus better unaudited,0.0195236206,0.0220000000,0.0300000000,stated
+L751,C,audited minus better unaudited,0.0253143311,0.0220000000,0.0300000000,stated
