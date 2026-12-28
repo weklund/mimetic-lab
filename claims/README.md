@@ -1,6 +1,6 @@
 # Claim map: scheme and rules
 
-Status: draft v0.2.49, 2026-12-27. Working file for the lab. Edit claims in `claims.yaml`; this file only defines the scheme.
+Status: draft v0.2.50, 2026-12-27. Working file for the lab. Edit claims in `claims.yaml`; this file only defines the scheme.
 
 ## Epistemic limit
 
@@ -16,7 +16,7 @@ When this scheme was written (vault checked 2026-11-11, commit 62e9777), the Sec
 |---|---|
 | `id` | Stable ID. Prefix: `G` Girard text, `B` Black model, `S` Sack model, `O` other literature, `L` the lab's own model (`eval/models/`), `W` Wes. Never reuse an ID. |
 | `priority` | `P0` needed by a first milestone, `P1` supports a milestone, `P2` later. |
-| `milestone` | `M1-black-phase-boundary`, `M2-sack-lean`, `M3-literature-map`, `M4a-side-taking`, `M4b-tipping-point`, `M4-minimal-model`, `M5-first-stone`, `M5b-update-order`, `E2-endogenous-hostility`, `E2b-speed`, `E2c-victim-selection`, `E3-expulsion-peace`, `E3b-last-accusation`, `E3c-next-target`, `E3d-marks`, `E3e-object`, `E3f-rivalry`, `E3g-timing`, `E3h-switching`, `R1-robustness`, `C1-model-obstacle`, `C2-bystanders`, `C3-recovery`, `C3b-contagion`, `C3c-shape`, `C3d-crowd`, `C3e-visibility`, `C3f-transmission`, `C3g-reinforcement`, `C3h-spacing`, `C3i-connectivity`, `C3j-evidence`, `C3k-fragility`, `C3l-dissent`, `C3m-persistence`, `C3n-identity`, `C3o-memory`, `C3p-timing`, `I1-identification`, `I2-recovery`, `I3-display`, `I4-motives`, `I5-evidence`, `I6-repetition`, or `later`. Definitions of done are in `ROADMAP.md` and, when present, in the `done_when` field of the milestone block at the top of `claims.yaml`. |
+| `milestone` | `M1-black-phase-boundary`, `M2-sack-lean`, `M3-literature-map`, `M4a-side-taking`, `M4b-tipping-point`, `M4-minimal-model`, `M5-first-stone`, `M5b-update-order`, `E2-endogenous-hostility`, `E2b-speed`, `E2c-victim-selection`, `E3-expulsion-peace`, `E3b-last-accusation`, `E3c-next-target`, `E3d-marks`, `E3e-object`, `E3f-rivalry`, `E3g-timing`, `E3h-switching`, `R1-robustness`, `C1-model-obstacle`, `C2-bystanders`, `C3-recovery`, `C3b-contagion`, `C3c-shape`, `C3d-crowd`, `C3e-visibility`, `C3f-transmission`, `C3g-reinforcement`, `C3h-spacing`, `C3i-connectivity`, `C3j-evidence`, `C3k-fragility`, `C3l-dissent`, `C3m-persistence`, `C3n-identity`, `C3o-memory`, `C3p-timing`, `I1-identification`, `I2-recovery`, `I3-display`, `I4-motives`, `I5-evidence`, `I6-repetition`, `I7-verification`, or `later`. Definitions of done are in `ROADMAP.md` and, when present, in the `done_when` field of the milestone block at the top of `claims.yaml`. |
 | `kind` | `textual` (claim about what a text says), `empirical` (about the world), `model` (about a stated model), `theorem` (provable in a stated formal system). |
 | `statement` | Wording precise enough to pass or fail. |
 | `source` | Work, edition, page or section. Mark `locator: incomplete` when not checked against the primary text. |
