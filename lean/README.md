@@ -183,6 +183,8 @@ The [M6a audience design](../eval/models/m6a.md) assigns confidential and peer-v
 
 [L730–L732](SackTheorem/RepeatedEvidence.lean) work with finite real-valued mass functions. `common_channel` preserves equality for any conditional distribution of a finite transcript. `witness` and `all_lengths` specialize this to the paid coin display. `sharp_boundary` characterizes intersection of the complete two-report laws even when the downstream rates can differ. `direct_separation` bypasses the shared record. See the [nine axiom guards](SackTheorem/RepeatedEvidenceAxiomAudit.lean) and [registered assumptions](../eval/models/i6-design.md).
 
+[M6c](../eval/models/m6c.md) enumerates a finite transcript of two judgments and a sanction. Under the specified hostility and duty rules its law is identical in each cell. The premise for using `common_channel` is equality of those input laws. Applying the same downstream measurement to either transcript preserves equality. The M6c equality itself is checked in Python. The Lean theorem supplies no assumption about actual observers.
+
 ## I1 · The Observational Equivalence Theorem
 
 [L634–L639](SackTheorem/Identification.lean) define the law of ordered binary votes, newest first. The ticket probabilities determine all path masses. `observational_equivalence` characterizes representability by a mixture over a single common propensity. `full_uniform` evaluates the integral via the beta function. `random_order_iff` extends the classification to arbitrary pre-existing private votes under independent uniform assignment to positions.

@@ -28,3 +28,4 @@ jobs:
       - run: python -m pip install -r eval/e2/requirements.txt
       - run: python -m eval.m6a.report --check
       - run: python -m eval.m6b.report --check
+      - run: python -m eval.m6c.report --check
