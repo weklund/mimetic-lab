@@ -33981,6 +33981,7 @@ claims:
       For fixed rosters the weighted excess for a marked identity set S is B minus the sum of c over S. Each c is nonnegative and sums w/n over that person's appearances.
     source:
       - "M6i L919 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Proof in lean/SackTheorem/ConnectedComparison.lean with ConnectedComparisonAxiomAudit.lean. See eval/models/m6i.md."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Use fixed nonnegative weights. Each hidden person appears at most once per event and has one stable flag."
@@ -34000,7 +34001,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "Regrouping the event sums gives the nonnegative appearance coefficients."
+    status: proved-in-lean
 
   - id: L920
     title: Arbitrary joint restrictions
@@ -34011,6 +34013,7 @@ claims:
       Every nonempty finite family of permitted assignments has attained sharp bounds. Restricting to a nonempty subfamily can only raise the lower bound and lower the upper bound. The endpoints decide strict positivity, strict negativity and the possibility of both signs.
     source:
       - "M6i L920 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Proof in lean/SackTheorem/ConnectedComparison.lean with ConnectedComparisonAxiomAudit.lean. See eval/models/m6i.md."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "The nonempty family lists exactly the joint assignments allowed. The score and weights stay fixed."
@@ -34030,7 +34033,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "Nonempty families have witnessed extrema. Infeasible families receive no interval."
+    status: proved-in-lean
 
   - id: L921
     title: When linkage preserves the old bounds
@@ -34041,6 +34045,7 @@ claims:
       Linking repeated unknown flags alone preserves both fixed-size M6h endpoints. Under additional restrictions the lower endpoint survives exactly when some permitted assignment marks every positive-coefficient person. The upper survives exactly when some permitted assignment marks none of them.
     source:
       - "M6i L921 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Proof in lean/SackTheorem/ConnectedComparison.lean with ConnectedComparisonAxiomAudit.lean. See eval/models/m6i.md."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Repeated appearances have the same pre-existing flag. All identities are otherwise free until a family is imposed."
@@ -34060,7 +34065,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "The two uniform assignments preserve both M6h endpoints. Only positive coefficients constrain survival."
+    status: proved-in-lean
 
   - id: L922
     title: Recovering one shared flag
@@ -34071,6 +34077,7 @@ claims:
       With linkage alone, revealing person p as clear raises the lower bound by c(p) and leaves the upper fixed. Revealing p as marked lowers the upper by c(p) and leaves the lower fixed. Either reveal reduces width by c(p).
     source:
       - "M6i L922 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Proof in lean/SackTheorem/ConnectedComparison.lean with ConnectedComparisonAxiomAudit.lean. See eval/models/m6i.md."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "No quotas or other restrictions before the reveal. All appearances of one person are resolved together."
@@ -34090,7 +34097,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "A free reveal removes the sum of w/n over appearances of the resolved person."
+    status: proved-in-lean
 
   - id: L923
     title: Sharp bounds with a quota on distinct people
@@ -34101,6 +34109,7 @@ claims:
       For exactly q marked identities with 0 <= q <= m, the lower endpoint subtracts the q largest coefficients from B and the upper subtracts the q smallest. An assignment attains an endpoint exactly when it has the corresponding ranking, allowing ties.
     source:
       - "M6i L923 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Proof in lean/SackTheorem/ConnectedComparison.lean with ConnectedComparisonAxiomAudit.lean. See eval/models/m6i.md."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Count distinct identities once, including those with zero weight. The quota is the only restriction besides linkage."
@@ -34120,7 +34129,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "Ranked sums give sharp bounds. The pairwise exchange criterion includes all ties."
+    status: proved-in-lean
 
   - id: L924
     title: When a quota determines the comparison
@@ -34131,6 +34141,7 @@ claims:
       The exact-quota bounds agree exactly when q is zero, q equals m or all person coefficients are equal. This includes empty rosters, ties and zero weights.
     source:
       - "M6i L924 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Proof in lean/SackTheorem/ConnectedComparison.lean with ConnectedComparisonAxiomAudit.lean. See eval/models/m6i.md."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Same unrestricted exact quota as L923. Point identification concerns the score, not the assignment."
@@ -34150,7 +34161,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require a pinned Lean proof with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "At an interior quota, equality of the endpoints forces equal contributions across the cut."
+    status: proved-in-lean
 
   - id: L925
     title: Linkage and free reveals on the grid
@@ -34161,6 +34173,7 @@ claims:
       On every registered grid case, the direct and regrouped scores agree assignment by assignment. Linkage preserves both unrestricted endpoints, and each free reveal changes the endpoints and width as in L922.
     source:
       - "M6i L925 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Results in eval/models/m6i.md and eval/m6i/verdicts.csv. Replay with python -m eval.m6i --check."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Generate each slot separately and then enforce equality across appearances."
@@ -34180,7 +34193,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "All 21780 cases and 153360 reveals agreed. Linkage removed values in 7328 cases."
+    status: reproduced
 
   - id: L926
     title: All distinct-person quotas on the grid
@@ -34191,6 +34205,7 @@ claims:
       At every registered quota, enumeration agrees with both ranked endpoints, the full sets of optimizers, the three strict sign tests and the point-identification criterion.
     source:
       - "M6i L926 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Results in eval/models/m6i.md and eval/m6i/verdicts.csv. Replay with python -m eval.m6i --check."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Use each integer quota from zero through the number of distinct hidden people."
@@ -34210,7 +34225,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "All 98460 quota cases agreed, including the complete optimizer sets."
+    status: reproduced
 
   - id: L927
     title: Every joint family in the three-person example
@@ -34221,6 +34237,7 @@ claims:
       Every nonempty family in the registered overlap example satisfies the endpoint survival, sign and nesting tests. The empty family yields infeasibility. The two local quotas give exactly two assignments of score zero and are incompatible with a global quota of three.
     source:
       - "M6i L927 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Results in eval/models/m6i.md and eval/m6i/verdicts.csv. Replay with python -m eval.m6i --check."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Use all subfamilies of the eight assignments with rosters {A,B} and {A,C}. Each local quota requires one marked hidden person."
@@ -34240,7 +34257,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "All 256 families and 1016 deletions agreed. The conflicting quota example is infeasible."
+    status: reproduced
 
   - id: L928
     title: Identical extremes can hide different attainable values
@@ -34251,6 +34269,7 @@ claims:
       The unlinked L906 pair reproduces the four archived values. Linking its two alternatives as one person removes zero and keeps both extremes. With distinct people the quota of one gives only zero.
     source:
       - "M6i L928 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Results in eval/models/m6i.md and eval/m6i/verdicts.csv. Replay with python -m eval.m6i --check."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Use the observed L906 pair and equal event weights. Apply the quota only in the distinct-person case."
@@ -34270,7 +34289,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "Linking the two alternatives removes zero. The quota on distinct alternatives forces zero."
+    status: reproduced
 
   - id: L929
     title: Information from a person with zero weight
@@ -34281,6 +34301,7 @@ claims:
       In the registered distinct-person example with weights (1,0) and quota one, revealing the zero-coefficient person's flag removes 1/2 of width for either bit. Without the quota it removes zero.
     source:
       - "M6i L929 in eval/models/m6i-design.md, extending M6h L909 through L913 and the L917 quota example."
+      - "Results in eval/models/m6i.md and eval/m6i/verdicts.csv. Replay with python -m eval.m6i --check."
     assumptions:
       - "One known selection per fixed roster. Stable pre-selection markers and known links. No time updates or sampling."
       - "Use the L906 rosters and resolve the second person's flag. The quota links the two hidden flags."
@@ -34300,7 +34321,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered check exactly. A counterexample refutes. Incomplete verification stays stated."
-    status: stated
+      - "Under the quota, either value of the second flag removes 1/2 of width. The free gain is zero."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -34466,3 +34488,4 @@ changelog:
   - "2026-12-28 v0.2.58 preregisters M6h L909 through L918 following PR 108 before proof or enumeration. Earlier claims unchanged."
   - "2026-12-28 v0.2.58 reports M6h. L909 through L913 proved in Lean and L914 through L918 reproduced. The 947 earlier records are unchanged. No empirical verdict."
   - "2026-12-28 v0.2.59 registers M6i L919 through L929 following PR 109 before formalization and enumeration. Earlier claims unchanged."
+  - "2026-12-28 v0.2.59 reports M6i. L919 through L924 proved in Lean and L925 through L929 reproduced. The 957 earlier records are unchanged. No empirical verdict."

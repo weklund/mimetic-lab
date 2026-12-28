@@ -171,6 +171,16 @@ Publish the same pair in both histories at 48 and again at 50. These two overrid
 
 All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. The result assumes common time-indexed inputs and no state beyond the roster. The [C3p simulation](../eval/models/c3p.md) tests the case of two blank overrides and separately measures what happens without them.
 
+## M6i · The Connected Comparison Group
+
+[L919 through L924](SackTheorem/ConnectedComparison.lean) start from the fixed-size M6h score. Each hidden person has one stable binary marker. The marked set S is shared by all events. The weights are fixed and nonnegative.
+
+* `regroup` collects a person's contributions across rosters. `old_endpoints`, `free`, `survival` and `linked_bounds` identify the free endpoints and when they survive added restrictions. `reveal` fixes one shared flag with no prior quota.
+* `Sharp` requires both containment and witnesses. `feasible_iff`, `nested` and `directions` establish existence, nesting and strict sign criteria for arbitrary finite families.
+* `optimizers`, `quota_bounds` and `linked_quota` give all ties and sharp bounds when exactly q distinct people are marked. `point` characterizes when the score is unique. The ranking argument permits any real coefficients. The roster comparison supplies nonnegative ones.
+
+[Thirteen guards](SackTheorem/ConnectedComparisonAxiomAudit.lean) cover the public theorems. See the [report](../eval/models/m6i.md) for exact examples, including incompatible constraints.
+
 ## M6h · The Missing Comparison Group
 
 [L909 through L913](SackTheorem/MissingComparison.lean) concern one selected person per event and a binary marker. The selected person is included in the known count. `Feasible` allows every combination of integer hidden sizes and marked counts within the bounds. The same nonnegative real weights apply to every completion.
@@ -245,6 +255,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/Timing.lean` and `SackTheorem/TimingAxiomAudit.lean` contain L558 and its five guards
 - `SackTheorem/ImperfectVerification.lean` and `SackTheorem/ImperfectVerificationAxiomAudit.lean` contain L752 to L754 and their axiom guards
 - `SackTheorem/RepeatedEvidence.lean` and `SackTheorem/RepeatedEvidenceAxiomAudit.lean` contain L730 to L732 and their axiom guards
+- `SackTheorem/ConnectedComparison.lean` and `SackTheorem/ConnectedComparisonAxiomAudit.lean` contain L919 through L924 and their axiom guards
 - `SackTheorem/MissingComparison.lean` and `SackTheorem/MissingComparisonAxiomAudit.lean` contain L909 through L913 and their axiom guards
 - `SackTheorem/Identification.lean` and `SackTheorem/IdentificationAxiomAudit.lean` contain L634 to L639 and their axiom guards
 - `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`: build configuration

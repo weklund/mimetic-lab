@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6i-design.md) following [#109](https://github.com/weklund/mimetic-lab/pull/109). Which values remain possible when the same person appears in multiple rosters? When does a joint restriction eliminate an extreme? Can a known total determine the comparison while individual markers remain unknown? Prove the constrained bounds in Lean and test them on artificial inputs. Keep outcomes closed.
 
+[Results](eval/models/m6i.md) · [Lean](lean/SackTheorem/ConnectedComparison.lean) · [Replay](eval/m6i/README.md). Six claims proved and five reproduced. Linkage alone preserved both endpoints in every case while removing possible scores in 7,328 of 21,780 artificial cases. Knowing the number of marked people narrowed 75,816 of 98,460 quota comparisons. With an interior quota the answer is unique exactly when all person contributions are equal.
+
+**Next decision.** For P1, document whether identifiers and markers persist and whether recorded totals count people or appearances. Check compatibility before evaluating a comparison. Keep both M6g quarantines and the single M6 test in place.
+
 **[M6h, The Missing Comparison Group](https://github.com/weklund/mimetic-lab/milestone/49)**
 
 [Preregistration](eval/models/m6h-design.md) following [#108](https://github.com/weklund/mimetic-lab/pull/108). How far can missing alternatives move the excess of a marker among those selected? What remains knowable without an upper bound on group size? How much does one recovered flag help at a known size? Extend L906 to weighted events, with Lean proofs and exact artificial cases. Preserve both M6g quarantines and the single M6 test.
@@ -380,7 +384,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6f-after-close | What does delayed assignment distinguish? | Test L878 through L901 and prove L892. | Publish all decisions, the missing-response theorem, audit and feasibility comparison. | [Synthetic plan](eval/models/m6f-design.md) after [PR #106](https://github.com/weklund/mimetic-lab/pull/106). [Results](eval/models/m6f.md). |
 | M6g-eligible-alternatives | Which opportunity sets separate rival choices? | Check L902 through L908 and audit source documentation. | Record eligibility and compare with L774 without outcomes. | [Plan](eval/models/m6g-design.md) after [PR #107](https://github.com/weklund/mimetic-lab/pull/107). [Results](eval/models/m6g.md). |
 | M6h-missing-comparison | When can incomplete rosters determine the direction of selection? | Prove L909 through L913 and replay L914 through L918. | Publish all bounds, examples and limitations. | [Plan](eval/models/m6h-design.md) after [PR #108](https://github.com/weklund/mimetic-lab/pull/108). [Results](eval/models/m6h.md). |
-| M6i-connected-comparison | What do linked identities and quotas reveal? | Prove L919 through L924 and replay L925 through L929. | Report sharp bounds, feasible assignments and incompatible restrictions. | [Plan](eval/models/m6i-design.md) after [PR #109](https://github.com/weklund/mimetic-lab/pull/109). |
+| M6i-connected-comparison | What do linked identities and quotas reveal? | Prove L919 through L924 and replay L925 through L929. | Report sharp bounds, feasible assignments and incompatible restrictions. | [Plan](eval/models/m6i-design.md) after [PR #109](https://github.com/weklund/mimetic-lab/pull/109). [Results](eval/models/m6i.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -406,6 +410,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.50 reports M6i. Six Lean claims proved and five exact claims reproduced. No empirical decisions changed.
 
 - 2026-12-28 v0.50 registers M6i before formal proof and exact enumeration.
 
