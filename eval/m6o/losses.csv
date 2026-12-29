@@ -1,0 +1,25 @@
+source,pairs,primary_gap,stress_gap,n,k
+complete,6,2/3,1/5,42,23
+cell V0,5,0,0,none,-
+cell V1,6,1/6,0,none,-
+cell V2,6,1/6,0,none,-
+cell D0,6,1/2,1/8,103,58
+cell D1,5,2/3,1/5,42,23
+cell D2,6,2/3,1/5,42,23
+cell W0,6,1/2,1/8,103,58
+cell W1,6,2/3,1/5,42,23
+cell W2,5,2/3,1/5,42,23
+cell A0,5,0,0,none,-
+cell A1,5,2/3,1/5,42,23
+cell A2,5,2/3,1/5,42,23
+row V0 D0 W0 A0,5,0,0,none,-
+row V1 D1 W1 A1,5,1/6,0,none,-
+row V2 D2 W2 A2,5,1/6,0,none,-
+cue V0 V1 V2,3,0,0,none,-
+cue D0 D1 D2,3,0,0,none,-
+cue W0 W1 W2,3,0,0,none,-
+cue A0 A1 A2,3,0,0,none,-
+independent lose main,6,2/3,1/5,42,23
+independent lose backup,6,2/3,1/5,42,23
+copies lose main,0,0,0,none,-
+unlocated error,0,0,0,none,-
