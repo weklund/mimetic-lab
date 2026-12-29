@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[M6j, The Uncertain Identity](eval/models/m6j.md)** A bad match can reverse a conclusion. A missed link can erase a strict direction. One mistaken match and one changing marker admitted the same possible records in every registered comparison. Twelve exact checks reproduced in 86,784 artificial evaluations. [Registration](eval/models/m6j-design.md) · [Replay](eval/m6j/README.md) · [Milestone 51](https://github.com/weklund/mimetic-lab/milestone/51)
+
 **[M6i, The Connected Comparison Group](eval/models/m6i.md)** A stable marker shared across appearances can rule out values while preserving both endpoints. A total across distinct people can determine the comparison even when their individual flags remain unknown. Six [Lean results](lean/SackTheorem/ConnectedComparison.lean) and five exact checks. [Registration](eval/models/m6i-design.md) · [Replay](eval/m6i/README.md) · [Milestone 50](https://github.com/weklund/mimetic-lab/milestone/50)
 
 **[M6h, The Missing Comparison Group](eval/models/m6h.md)** With known group sizes the weighted share of missing markers gives the exact width of the selection bounds. Five [Lean results](lean/SackTheorem/MissingComparison.lean) cover incomplete rosters and the value of one recovered record. Five exact checks reproduced. [Registration](eval/models/m6h-design.md) · [Replay](eval/m6h/README.md) · [Milestone 49](https://github.com/weklund/mimetic-lab/milestone/49)

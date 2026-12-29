@@ -34341,6 +34341,7 @@ claims:
       For every false match, the reported assignments and scores are subsets of their reference sets. With no observed alternative flags or total, both endpoints survive, but at least one case loses the actual score inside them.
     source:
       - "M6j L930 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Q1. Add a single edge between previously unmatched alternatives in different events."
@@ -34360,7 +34361,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "All false-match assignments and scores stayed within the reference. With no evidence, 208 cases lost the actual score inside the original endpoints."
+    status: reproduced
 
   - id: L931
     title: False confidence from a mistaken match
@@ -34371,6 +34373,7 @@ claims:
       In each evidence mode at least one false match produces a feasible strictly wrong direction. At least one produces a contradiction. A match joining equal actual flags never excludes the actual assignment.
     source:
       - "M6j L931 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Q1. A reversal requires every permitted score to have the opposite strict sign to the actual score."
@@ -34390,7 +34393,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "Flags alone produced 158 reversals and 2712 contradictions. Adding the appearance total gave eight and 7968 respectively. Agreeing assignments survived."
+    status: reproduced
 
   - id: L932
     title: Recovery after a possible false match
@@ -34401,6 +34405,7 @@ claims:
       The union obtained by dropping at most one reported edge contains every reference assignment and score in Q1. It weakly widens every nonempty reported interval and retains the actual score in every case.
     source:
       - "M6j L932 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Q1. The analyst does not know which reported edge may be false."
@@ -34420,7 +34425,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "Optional deletion covered the actual score and all reference assignments in both modes for every Q1 case."
+    status: reproduced
 
   - id: L933
     title: A missed connection relaxes restrictions
@@ -34431,6 +34437,7 @@ claims:
       Deleting one genuine stable link never causes a contradiction or excludes a reference assignment or score. Both original endpoints survive without flags or a total. At least one deletion adds an interior score under that condition.
     source:
       - "M6j L933 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Q2. Remove one true edge, keeping each event roster and all evidence fixed."
@@ -34450,7 +34457,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "All reported sets contained the true stable family. Missing a link admitted an interior zero in the two-event example."
+    status: reproduced
 
   - id: L934
     title: Losing a strict conclusion
@@ -34461,6 +34469,7 @@ claims:
       In each evidence mode at least one missed link widens the interval and at least one removes a strict direction. No missed link establishes a new strict direction or reverses the actual sign.
     source:
       - "M6j L934 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Q2. A strict direction means every feasible score is strictly positive or every feasible score is strictly negative."
@@ -34480,7 +34489,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "Lost 1034 strict directions without totals and 312 with totals. No new strict direction or reversal occurred."
+    status: reproduced
 
   - id: L935
     title: Possible versus confirmed missing links
@@ -34491,6 +34501,7 @@ claims:
       Allowing at most one additional edge gives exactly the reported assignment set in Q2. Requiring exactly one additional edge somewhere retains the true assignment and sometimes narrows the interval.
     source:
       - "M6j L935 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Q2. Enumerate all legal new edges, without revealing the missing pair to the analyst."
@@ -34510,7 +34521,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "Optional addition left the reported sets unchanged. Requiring an addition narrowed 2120 and 640 intervals in the two modes while retaining all actual assignments."
+    status: reproduced
 
   - id: L936
     title: A changing marker can look like certainty
@@ -34521,6 +34533,7 @@ claims:
       For one actual switch, imposing stability can contradict the evidence and can give a feasible reversed direction in each evidence mode. The stable scores are a subset of the scores under at most one switch.
     source:
       - "M6j L936 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Q3. The true matching is known. Exactly one linked pair changes, but its location is hidden."
@@ -34540,7 +34553,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "Enforced stability reversed direction in 158 and eight cases and contradicted the evidence in 2712 and 7968 cases."
+    status: reproduced
 
   - id: L937
     title: Bounding one change
@@ -34551,6 +34565,7 @@ claims:
       Allowing at most one switch retains the actual assignment and score in every Q3 case. Without observed alternative flags or a total the endpoints match stability. In each mode some nonempty stable interval is strictly narrower.
     source:
       - "M6j L937 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Q3. Allow zero or one unequal pair across the two events."
@@ -34570,7 +34585,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "Allowing one change recovered every actual assignment. Compared with feasible stable reports, 4904 and 1440 intervals widened."
+    status: reproduced
 
   - id: L938
     title: Matching error versus marker change
@@ -34581,6 +34597,7 @@ claims:
       For every reported matching and evidence record on the grid, allowing at most one false link and allowing at most one changing marker give identical feasible flag assignments and scores. Each discordant Q1 case has a Q3 counterpart and conversely.
     source:
       - "M6j L938 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Compare matched observations with the same reported links, fixed appearance total if supplied, and event weights."
@@ -34600,7 +34617,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "All 10848 discordant false-match cases had unique change counterparts. Both repairs gave identical feasible sets in every evaluation."
+    status: reproduced
 
   - id: L939
     title: Complete and absent observations
@@ -34611,6 +34629,7 @@ claims:
       With every alternative flag observed, discordant false matches and switches are infeasible under reported stability. Missed links and agreeing false matches yield the true singleton score. Without flags or a total no scenario gives a strict reversal.
     source:
       - "M6j L939 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Both selections are always known. The observation mask concerns alternative appearances only."
@@ -34630,7 +34649,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "All complete masks exposed discordant constraints. No strict reversal occurred with neither flags nor totals."
+    status: reproduced
 
   - id: L940
     title: An extra total can diagnose or mislead
@@ -34641,6 +34661,7 @@ claims:
       For both false matches and switches, adding the true appearance total sometimes converts a feasible strict reversal into a contradiction and sometimes converts a feasible report without a reversal into a feasible strict reversal.
     source:
       - "M6j L940 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Pair identical cases before and after disclosing the total over all alternative appearances."
@@ -34660,7 +34681,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "In each of Q1 and Q3, adding a total exposed 154 reversals as contradictions and introduced four new reversals. These are paired observations."
+    status: reproduced
 
   - id: L941
     title: Return to the two-person example
@@ -34671,6 +34693,7 @@ claims:
       With one alternative per event, selections (1,0), equal weights and no observations or total, a false link between opposite flags removes the actual zero while retaining both endpoints. Missing a stable link adds zero without changing either endpoint.
     source:
       - "M6j L941 in eval/models/m6j-design.md, extending the fixed-roster comparison of M6i."
+      - "Results in eval/models/m6j.md and eval/m6j/verdicts.csv. Replay with python -m eval.m6j --check."
     assumptions:
       - "Two fixed events, one observed selection each, binary appearance flags, fixed nonnegative weights and the registered evidence masks."
       - "Use the two labeled alternatives and the same observed selections as L906. Check the linked and distinct assignments."
@@ -34690,7 +34713,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-    status: stated
+      - "Matched the archived L906 values and both M6i sets. The false equality removes zero and the missed equality admits it."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -34858,3 +34882,4 @@ changelog:
   - "2026-12-28 v0.2.59 registers M6i L919 through L929 following PR 109 before formalization and enumeration. Earlier claims unchanged."
   - "2026-12-28 v0.2.59 reports M6i. L919 through L924 proved in Lean and L925 through L929 reproduced. The 957 earlier records are unchanged. No empirical verdict."
   - "2026-12-28 v0.2.60 registers M6j L930 through L941 following PR 110 before implementation and enumeration. Earlier claims unchanged."
+  - "2026-12-28 v0.2.60 reports M6j. L930 through L941 reproduced on the exact artificial grid. The 968 earlier records are unchanged. No empirical verdict."
