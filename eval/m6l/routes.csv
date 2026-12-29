@@ -1,0 +1,5 @@
+route,yes,no,unknown,disposition
+expulsion,3,0,10,quarantined
+punishment,2,2,9,quarantined
+suspension,1,3,9,excluded
+nominations,0,3,10,excluded

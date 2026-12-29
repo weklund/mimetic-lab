@@ -1,0 +1,60 @@
+{
+  "examples": {
+    "cell_but_not_row": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "complete_only": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "failures": {
+    "L959": {
+      "missing": "separated_without_direction"
+    }
+  },
+  "missing": [
+    "separated_without_direction"
+  ]
+}
