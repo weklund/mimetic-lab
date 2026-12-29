@@ -630,6 +630,7 @@ claims:
     review_flags:
       - "M6g checked The Scapegoat, ch. 2, pp. 17 to 19 again. See eval/m6g/evidence.md for scope. A powerful insider can also be conspicuous. V in M6g is a lab assumption."
       - "Primary passages checked by Codex during PR #59. Human locator and interpretation review pending. G5 stays open. These passages supply no uniform sampling law."
+      - "M6l revisited the primary passages, interviews and Second Brain sources. A real offense can coexist with selective persecution. Linkage, stability and source independence are lab assumptions. See eval/m6l/evidence.md. Human review of the wording about guilt remains open."
     locator: incomplete
     assumptions: [Arbitrary means not caused by guilt, not necessarily random.]
     counterexample: Collective violence where selection is reliably explained by victim's prior conduct.
@@ -35144,6 +35145,7 @@ claims:
       For every registered size, the count of complete rosters where the four rules give pairwise distinct distributions equals P(k,4) + 8 P(k,3), where k is two to the roster size minus two. Four distinct sole favorites occur only at size four and there in 24 rosters.
     source:
       - "M6l L954 in eval/models/m6l-design.md. Static cue rules from M6g."
+      - "Results in eval/models/m6l.md and eval/m6l/verdicts.csv. Replay with python -m eval.m6l --check."
     assumptions:
       - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
       - "Check distinct distributions for all six pairs. P counts ordered draws without replacement."
@@ -35163,7 +35165,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
-    status: stated
+      - "Exact counts were 0, 1320 and 41496. The 24 frames with four distinct sole favorites all had four people."
+    status: reproduced
 
   - id: L955
     title: A shared prediction under missing flags
@@ -35174,6 +35177,7 @@ claims:
       For every registered pair of partial columns, a shared prediction is possible exactly when some binary completion is common to both columns or both permit a uniform prediction.
     source:
       - "M6l L955 in eval/models/m6l-design.md. Static cue rules from M6g."
+      - "Results in eval/models/m6l.md and eval/m6l/verdicts.csv. Replay with python -m eval.m6l --check."
     assumptions:
       - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
       - "Unknown cells can be completed independently. Uniform choice can arise from no marked people or everyone marked."
@@ -35193,7 +35197,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
-    status: stated
+      - "The compatibility criterion matched direct completion in all 7371 partial column pairs."
+    status: reproduced
 
   - id: L956
     title: Losing an entire cue
@@ -35204,6 +35209,7 @@ claims:
       If every cell of one cue becomes unknown, it can match each rival in turn on every registered roster. No such roster guarantees separation of all six pairs.
     source:
       - "M6l L956 in eval/models/m6l-design.md. Static cue rules from M6g."
+      - "Results in eval/models/m6l.md and eval/m6l/verdicts.csv. Replay with python -m eval.m6l --check."
     assumptions:
       - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
       - "Erase one entire column and retain the other three. The imitating completion may vary by rival."
@@ -35223,7 +35229,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
-    status: stated
+      - "A wholly withheld column could match any rival. No frame survived every whole-cue loss."
+    status: reproduced
 
   - id: L957
     title: Shared records and a single lost source
@@ -35234,6 +35241,7 @@ claims:
       On every complete roster, surviving deletion of any one person's four flags implies surviving deletion of any one cell, which implies separation with complete flags. Both implications are strict somewhere on the grid.
     source:
       - "M6l L957 in eval/models/m6l-design.md. Static cue rules from M6g."
+      - "Results in eval/models/m6l.md and eval/m6l/verdicts.csv. Replay with python -m eval.m6l --check."
     assumptions:
       - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
       - "Delete the flags while preserving the eligible person. Compare all six pairs under every possible loss of each kind."
@@ -35253,7 +35261,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
-    status: stated
+      - "At size four, 41496 frames separate before loss, 4056 after any cell loss and 2760 after any row loss. Both strict examples were found."
+    status: reproduced
 
   - id: L958
     title: Distinct favorites after a source loss
@@ -35264,6 +35273,7 @@ claims:
       All 24 four-person rosters with four distinct sole favorites still separate every pair after any one person's four flags become unknown. In each such deletion at least one rule loses its guaranteed original favorite.
     source:
       - "M6l L958 in eval/models/m6l-design.md. Static cue rules from M6g."
+      - "Results in eval/models/m6l.md and eval/m6l/verdicts.csv. Replay with python -m eval.m6l --check."
     assumptions:
       - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
       - "A favorite is guaranteed only if that same person has probability one in every completion."
@@ -35283,7 +35293,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
-    status: stated
+      - "All 24 frames passed every one-row loss while losing certainty about at least one favorite in each deletion."
+    status: reproduced
 
   - id: L959
     title: Separation and a directional prediction
@@ -35294,6 +35305,7 @@ claims:
       Across all registered partial column pairs, a fixed person with a strict probability contrast in one direction for every completion always implies separation. At least one separated pair has no such person.
     source:
       - "M6l L959 in eval/models/m6l-design.md. Static cue rules from M6g."
+      - "Results in eval/models/m6l.md and eval/m6l/verdicts.csv. Replay with python -m eval.m6l --check."
     assumptions:
       - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
       - "Use exact minima and maxima by person. Test both orientations and do not count a tie."
@@ -35313,7 +35325,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
-    status: stated
+      - "The implication held. Every one of 4140 separated pairs also admitted a directional contrast. No required exception exists on this grid."
+    status: refuted
 
   - id: L960
     title: Independent verification and copying
@@ -35324,6 +35337,7 @@ claims:
       For loss of any one identified source, two independently collected complete registers preserve exactly the fully observed separations. Two copies derived from the same sole source guarantee none after its loss.
     source:
       - "M6l L960 in eval/models/m6l-design.md. Static cue rules from M6g."
+      - "Results in eval/models/m6l.md and eval/m6l/verdicts.csv. Replay with python -m eval.m6l --check."
     assumptions:
       - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
       - "Copies either have independent origins or inherit all flags from the same origin. Compare all six pairs on nonempty rosters."
@@ -35343,7 +35357,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
-    status: stated
+      - "Independent registers retained all complete separations. Losing the sole origin of both copies retained none. This follows from the provenance model."
+    status: reproduced
 
   - id: L961
     title: A common source under a limited budget
@@ -35354,6 +35369,7 @@ claims:
       With one independent backup per person and one primary register covering all people, protecting any three people suffices to retain all six pairwise distinctions on every four-person roster with four distinct sole favorites after losing any one source. Protecting any two never suffices on those rosters.
     source:
       - "M6l L961 in eval/models/m6l-design.md. Static cue rules from M6g."
+      - "Results in eval/models/m6l.md and eval/m6l/verdicts.csv. Replay with python -m eval.m6l --check."
     assumptions:
       - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
       - "The primary register and each protected row have separate origins. Unprotected rows become unknown together if the register fails."
@@ -35373,7 +35389,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
-    status: stated
+      - "Across the 24 specified frames, all 96 plans with three backups survived and none of 144 with two did."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -35545,3 +35562,4 @@ changelog:
   - "2026-12-28 v0.2.61 registers M6k L942 through L953 following PR 111 before implementation and enumeration. Earlier claims unchanged."
   - "2026-12-28 v0.2.61 reports M6k. L942 through L953 reproduced on the exact artificial grid. The 980 earlier records are unchanged. No empirical verdict."
   - "2026-12-28 v0.2.62 registers M6l L954 through L961, the source shortlist and decision rule before reading new material or running checks."
+  - "2026-12-28 v0.2.62 reports M6l. Seven artificial checks reproduced and L959 was refuted. G5 gained a reading note only. P1 on hold with no empirical verdict."

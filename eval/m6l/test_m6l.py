@@ -78,6 +78,16 @@ class Distributions(unittest.TestCase):
                 self.assertEqual(all(x for x, _ in reduced), direct_cells)
                 self.assertEqual(all(y for _, y in reduced), direct_rows)
 
+    def test_report_examples(self):
+        short = ((0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1))
+        self.assertTrue(distinct(short))
+        self.assertFalse(separated(short[0], erase(short[1], (2,))))
+        frame = ((0, 0, 0, 1), (0, 0, 1, 0), (0, 1, 0, 0), (1, 0, 1, 1))
+        self.assertTrue(all(loss_tests(frame[i], frame[j])[0] for i, j in PAIRS))
+        uniform = laws((0, 0, 0, 0))
+        for col in frame[2:]:
+            self.assertTrue(uniform <= laws(erase(col, (1,))))
+
     def test_origin_matters_more_than_file_count(self):
         frame = ((1, 0, 0), (0, 1, 0), (0, 0, 1), (0, 0, 0))
         self.assertTrue(survives(frame, ((0, 1),) * 3))

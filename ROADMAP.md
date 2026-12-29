@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6l-design.md) following [#113](https://github.com/weklund/mimetic-lab/pull/113). Review pre-decision rosters, independent sources and the four rival predictions. Revisit G5 and test whether distinctions survive missing evidence. Preserve the M6g quarantines and leave all candidate outcomes closed.
 
+[Results](eval/models/m6l.md) · [Evidence and reading limits](eval/m6l/evidence.md) · [Decisions](eval/m6l/verdicts.csv) · [Replay](eval/m6l/README.md). Seven exact checks reproduced. L959 was refuted because every separated pair gave a directional contrast. Two experimental protocols are quarantined after possible study-size metadata passed a filter. The other routes lack the required first collective choice. No target outcomes were examined.
+
+**Decision.** Suspend P1 pending a clean review of a qualifying protocol. Seek independent review of stripped instructions and a [blank record specification](eval/m6l/blank.md) covering eligibility, exposure, cue timing and independent origins. Preserve the earlier quarantines. G5 remains open, L774 stays stated and the empirical test is unused.
+
 **[M6k, Independent Verification of Identity](https://github.com/weklund/mimetic-lab/milestone/52)**
 
 [Preregistration](eval/models/m6k-design.md) following [#111](https://github.com/weklund/mimetic-lab/pull/111). Can independent identifiers, dated marker observations or both resolve the diagnosis and the score? Compare fixed and adaptive verification budgets and stress each approach with one wrong answer. Keep candidate outcomes closed.
@@ -407,7 +411,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6i-connected-comparison | What do linked identities and quotas reveal? | Prove L919 through L924 and replay L925 through L929. | Report sharp bounds, feasible assignments and incompatible restrictions. | [Plan](eval/models/m6i-design.md) after [PR #109](https://github.com/weklund/mimetic-lab/pull/109). [Results](eval/models/m6i.md). |
 | M6j-uncertain-identity | What happens if links or marker stability are wrong? | Enumerate L930 through L941. | Publish coverage, strict signs, witnesses and all decisions. | [Plan](eval/models/m6j-design.md) after [PR #110](https://github.com/weklund/mimetic-lab/pull/110). [Results](eval/models/m6j.md). |
 | M6k-independent-verification | Which independent observations resolve a disputed record? | Enumerate L942 through L953. | Publish minimum budgets, error sensitivity, witnesses and decisions. | [Plan](eval/models/m6k-design.md) after [PR #111](https://github.com/weklund/mimetic-lab/pull/111). [Results](eval/models/m6k.md). |
-| M6l-records | Can the records distinguish four predictions? | Audit protocols and test L954 through L961. | Publish evidence limits, exact checks and P1 recommendation. | [Plan](eval/models/m6l-design.md) after [PR #113](https://github.com/weklund/mimetic-lab/pull/113). |
+| M6l-records | Can the records distinguish four predictions? | Audit protocols and test L954 through L961. | Publish evidence limits, exact checks and P1 recommendation. | [Plan](eval/models/m6l-design.md) after [PR #113](https://github.com/weklund/mimetic-lab/pull/113). [Hold P1](eval/models/m6l.md#decisions). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -433,6 +437,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.53 reports M6l. Seven checks reproduced and L959 was refuted. Suspend P1 pending new evidence.
 
 - 2026-12-28 v0.53 registers M6l before source review and enumeration.
 

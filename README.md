@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[M6l, Can the Records Tell the Theories Apart?](eval/models/m6l.md)** No usable source established a first collective choice and its eligible alternatives. P1 is on hold. In the artificial model, every separated pair of rules gave a directional prediction for a specific person, refuting L959. [Registration](eval/models/m6l-design.md) · [Evidence and limits](eval/m6l/evidence.md) · [Replay](eval/m6l/README.md) · [Milestone 53](https://github.com/weklund/mimetic-lab/milestone/53)
+
 **[M6k, Independent Verification of Identity](eval/models/m6k.md)** Dated flags recover the score. Independent identifiers distinguish a false match from a genuine change when the dated flags disagree. Together they settled both questions across 28,224 artificial records with accurate checks. [Registration](eval/models/m6k-design.md) · [Replay](eval/m6k/README.md) · [Milestone 52](https://github.com/weklund/mimetic-lab/milestone/52)
 
 **[M6j, The Uncertain Identity](eval/models/m6j.md)** A bad match can reverse a conclusion. A missed link can erase a strict direction. Allowing one mistaken link or one changed marker admits the same records by construction. Twelve exact checks reproduced in 86,784 artificial evaluations. [Registration](eval/models/m6j-design.md) · [Replay](eval/m6j/README.md) · [Milestone 51](https://github.com/weklund/mimetic-lab/milestone/51)
