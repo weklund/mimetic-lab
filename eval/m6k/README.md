@@ -9,7 +9,7 @@ python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6k.t
 python -X warn_default_encoding -W error::EncodingWarning -m eval.m6k --check
 ```
 
-The checker recomputes the five CSVs and JSON archive, compares their bytes and verifies the report tables, registered statements and decisions. To overwrite these archives from the model use `python -m eval.m6k --write`. Inputs from M6j are the [model](../m6j/model.py) and [paired counts](../m6j/counterparts.csv). There are no candidate observations or random seeds.
+The checker recomputes the five registered CSVs, two follow-up CSVs and JSON archive, compares their bytes and verifies the report tables, registered statements and decisions. To overwrite these archives from the model use `python -m eval.m6k --write`. Inputs from M6j are the [model](../m6j/model.py) and [paired counts](../m6j/counterparts.csv). There are no candidate observations or random seeds.
 
 ## How to read the archives
 
@@ -17,6 +17,12 @@ The checker recomputes the five CSVs and JSON archive, compares their bytes and 
 * [Budgets](budgets.csv) gives counts at each minimum worst-case cost for each menu and target. I asks identity, D asks dated flags and B allows both. Zero means already known. Never means unresolved after every available check. Saved counts strict improvements on the same starting record. It is shown on adaptive rows only.
 * [Errors](errors.csv) weights by compatible worlds and available questions. Contradictions, wrong singletons and sign reversals use exact trust. Lost counts truth exclusions under at most one error. The final columns count cautious singleton recoveries. A contradiction has no singleton or reversal.
 * [Verdicts](verdicts.csv) and [witnesses](witnesses.json) track all twelve decisions, first examples, absent required examples and first failures. The [ledger](ledger.py) specifies what each conjunction requires.
+
+## Follow-up after review
+
+The [supplementary analysis](followup.py) runs after the registered decisions. [Opportunities](opportunities.csv) separates favorable identity answer patterns from records with at least one favorable pattern. It checks whether requiring both sources for diagnosis coincides with admitting both N and C on each record. The pooled row adds modes without treating them as independent samples.
+
+[Joint errors](joint_errors.csv) separates identity flips from marker flips under full combined audits. Each trial contributes to one outcome under exact trust. The checker reconciles the resulting class and score error counts with the registered margins. These additional tables do not enter any verdict.
 
 ## Replay a witness
 

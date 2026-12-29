@@ -4,6 +4,7 @@ from math import inf
 
 from eval.m6j.model import matchings
 
+from .followup import joint_errors, records
 from .ledger import Ledger, REQUIRED
 from .model import Questions, bits, observations, targets, universe
 from .solver import Solver, canonical
@@ -131,6 +132,44 @@ class Errors(unittest.TestCase):
         rows, examples = ledger.finish()
         self.assertEqual(examples["missing"], ["adaptive_joint"])
         self.assertEqual([r["claim"] for r in rows if r["status"] == "refuted"], ["L951"])
+
+
+class Followup(unittest.TestCase):
+    def test_multiple_favorable_answers_count_as_one_record(self):
+        # One hidden flag and two clear possible partners. Either match fixes it.
+        worlds = tuple(universe((1, 2), ()))
+        q = Questions((1, 2), worlds)
+        state = tuple(i for i, w in enumerate(worlds) if w.x[1:] == (0, 0))
+        labels = targets((1, 2), worlds, (0, 0), (3, 3))
+        c = records(state, q.menus((None, 0, 0)), q.answers, labels)
+        self.assertEqual((c["ambiguous"], c["favorable"], c["branches"]), (1, 1, 2))
+        self.assertEqual(c["guaranteed"], 0)
+
+    def test_need_both_with_unknown_stability(self):
+        worlds = tuple(universe((1, 1), ((0, 1),)))
+        q = Questions((1, 1), worlds)
+        labels = targets((1, 1), worlds, (0, 0), (3, 3))
+        for seen, total, state in observations((1, 1), worlds):
+            if total is None:
+                c = records(state, q.menus(seen), q.answers, labels)
+                self.assertEqual(c["both"], None in seen)
+                self.assertEqual(c["clean_change"], c["both"])
+
+    def test_total_checks_flags_but_not_identity(self):
+        worlds = tuple(universe((1, 1), ()))
+        q = Questions((1, 1), worlds)
+        state = tuple(i for i, w in enumerate(worlds) if sum(w.x) == 0)
+        labels = targets((1, 1), worlds, (0, 0), (3, 3))
+        trials = faults(state, q.menus((None, None))["B"], q.answers)
+        counts = joint_errors(trials, q.identity, labels)
+        self.assertEqual(counts["identity"], {"trials": 2, "class_only": 2})
+        self.assertEqual(counts["marker"], {"trials": 4, "contradictions": 4})
+
+    def test_overlapping_errors_count_once(self):
+        labels = {"class": ("N", "C", "N", "N"), "score": (0, 1, 1, 0)}
+        trials = [(0, 2, (i,), ()) for i in (1, 2, 3)]
+        self.assertEqual(joint_errors(trials, 1, labels)["marker"],
+                         {"trials": 3, "both_wrong": 1, "score_only": 1, "neither_wrong": 1})
 
 
 if __name__ == "__main__":

@@ -34754,6 +34754,8 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "All three prior problem classes and every projection matched M6j after including clean possibilities in the new grid."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
+      - "The projection follows from the one-problem model. The grid checks its implementation and agreement with M6j."
     status: reproduced
 
   - id: L943
@@ -34786,6 +34788,8 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "Each mode paired 10848 discordant false matches with changes. Dated answers agreed and the disputed identity alone separated the pair."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
+      - "The matched pair shares flags and differs only on the disputed identity by construction. The grid checks pairing and diagnosis from full flags."
     status: reproduced
 
   - id: L944
@@ -34818,6 +34822,8 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "Verified identities exposed false and missed links. A verified reported link with hidden flags could still be clean or changed."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
+      - "Complete identity answers expose added and dropped links by definition. The example tests residual ambiguity between a clean record and a change."
     status: reproduced
 
   - id: L945
@@ -34850,6 +34856,7 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "No new score or sign guarantee. Confirming a missed stable link sometimes settled the score on a particular branch."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
     status: reproduced
 
   - id: L946
@@ -34882,6 +34889,8 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "Dates always settled the score and sign. The unrestricted score required every positive-weight position."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
+      - "Known flags determine score and sign by definition. The minimum number of checks is the separate budget result."
     status: reproduced
 
   - id: L947
@@ -34914,6 +34923,7 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "No new class guarantee from dates alone. Unequal flags ruled out a possible missed link in the empty one-pair example."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
     status: reproduced
 
   - id: L948
@@ -34946,6 +34956,8 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "Both sources sufficed throughout. Diagnosis required access to both in 4020 records without a total and 1968 with one."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
+      - "Complete identifiers and dated flags determine both targets by construction. The informative question is when each source alone falls short."
     status: reproduced
 
   - id: L949
@@ -34978,6 +34990,7 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "Without a total both plans reached a maximum of six answers for diagnosis and eight for diagnosis plus score."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
     status: reproduced
 
   - id: L950
@@ -35010,6 +35023,8 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "Adaptive cost never exceeded fixed cost. Combined diagnosis saved checks in 192 records with a total and zero without one."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
+      - "A fixed plan is available to an adaptive analyst. The strict saving requires an example."
     status: reproduced
 
   - id: L951
@@ -35042,6 +35057,7 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "Combined joint recovery saved checks in 304 records without a total and 696 with one."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
     status: reproduced
 
   - id: L952
@@ -35074,6 +35090,7 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "Without a total, full combined audits with one flipped answer produced 86784 wrong classes and 2632 strict reversals under exact trust."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
     status: reproduced
 
   - id: L953
@@ -35106,6 +35123,8 @@ claims:
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
       - "The cautious rule retained truth in all trials. Combined audits left both kinds of ambiguity possible."
+      - "G5 is provisional motivation. Linkage errors, changing markers and verification are lab measurement assumptions."
+      - "Truth retention follows from the single flipped answer. The remaining ambiguity measures the cost of allowing it."
     status: reproduced
 
   - id: W1

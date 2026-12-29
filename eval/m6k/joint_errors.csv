@@ -1,0 +1,5 @@
+mode,flipped,trials,contradictions,neither_wrong,class_only,score_only,both_wrong
+flags,identity,209568,144480,0,65088,0,0
+flags,marker,109728,23136,10816,3616,54080,18080
+total,identity,209568,144480,0,65088,0,0
+total,marker,109728,109728,0,0,0,0

@@ -7,6 +7,7 @@ import json
 import re
 
 from .exact import ROOT, evaluate
+from .followup import followup
 
 DESIGN = ROOT.parent / "models/m6k-design.md"
 REPORT = ROOT.parent / "models/m6k.md"
@@ -51,6 +52,7 @@ def main():
     mode.add_argument("--check", action="store_true")
     args = parser.parse_args()
     outputs, examples = evaluate()
+    outputs.update(followup(outputs))
     payloads = {name: encode(rows) for name, rows in outputs.items()}
     payloads["witnesses.json"] = (json.dumps(examples, indent=2, sort_keys=True) + "\n").encode()
     for name, data in payloads.items():

@@ -20,6 +20,12 @@ One identity check asks whether a pair of appearances in different events belong
 | Dated markers | Can exclude a particular explanation. Never guarantees a previously ambiguous diagnosis on this grid. | Always sufficient. At most four checks without a total and two with a total. |
 | Both sources | Resolves all diagnoses. 4,020 records without a total and 1,968 with a total required access to both. | Recovers both diagnosis and score in every record. The worst adaptive budgets were eight checks without a total and five with one. |
 
+### What follows from the assumptions?
+
+Several results check that the implementation respects the model. Clean reports and changes already cover every flag vector with at most one discordant reported link. Deleting one equality can release at most one disagreement and adding a stable equality introduces none (L942). A discordant false link and its change counterpart share all flags and differ only on that identity by construction (L943). Complete identity answers reveal the true matching (L944), complete dated flags fix the score (L946), and together they determine both targets (L948). An adaptive policy can always follow a fixed plan (L950).
+
+The enumeration measures how many checks are necessary, where adapting strictly saves checks, how often both sources are indispensable on this grid and which errors survive verification.
+
 ### Why identity helps on some branches
 
 Every feasible flag vector remains possible when the verified matching equals the report. With no disagreement, the report can be clean. With one disagreement, the marker can have changed. A false link can only release one equality. A missed stable link can only add one. So the answer “all reported identities are correct and complete” preserves the entire initial range of possible scores, including any gaps. This explains why identity alone cannot guarantee a new score or sign.
@@ -43,6 +49,8 @@ A fixed plan chooses its checks once it sees the initial evidence. An adaptive p
 | Flags alone | 8,868 | 6 → 6 | 8 → 8 | 0 | 304 |
 | Flags and total | 19,356 | 4 → 4 | 6 → 5 | 192 | 696 |
 
+The 304 and 696 joint savings count 1,000 starting records with a lower worst-case budget. Each record counts once, with no weighting by the probability of possible answers.
+
 **Why eight?** Start with two alternatives per event, no reported links, no visible flags, no total and positive weights. Follow the branch with every flag clear and all four pairs distinct. Each unchecked pair could hide one missed link. Each unchecked flag could move the score. This forces four identity and four dated checks. For diagnosis alone a complete two-link report with all flags hidden can force six checks. Along its clean, all-clear branch either link could be false and any of four flags might reveal a change.
 
 **A two-check plan that beats three fixed checks.** In the [joint witness](../m6k/witnesses.json), the first event has one alternative with unknown flag. The second has two with flags 0 and 1. There are no reported links. Both selections are clear and the weights are equal.
@@ -50,7 +58,7 @@ A fixed plan chooses its checks once it sees the initial evidence. An adaptive p
 1. Check the missing flag. If it is 0 the score is −1/6. If it is 1 the score is −5/12.
 2. Check identity against the second-event alternative with that same flag. A match means a missed link. A mismatch means a clean report.
 
-A fixed plan needs the flag for the score and both possible pairs for the diagnosis. Adaptive choice saves one check here. Across the two grids the combined approach saved checks on 1,000 joint records. The exact score alone never benefited from branching. The sign alone benefited on 12 records without a total. These are counts of records, with no probability model over answers.
+A fixed plan needs the flag for the score and both possible pairs for the diagnosis. Adaptive choice saves one check here. The exact score alone never benefited from branching. The sign alone benefited on 12 records without a total.
 
 **A three-check diagnosis.** In the other [policy witness](../m6k/witnesses.json), the report is empty, the two pairs of alternatives are indexed (0,1) and (2,3), position 3 is clear and the marked total is two. First read position 0. If clear, only pairs (0,3) and (1,2) can match. If marked, only (0,2) and (1,3) can match. Check the relevant pairs until one matches or both fail. Each pair can be the sole missed link for some compatible flags, so a fixed plan needs all four identity checks.
 
@@ -150,6 +158,8 @@ The [registration](m6k-design.md#finite-population) defines the score, weights a
 | total | D | 109728 | 109728 | 0 | 0 | 0 | 0 | 528 | 82096 | 496 |
 | total | B | 319296 | 254208 | 65088 | 0 | 0 | 0 | 235872 | 295632 | 217936 |
 
+In the total D row, flipping any single dated flag changes the sum of the fully observed flags by one. Arithmetic forces all 109,728 contradictions. That row gives no evidence about identity.
+
 ### Registered decisions
 
 Errors here count failed prediction checks, including absent required examples. They are separate from simulated mistakes. The [claim map](../../claims/claims.yaml) records the result of each [registered conjunction](m6k-design.md#registered-statements).
@@ -169,8 +179,46 @@ Errors here count failed prediction checks, including absent required examples. 
 | L952 | reproduced | 0 |
 | L953 | reproduced | 0 |
 
+## Three follow-up analyses after review
+
+These [additional calculations](../m6k/followup.py) use the registered grid. We added them after seeing the results. They leave L942 through L953 unchanged. The pooled counts describe this grid only. The two modes share underlying cases, and disclosing a total can split one starting record into several.
+
+### When can identity settle an uncertain score?
+
+Of **8,020** records with several possible scores, **3,424 (42.7%)** have at least one set of identity answers that fixes the score. In all 8,020 records at least one other possible answer pattern leaves the score ambiguous. There are 4,344 favorable answer patterns across these records. For example, suppose no links were reported. One alternative has an unknown flag and both possible partners in the other event have clear flags. Confirming either match fixes the score, so that starting record contributes two favorable patterns and counts once. We assigned no probabilities to those answers.
+
+The [record counts](../m6k/opportunities.csv) include all 12 selection and weight settings per evidence pattern. Favorable and guaranteed concern initially ambiguous scores. The last two columns concern diagnosis across all starting records.
+
+| Mode | Records | Ambiguous scores | Favorable records | Favorable patterns | Guaranteed | Need both | Clean and change possible |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| flags | 8868 | 5884 | 2408 | 2808 | 0 | 4020 | 4020 |
+| total | 19356 | 2136 | 1016 | 1536 | 0 | 1968 | 1968 |
+| pooled | 28224 | 8020 | 3424 | 4344 | 0 | 5988 | 5988 |
+
+### When are both sources indispensable?
+
+**5,988 of 28,224 records (21.2%)** require both sources to guarantee the diagnosis. We checked the following criterion separately for every record. Both sources are necessary exactly when the initial evidence permits both a clean report and a genuine change.
+
+* If the verified matching differs from the report, the difference identifies a false or missed link. If it agrees, only a clean report or a change can remain. So identity alone can fail only when both are possible.
+* In that case the two explanations share the same identities. The change also has a false-link counterpart with identical dated flags. Each source used alone therefore leaves an ambiguous branch. Together they resolve it.
+
+These 5,988 records represent 499 evidence patterns repeated under the 12 settings. The selected flags and weights affect the score but leave these diagnoses unchanged.
+
+### How can a correct score accompany a wrong diagnosis?
+
+Of **319,296** combined trials with an accurate total and one flipped answer, 254,208 contradicted the evidence. **All 65,088 remaining trials had the correct score and the wrong diagnosis.** Every undetected error was an identity answer. It changed which appearances belonged to the same person while preserving every flag in the score.
+
+In the [joint breakdown](../m6k/joint_errors.csv), each trial falls in exactly one of the last five columns under exact trust. Without a total, a marker error could also affect the score alone or both conclusions together. A single mistaken marker can leave both targets intact when its event has zero weight and the diagnosis stays the same.
+
+| Mode | Flipped answer | Trials | Contradiction | Neither wrong | Only diagnosis wrong | Only score wrong | Both wrong |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| flags | identity | 209568 | 144480 | 0 | 65088 | 0 | 0 |
+| flags | marker | 109728 | 23136 | 10816 | 3616 | 54080 | 18080 |
+| total | identity | 209568 | 144480 | 0 | 65088 | 0 | 0 |
+| total | marker | 109728 | 109728 | 0 | 0 | 0 | 0 |
+
 ## Implications for evidence collection
 
 For a future source audit, record the evidence linking appearances separately from the observation date and marker. Preserve the original report, the independently checked relationships, the unit of any total and contradictions. If the goal is a numerical comparison, establish marker values at the relevant times. If the claim is that a particular person changed, verify identity as well. The two-check example suggests measuring a missing flag before paying to check every candidate pair when the model excludes simultaneous errors.
 
-These budgets depend on the small rosters, one isolated problem, accurate original disclosures, equal costs and access to external answers. Multiple changes, dependent errors, inaccessible checks and unequal costs remain open. Neither candidate source was opened. Both [M6g quarantines](../m6g/evidence.md#reading-boundary) stand. G5 still motivates the question. L774 remains stated and the single M6 empirical test remains unused.
+These budgets depend on the small rosters, one isolated problem, accurate original disclosures, equal costs and access to external answers. Multiple changes, dependent errors, inaccessible checks and unequal costs remain open. Neither candidate source was opened. Both [M6g quarantines](../m6g/evidence.md#reading-boundary) stand. The link to Girard’s G5 is provisional motivation. The lab introduced linkage errors, marker changes and independent verification as measurement assumptions. Whether those assumptions capture anything in Girard’s account of victim selection remains an open source question. L774 remains stated and the single M6 empirical test remains unused.
