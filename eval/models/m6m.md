@@ -4,7 +4,9 @@
 
 **When missing flags can vary freely, two rules that cannot agree always disagree in a predictable direction about someone.** We can name the person and the direction before filling a single gap. On a roster of seven the best guaranteed difference can be as small as 1/42. Knowing the number of people marked can change the answer completely.
 
-[M6l predicted an exception](m6l.md#the-failed-forecast) on rosters of two through four. L959 stays refuted. The [registration commit](https://github.com/weklund/mimetic-lab/commit/fd02011b53cc8e3feeaa2688147541c03cbd2e9b) disclosed the earlier checks through six, the proposed margin and a three-person quota example. It preceded this Lean implementation and checker. Seven is the new largest size. The proofs cover arbitrary finite nonempty rosters under the stated assumptions.
+[M6l predicted an exception](m6l.md#the-failed-forecast) on rosters of two through four. **L959 had to fail.** If two rules can never agree, one must require a mark for someone the other excludes. Otherwise both could mark exactly the people required by either rule. The rule excluding that person gives them zero unless it marks nobody. In that case it gives them 1/n, and the first rule must give them more. If the first rule could mark everyone, both rules could produce the same uniform distribution.
+
+The [registration commit](https://github.com/weklund/mimetic-lab/commit/fd02011b53cc8e3feeaa2688147541c03cbd2e9b) disclosed the earlier checks through six, the proposed margin and a three-person quota example. It preceded this Lean implementation and checker. Seven is the new largest size. The proofs cover arbitrary finite nonempty rosters under the stated assumptions.
 
 ## A three-person example
 
