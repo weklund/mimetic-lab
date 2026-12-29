@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.61 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.62 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -468,6 +468,14 @@ milestones:
       Test identity checks, dated observations and their combination on the
       registered grid. Publish budgets, sensitivity and all decisions.
       Preserve the single M6 empirical test.
+  M6l-records:
+    target: L961
+    needs: [L954, L955, L956, L957, L958, L959, L960, L961]
+    next: [G5, O13, O14, L904, L948, L774]
+    done_when: >
+      Review eligibility, provenance and competing predictions without outcomes.
+      Revisit G5, report all eight artificial checks and record the decision
+      on P1 without spending M6.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -35127,6 +35135,246 @@ claims:
       - "Truth retention follows from the single flipped answer. The remaining ambiguity measures the cost of allowing it."
     status: reproduced
 
+  - id: L954
+    title: Complete distributions
+    priority: P1
+    milestone: M6l-records
+    kind: model
+    statement: >
+      For every registered size, the count of complete rosters where the four rules give pairwise distinct distributions equals P(k,4) + 8 P(k,3), where k is two to the roster size minus two. Four distinct sole favorites occur only at size four and there in 24 rosters.
+    source:
+      - "M6l L954 in eval/models/m6l-design.md. Static cue rules from M6g."
+    assumptions:
+      - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
+      - "Check distinct distributions for all six pairs. P counts ordered draws without replacement."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for a comparison of rival victim-selection predictions."
+      - assumption: four-static-cues-and-source-loss
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the cue rules, uniform fallback and identified losses of measurement sources."
+    counterexample: >
+      Any disagreement with the formula or the count of distinct favorites.
+    formalization_delta: >
+      Static distributions on artificial rosters. No data on actual targets, no interpretation of motive and no empirical or textual upgrade.
+    stands_in_for: G5
+    review_flags:
+      - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
+    status: stated
+
+  - id: L955
+    title: A shared prediction under missing flags
+    priority: P1
+    milestone: M6l-records
+    kind: model
+    statement: >
+      For every registered pair of partial columns, a shared prediction is possible exactly when some binary completion is common to both columns or both permit a uniform prediction.
+    source:
+      - "M6l L955 in eval/models/m6l-design.md. Static cue rules from M6g."
+    assumptions:
+      - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
+      - "Unknown cells can be completed independently. Uniform choice can arise from no marked people or everyone marked."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for a comparison of rival victim-selection predictions."
+      - assumption: four-static-cues-and-source-loss
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the cue rules, uniform fallback and identified losses of measurement sources."
+    counterexample: >
+      A pair where direct completion and the compatibility criterion differ.
+    formalization_delta: >
+      Static distributions on artificial rosters. No data on actual targets, no interpretation of motive and no empirical or textual upgrade.
+    stands_in_for: G5
+    review_flags:
+      - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
+    status: stated
+
+  - id: L956
+    title: Losing an entire cue
+    priority: P1
+    milestone: M6l-records
+    kind: model
+    statement: >
+      If every cell of one cue becomes unknown, it can match each rival in turn on every registered roster. No such roster guarantees separation of all six pairs.
+    source:
+      - "M6l L956 in eval/models/m6l-design.md. Static cue rules from M6g."
+    assumptions:
+      - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
+      - "Erase one entire column and retain the other three. The imitating completion may vary by rival."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for a comparison of rival victim-selection predictions."
+      - assumption: four-static-cues-and-source-loss
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the cue rules, uniform fallback and identified losses of measurement sources."
+    counterexample: >
+      A guaranteed difference involving the erased cue.
+    formalization_delta: >
+      Static distributions on artificial rosters. No data on actual targets, no interpretation of motive and no empirical or textual upgrade.
+    stands_in_for: G5
+    review_flags:
+      - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
+    status: stated
+
+  - id: L957
+    title: Shared records and a single lost source
+    priority: P1
+    milestone: M6l-records
+    kind: model
+    statement: >
+      On every complete roster, surviving deletion of any one person's four flags implies surviving deletion of any one cell, which implies separation with complete flags. Both implications are strict somewhere on the grid.
+    source:
+      - "M6l L957 in eval/models/m6l-design.md. Static cue rules from M6g."
+    assumptions:
+      - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
+      - "Delete the flags while preserving the eligible person. Compare all six pairs under every possible loss of each kind."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for a comparison of rival victim-selection predictions."
+      - assumption: four-static-cues-and-source-loss
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the cue rules, uniform fallback and identified losses of measurement sources."
+    counterexample: >
+      An implication failure or no strict example for either implication.
+    formalization_delta: >
+      Static distributions on artificial rosters. No data on actual targets, no interpretation of motive and no empirical or textual upgrade.
+    stands_in_for: G5
+    review_flags:
+      - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
+    status: stated
+
+  - id: L958
+    title: Distinct favorites after a source loss
+    priority: P1
+    milestone: M6l-records
+    kind: model
+    statement: >
+      All 24 four-person rosters with four distinct sole favorites still separate every pair after any one person's four flags become unknown. In each such deletion at least one rule loses its guaranteed original favorite.
+    source:
+      - "M6l L958 in eval/models/m6l-design.md. Static cue rules from M6g."
+    assumptions:
+      - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
+      - "A favorite is guaranteed only if that same person has probability one in every completion."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for a comparison of rival victim-selection predictions."
+      - assumption: four-static-cues-and-source-loss
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the cue rules, uniform fallback and identified losses of measurement sources."
+    counterexample: >
+      A lost pairwise distinction or a deletion preserving all four original favorites.
+    formalization_delta: >
+      Static distributions on artificial rosters. No data on actual targets, no interpretation of motive and no empirical or textual upgrade.
+    stands_in_for: G5
+    review_flags:
+      - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
+    status: stated
+
+  - id: L959
+    title: Separation and a directional prediction
+    priority: P1
+    milestone: M6l-records
+    kind: model
+    statement: >
+      Across all registered partial column pairs, a fixed person with a strict probability contrast in one direction for every completion always implies separation. At least one separated pair has no such person.
+    source:
+      - "M6l L959 in eval/models/m6l-design.md. Static cue rules from M6g."
+    assumptions:
+      - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
+      - "Use exact minima and maxima by person. Test both orientations and do not count a tie."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for a comparison of rival victim-selection predictions."
+      - assumption: four-static-cues-and-source-loss
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the cue rules, uniform fallback and identified losses of measurement sources."
+    counterexample: >
+      A directional contrast with a common prediction or no separated pair lacking such a contrast.
+    formalization_delta: >
+      Static distributions on artificial rosters. No data on actual targets, no interpretation of motive and no empirical or textual upgrade.
+    stands_in_for: G5
+    review_flags:
+      - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
+    status: stated
+
+  - id: L960
+    title: Independent verification and copying
+    priority: P1
+    milestone: M6l-records
+    kind: model
+    statement: >
+      For loss of any one identified source, two independently collected complete registers preserve exactly the fully observed separations. Two copies derived from the same sole source guarantee none after its loss.
+    source:
+      - "M6l L960 in eval/models/m6l-design.md. Static cue rules from M6g."
+    assumptions:
+      - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
+      - "Copies either have independent origins or inherit all flags from the same origin. Compare all six pairs on nonempty rosters."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for a comparison of rival victim-selection predictions."
+      - assumption: four-static-cues-and-source-loss
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the cue rules, uniform fallback and identified losses of measurement sources."
+    counterexample: >
+      A separation lost with independent backups or retained after the only origin is removed.
+    formalization_delta: >
+      Static distributions on artificial rosters. No data on actual targets, no interpretation of motive and no empirical or textual upgrade.
+    stands_in_for: G5
+    review_flags:
+      - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
+    status: stated
+
+  - id: L961
+    title: A common source under a limited budget
+    priority: P1
+    milestone: M6l-records
+    kind: model
+    statement: >
+      With one independent backup per person and one primary register covering all people, protecting any three people suffices to retain all six pairwise distinctions on every four-person roster with four distinct sole favorites after losing any one source. Protecting any two never suffices on those rosters.
+    source:
+      - "M6l L961 in eval/models/m6l-design.md. Static cue rules from M6g."
+    assumptions:
+      - "Fixed eligible roster, equal exposure, no dynamic updates, binary flags and independent completions of withheld cells."
+      - "The primary register and each protected row have separate origins. Unprotected rows become unknown together if the register fails."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for a comparison of rival victim-selection predictions."
+      - assumption: four-static-cues-and-source-loss
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the cue rules, uniform fallback and identified losses of measurement sources."
+    counterexample: >
+      Any failure with three protected people or success with two in the specified family.
+    formalization_delta: >
+      Static distributions on artificial rosters. No data on actual targets, no interpretation of motive and no empirical or textual upgrade.
+    stands_in_for: G5
+    review_flags:
+      - "Every registered clause is required. An incomplete check stays stated. A completed failure refutes."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -35296,3 +35544,4 @@ changelog:
   - "2026-12-28 v0.2.60 reports M6j. L930 through L941 reproduced on the exact artificial grid. The 968 earlier records are unchanged. No empirical verdict."
   - "2026-12-28 v0.2.61 registers M6k L942 through L953 following PR 111 before implementation and enumeration. Earlier claims unchanged."
   - "2026-12-28 v0.2.61 reports M6k. L942 through L953 reproduced on the exact artificial grid. The 980 earlier records are unchanged. No empirical verdict."
+  - "2026-12-28 v0.2.62 registers M6l L954 through L961, the source shortlist and decision rule before reading new material or running checks."
