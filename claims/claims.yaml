@@ -34617,7 +34617,7 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all checks and witnesses on the registered grid. A failed conjunction refutes. An incomplete check stays stated."
-      - "All 10848 discordant false-match cases had unique change counterparts. Both repairs gave identical feasible sets in every evaluation."
+      - "The two repairs agree by definition for any matching with common evidence and scoring. Deleting the discordant edge pairs Q3 with discordant Q1. The grid verifies both implementations and all 10848 pairs. The G5 link is provisional motivation."
     status: reproduced
 
   - id: L939

@@ -49,13 +49,22 @@ Consider two explanations for disagreement across a single reported pair.
 * The two appearances belong to different people. Remove that link and enforce stability on the remaining links.
 * The two appearances belong to the same person whose marker changed. Keep the link and allow that pair to disagree.
 
-A vector with no disagreement fits both allowances. A vector with one disagreement fits after dropping that link or permitting that change. A vector with two disagreements requires more than either allowance. Intersecting with the same flags and total preserves this agreement. We checked both constructions separately against every observation on the grid.
+### Why the two corrections agree
+
+**L938 follows from the definitions for any reported matching.** Let R be the reported links and E the set of flag vectors consistent with the observed evidence. For a vector x, let C(x) be the links in R whose endpoints disagree. A deletion set D restores stability exactly when it contains every link in C(x). Therefore
+
+    {x in E with at most one disagreement}
+      = union over D ⊆ R with |D| ≤ 1 of {x in E stable on R minus D}.
+
+If a deletion works, there was at most one disagreement. Conversely, delete precisely the disagreeing links if their count is zero or one. This argument only needs the same evidence set on both sides. Applying the same score function preserves equality. The identity would need a fresh argument if a correction changed how evidence or the score was defined.
+
+**The pairing also follows by construction.** Drop the unique changed edge from a Q3 truth to obtain a stable Q1 truth. Reporting that edge as a false match recreates the same record. In reverse, interpret the one discordant false edge as a genuine link with a changed marker. These operations undo each other while preserving the observed flags, totals and score. The finite checks verify that the two implementations respect the identity and the pairing. The counts supply no independent evidence for either explanation.
 
 | Discordant Q1 cases | Q3 cases | Only in Q1 | Only in Q3 |
 | ---: | ---: | ---: | ---: |
 | 10848 | 10848 | 0 | 0 |
 
-Each [counterpart](../m6j/counterparts.csv) includes both disclosure modes. Q1 also includes false matches whose true flags happen to agree. The equal score-loss and reversal counts reflect this pairing. Width changes can differ because Q1 compares with the **correct matching** and Q3 compares with a family allowing **any one change**. This is equivalence of feasible records under these assumptions. The study assigns no probabilities to the rival explanations.
+Each [counterpart](../m6j/counterparts.csv) includes both disclosure modes. Q1 has twice as many cases because it also includes false matches whose actual flags agree. Those extra cases retain the actual vector and score. The paired discordant cases account for the equal score-loss and reversal counts. Width changes can differ because Q1 compares with the **correct matching** and Q3 compares with a family allowing **any one change**. This is equivalence of feasible records under these assumptions. The study assigns no probabilities to the rival explanations.
 
 ## Exact results
 
@@ -67,7 +76,7 @@ The [model](../m6j/model.py) generates stable assignments from one flag per pers
 
 ### Reported stability versus the reference
 
-**Flags** uses only the flags visible under each mask. **Total** adds the accurate appearance count. Flag loss includes every case where the actual vector was excluded. Score loss partitions into three disjoint outcomes. Empty means contradictory. Outside means a feasible interval misses the score. Gap means the score lies strictly inside the interval but no permitted assignment yields it. Reversals are a subset of outside. Width and strict direction comparisons require nonempty reports.
+**Flags** uses only the flags visible under each mask. **Total** adds the accurate appearance count. Flag loss counts every excluded actual vector, including contradictions. Narrower and wider compare the width under reported stability with the reference width for that question. Score loss partitions into three disjoint outcomes. Empty means contradictory. Outside means a feasible interval misses the score. Gap means the score lies strictly inside the interval but no permitted assignment yields it. Reversals are a subset of outside. Width and strict direction comparisons require nonempty reports.
 
 | Question | Mode | Cases | Empty | Flag loss | Outside | Gap | Narrower | Wider | Reversals | Lost direction |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -138,4 +147,4 @@ All twelve [finite predictions](../m6j/verdicts.csv) reproduced. L930 through L9
 
 Verify links independently and record when each marker was observed. Preserve individual appearances so a reviewer can distinguish a matching assumption from an observed flag. Report contradictions, attainable scores and sensitivity to a disputed link or change before interpreting a direction. If different people and a changing marker both explain the records, a verified identifier or a dated independent observation could separate them.
 
-These results assume correct observed flags, accurate totals, fixed rosters and one isolated problem. They say nothing about which mechanism drives selection. Candidate outcomes stayed closed. Both [M6g quarantines](../m6g/evidence.md#reading-boundary) stand. G5, L774 and the single M6 empirical test are unchanged.
+The link to Girard’s G5 is provisional motivation. Identity errors and marker changes are measurement assumptions introduced by the lab. These results assume correct observed flags, accurate totals, fixed rosters and one isolated problem. They say nothing about which mechanism drives selection. Candidate outcomes stayed closed. Both [M6g quarantines](../m6g/evidence.md#reading-boundary) stand. G5, L774 and the single M6 empirical test are unchanged.

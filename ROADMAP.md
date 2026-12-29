@@ -54,7 +54,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6j-design.md) following [#110](https://github.com/weklund/mimetic-lab/pull/110). Can a mistaken match give the wrong sign? Can a missed link create false confidence? Is a changed marker distinguishable from a mistaken identity? Compare feasible assignments, score sets and corrections across every registered evidence mask. Keep candidate outcomes closed.
 
-[Results](eval/models/m6j.md) · [Decisions](eval/m6j/verdicts.csv) · [Replay](eval/m6j/README.md). All twelve finite predictions reproduced. Across the grid one possible false match and one possible marker change gave identical feasible assignments. A missed link preserved the actual score. For false matches, an accurate total exposed 154 of 158 reversals as contradictions while creating four new reversals. These are counts of artificial records.
+[Results](eval/models/m6j.md) · [Decisions](eval/m6j/verdicts.csv) · [Replay](eval/m6j/README.md). All twelve finite predictions reproduced. Allowing one false match or one changed marker gives identical feasible assignments by construction when the evidence stays fixed. A missed link preserved the actual score. For false matches, an accurate total exposed 154 of 158 reversals as contradictions while creating four new reversals. These are counts of artificial records.
 
 **Next decision.** For P1, seek independent link verification and dated marker observations. Keep separate records of appearances, identify the unit of every total and check for contradictions before interpreting the comparison. Preserve both M6g quarantines and the single M6 test.
 
