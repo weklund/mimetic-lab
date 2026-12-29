@@ -36,3 +36,5 @@ public import SackTheorem.MissingComparison
 public import SackTheorem.MissingComparisonAxiomAudit
 public import SackTheorem.ConnectedComparison
 public import SackTheorem.ConnectedComparisonAxiomAudit
+public import SackTheorem.Separation
+public import SackTheorem.SeparationAxiomAudit
