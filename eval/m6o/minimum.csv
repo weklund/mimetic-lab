@@ -1,0 +1,4 @@
+goal,working,minimum,at_minimum,first_verified
+all pairs,18,9,2,V0 V1 D1 D2 W0 W2 A0 A1 A2
+primary,272,5,2,V0 V1 D0 W0 A0
+primary stress,144,6,4,V0 V1 V2 D0 W0 A0

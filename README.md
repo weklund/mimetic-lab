@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[M6o, A Test Worth Running](eval/models/m6o.md)** What would it take to distinguish vulnerability from three rival explanations? The artificial comparison is sensitive to which facts are missing. No reviewed protocol clears the screen for a behavioral test. [Registration](eval/models/m6o-design.md) · [Blank form](eval/m6o/blank.md) · [Replay](eval/m6o/README.md) · [Milestone 56](https://github.com/weklund/mimetic-lab/milestone/56)
+
 **[M6n, From Separation to a Test](eval/models/m6n.md)** Even when every completed prediction differs, mixtures can agree. A group or numerical score can succeed where every individual prediction fails. Checking one person's mark resolves the hidden quota against uniform choice. [Registration](eval/models/m6n-design.md) · [Lean](lean/SackTheorem/ChoiceTest.lean) · [Screen an artificial design](eval/m6n/README.md#screen-an-artificial-design) · [Milestone 55](https://github.com/weklund/mimetic-lab/milestone/55)
 
 **[M6m, The Separation Theorem](eval/models/m6m.md)** When missing flags vary freely, two rules with no common choice distribution give a strict prediction about a fixed person. The sharp guaranteed gap is 1/[n(n−1)] for n ≥ 2. An exact quota can remove every fixed direction. [Registration](eval/models/m6m-design.md) · [Lean](lean/SackTheorem/Separation.lean) · [Replay](eval/m6m/README.md) · [Milestone 54](https://github.com/weklund/mimetic-lab/milestone/54)
