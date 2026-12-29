@@ -67,6 +67,8 @@ on:
       - 'eval/models/m6h*.md'
       - 'eval/m6i/**'
       - 'eval/models/m6i*.md'
+      - 'eval/m6j/**'
+      - 'eval/models/m6j*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -143,6 +145,8 @@ on:
       - 'eval/models/m6h*.md'
       - 'eval/m6i/**'
       - 'eval/models/m6i*.md'
+      - 'eval/m6j/**'
+      - 'eval/models/m6j*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -872,3 +876,18 @@ jobs:
           python-version: '3.12'
       - run: python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6i.test_m6i -v
       - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6i --check
+
+  m6j:
+    name: M6j mistaken links and changing markers (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6j.test_m6j -v
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6j --check

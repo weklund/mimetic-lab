@@ -1,0 +1,10 @@
+question,evidence,cases,empty,true_score,changed_endpoints,reversed
+Q1,full flags,1584,792,792,792,0
+Q1,full total,1584,792,792,792,0
+Q1,none,1584,0,1376,0,0
+Q2,full flags,792,0,792,0,0
+Q2,full total,792,0,792,0,0
+Q2,none,792,0,792,0,0
+Q3,full flags,792,792,0,792,0
+Q3,full total,792,792,0,792,0
+Q3,none,792,0,584,0,0
