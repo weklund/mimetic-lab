@@ -20,6 +20,8 @@ An evaluation contract ([`eval/contract.md`](eval/contract.md)), a trial schema,
 
 ### The lab's own model ([`eval/models/`](eval/models/))
 
+**[M6m, The Separation Theorem](eval/models/m6m.md)** When missing flags vary freely, two rules with no common choice distribution give a strict prediction about a fixed person. The sharp guaranteed gap is 1/[n(n−1)] for n ≥ 2. An exact quota can remove every fixed direction. [Registration](eval/models/m6m-design.md) · [Lean](lean/SackTheorem/Separation.lean) · [Replay](eval/m6m/README.md) · [Milestone 54](https://github.com/weklund/mimetic-lab/milestone/54)
+
 **[M6l, Can the Records Tell the Theories Apart?](eval/models/m6l.md)** No usable source established a first collective choice and its eligible alternatives. P1 is on hold. In the artificial model, every separated pair of rules gave a directional prediction for a specific person, refuting L959. [Registration](eval/models/m6l-design.md) · [Evidence and limits](eval/m6l/evidence.md) · [Replay](eval/m6l/README.md) · [Milestone 53](https://github.com/weklund/mimetic-lab/milestone/53)
 
 **[M6k, Independent Verification of Identity](eval/models/m6k.md)** Dated flags recover the score. Independent identifiers distinguish a false match from a genuine change when the dated flags disagree. Together they settled both questions across 28,224 artificial records with accurate checks. [Registration](eval/models/m6k-design.md) · [Replay](eval/m6k/README.md) · [Milestone 52](https://github.com/weklund/mimetic-lab/milestone/52)

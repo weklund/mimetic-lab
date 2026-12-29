@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6m-design.md) following [#114](https://github.com/weklund/mimetic-lab/pull/114). Prove when two partial columns imply a strict probability difference for a fixed person, find the sharp guarantee and test its limits under exact quotas. Check the predictions by exact enumeration. Keep the P1 suspension and L959 refutation.
 
+[Results](eval/models/m6m.md) · [Lean](lean/SackTheorem/Separation.lean) · [Replay](eval/m6m/README.md). Three claims proved and three reproduced. With independent missing flags, separation is equivalent to a fixed directional contrast. The guarantee of 1/[n(n−1)] is sharp for n ≥ 2. Every interior quota on a wholly hidden column gives a counterexample against uniform choice. All 5,380,839 ordered pairs through seven people matched the equivalence in the independent model.
+
+**Decision.** Check joint constraints before naming a person whose probability must rise. P1 remains suspended. Preserve both sets of quarantines and the single empirical test. L959 remains refuted.
+
 **[M6l, Can the Records Tell the Theories Apart?](https://github.com/weklund/mimetic-lab/milestone/53)**
 
 [Preregistration](eval/models/m6l-design.md) following [#113](https://github.com/weklund/mimetic-lab/pull/113). Review pre-decision rosters, independent sources and the four rival predictions. Revisit G5 and test whether distinctions survive missing evidence. Preserve the M6g quarantines and leave all candidate outcomes closed.
@@ -416,7 +420,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6j-uncertain-identity | What happens if links or marker stability are wrong? | Enumerate L930 through L941. | Publish coverage, strict signs, witnesses and all decisions. | [Plan](eval/models/m6j-design.md) after [PR #110](https://github.com/weklund/mimetic-lab/pull/110). [Results](eval/models/m6j.md). |
 | M6k-independent-verification | Which independent observations resolve a disputed record? | Enumerate L942 through L953. | Publish minimum budgets, error sensitivity, witnesses and decisions. | [Plan](eval/models/m6k-design.md) after [PR #111](https://github.com/weklund/mimetic-lab/pull/111). [Results](eval/models/m6k.md). |
 | M6l-records | Can the records distinguish four predictions? | Audit protocols and test L954 through L961. | Publish evidence limits, exact checks and P1 recommendation. | [Plan](eval/models/m6l-design.md) after [PR #113](https://github.com/weklund/mimetic-lab/pull/113). [Hold P1](eval/models/m6l.md#decisions). |
-| M6m-separation | When does separation give a prediction about a specific person? | Prove L962 through L964 and check L965 through L967. | Publish guarded proofs, exact margins and the quota counterexample. | [Plan](eval/models/m6m-design.md) after [PR #114](https://github.com/weklund/mimetic-lab/pull/114). |
+| M6m-separation | When does separation give a prediction about a specific person? | Prove L962 through L964 and check L965 through L967. | Publish guarded proofs, exact margins and the quota counterexample. | [Plan](eval/models/m6m-design.md) after [PR #114](https://github.com/weklund/mimetic-lab/pull/114). [Results](eval/models/m6m.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -442,6 +446,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.54 reports M6m. L962 through L964 proved in Lean and L965 through L967 reproduced. P1 remains suspended.
 
 - 2026-12-28 v0.54 registers M6m before Lean implementation and enumeration.
 

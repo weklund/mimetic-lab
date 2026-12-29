@@ -35409,6 +35409,7 @@ claims:
       On every finite nonempty roster with independent binary completions, two partial columns have disjoint sets of choice laws if and only if some fixed person has strictly higher probability under one fixed rule for every pair of completions.
     source:
       - "M6m L962 in eval/models/m6m-design.md, following the refutation of L959."
+      - "lean/SackTheorem/Separation.lean, probability, fallback and separation_iff. Guards in lean/SackTheorem/SeparationAxiomAudit.lean. See eval/models/m6m.md."
     assumptions:
       - "Static finite rosters, one selection, uniform over marked people with a fallback to everyone if no marks."
       - "Use every set between the required and allowed marked sets in each column. Both sets of completions are nonempty."
@@ -35428,7 +35429,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every clause in the pinned Lean build with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "The equivalence covers singleton rosters and the shared uniform law from the empty and full sets."
+    status: proved-in-lean
 
   - id: L963
     title: The sharp guaranteed probability gap
@@ -35439,6 +35441,7 @@ claims:
       For n at least two, every separated pair of independent columns has a fixed person and orientation guaranteeing a probability difference of at least 1/(n(n-1)). For each such roster some separated pair admits no larger guarantee for any person in either orientation.
     source:
       - "M6m L963 in eval/models/m6m-design.md, following the refutation of L959."
+      - "lean/SackTheorem/Separation.lean, guaranteed_gap and sharp. Guards in lean/SackTheorem/SeparationAxiomAudit.lean. See eval/models/m6m.md."
     assumptions:
       - "Static finite rosters, one selection, uniform over marked people with a fallback to everyone if no marks."
       - "Select the person and orientation before completing either column. Tightness concerns the strongest guaranteed contrast across the entire roster."
@@ -35458,7 +35461,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every clause in the pinned Lean build with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "The same two columns attain the bound against every choice of person and orientation for each n at least two."
+    status: proved-in-lean
 
   - id: L964
     title: A quota can destroy direction
@@ -35469,6 +35473,7 @@ claims:
       For every finite roster of size n at least two and every k strictly between zero and n, a wholly hidden column constrained to exactly k marked people separates from the all-clear column. For every person, some completions put that person's probability above uniform and others put it below uniform.
     source:
       - "M6m L964 in eval/models/m6m-design.md, following the refutation of L959."
+      - "lean/SackTheorem/Separation.lean, quota_reversals and quota_counterexample. Guards in lean/SackTheorem/SeparationAxiomAudit.lean. See eval/models/m6m.md."
     assumptions:
       - "Static finite rosters, one selection, uniform over marked people with a fallback to everyone if no marks."
       - "Only the first column is constrained by a known count. Every subset of size k is possible. The second column is known clear."
@@ -35488,7 +35493,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every clause in the pinned Lean build with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "Every interior quota separates from the clear column while allowing both strict directions at each person."
+    status: proved-in-lean
 
   - id: L965
     title: Enumerated separation and direction
@@ -35499,6 +35505,7 @@ claims:
       For each size one through seven, all ordered independent column pairs agree on separation and the existence of a fixed directional contrast. The shared-law count is 7^n + 2(4^n - 3^n), and the counts at sizes two through four match M6l.
     source:
       - "M6m L965 in eval/models/m6m-design.md, following the refutation of L959."
+      - "Results in eval/models/m6m.md and eval/m6m/pairs.csv. Replay with python -m eval.m6m --check."
     assumptions:
       - "Static finite rosters, one selection, uniform over marked people with a fallback to everyone if no marks."
       - "Compare possible laws, coordinate extrema and an independent count on all ternary columns."
@@ -35518,7 +35525,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every clause on the registered finite grid. A completed failure refutes. Incomplete verification stays stated."
-    status: stated
+      - "All 5380839 ordered pairs agreed. There were 4382910 separated pairs. The count formula and all three M6l rows matched."
+    status: reproduced
 
   - id: L966
     title: Enumerated lower envelope
@@ -35529,6 +35537,7 @@ claims:
       For each size two through seven, the smallest positive best guaranteed contrast over separated pairs is exactly 1/(n(n-1)). The prespecified construction attains it at every such size.
     source:
       - "M6m L966 in eval/models/m6m-design.md, following the refutation of L959."
+      - "Results in eval/models/m6m.md and eval/m6m/margins.csv and gaps.csv. Replay with python -m eval.m6m --check."
     assumptions:
       - "Static finite rosters, one selection, uniform over marked people with a fallback to everyone if no marks."
       - "Measure each ordered pair by its best direction after minimizing over all independent completions. Test the fixed two-person construction embedded in each roster."
@@ -35548,7 +35557,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every clause on the registered finite grid. A completed failure refutes. Incomplete verification stays stated."
-    status: stated
+      - "Both the observed minimum and the construction gave 1/(n(n-1)) for sizes two through seven. The singleton has no positive minimum."
+    status: reproduced
 
   - id: L967
     title: Enumerated quota boundary
@@ -35559,6 +35569,7 @@ claims:
       For every size two through seven and every interior quota on an otherwise unknown column, the laws separate from uniform and every person's direction reverses across completions. At both endpoint quotas the uniform law is shared.
     source:
       - "M6m L967 in eval/models/m6m-design.md, following the refutation of L959."
+      - "Results in eval/models/m6m.md and eval/m6m/quotas.csv. Replay with python -m eval.m6m --check."
     assumptions:
       - "Static finite rosters, one selection, uniform over marked people with a fallback to everyone if no marks."
       - "Compare every subset of each cardinality against the all-clear column, including zero and full quotas."
@@ -35578,7 +35589,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every clause on the registered finite grid. A completed failure refutes. Incomplete verification stays stated."
-    status: stated
+      - "All 21 interior quotas gave both signs at every person and all twelve endpoint cases shared the uniform law."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -35752,3 +35764,4 @@ changelog:
   - "2026-12-28 v0.2.62 registers M6l L954 through L961, the source shortlist and decision rule before reading new material or running checks."
   - "2026-12-28 v0.2.62 reports M6l. Seven artificial checks reproduced and L959 was refuted. G5 gained a reading note only. P1 on hold with no empirical verdict."
   - "2026-12-28 v0.2.63 registers M6m L962 through L967 before Lean implementation and exact checks. The exploratory evidence through size six is disclosed."
+  - "2026-12-28 v0.2.63 reports M6m. L962 through L964 proved in Lean and L965 through L967 reproduced. All 1000 earlier records including L959 are unchanged."
