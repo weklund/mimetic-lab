@@ -39,3 +39,4 @@ jobs:
       - run: python -m eval.m6k --check
       - run: python -m eval.m6l --check
       - run: python -m eval.m6m --check
+      - run: python -m eval.m6n --check

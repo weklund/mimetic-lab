@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6n-design.md) following [#115](https://github.com/weklund/mimetic-lab/pull/115). Compare person, group and score predictions. Prove when mixtures defeat every score and which pre-choice checks can restore a distinction. Verify all three questions by exact enumeration with artificial inputs. Keep P1 suspended.
 
+[Results](eval/models/m6n.md) · [Lean](lean/SackTheorem/ChoiceTest.lean) · [Screening procedure](eval/m6n/README.md#screen-an-artificial-design). Five theorems proved and four exact checks reproduced. Among 15,221 ordered pairs, 940 had no shared pure law yet admitted equal mixtures. A fixed plan must split every ambiguous set of records. Any one truthful membership check works for a hidden interior quota against uniform choice.
+
+**Decision.** Before inspecting outcomes, document allowed mixtures and independently justified scores and checks. A common mixture rules out a universal score for that observation model. The screen cannot establish source eligibility. Keep P1 suspended, all four quarantines in place and the single empirical test unused.
+
 **[M6m, The Separation Theorem](https://github.com/weklund/mimetic-lab/milestone/54)**
 
 [Preregistration](eval/models/m6m-design.md) following [#114](https://github.com/weklund/mimetic-lab/pull/114). Prove when two partial columns imply a strict probability difference for a fixed person, find the sharp guarantee and test its limits under exact quotas. Check the predictions by exact enumeration. Keep the P1 suspension and L959 refutation.
@@ -425,7 +429,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6k-independent-verification | Which independent observations resolve a disputed record? | Enumerate L942 through L953. | Publish minimum budgets, error sensitivity, witnesses and decisions. | [Plan](eval/models/m6k-design.md) after [PR #111](https://github.com/weklund/mimetic-lab/pull/111). [Results](eval/models/m6k.md). |
 | M6l-records | Can the records distinguish four predictions? | Audit protocols and test L954 through L961. | Publish evidence limits, exact checks and P1 recommendation. | [Plan](eval/models/m6l-design.md) after [PR #113](https://github.com/weklund/mimetic-lab/pull/113). [Hold P1](eval/models/m6l.md#decisions). |
 | M6m-separation | When does separation give a prediction about a specific person? | Prove L962 through L964 and check L965 through L967. | Publish guarded proofs, exact margins and the quota counterexample. | [Plan](eval/models/m6m-design.md) after [PR #114](https://github.com/weklund/mimetic-lab/pull/114). [Results](eval/models/m6m.md). |
-| M6n-test | What can a single recorded choice distinguish across cases? | Prove L968 through L972 and check L973 through L976. | Publish guarded proofs, exact certificates and a screening procedure. | [Plan](eval/models/m6n-design.md) after [PR #115](https://github.com/weklund/mimetic-lab/pull/115). |
+| M6n-test | What can a single recorded choice distinguish across cases? | Prove L968 through L972 and check L973 through L976. | Publish guarded proofs, exact certificates and a screening procedure. | [Plan](eval/models/m6n-design.md) after [PR #115](https://github.com/weklund/mimetic-lab/pull/115). [Results](eval/models/m6n.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -451,6 +455,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-29 v0.55 reports M6n. L968 through L972 proved and L973 through L976 reproduced. No empirical verdict.
 
 - 2026-12-29 v0.55 registers M6n before Lean implementation and enumeration.
 

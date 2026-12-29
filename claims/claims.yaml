@@ -35609,6 +35609,7 @@ claims:
       For two finite families of choice laws, a fixed group works exactly when its indicator score strictly separates their possible expectations in one orientation. A single person is a special case. There are four-person uniform-support families for which a group works and no person does.
     source:
       - "M6n L968 in eval/models/m6n-design.md, following M6m."
+      - "lean/SackTheorem/ChoiceTest.lean, person_group, group_iff, group_score and group_only. Guards in lean/SackTheorem/ChoiceTestAxiomAudit.lean. See eval/models/m6n.md."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "Any nonempty set of people may be chosen in advance. A group prediction concerns the total probability of selecting someone in it."
@@ -35628,7 +35629,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all clauses in Lean with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "One named person gives a singleton group. The two pairs of disjoint singleton supports separate by group alone."
+    status: proved-in-lean
 
   - id: L969
     title: Scores beyond groups
@@ -35639,6 +35641,7 @@ claims:
       There are four-person uniform-support families admitting a strict numerical score while every group fails in both orientations.
     source:
       - "M6n L969 in eval/models/m6n-design.md, following M6m."
+      - "lean/SackTheorem/ChoiceTest.lean, score_only. Guards in lean/SackTheorem/ChoiceTestAxiomAudit.lean. See eval/models/m6n.md."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "Real scores may differ across people and are fixed before the choice. The four-person witness is specified in the design."
@@ -35658,7 +35661,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all clauses in Lean with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "Weights 0, 1, 2, 3 give expected scores 2 and 1 on all four support combinations. No group works."
+    status: proved-in-lean
 
   - id: L970
     title: When mixtures defeat every score
@@ -35669,6 +35673,7 @@ claims:
       For any two nonempty finite families of distributions on a finite roster, a real score with strictly higher expected value for the first family on every pair exists if and only if their convex hulls are disjoint. Such a score separates arbitrary mixtures, and intersecting hulls permit identical observed distributions.
     source:
       - "M6n L970 in eval/models/m6n-design.md, following M6m."
+      - "lean/SackTheorem/ChoiceTest.lean, mixtures, weights, score_iff and indistinguishable. Guards in lean/SackTheorem/ChoiceTestAxiomAudit.lean. See eval/models/m6n.md."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "Each family can mix independently over its possible laws. The observation is one selection with the same recorded information. No shared mixing weights or repeated stable latent state are assumed."
@@ -35688,7 +35693,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all clauses in Lean with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "Strict scores extend to every mixture. Finite hulls are compact and the separating functional yields one real score per person."
+    status: proved-in-lean
 
   - id: L971
     title: Minimum verification criterion
@@ -35699,6 +35705,7 @@ claims:
       For finite nonempty hidden records and finite binary checks, a fixed plan permits a strict score after every attainable answer exactly when it splits every nonempty subset of records on which the two mixture sets intersect. The least feasible number of checks is the least size of such a plan, including the possibility of no feasible plan.
     source:
       - "M6n L971 in eval/models/m6n-design.md, following M6m."
+      - "lean/SackTheorem/ChoiceTest.lean, plan_iff, budget_iff and minimum_iff. Guards in lean/SackTheorem/ChoiceTestAxiomAudit.lean. See eval/models/m6n.md."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "The same possible records and truthful checks apply under both rules. Choose checks before answers. A score may depend on their answers and must be fixed before the selection."
@@ -35718,7 +35725,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all clauses in Lean with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "The plan, attainable-budget and minimum criteria agree. The score can depend on the answer pattern."
+    status: proved-in-lean
 
   - id: L972
     title: One truthful fact under a quota
@@ -35729,6 +35737,7 @@ claims:
       Against the all-clear rule, a hidden set of exactly k marked people on a roster of size n with 0 < k < n admits no strict score without verification. Checking the mark of any one fixed person suffices for every answer, so the minimum is one.
     source:
       - "M6n L972 in eval/models/m6n-design.md, following M6m."
+      - "lean/SackTheorem/ChoiceTest.lean, quota_mixture, zero_fails, one_works and quota_minimum. Guards in lean/SackTheorem/ChoiceTestAxiomAudit.lean. See eval/models/m6n.md."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "Every k-subset is possible. A truthful check reveals whether the named person belongs to it. The other rule always chooses uniformly over everyone."
@@ -35748,7 +35757,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all clauses in Lean with axiom guards. Incomplete verification stays stated."
-    status: stated
+      - "Equal mixing gives uniform choice. Reveal any one mark and orient the score using that answer."
+    status: proved-in-lean
 
   - id: L973
     title: Exact hierarchy of contrasts
@@ -35759,6 +35769,7 @@ claims:
       On the registered family grid, named, group and score tests are nested. Both four-person witnesses have the specified strict differences in which tests work, and disjoint pure families can still share a mixture.
     source:
       - "M6n L973 in eval/models/m6n-design.md, following M6m."
+      - "Results in eval/models/m6n.md and eval/m6n/families.csv. Replay with python -m eval.m6n --check."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "All ordered pairs of one- or two-law families of distinct uniform-support laws through four people. Use exact arithmetic."
@@ -35778,7 +35789,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered finite checks with exact arithmetic. Incomplete verification stays stated."
-    status: stated
+      - "Of 15221 ordered pairs, 1056 required a group beyond any singleton and 1272 required a score beyond all groups."
+    status: reproduced
 
   - id: L974
     title: Exact mixture certificates
@@ -35789,6 +35801,7 @@ claims:
       Every ordered pair on the registered family grid has exactly one of a strict score certificate and a common mixture certificate. The classification agrees with an independent test of intersection.
     source:
       - "M6n L974 in eval/models/m6n-design.md, following M6m."
+      - "Results in eval/models/m6n.md and eval/m6n/certificates.csv. Replay with python -m eval.m6n --check."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "A strict score must work on every pure pair. Common mixtures require nonnegative weights of total one on each side and exactly the same vector."
@@ -35808,7 +35821,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered finite checks with exact arithmetic. Incomplete verification stays stated."
-    status: stated
+      - "All 15221 certificates verified. Of 11604 pairs without a common pure law, 940 allowed equal mixtures."
+    status: reproduced
 
   - id: L975
     title: Exact verification budgets
@@ -35819,6 +35833,7 @@ claims:
       On the registered four-record binary grid, direct conditional scoring and splitting all ambiguous subsets agree on every plan and minimum. Zero, one, two and impossible all occur.
     source:
       - "M6n L975 in eval/models/m6n-design.md, following M6m."
+      - "Results in eval/models/m6n.md and eval/m6n/budgets.csv. Replay with python -m eval.m6n --check."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "Each rule assigns one of three uniform-support laws on two people to each two-bit record. Try every pair of assignments and every subset of the two checks."
@@ -35838,7 +35853,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered finite checks with exact arithmetic. Incomplete verification stays stated."
-    status: stated
+      - "All 26244 plan comparisons agreed. The counts by minimum were 62, 260, 974 and 5265 impossible."
+    status: reproduced
 
   - id: L976
     title: Exact quota budgets
@@ -35849,6 +35865,7 @@ claims:
       For every registered roster and interior quota, the equal mixture of the hidden supports is uniform, every single membership check works and the minimum is one. Neither endpoint admits a working plan even after full disclosure.
     source:
       - "M6n L976 in eval/models/m6n-design.md, following M6m."
+      - "Results in eval/models/m6n.md and eval/m6n/quotas.csv. Replay with python -m eval.m6n --check."
     assumptions:
       - "A single choice on a finite roster. The possible laws are specified before the choice. Mixture weights can differ between explanations."
       - "For sizes two through seven include all quotas, all subsets of verified people and every attainable answer."
@@ -35868,7 +35885,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered finite checks with exact arithmetic. Incomplete verification stays stated."
-    status: stated
+      - "All interior quotas needed exactly one check. At all twelve endpoints even full disclosure failed."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -36044,3 +36062,4 @@ changelog:
   - "2026-12-28 v0.2.63 registers M6m L962 through L967 before Lean implementation and exact checks. The exploratory evidence through size six is disclosed."
   - "2026-12-28 v0.2.63 reports M6m. L962 through L964 proved in Lean and L965 through L967 reproduced. All 1000 earlier records including L959 are unchanged."
   - "2026-12-29 v0.2.64 registers M6n L968 through L976 after PR 115 before Lean implementation and exact enumeration. All prior records unchanged."
+  - "2026-12-29 v0.2.64 reports M6n. L968 through L972 proved in Lean and L973 through L976 reproduced. All 1006 prior records unchanged."
