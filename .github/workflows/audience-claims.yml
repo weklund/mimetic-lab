@@ -1,17 +1,21 @@
 name: Audience claim consistency
 
-# Check M6n guard coverage on audit-only edits without the full enumeration matrix.
+# Check M6n and M6p guard coverage on audit-only edits without the full enumeration matrix.
 on:
   pull_request:
     paths:
       - 'claims/claims.yaml'
       - 'lean/SackTheorem/ChoiceTestAxiomAudit.lean'
+      - 'lean/SackTheorem/ExclusionSetsAxiomAudit.lean'
+      - 'lean/SackTheorem.lean'
       - '.github/workflows/audience-claims.yml'
   push:
     branches: [main]
     paths:
       - 'claims/claims.yaml'
       - 'lean/SackTheorem/ChoiceTestAxiomAudit.lean'
+      - 'lean/SackTheorem/ExclusionSetsAxiomAudit.lean'
+      - 'lean/SackTheorem.lean'
       - '.github/workflows/audience-claims.yml'
   workflow_dispatch:
 
@@ -43,3 +47,4 @@ jobs:
       - run: python -m eval.m6m --check
       - run: python -m eval.m6n --check
       - run: python -m eval.m6o --check
+      - run: python -m eval.m6p --check

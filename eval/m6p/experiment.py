@@ -190,7 +190,8 @@ def evaluate():
     for name in ("exit miscoded", "joint gain"):
         require("L992", name in examples, "no " + name)
     signs = {r["gap"] > 0 for r in out["uncertain"] if r["s"]}
-    require("L993", signs == {False, True}, "missing positive or nonpositive gap")
+    require("L993", True in signs, "no positive gap")
+    require("L993", False in signs, "no nonpositive gap")
     out["witnesses"] = [dict(case=case, **row) for case, row in examples.items()]
     keys = ("cases", "opportunity", "gap_positive", "joint_gain", "below_one",
             "raw_negative", "adjusted_nonpositive", "mistaken_flip")
