@@ -11,6 +11,8 @@ python -X warn_default_encoding -W error::EncodingWarning -m eval.m6l --check
 
 The offline check recomputes six CSVs and the JSON archive, compares their bytes and verifies the report tables, statements and decisions. Use `python -m eval.m6l --write` to regenerate derived files. The human-readable [ratings](ratings.csv) are an input and never overwritten. No candidate data, browsing, network, vault or random draws are needed for replay.
 
+**Audit only.** Rows marked `quarantine=yes` in [ratings.csv](ratings.csv) preserve provisional observations for traceability. Exclude them from recommendations and secondary analyses pending independent blind review. See the [incident log](evidence.md#reading-boundary-and-incidents).
+
 ## What is checked?
 
 * [Documentation](screen.py) requires four named routes, the 13 frozen fields and an explicit quarantine decision. [Routes](routes.csv) counts Y, N and ? on each row. The [decision](decision.csv) uses only unquarantined routes. Code does not verify the truth of a rating or certify the reading boundary. See the dated registration and [incident log](evidence.md#reading-boundary-and-incidents).

@@ -4,7 +4,7 @@
 
 **Suspend P1 pending new documentation.** P1 asks who a group singles out when several people could have been chosen. Neither usable procedure establishes that decision. Two experimental routes are quarantined because filters exposed possible study-size metadata. I saw no individual choices, outcome tables, response distributions or effect estimates. The two earlier [M6g quarantines](../m6g/evidence.md#reading-boundary) also remain in place.
 
-There is a useful mathematical result despite that stop. In this model, whenever incomplete records still force two rules to give different distributions, one can name a person for whom they predict different probabilities in a fixed direction. We forecast an exception. **L959 was refuted.** Seven other artificial checks reproduced. No human behavior was tested.
+We tested rosters of two through four people. Whenever two rules had no possible distribution in common, we could name someone who received a higher probability under one rule than under the other for every completion. We forecast an exception. **L959 was refuted.** Seven other artificial checks reproduced. No human behavior was tested.
 
 ## What G5 supports
 
@@ -100,7 +100,7 @@ When the primary fails with two people unprotected, the two rules that favored t
 
 ## Decisions
 
-The [registered tests](m6l-design.md#registered-statements) cover artificial possibilities. [L959](../m6l/verdicts.csv) required an example that never occurred. We retain the failed conjunction. The source judgments have no model verdict.
+The [registered tests](m6l-design.md#registered-statements) cover artificial possibilities. [L959](../m6l/verdicts.csv) required an example that never occurred. We retain the failed conjunction. L960 checks the implementation of the source assumptions. By construction, losing one independent register leaves a complete register, while losing a sole origin invalidates both copies. The source judgments have no model verdict.
 
 | claim | status |
 | --- | --- |
