@@ -1,15 +1,17 @@
 name: Audience claim consistency
 
-# Keep claim-only edits cheap. The enumeration workflow handles full replays.
+# Check M6n guard coverage on audit-only edits without the full enumeration matrix.
 on:
   pull_request:
     paths:
       - 'claims/claims.yaml'
+      - 'lean/SackTheorem/ChoiceTestAxiomAudit.lean'
       - '.github/workflows/audience-claims.yml'
   push:
     branches: [main]
     paths:
       - 'claims/claims.yaml'
+      - 'lean/SackTheorem/ChoiceTestAxiomAudit.lean'
       - '.github/workflows/audience-claims.yml'
   workflow_dispatch:
 

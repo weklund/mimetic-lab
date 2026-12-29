@@ -10,6 +10,7 @@ from .exact import ROOT, evaluate
 DESIGN = ROOT.parent / "models" / "m6n-design.md"
 REPORT = ROOT.parent / "models" / "m6n.md"
 CLAIMS = ROOT.parents[1] / "claims" / "claims.yaml"
+AUDIT = ROOT.parents[1] / "lean" / "SackTheorem" / "ChoiceTestAxiomAudit.lean"
 PROOFS = {
     "L968": "person_group indicator group_iff reverse group_score group_only",
     "L969": "score_only",
@@ -73,9 +74,8 @@ def main():
             raise ValueError("archive mismatch " + name)
         print(name, "written" if args.write else "verified")
     if args.check:
-        audit = ROOT.parents[1] / "lean" / "SackTheorem" / "ChoiceTestAxiomAudit.lean"
         check_map(outputs["verdicts.csv"], DESIGN.read_text(encoding="utf-8"),
-                  CLAIMS.read_text(encoding="utf-8"), audit.read_text(encoding="utf-8"))
+                  CLAIMS.read_text(encoding="utf-8"), AUDIT.read_text(encoding="utf-8"))
         check_report(outputs, REPORT.read_text(encoding="utf-8"))
         print("M6n registration, claim statuses, audit coverage and report tables verified")
 
