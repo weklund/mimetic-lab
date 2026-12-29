@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: proposed v0.55, 2026-12-29. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
+Status: proposed v0.56, 2026-12-29. This becomes the lab's roadmap when Wes merges it with a review beginning "Lab decision:". Until then nothing here changes how any claim is scored.
 
 ## Purpose
 
@@ -28,7 +28,7 @@ The issues describe the scientific questions and the evidence each needs. R1 add
 
 1. [Robustness and replication #65](https://github.com/weklund/mimetic-lab/issues/65). Which findings survive a new implementation, fresh starts and changes in the rules?
 2. [Competing explanations #66](https://github.com/weklund/mimetic-lab/issues/66). Which observations separate rivalry from conformity, moral coordination, status, alliances and learning?
-3. [Behavioral evidence #67](https://github.com/weklund/mimetic-lab/issues/67). Does seeing an accusation change private judgment, public alignment or both? M6a through M6f rehearse a candidate for M6 without collecting responses. M6g compares readiness with victim selection using documentation alone. M6h asks how much incomplete eligibility records can tell us. M6i links the same people across events. M6j tests mistaken links and changing markers. M6k asks which independent checks can resolve them. M6l asks which records could distinguish rival predictions before outcomes are known. M6m studies when disagreement singles out a person and direction. M6n asks what survives variation in unobserved facts across cases.
+3. [Behavioral evidence #67](https://github.com/weklund/mimetic-lab/issues/67). Does seeing an accusation change private judgment, public alignment or both? M6a through M6f rehearse a candidate for M6 without collecting responses. M6g compares readiness with victim selection using documentation alone. M6h asks how much incomplete eligibility records can tell us. M6i links the same people across events. M6j tests mistaken links and changing markers. M6k asks which independent checks can resolve them. M6l asks which records could distinguish rival predictions before outcomes are known. M6m studies when disagreement singles out a person and direction. M6n asks what survives variation in unobserved facts across cases. M6o checks what a first collective decision would have to record and how many independent groups might suffice.
 4. [Identification #68](https://github.com/weklund/mimetic-lab/issues/68). Under what assumptions can an observer infer imitation from a history of public choices?
 
 ### The Village research track
@@ -49,6 +49,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 | [V4 · Cross-population replication](https://github.com/weklund/mimetic-lab/issues/74) | Do comparable predictions survive across mathematical agents, generative agents and people? |
 
 ## Milestones
+
+**[M6o, A Test Worth Running](https://github.com/weklund/mimetic-lab/milestone/56)**
+
+[Preregistration](eval/models/m6o-design.md) after [#116](https://github.com/weklund/mimetic-lab/pull/116). Seek blank instructions establishing the first group choice and all eligible people. Measure discrimination between four rules under missing evidence and recording error. Count independent decisions on artificial inputs only.
 
 **[M6n, From Separation to a Test](https://github.com/weklund/mimetic-lab/milestone/55)**
 
@@ -430,6 +434,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6l-records | Can the records distinguish four predictions? | Audit protocols and test L954 through L961. | Publish evidence limits, exact checks and P1 recommendation. | [Plan](eval/models/m6l-design.md) after [PR #113](https://github.com/weklund/mimetic-lab/pull/113). [Hold P1](eval/models/m6l.md#decisions). |
 | M6m-separation | When does separation give a prediction about a specific person? | Prove L962 through L964 and check L965 through L967. | Publish guarded proofs, exact margins and the quota counterexample. | [Plan](eval/models/m6m-design.md) after [PR #114](https://github.com/weklund/mimetic-lab/pull/114). [Results](eval/models/m6m.md). |
 | M6n-test | What can a single recorded choice distinguish across cases? | Prove L968 through L972 and check L973 through L976. | Publish guarded proofs, exact certificates and a screening procedure. | [Plan](eval/models/m6n-design.md) after [PR #115](https://github.com/weklund/mimetic-lab/pull/115). [Results](eval/models/m6n.md). |
+| M6o-feasibility | Can a first collective choice distinguish rival explanations at feasible precision? | Review blank protocols, compare V to its pooled alternatives and test L977 through L983. | Report a blinded decision and exact independent group budgets. | [Plan](eval/models/m6o-design.md) after [PR #116](https://github.com/weklund/mimetic-lab/pull/116). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
