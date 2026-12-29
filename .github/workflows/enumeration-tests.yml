@@ -77,6 +77,8 @@ on:
       - 'eval/models/m6m*.md'
       - 'eval/m6n/**'
       - 'eval/models/m6n*.md'
+      - 'eval/m6o/**'
+      - 'eval/models/m6o*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -163,6 +165,8 @@ on:
       - 'eval/models/m6m*.md'
       - 'eval/m6n/**'
       - 'eval/models/m6n*.md'
+      - 'eval/m6o/**'
+      - 'eval/models/m6o*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -967,3 +971,19 @@ jobs:
           python-version: '3.12'
       - run: python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6n.test_m6n -v
       - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6n --check
+
+  m6o:
+    name: M6o protocol screen, missing cues and exact decision budgets (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6o.test_m6o -v
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6o --check
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6o.audit

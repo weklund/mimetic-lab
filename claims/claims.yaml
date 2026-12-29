@@ -35905,6 +35905,7 @@ claims:
       With the reference roster complete all six pairs separate and V separates from every mixture of its three rivals. Across all masks the existence of a strict group contrast agrees with unrestricted M6n separation for each pair and for the pooled comparison.
     source:
       - "M6o L977 in eval/models/m6o-design.md, following M6g, M6l and M6n."
+      - "Results in eval/models/m6o.md and eval/m6o/scores.csv. Replay with python -m eval.m6o --check."
     assumptions:
       - "Static choice from three equally exposed alternatives. One reference roster, independent completion of unavailable bits and arbitrary mixtures within each family."
       - "Compare group indicators with exact M6n certificates. A backup must have its own origin. Record an unlocated error separately."
@@ -35924,7 +35925,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered clause. Record failures, leave incomplete checks stated and keep the documentary review separate."
-    status: stated
+      - "The pooled comparison required numerical scores in 64 masks. The first was mask 12. All pairwise tests agreed."
+    status: refuted
 
   - id: L978
     title: Loss of a source
@@ -35935,6 +35937,7 @@ claims:
       All six pairs survive every single missing cell and every single missing row of the reference roster. No whole missing column preserves all six. Independent duplication of the whole register preserves every complete contrast after any one source loss, while copying the register does not.
     source:
       - "M6o L978 in eval/models/m6o-design.md, following M6g, M6l and M6n."
+      - "Results in eval/models/m6o.md and eval/m6o/losses.csv. Replay with python -m eval.m6o --check."
     assumptions:
       - "Static choice from three equally exposed alternatives. One reference roster, independent completion of unavailable bits and arbitrary mixtures within each family."
       - "Compare group indicators with exact M6n certificates. A backup must have its own origin. Record an unlocated error separately."
@@ -35954,7 +35957,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered clause. Record failures, leave incomplete checks stated and keep the documentary review separate."
-    status: stated
+      - "Loss of V0 permits uniform V and A. A whole missing cue also prevents all six distinctions."
+    status: refuted
 
   - id: L979
     title: Minimum documentation
@@ -35965,6 +35969,7 @@ claims:
       Recovering the reference values from complete ignorance needs at least six cells to separate all six pairs. Separating V from the pooled rivals needs strictly fewer cells than separating all pairs.
     source:
       - "M6o L979 in eval/models/m6o-design.md, following M6g, M6l and M6n."
+      - "Results in eval/models/m6o.md and eval/m6o/minimum.csv. Replay with python -m eval.m6o --check."
     assumptions:
       - "Static choice from three equally exposed alternatives. One reference roster, independent completion of unavailable bits and arbitrary mixtures within each family."
       - "Compare group indicators with exact M6n certificates. A backup must have its own origin. Record an unlocated error separately."
@@ -35984,7 +35989,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered clause. Record failures, leave incomplete checks stated and keep the documentary review separate."
-    status: stated
+      - "The minimum was nine verified reference cells for all pairs and five for the clean pooled comparison."
+    status: reproduced
 
   - id: L980
     title: Partial disclosure and incorrect labels
@@ -35995,6 +36001,7 @@ claims:
       Every individual contrast that survives a mask survives each refinement to the true reference values. At least one contrast survives every known single-cell erasure but fails when the location of one possible incorrect bit is unknown.
     source:
       - "M6o L980 in eval/models/m6o-design.md, following M6g, M6l and M6n."
+      - "Results in eval/models/m6o.md and eval/m6o/checks.csv. Replay with python -m eval.m6o --check."
     assumptions:
       - "Static choice from three equally exposed alternatives. One reference roster, independent completion of unavailable bits and arbitrary mixtures within each family."
       - "Compare group indicators with exact M6n certificates. A backup must have its own origin. Record an unlocated error separately."
@@ -36014,7 +36021,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered clause. Record failures, leave incomplete checks stated and keep the documentary review separate."
-    status: stated
+      - "No one-bit refinement reduced a group gap. Three pairwise contrasts survived every single erasure but failed under an unlocated error."
+    status: reproduced
 
   - id: L981
     title: Contaminated choices
@@ -36025,6 +36033,7 @@ claims:
       For every registered contrast, mask, signal weight s and error rate e, if g is the optimal group gap at full signal without error, the optimal group gap allowing a constant score is max(0, (1 - e) s g - e).
     source:
       - "M6o L981 in eval/models/m6o-design.md, following M6g, M6l and M6n."
+      - "Results in eval/models/m6o.md and eval/m6o/sensitivity.csv. Replay with python -m eval.m6o --check."
     assumptions:
       - "Static choice from three equally exposed alternatives. One reference roster, independent completion of unavailable bits and arbitrary mixtures within each family."
       - "Mix with uniform choice then allow bounded arbitrary recording error. Exact one-sided binomial tails for independent groups and a fixed indicator."
@@ -36044,7 +36053,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered clause. Record failures, leave incomplete checks stated and keep the documentary review separate."
-    status: stated
+      - "The formula matched all 344064 direct indicator optimizations."
+    status: reproduced
 
   - id: L982
     title: Independent decisions
@@ -36055,6 +36065,7 @@ claims:
       On the complete roster with half signal the primary comparison meets the error targets within 200 independent decisions at zero and ten percent contamination. At a quarter signal and ten percent contamination no number of decisions can restore a positive primary group gap.
     source:
       - "M6o L982 in eval/models/m6o-design.md, following M6g, M6l and M6n."
+      - "Results in eval/models/m6o.md and eval/m6o/complete.csv. Replay with python -m eval.m6o --check."
     assumptions:
       - "Static choice from three equally exposed alternatives. One reference roster, independent completion of unavailable bits and arbitrary mixtures within each family."
       - "Mix with uniform choice then allow bounded arbitrary recording error. Exact one-sided binomial tails for independent groups and a fixed indicator."
@@ -36074,7 +36085,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered clause. Record failures, leave incomplete checks stated and keep the documentary review separate."
-    status: stated
+      - "The half-signal budgets were 16 and 42 groups. A gap of 1/20 survived at quarter signal with ten percent contamination, requiring 604 groups."
+    status: refuted
 
   - id: L983
     title: Redundancy under stress
@@ -36085,6 +36097,7 @@ claims:
       At half signal and ten percent contamination the primary gap stays positive under every one-cell erasure. At least one one-row erasure removes the positive gap. Verifying a second complete register independently restores the complete-case budget after loss of the primary.
     source:
       - "M6o L983 in eval/models/m6o-design.md, following M6g, M6l and M6n."
+      - "Results in eval/models/m6o.md and eval/m6o/losses.csv. Replay with python -m eval.m6o --check."
     assumptions:
       - "Static choice from three equally exposed alternatives. One reference roster, independent completion of unavailable bits and arbitrary mixtures within each family."
       - "Mix with uniform choice then allow bounded arbitrary recording error. Exact one-sided binomial tails for independent groups and a fixed indicator."
@@ -36104,7 +36117,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require every registered clause. Record failures, leave incomplete checks stated and keep the documentary review separate."
-    status: stated
+      - "Losing V0 erased the primary gap. All three row losses failed under stress. Independent complete backup preserved the budget."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -36282,3 +36296,4 @@ changelog:
   - "2026-12-29 v0.2.64 registers M6n L968 through L976 after PR 115 before Lean implementation and exact enumeration. All prior records unchanged."
   - "2026-12-29 v0.2.64 reports M6n. L968 through L972 proved in Lean and L973 through L976 reproduced. All 1006 prior records unchanged."
   - "2026-12-29 v0.2.65 registers M6o L977 through L983 and freezes three procedural routes before discovery, implementation or evaluation."
+  - "2026-12-29 v0.2.65 reports M6o. L979 through L981 reproduced. L977, L978, L982 and L983 refuted. All 1015 previous records unchanged. No empirical verdict."
