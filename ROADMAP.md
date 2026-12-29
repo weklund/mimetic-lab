@@ -56,7 +56,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Results](eval/models/m6o.md) · [Procedural evidence](eval/m6o/evidence.md) · [Replay](eval/m6o/README.md). Three artificial forecasts reproduced and four were refuted. Of 4096 patterns of unavailable evidence, 272 allow a group indicator against pooled rivals and 64 more require numerical weights. The complete artificial roster needs 42 independent choices under half signal and ten percent contamination. Half that signal raises the requirement to 604.
 
-**Decision.** Stop on the three routes. Keep P1 suspended, all four earlier quarantines and one new quarantine in place, and the single M6 test unused. Seek independent review of a stripped first ballot with eligibility locked after voluntary exits. Establish how to handle zero and multiple selections before applying a single-choice test.
+**Decision.** Stop on the three routes. Keep P1 suspended, all four earlier quarantines and one new quarantine in place, and the single M6 test unused. Apply the [outcome-blind review rules](#outcome-blind-review-of-candidate-studies) before any further search. Establish how to handle voluntary exits, zero exclusions and multiple exclusions before applying a single-choice test.
 
 **[M6n, From Separation to a Test](https://github.com/weklund/mimetic-lab/milestone/55)**
 
@@ -454,6 +454,14 @@ M4b extends M4a’s fixed-point and cascade results to complete deterministic E0
 6. A claim drafted from an assistant's memory is `locator-incomplete` until a person opens the source. Its statement may plan work; it is not evidence.
 7. Claim map rule 2 stands: a passing proof or reproduction upgrades the B, S, O, or L claim it is about, never a G claim.
 
+### Outcome-blind review of candidate studies
+
+These rules apply to future searches for behavioral evidence and to reconsideration of earlier candidates. The [M6o incident](eval/m6o/evidence.md#reading-boundary) showed how a title filter could pass results prose. The automated checks verify the recorded disposition. They cannot control what a reader sees.
+
+1. **Before searching**, separate preparation from assessment. Designate a fresh independent reader who has not seen the candidate's results. The reader may receive only fixed bibliographic fields and pre-extracted, checked blank instructions or instruments. A separate preparer must strip examples, responses, study counts, results and surrounding paper text before handoff. Keep search snippets, full papers and automated text matches out of the review.
+2. **At registration**, record the authors, exact title, edition or dated version, stable identifier or URL, condition and instruction locator from the fixed metadata wherever available. Mark unknowns explicitly. Resolve any title or edition mismatch before rating a source. Keep different versions separate and log corrections without editing a frozen registration.
+3. **Before advancing**, record the reader's independent assessment of the first decision, the complete eligible roster and the aggregation rule using the [blank form](eval/m6o/blank.md). If a clean extract, verified edition or independent review is unavailable, leave that route on hold. If study information outside the agreed fields appears, stop and quarantine the route. Log the incident without reproducing the material. A new review does not automatically lift an existing quarantine.
+
 ## Methodology references
 
 These describe the method and are not claims about mimesis, so they are not on the claim map. All are from Claude's memory on 2026-11-12; verify before citing.
@@ -464,6 +472,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-29 M6o review adds rules for future documentary searches, clarifies the G5 consultation and reports the power margin at 604 groups. The registration, ledger and verdicts are unchanged.
 
 - 2026-12-29 v0.56 reports M6o. Three forecasts reproduced and four refuted. Stop on these routes and keep P1 suspended.
 

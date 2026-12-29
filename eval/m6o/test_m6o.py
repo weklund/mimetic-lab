@@ -129,6 +129,27 @@ class PublicationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 check_report(self.data, report.replace(phrase, "changed"))
 
+    def test_reported_power_margin(self):
+        report = REPORT.read_text(encoding="utf-8")
+        p0, p1, target = F(2, 5), F(9, 20), F(4, 5)
+        n, k = budget(p0, p1)
+        size, power = tail(n, k, p0), tail(n, k, p1)
+        # At each smaller size use the lowest cutoff meeting the size limit.
+        # The cutoff cannot decrease, but power can fall when it rises.
+        smaller = []
+        cutoff = 1
+        for count in range(1, n):
+            while tail(count, cutoff, p0) > F(1, 20):
+                cutoff += 1
+            smaller.append((tail(count, cutoff, p1), count, cutoff))
+        best, count, cutoff = max(smaller)
+        self.assertLess(best, target)
+        self.assertGreater(power, target)
+        self.assertIn(f"{k} selections in {n} independent groups", report)
+        self.assertIn(f"{100*size:.4f}% and power of {100*power:.4f}%", report)
+        self.assertIn(f"{100*(power-target):.4f} percentage points", report)
+        self.assertIn(f"{100*best:.4f}%, with a cutoff of {cutoff} in {count} groups", report)
+
     def test_registered_grid_counts(self):
         self.assertEqual(len(self.data["masks"]), 4096)
         self.assertEqual(self.data["checks"][0]["edges"], 172032)

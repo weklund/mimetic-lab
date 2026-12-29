@@ -126,7 +126,9 @@ For the complete roster the optimal positive group is person 0 alone (group mask
 
 **L982 was refuted.** With half signal and no recording error the first feasible test needs 16 groups. With ten percent error the probabilities are 40% and 60%. At least 23 selections in 42 groups yields size at most 3.751% and power at least 80.316%. Four perfectly repeated ballots per group would amount to 168 ballots and still only 42 independent decisions.
 
-At quarter signal and ten percent error we forecast no positive gap. The boundary is actually 1/7. A five-point gap survives, requiring 262 or more selections in 604 groups. This is above our 200-group planning benchmark. A contrast can be identifiable and still be a poor candidate for a study.
+At quarter signal and ten percent error we forecast no positive gap. The boundary is actually 1/7. A five-point gap survives. The largest rival probability is 40% and the smallest V probability is 45%.
+
+**How close is the 604-group result?** Requiring at least 262 selections in 604 independent groups gives a false-positive rate of 4.9626% and power of 80.0105%. That clears the 80% target by just **0.0105 percentage points**. Among all smaller samples, the best power at a false-positive rate of at most 5% was 79.5294%, with a cutoff of 260 in 599 groups. These percentages are rounded after the [exact binomial calculation](../m6o/power.py). The minimum applies to this fixed, nonrandomized test under the assumed probabilities. It exceeds our 200-group planning benchmark.
 
 Across [90 distinct probability pairs](../m6o/budgets.csv), four positive gaps did not reach the targets through 2,000 groups. The cutoff is a search limit. A separate [full distribution calculation](../m6o/audit.py) checked every minimum and cap decision. The six diagnostic comparisons have separate budgets. There is no joint error guarantee. These budgets apply to a fixed information pattern with independent decisions. Pooling different patterns or conditioning on single outcomes in a multi-target procedure needs further work.
 
@@ -179,6 +181,12 @@ This suggests a targeted alternative to duplicating all twelve fields. Protect V
 | L982 | refuted | quarter signal gap 1/20 |
 | L983 | refuted | cell V0 |
 
-The registered stop rule applies. An independent review of the stripped Stage 1 instructions and a [blank record specification](../m6o/blank.md) would address the first procedural obstacle. A prospective design would still have to establish the meaning of blame, account for exits and multiple targets, justify the measurements and bound realistic errors. No empirical access, contact or recruitment is authorized. G5 remains provisional, L959 refuted and L774 stated.
+The registered stop rule applies. A prospective design would still have to establish the meaning of blame, account for exits and multiple targets, justify the measurements and bound realistic errors. No empirical access, contact or recruitment is authorized. L959 remains refuted and L774 stated.
+
+### Clarifications after review
+
+**Source identity.** The registration used the shorthand *Exit, exclusion, and group formation*. The [frozen ledger](../m6o/evidence.md#exclusion) refers to Charness and Yang's 2006 working paper *Exit, Exclusion, and Mergers: Endogenous Group Formation and Public Goods Provision*, Appendix, Instructions, PDF pages 28–29, Stage 1. The procedural ratings apply only to that draft. Future reviews must follow the [outcome-blind review rules](../../ROADMAP.md#outcome-blind-review-of-candidate-studies), including a fresh independent reader, fixed bibliographic metadata and pre-extracted blank instructions. All five quarantines remain in force.
+
+**G5.** [M6l completed the Second Brain consultation](../m6l/evidence.md#g5-and-the-second-brain) and revisited the primary passages and interviews. A real offense can coexist with selective blame. Record linkage, marker stability and verification independence are assumptions the lab added. Independent human review of the passages and the claim map's wording about guilt remains open. G5 therefore stays provisional.
 
 [Public registration](https://github.com/weklund/mimetic-lab/commit/66b8117b20ab4a64c815c76fb10dd1a64415a3fc) preceded discovery. The [ledger](https://github.com/weklund/mimetic-lab/commit/fd5a57ac1f390013741f1b4ecbb3c7e6e0fc80a0) preceded the calculations. [Implementation](https://github.com/weklund/mimetic-lab/commit/38a4b0ebdc375b8577cfbf6811af5f523a414335) · [Exact archives](https://github.com/weklund/mimetic-lab/commit/ef1870610045e243c10f62554200a8f958417db3) · [Replay instructions](../m6o/README.md)
