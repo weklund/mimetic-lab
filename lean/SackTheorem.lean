@@ -38,3 +38,5 @@ public import SackTheorem.ConnectedComparison
 public import SackTheorem.ConnectedComparisonAxiomAudit
 public import SackTheorem.Separation
 public import SackTheorem.SeparationAxiomAudit
+public import SackTheorem.ChoiceTest
+public import SackTheorem.ChoiceTestAxiomAudit

@@ -171,6 +171,17 @@ Publish the same pair in both histories at 48 and again at 50. These two overrid
 
 All five [axiom guards](SackTheorem/TimingAxiomAudit.lean) pin `propext` alone. The result assumes common time-indexed inputs and no state beyond the roster. The [C3p simulation](../eval/models/c3p.md) tests the case of two blank overrides and separately measures what happens without them.
 
+## M6n · From Separation to a Test
+
+[L968 through L972](SackTheorem/ChoiceTest.lean) ask which expected scores distinguish two rules across arbitrary mixtures of their possible laws. Both sides have the same observation space. The mixture weights can differ.
+
+* `group_iff`, `group_only` and `score_only` connect group predictions to indicator scores and prove the two strict four-person examples using the M6m choice rule.
+* `mixtures` lifts strict ordering to convex hulls. `weights` converts a functional into per-person scores. `score_iff` and `indistinguishable` use convex separation to characterize exactly when the observed distributions can agree.
+* `plan_iff`, `budget_iff` and `minimum_iff` compare success in every answer cell with splitting all ambiguous record subsets. Checks are fixed before answers. The score may depend on answers.
+* `quota_mixture` constructs the uniform law by equal inclusion counts. `zero_fails`, `one_works` and `quota_minimum` give the exact minimum for every interior quota.
+
+[Twenty guards](SackTheorem/ChoiceTestAxiomAudit.lean) cover the new theorems. See the [report](../eval/models/m6n.md) for exact checks and interpretation.
+
 ## M6m · The Separation Theorem
 
 [L962 through L964](SackTheorem/Separation.lean) compare the choice distributions induced by completed flags. Every nonempty marked set gives uniform choice over that set. The empty set gives uniform choice over the roster.
@@ -265,6 +276,7 @@ Run `lake update` only when you mean to move dependencies, and commit the result
 - `SackTheorem/Timing.lean` and `SackTheorem/TimingAxiomAudit.lean` contain L558 and its five guards
 - `SackTheorem/ImperfectVerification.lean` and `SackTheorem/ImperfectVerificationAxiomAudit.lean` contain L752 to L754 and their axiom guards
 - `SackTheorem/RepeatedEvidence.lean` and `SackTheorem/RepeatedEvidenceAxiomAudit.lean` contain L730 to L732 and their axiom guards
+- `SackTheorem/ChoiceTest.lean` and `SackTheorem/ChoiceTestAxiomAudit.lean` contain L968 through L972 and their axiom guards
 - `SackTheorem/Separation.lean` and `SackTheorem/SeparationAxiomAudit.lean` contain L962 through L964 and their axiom guards
 - `SackTheorem/ConnectedComparison.lean` and `SackTheorem/ConnectedComparisonAxiomAudit.lean` contain L919 through L924 and their axiom guards
 - `SackTheorem/MissingComparison.lean` and `SackTheorem/MissingComparisonAxiomAudit.lean` contain L909 through L913 and their axiom guards
