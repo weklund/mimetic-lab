@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.65 (2026-12-29). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.66 (2026-12-29). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -500,6 +500,14 @@ milestones:
       Audit first-ballot documentation without outcomes. Evaluate all seven
       artificial claims and report the minimum documentation, sensitivity,
       independent decisions and disposition for P1. Preserve the single test.
+  M6p-exclusions:
+    target: L984
+    needs: [L984, L985, L986, L987, L988, L989, L990, L991, L992, L993]
+    next: [G5, O13, O14, L774]
+    done_when: >
+      Prove the sharp count interval and direction criteria. Check histograms,
+      all exclusion sets and selective exits exactly. Record all verdicts
+      without opening outcomes or spending the one empirical test.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -36120,6 +36128,306 @@ claims:
       - "Losing V0 erased the primary gap. All three row losses failed under stress. Independent complete backup preserved the budget."
     status: refuted
 
+  - id: L984
+    title: Sharp count interval
+    priority: P1
+    milestone: M6p-exclusions
+    kind: theorem
+    statement: >
+      For any fixed three-person histogram with known singletons, empty and full counts and m unidentified pairs, a signed total target margin is attainable exactly when it is an integer from d - m through d + m inclusive, where d is the signed singleton margin. Both endpoints are attained.
+    source:
+      - "M6p L984 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "Static three-person set counts. The number of pairs is known, all three pair identities are allowed independently, and singleton counts remain fixed."
+      - "Use nonnegative counts and signed integer differences. No probability model."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: unrestricted-pairs
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      A feasible value outside the interval or an unattainable integer inside it.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require all clauses in Lean and individual axiom guards."
+    status: stated
+
+  - id: L985
+    title: Guaranteed direction
+    priority: P1
+    milestone: M6p-exclusions
+    kind: theorem
+    statement: >
+      Under the same assumptions every completion has a strictly positive margin exactly when d > m. Every completion has a strictly negative margin exactly when d < -m. A zero margin is attainable exactly when the absolute value of d is at most m.
+    source:
+      - "M6p L985 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "Static three-person set counts. The number of pairs is known, all three pair identities are allowed independently, and singleton counts remain fixed."
+      - "Use nonnegative counts and signed integer differences. No probability model."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: unrestricted-pairs
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      Any failed direction or tie equivalence.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require all clauses in Lean and individual axiom guards."
+    status: stated
+
+  - id: L986
+    title: Exact histogram check
+    priority: P1
+    milestone: M6p-exclusions
+    kind: model
+    statement: >
+      The registered histogram sweep agrees with both Lean criteria, the composition counts and the ten-group reversal. No reversal occurs below three groups and at least one occurs at three.
+    source:
+      - "M6p L986 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "Static three-person set counts. The number of pairs is known, all three pair identities are allowed independently, and singleton counts remain fixed."
+      - "Check all eight-set histograms through twelve opportunities."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: unrestricted-pairs
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      Any discrepancy or a different first size with reversal.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause on the complete artificial grid. Preserve failures and keep incomplete checks stated."
+    status: stated
+
+  - id: L987
+    title: Single and multiple exclusions
+    priority: P1
+    milestone: M6p-exclusions
+    kind: model
+    statement: >
+      For every positive-signal setting without exits the four complete laws are pairwise distinct. Counts alone cannot distinguish V, D and W. V beats every mixture of the rivals on person 0 inclusion. At zero signal the four laws coincide.
+    source:
+      - "M6p L987 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "One simultaneous round on a fixed three-person reference roster. Voters vote on every other stayer. Strict majority excludes and ties retain."
+      - "No voluntary departures. Compare independent and within-voter shared thresholds on the registered grid."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: simultaneous-retention-votes
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      A collision, directional failure or a failed control.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause on the complete artificial grid. Preserve failures and keep incomplete checks stated."
+    status: stated
+
+  - id: L988
+    title: Dependence and concentration
+    priority: P1
+    milestone: M6p-exclusions
+    kind: model
+    statement: >
+      At fixed baseline, signal and rule, dependence preserves every person's inclusion probability and the mean exclusion count. Moving from independent to shared thresholds strictly decreases the probability of exactly one exclusion in every positive-signal case.
+    source:
+      - "M6p L988 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "One simultaneous round on a fixed three-person reference roster. Voters vote on every other stayer. Strict majority excludes and ties retain."
+      - "No voluntary departures. Compare independent and within-voter shared thresholds on the registered grid."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: simultaneous-retention-votes
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      Any marginal or mean change, or any failure of strict decrease.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause on the complete artificial grid. Preserve failures and keep incomplete checks stated."
+    status: stated
+
+  - id: L989
+    title: What a singleton record loses
+    priority: P1
+    milestone: M6p-exclusions
+    kind: model
+    statement: >
+      On every positive-signal setting, keeping the full set gives strictly higher equal-prior four-rule accuracy than retaining the name for singletons and a common residual symbol otherwise. The latter accuracy is at least as high as keeping the count alone.
+    source:
+      - "M6p L989 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "One simultaneous round on a fixed three-person reference roster. Voters vote on every other stayer. Strict majority excludes and ties retain."
+      - "No voluntary departures. Compare independent and within-voter shared thresholds on the registered grid."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: simultaneous-retention-votes
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      A tie or reversal of the first inequality or a failure of the second.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause on the complete artificial grid. Preserve failures and keep incomplete checks stated."
+    status: stated
+
+  - id: L990
+    title: Eligibility and the pooled rivals
+    priority: P1
+    milestone: M6p-exclusions
+    kind: model
+    statement: >
+      With common exit probabilities and positive signal, person 0 inclusion under V strictly exceeds every rival's whenever person 0 has positive probability of a voting opportunity. If that opportunity has probability zero, V and A have identical joint laws of stayers and exclusions.
+    source:
+      - "M6p L990 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "One simultaneous round on a fixed three-person reference roster. Voters vote on every other stayer. Strict majority excludes and ties retain."
+      - "Independent person-specific exit draws precede the ballot. A person can face exclusion only when at least two stay."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: simultaneous-retention-votes
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      A failed strict gap or unequal laws when person 0 cannot face a ballot.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause on the complete artificial grid. Preserve failures and keep incomplete checks stated."
+    status: stated
+
+  - id: L991
+    title: Selection before the ballot
+    priority: P1
+    milestone: M6p-exclusions
+    kind: model
+    statement: >
+      Among profiles with every exit probability below one, at least one positive-signal V case ranks person 1 strictly above person 0 by total exclusions. Dividing by each person's own voting opportunities always restores a strictly positive contrast for person 0 on this domain.
+    source:
+      - "M6p L991 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "One simultaneous round on a fixed three-person reference roster. Voters vote on every other stayer. Strict majority excludes and ties retain."
+      - "Independent person-specific exit draws precede the ballot. A person can face exclusion only when at least two stay."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: simultaneous-retention-votes
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      No raw reversal or a nonpositive opportunity-adjusted contrast.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause on the complete artificial grid. Preserve failures and keep incomplete checks stated."
+    status: stated
+
+  - id: L992
+    title: Exit is not exclusion
+    priority: P1
+    milestone: M6p-exclusions
+    kind: model
+    statement: >
+      Among profiles with all exit probabilities below one, treating departures as exclusions reverses at least one strictly positive V contrast between people 0 and 1. Recording the stayer set with the exclusion set never lowers equal-prior accuracy relative to the exclusion set alone, and sometimes strictly improves it.
+    source:
+      - "M6p L992 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "One simultaneous round on a fixed three-person reference roster. Voters vote on every other stayer. Strict majority excludes and ties retain."
+      - "Independent person-specific exit draws precede the ballot. A person can face exclusion only when at least two stay."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: simultaneous-retention-votes
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      No sign reversal, a loss of accuracy, or no strict improvement.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause on the complete artificial grid. Preserve failures and keep incomplete checks stated."
+    status: stated
+
+  - id: L993
+    title: Unknown departure rates
+    priority: P1
+    milestone: M6p-exclusions
+    kind: model
+    statement: >
+      With positive signal, if the exit profile can differ between explanations but no individual exit probability exceeds one half, the worst V inclusion probability for person 0 still strictly exceeds the best rival probability in at least one registered setting and fails to do so in at least one other.
+    source:
+      - "M6p L993 in eval/models/m6p-design.md, following M6o."
+    assumptions:
+      - "One simultaneous round on a fixed three-person reference roster. Voters vote on every other stayer. Strict majority excludes and ties retain."
+      - "Independent person-specific exit draws precede the ballot. A person can face exclusion only when at least two stay."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "Provisional motivation for comparing whom a group singles out."
+      - assumption: simultaneous-retention-votes
+        origin: modeling-convenience
+        role: setup
+        note: "The lab supplies the observation model for sets of targets."
+    counterexample: >
+      Either a universal advantage or a universal failure under the capped exit profiles.
+    formalization_delta: >
+      The lab distinguishes being singled out from inclusion among multiple targets. Neither quantity establishes individual motives or blame.
+    stands_in_for: G5
+    review_flags:
+      - "Require every clause on the complete artificial grid. Preserve failures and keep incomplete checks stated."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -36297,3 +36605,4 @@ changelog:
   - "2026-12-29 v0.2.64 reports M6n. L968 through L972 proved in Lean and L973 through L976 reproduced. All 1006 prior records unchanged."
   - "2026-12-29 v0.2.65 registers M6o L977 through L983 and freezes three procedural routes before discovery, implementation or evaluation."
   - "2026-12-29 v0.2.65 reports M6o. L979 through L981 reproduced. L977, L978, L982 and L983 refuted. All 1015 previous records unchanged. No empirical verdict."
+  - "2026-12-29 v0.2.66 registers M6p L984 through L993 before implementation, proof or enumeration. The proposed bound and ten-group example are prior reasoning."
