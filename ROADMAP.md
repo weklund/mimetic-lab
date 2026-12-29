@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6k-design.md) following [#111](https://github.com/weklund/mimetic-lab/pull/111). Can independent identifiers, dated marker observations or both resolve the diagnosis and the score? Compare fixed and adaptive verification budgets and stress each approach with one wrong answer. Keep candidate outcomes closed.
 
+[Results](eval/models/m6k.md) · [Decisions](eval/m6k/verdicts.csv) · [Replay](eval/m6k/README.md). All twelve predictions reproduced. In 10,848 pairs per mode only identity separated a mistaken link from a change. Dates sufficed for the score. Together the sources guaranteed diagnosis and score in all 28,224 artificial records. Choosing checks adaptively saved answers on 1,000 joint records. One bad answer could still reverse the sign.
+
+**Next decision.** For P1, document what verifies identity and what establishes the marker at the relevant time. Check which sources share errors, which checks are available and their cost before relying on these budgets. Keep candidate outcomes closed.
+
 **[M6j, The Uncertain Identity](https://github.com/weklund/mimetic-lab/milestone/51)**
 
 [Preregistration](eval/models/m6j-design.md) following [#110](https://github.com/weklund/mimetic-lab/pull/110). Can a mistaken match give the wrong sign? Can a missed link create false confidence? Is a changed marker distinguishable from a mistaken identity? Compare feasible assignments, score sets and corrections across every registered evidence mask. Keep candidate outcomes closed.
@@ -398,7 +402,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6h-missing-comparison | When can incomplete rosters determine the direction of selection? | Prove L909 through L913 and replay L914 through L918. | Publish all bounds, examples and limitations. | [Plan](eval/models/m6h-design.md) after [PR #108](https://github.com/weklund/mimetic-lab/pull/108). [Results](eval/models/m6h.md). |
 | M6i-connected-comparison | What do linked identities and quotas reveal? | Prove L919 through L924 and replay L925 through L929. | Report sharp bounds, feasible assignments and incompatible restrictions. | [Plan](eval/models/m6i-design.md) after [PR #109](https://github.com/weklund/mimetic-lab/pull/109). [Results](eval/models/m6i.md). |
 | M6j-uncertain-identity | What happens if links or marker stability are wrong? | Enumerate L930 through L941. | Publish coverage, strict signs, witnesses and all decisions. | [Plan](eval/models/m6j-design.md) after [PR #110](https://github.com/weklund/mimetic-lab/pull/110). [Results](eval/models/m6j.md). |
-| M6k-independent-verification | Which independent observations resolve a disputed record? | Enumerate L942 through L953. | Publish minimum budgets, error sensitivity, witnesses and decisions. | [Plan](eval/models/m6k-design.md) after [PR #111](https://github.com/weklund/mimetic-lab/pull/111). |
+| M6k-independent-verification | Which independent observations resolve a disputed record? | Enumerate L942 through L953. | Publish minimum budgets, error sensitivity, witnesses and decisions. | [Plan](eval/models/m6k-design.md) after [PR #111](https://github.com/weklund/mimetic-lab/pull/111). [Results](eval/models/m6k.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -424,6 +428,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-28 v0.52 reports M6k. All twelve finite claims reproduced. No empirical decisions changed.
 
 - 2026-12-28 v0.52 registers M6k before implementation and exact enumeration.
 

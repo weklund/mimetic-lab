@@ -34733,6 +34733,7 @@ claims:
       The three problem classes reproduce the M6j worlds exactly. Including clean reports, the feasible flag vectors in every record equal the M6j family allowing at most one change.
     source:
       - "M6k L942 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Compare world keys and project before scoring."
@@ -34752,7 +34753,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "All three prior problem classes and every projection matched M6j after including clean possibilities in the new grid."
+    status: reproduced
 
   - id: L943
     title: Same flags and different people
@@ -34763,6 +34765,7 @@ claims:
       Each discordant false match pairs uniquely with a change on the same reported edge. All dated answers agree and exactly one identity answer differs. With all flags known and one discordant reported edge, checking that edge alone settles the class.
     source:
       - "M6k L943 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Compare the paired worlds and check the unrestricted analyst on full flags."
@@ -34782,7 +34785,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "Each mode paired 10848 discordant false matches with changes. Dated answers agreed and the disputed identity alone separated the pair."
+    status: reproduced
 
   - id: L944
     title: What identity checks can diagnose
@@ -34793,6 +34797,7 @@ claims:
       Complete identity answers always identify a false or missed link when one exists. At least one record still admits a clean report and a change after every identity answer is known.
     source:
       - "M6k L944 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Hold the true matching fixed in each answer group."
@@ -34812,7 +34817,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "Verified identities exposed false and missed links. A verified reported link with hidden flags could still be clean or changed."
+    status: reproduced
 
   - id: L945
     title: Identity alone cannot guarantee the score
@@ -34823,6 +34829,7 @@ claims:
       Whenever the baseline score or its sign is ambiguous, identity checks alone cannot guarantee recovery of that target. At least one particular identity answer pattern nevertheless resolves a previously ambiguous score.
     source:
       - "M6k L945 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Distinguish a worst-case guarantee from a successful branch."
@@ -34842,7 +34849,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "No new score or sign guarantee. Confirming a missed stable link sometimes settled the score on a particular branch."
+    status: reproduced
 
   - id: L946
     title: Cost of measuring the score
@@ -34853,6 +34861,7 @@ claims:
       Dated checks always suffice for the score and sign. Without a total or visible alternative flags, the minimum worst-case cost for the score equals the number of positive-weight alternative positions, even with both sources and adaptive choice.
     source:
       - "M6k L946 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Count each position in an event with positive weight once."
@@ -34872,7 +34881,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "Dates always settled the score and sign. The unrestricted score required every positive-weight position."
+    status: reproduced
 
   - id: L947
     title: Limits of dated flags
@@ -34883,6 +34893,7 @@ claims:
       For every nonempty reported matching, dates alone cannot guarantee the class. For some empty report, a dated answer pattern rules out an initially possible missed link.
     source:
       - "M6k L947 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "A dated flag conveys no information about who supplied it beyond the indexed appearance."
@@ -34902,7 +34913,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "No new class guarantee from dates alone. Unequal flags ruled out a possible missed link in the empty one-pair example."
+    status: reproduced
 
   - id: L948
     title: Complementary sources
@@ -34913,6 +34925,7 @@ claims:
       Together the two sources always recover the class and score. Some records require access to both sources to guarantee the class alone.
     source:
       - "M6k L948 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "The combined menu allows any mixture of checks."
@@ -34932,7 +34945,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "Both sources sufficed throughout. Diagnosis required access to both in 4020 records without a total and 1968 with one."
+    status: reproduced
 
   - id: L949
     title: Largest verification budgets
@@ -34943,6 +34957,7 @@ claims:
       Without a total, the largest minimum combined budgets are six answers for the class and eight for the joint target, under both fixed and adaptive choice.
     source:
       - "M6k L949 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Take the maximum across all feasible records in flags mode."
@@ -34962,7 +34977,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "Without a total both plans reached a maximum of six answers for diagnosis and eight for diagnosis plus score."
+    status: reproduced
 
   - id: L950
     title: Adapting to diagnose a record
@@ -34973,6 +34989,7 @@ claims:
       Adaptive choice never costs more than a fixed set for any menu or target. For at least one record it strictly lowers the combined worst-case cost of the class.
     source:
       - "M6k L950 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Compare strategies at identical starting evidence and count only finite strict savings."
@@ -34992,7 +35009,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "Adaptive cost never exceeded fixed cost. Combined diagnosis saved checks in 192 records with a total and zero without one."
+    status: reproduced
 
   - id: L951
     title: Adapting for the joint target
@@ -35003,6 +35021,7 @@ claims:
       For at least one record adaptive choice strictly lowers the combined worst-case cost of recovering both class and score.
     source:
       - "M6k L951 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Allow question choice to depend on prior answers only."
@@ -35022,7 +35041,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "Combined joint recovery saved checks in 304 records without a total and 696 with one."
+    status: reproduced
 
   - id: L952
     title: Confident mistakes
@@ -35033,6 +35053,7 @@ claims:
       With a full combined audit and one wrong answer, exact trust sometimes yields a feasible wrong class and sometimes a feasible score of strictly opposite sign.
     source:
       - "M6k L952 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "Flip one originally available answer at a time. The two examples may differ."
@@ -35052,7 +35073,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "Without a total, full combined audits with one flipped answer produced 86784 wrong classes and 2632 strict reversals under exact trust."
+    status: reproduced
 
   - id: L953
     title: Protection against one wrong answer
@@ -35063,6 +35085,7 @@ claims:
       Allowing at most one wrong answer always retains the actual world in the stress test. For some combined audit this protection leaves the class ambiguous and for some it leaves the score ambiguous.
     source:
       - "M6k L953 in eval/models/m6k-design.md, following the L938 comparison."
+      - "Results in eval/models/m6k.md and eval/m6k/verdicts.csv. Replay with python -m eval.m6k --check."
     assumptions:
       - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
       - "The original observations remain accurate throughout."
@@ -35082,7 +35105,8 @@ claims:
     stands_in_for: G5
     review_flags:
       - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
-    status: stated
+      - "The cautious rule retained truth in all trials. Combined audits left both kinds of ambiguity possible."
+    status: reproduced
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -35252,3 +35276,4 @@ changelog:
   - "2026-12-28 v0.2.60 registers M6j L930 through L941 following PR 110 before implementation and enumeration. Earlier claims unchanged."
   - "2026-12-28 v0.2.60 reports M6j. L930 through L941 reproduced on the exact artificial grid. The 968 earlier records are unchanged. No empirical verdict."
   - "2026-12-28 v0.2.61 registers M6k L942 through L953 following PR 111 before implementation and enumeration. Earlier claims unchanged."
+  - "2026-12-28 v0.2.61 reports M6k. L942 through L953 reproduced on the exact artificial grid. The 980 earlier records are unchanged. No empirical verdict."
