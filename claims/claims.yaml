@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.60 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.61 (2026-12-28). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -460,6 +460,14 @@ milestones:
       Test false matches, missed links and changing markers by exact enumeration.
       Check repairs, score coverage and sign decisions. Publish all results
       and preserve the single M6 empirical test.
+  M6k-independent-verification:
+    target: L948
+    needs: [L942, L943, L944, L945, L946, L947, L948, L949, L950, L951, L952, L953]
+    next: [L938, G5, L774]
+    done_when: >
+      Test identity checks, dated observations and their combination on the
+      registered grid. Publish budgets, sensitivity and all decisions.
+      Preserve the single M6 empirical test.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -34716,6 +34724,366 @@ claims:
       - "Matched the archived L906 values and both M6i sets. The false equality removes zero and the missed equality admits it."
     status: reproduced
 
+  - id: L942
+    title: Reconstruct the comparison
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      The three problem classes reproduce the M6j worlds exactly. Including clean reports, the feasible flag vectors in every record equal the M6j family allowing at most one change.
+    source:
+      - "M6k L942 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Compare world keys and project before scoring."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      A missing or extra key or a difference in a projected set.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L943
+    title: Same flags and different people
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      Each discordant false match pairs uniquely with a change on the same reported edge. All dated answers agree and exactly one identity answer differs. With all flags known and one discordant reported edge, checking that edge alone settles the class.
+    source:
+      - "M6k L943 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Compare the paired worlds and check the unrestricted analyst on full flags."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      A missing partner, a different answer pattern or an unresolved full-flag discrepancy after checking the edge.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L944
+    title: What identity checks can diagnose
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      Complete identity answers always identify a false or missed link when one exists. At least one record still admits a clean report and a change after every identity answer is known.
+    source:
+      - "M6k L944 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Hold the true matching fixed in each answer group."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      A confused link error or no residual ambiguity between clean and change.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L945
+    title: Identity alone cannot guarantee the score
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      Whenever the baseline score or its sign is ambiguous, identity checks alone cannot guarantee recovery of that target. At least one particular identity answer pattern nevertheless resolves a previously ambiguous score.
+    source:
+      - "M6k L945 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Distinguish a worst-case guarantee from a successful branch."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      Any new guarantee or no successful branch.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L946
+    title: Cost of measuring the score
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      Dated checks always suffice for the score and sign. Without a total or visible alternative flags, the minimum worst-case cost for the score equals the number of positive-weight alternative positions, even with both sources and adaptive choice.
+    source:
+      - "M6k L946 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Count each position in an event with positive weight once."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      An unresolved score or sign with dates, or a different cost on an unrestricted record.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L947
+    title: Limits of dated flags
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      For every nonempty reported matching, dates alone cannot guarantee the class. For some empty report, a dated answer pattern rules out an initially possible missed link.
+    source:
+      - "M6k L947 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "A dated flag conveys no information about who supplied it beyond the indexed appearance."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      A class guarantee on a nonempty report or no elimination of an initially possible missed link.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L948
+    title: Complementary sources
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      Together the two sources always recover the class and score. Some records require access to both sources to guarantee the class alone.
+    source:
+      - "M6k L948 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "The combined menu allows any mixture of checks."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      An unresolved joint target or no class requiring both sources.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L949
+    title: Largest verification budgets
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      Without a total, the largest minimum combined budgets are six answers for the class and eight for the joint target, under both fixed and adaptive choice.
+    source:
+      - "M6k L949 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Take the maximum across all feasible records in flags mode."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      A different maximum for either target or either strategy.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L950
+    title: Adapting to diagnose a record
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      Adaptive choice never costs more than a fixed set for any menu or target. For at least one record it strictly lowers the combined worst-case cost of the class.
+    source:
+      - "M6k L950 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Compare strategies at identical starting evidence and count only finite strict savings."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      An adaptive penalty or no strict combined class saving.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L951
+    title: Adapting for the joint target
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      For at least one record adaptive choice strictly lowers the combined worst-case cost of recovering both class and score.
+    source:
+      - "M6k L951 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Allow question choice to depend on prior answers only."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      No strict combined joint saving.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L952
+    title: Confident mistakes
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      With a full combined audit and one wrong answer, exact trust sometimes yields a feasible wrong class and sometimes a feasible score of strictly opposite sign.
+    source:
+      - "M6k L952 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "Flip one originally available answer at a time. The two examples may differ."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      Absence of either kind of feasible error.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
+  - id: L953
+    title: Protection against one wrong answer
+    priority: P1
+    milestone: M6k-independent-verification
+    kind: model
+    statement: >
+      Allowing at most one wrong answer always retains the actual world in the stress test. For some combined audit this protection leaves the class ambiguous and for some it leaves the score ambiguous.
+    source:
+      - "M6k L953 in eval/models/m6k-design.md, following the L938 comparison."
+    assumptions:
+      - "Two fixed events, at most one problem, binary appearance flags, known selections, accurate baseline evidence and the registered audit menus."
+      - "The original observations remain accurate throughout."
+    depends_on:
+      - claim: G5
+        origin: girard
+        role: setup
+        note: "The selection question motivates measuring excess relative to eligible alternatives."
+      - assumption: independent-identity-and-dated-marker-checks
+        origin: modeling-convenience
+        role: setup
+        note: "One binary answer per check. Accurate external measurements except in the separate one-error experiment."
+    counterexample: >
+      A lost truth or absence of either ambiguity.
+    formalization_delta: >
+      Finite artificial records and equal costs. No estimate of field accuracy, selection mechanism or human behavior follows.
+    stands_in_for: G5
+    review_flags:
+      - "Require all registered checks and examples. A failed conjunction refutes. Incomplete checks stay stated."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -34883,3 +35251,4 @@ changelog:
   - "2026-12-28 v0.2.59 reports M6i. L919 through L924 proved in Lean and L925 through L929 reproduced. The 957 earlier records are unchanged. No empirical verdict."
   - "2026-12-28 v0.2.60 registers M6j L930 through L941 following PR 110 before implementation and enumeration. Earlier claims unchanged."
   - "2026-12-28 v0.2.60 reports M6j. L930 through L941 reproduced on the exact artificial grid. The 968 earlier records are unchanged. No empirical verdict."
+  - "2026-12-28 v0.2.61 registers M6k L942 through L953 following PR 111 before implementation and enumeration. Earlier claims unchanged."
