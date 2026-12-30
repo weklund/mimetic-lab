@@ -42,3 +42,5 @@ public import SackTheorem.ChoiceTest
 public import SackTheorem.ChoiceTestAxiomAudit
 public import SackTheorem.ExclusionSets
 public import SackTheorem.ExclusionSetsAxiomAudit
+public import SackTheorem.VoteSwitches
+public import SackTheorem.VoteSwitchesAxiomAudit
