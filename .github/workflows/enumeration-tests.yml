@@ -81,6 +81,8 @@ on:
       - 'eval/models/m6o*.md'
       - 'eval/m6p/**'
       - 'eval/models/m6p*.md'
+      - 'eval/m6q/**'
+      - 'eval/models/m6q*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -171,6 +173,8 @@ on:
       - 'eval/models/m6o*.md'
       - 'eval/m6p/**'
       - 'eval/models/m6p*.md'
+      - 'eval/m6q/**'
+      - 'eval/models/m6q*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -1007,3 +1011,19 @@ jobs:
       - run: python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6p.test_m6p -v
       - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6p --check
       - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6p.audit
+
+  m6q:
+    name: M6q changing voters, sharp switch bounds and record sufficiency (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6q.test_m6q -v
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6q --check
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6q.audit

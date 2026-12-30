@@ -1,0 +1,6 @@
+case,n,m,c,a,b,J,R,T
+forced,1,1,1,0,1,1,0,1
+zero J with losses,1,1,1,1,0,0,1,1
+exit ambiguity,2,1,1,1,1,0 1,0,0 1
+gap,2,2,2,1,1,0 1,0 1,0 2
+announced,4,2,2,2,2,0 1 2,0,0 1 2
