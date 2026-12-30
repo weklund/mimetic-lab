@@ -93,6 +93,14 @@ The probability of singling out person 0 rises by 1/16 without changing anyone's
 
 At b = 1/8, s = 1/2 and h = 0, rule A was a best guess for every residual outcome, including the empty set and every multi-person set. Merging those outcomes therefore leaves the best guess unchanged. Both accuracies were 3825853/7962624, about 48.05%. This tie in accuracy does not mean equal distributions. [Pairwise distances](../m6p/distances.csv) and [accuracy by setting](../m6p/accuracy.csv) are separate diagnostics. We retained the residual symbol throughout. Dropping those groups altogether would change the denominator.
 
+### Exploratory comparison of pairs of rules
+
+Compared with retaining singleton names and a common residual symbol, keeping the full set increased the distance between rules in **159 of 162** comparisons and tied in three. These are six pairs at each of the 27 positive-signal settings with all three people present. We registered the [pairwise distances](../m6p/distances.csv) and counted the gains during review. Each comparison receives equal weight on this artificial grid.
+
+Distance here means total variation, the largest difference in probability the two rules assign to any event. Combining empty and multiple exclusions into one symbol can hide differences that point in opposite directions. For example, at b = s = 1/2 and h = 1, the distance between V and A rose from 103/216 to 157/216 with the full set. That gain of 1/4 was the largest on the grid.
+
+The three ties were V against A, D against A and W against A at the same setting where L989 failed. Even there, keeping the full set helped distinguish V, D and W from one another. A remained a best guess for every residual outcome when all four rules competed. The pairwise gains therefore leave **L989 refuted**.
+
 ## 3. Who was still eligible?
 
 Each person independently leaves before voting with a probability chosen from 0, 1/4, 1/2, 3/4 and 1. Rates can differ by position. The surviving roster determines the weights and voting threshold. Fewer than two stayers means no ballot. A held ballot may still exclude nobody. Departures never count as exclusions except in the deliberate miscoding check.
@@ -144,6 +152,24 @@ In this table, opportunity and positive gap concern person 0 across rules. Joint
 
 **Preserve the original roster, voluntary exits, who was eligible at the vote and the full set of exclusions.** Distinguish a group that never voted from one that voted to retain everyone. Decide before any observation whether the question concerns a sole target, inclusion in any target set, or the concentration of sanctions. If only the number of pairs survives, report the sharp interval. A future study needs a defensible interpretation of the ballot and a separate review of selection into eligibility.
 
+### What one exclusion tells us about Girard
+
+[G4](../../claims/claims.yaml#L604) asks how hostility spreads and converges on one person. [G5](../../claims/claims.yaml#L651) asks why that person is selected. In a three-person vote, excluding 0 alone means both other voters opposed 0. They could also have voted against each other. A single simultaneous ballot cannot establish imitation, agreement about blame or the path to a common target.
+
+Keep ballots excluding nobody or several people in the denominator when measuring risk across ballots. They tell us about inclusion and concentration without identifying a sole victim. Whether a completed Girardian episode requires convergence on one victim remains a question for textual review. The ballot rule cannot settle it.
+
+[M6l completed the Second Brain consultation](../m6l/evidence.md#g5-and-the-second-brain) and revisited the primary passages and interviews. A real offense can coexist with selective persecution. Independent human review of the passages and G5's wording about guilt remains open.
+
 P1 remains suspended. All five quarantines stand. G5 is provisional, L774 stays stated and L959 stays refuted. The single empirical M6 test remains unused. No future source review or data collection is authorized by these results.
 
-[Public preregistration](https://github.com/weklund/mimetic-lab/commit/595e482c4da46bebf93556527743655f44dda6dd) · [Lean](https://github.com/weklund/mimetic-lab/commit/fef2f6febef10b3e2ec80fc64dac4c5301b0400c) · [Implementation before evaluation](https://github.com/weklund/mimetic-lab/commit/3b74a942213cb392af47b86ce0ed1b94f0463cf6) · [Archived results](https://github.com/weklund/mimetic-lab/commit/6d79525e5da4372077795a6638f8d5a75c88cc01)
+## Publication record
+
+[GitHub repository activity](https://api.github.com/repos/weklund/mimetic-lab/activity?ref=refs%2Fheads%2Fcodex%2Fm6p-one-many-or-none) records separate public events on 29 December 2026. The times establish publication order. They cannot establish when private work began. The registered design remained byte-identical throughout.
+
+| Time (UTC) | Public event | GitHub activity ID |
+| --- | --- | --- |
+| 23:31:55 | Branch created with the [preregistration](https://github.com/weklund/mimetic-lab/commit/595e482c4da46bebf93556527743655f44dda6dd) | 57447217535 |
+| 23:32:50 | [Lean proof](https://github.com/weklund/mimetic-lab/commit/fef2f6febef10b3e2ec80fc64dac4c5301b0400c) pushed | 57447341485 |
+| 23:34:41 | [Implementation](https://github.com/weklund/mimetic-lab/commit/3b74a942213cb392af47b86ce0ed1b94f0463cf6) pushed | 57447586168 |
+| 23:35:20 | [First archives](https://github.com/weklund/mimetic-lab/commit/6d79525e5da4372077795a6638f8d5a75c88cc01) pushed | 57447671552 |
+| 23:39:17 | [Report and L993 label clarification](https://github.com/weklund/mimetic-lab/commit/6df21544166ead2452b00c4573be96b4266d453d) pushed | 57448189078 |

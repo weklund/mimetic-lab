@@ -1,6 +1,7 @@
 """Boundary cases, forecast failures and publication integrity for M6p."""
 
 from fractions import Fraction as F
+from itertools import combinations
 import re
 import unittest
 
@@ -94,6 +95,40 @@ class RegisteredSweep(unittest.TestCase):
         self.assertEqual(sum(r["reversals"] for r in d["histograms"]), 13080)
         for row in d["exits"]:
             self.assertEqual(sum(row[k] for k in ("no_ballot", "voted_none", "one", "many")), 1)
+
+    def test_pairwise_distances_by_probability_overlap(self):
+        # Compute 1 - overlap directly from the eight masses for each rule.
+        groups = {
+            "sets": [(i,) for i in range(8)],
+            "count": [(0,), (1, 2, 4), (3, 5, 6), (7,)],
+            "names": [(1,), (2,), (4,), (0, 3, 5, 6, 7)],
+        }
+
+        def setting(row):
+            return row["b"], row["s"], row["h"]
+
+        laws = {(setting(r), r["rule"]): tuple(r[f"set{i}"] for i in range(8))
+                for r in self.data["laws"] if r["stay"] == 7}
+        expected = {(key, a+b) for key in GRID for a, b in combinations("VDWA", 2)}
+        gains = {}
+        for row in self.data["distances"]:
+            key, pair = setting(row), row["pair"]
+            expected.remove((key, pair))
+            for column, partition in groups.items():
+                overlap = sum(min(sum(laws[key, r][i] for i in part) for r in pair)
+                              for part in partition)
+                self.assertEqual(row[column], 1-overlap, (key, pair, column))
+            if row["s"]:
+                gains[key, pair] = row["sets"] - row["names"]
+        self.assertFalse(expected)
+        improved = sum(v > 0 for v in gains.values())
+        self.assertEqual((improved, len(gains), max(gains.values())), (159, 162, F(1, 4)))
+        tie = (F(1, 8), F(1, 2), 0)
+        self.assertEqual({k for k, v in gains.items() if v == 0},
+                         {(tie, pair) for pair in ("VA", "DA", "WA")})
+        self.assertEqual([setting(r) for r in self.data["accuracy"]
+                          if r["s"] and r["sets"] == r["names"]], [tie])
+        self.assertIn(f"**{improved} of {len(gains)}**", REPORT.read_text(encoding="utf-8"))
 
     def test_no_opportunity_and_no_exclusion_are_distinct(self):
         rows = self.data["exits"]

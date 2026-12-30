@@ -40,6 +40,8 @@ print([sum(law[m] for m in range(8) if m & bit) for bit in (1, 2, 4)])
 
 ## Cross-checks
 
+The [pairwise regression test](test_m6p.py) recomputes all 648 distances as one minus the overlap of the two probability distributions. It checks the [exploratory comparison](../models/m6p.md#exploratory-comparison-of-pairs-of-rules) and locates its ties alongside the separate four-rule accuracy result.
+
 [ballot.py](ballot.py) partitions each voter's unit interval at their vote thresholds in shared mode and enumerates directed vote patterns in independent mode. [independent.py](independent.py) computes the probability that every member of a specified subset is excluded. With two or three stayers, each target needs every other vote. In shared mode each voter must clear the most restrictive required threshold. Multiplying across voters and inverting by inclusion-exclusion gives all exact set probabilities. That shortcut would need revision for larger rosters. The program separately conditions on the other two people's departures to verify individual risks.
 
 [experiment.py](experiment.py) fits no parameters. It checks every registered clause, computes all summaries and preserves the first failure. [audit.py](audit.py) recounts the histograms via multisets of outcomes, constructs stayer probabilities by counting 64 equally likely draws and reconstructs joint classification accuracy and the individual exit comparisons from the saved factors. It reuses the conditional law archive. The separate inversion above checks how those laws were generated. The [tests](test_m6p.py) cover ties, departures, invalid votes, signal controls, the observed counterexamples and publication integrity.

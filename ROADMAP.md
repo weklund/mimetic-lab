@@ -56,7 +56,7 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Results](eval/models/m6p.md) · [Lean](lean/SackTheorem/ExclusionSets.lean) · [Replay](eval/m6p/README.md). L984 and L985 proved. Four finite forecasts reproduced and four were refuted. Single exclusions can reverse the ranking from three opportunities onward. Dividing by each person's opportunities left 51 reversed rankings in the artificial grid.
 
-**Decision.** Record original eligibility, exits, stayers and full exclusion sets. Distinguish the absence of a ballot from a vote that retains everyone. Specify the target statistic before examining any outcomes. Preserve P1's suspension, the five quarantines and the unused empirical test.
+**Decision.** Record original eligibility, exits, stayers and full exclusion sets. Distinguish the absence of a ballot from a vote that retains everyone. Specify the target statistic before examining any outcomes. [Separate convergence on one person (G4) from why that person was selected (G5)](eval/models/m6p.md#what-one-exclusion-tells-us-about-girard). Preserve P1's suspension, the five quarantines and the unused empirical test.
 
 **[M6o, A Test Worth Running](https://github.com/weklund/mimetic-lab/milestone/56)**
 
