@@ -154,7 +154,7 @@ In this table, opportunity and positive gap concern person 0 across rules. Joint
 
 ### What one exclusion tells us about Girard
 
-[G4](../../claims/claims.yaml#L604) asks how hostility spreads and converges on one person. [G5](../../claims/claims.yaml#L651) asks why that person is selected. In a three-person vote, excluding 0 alone means both other voters opposed 0. They could also have voted against each other. A single simultaneous ballot cannot establish imitation, agreement about blame or the path to a common target.
+[G4](https://github.com/weklund/mimetic-lab/blob/f61a8d1fcaf781319d3be6ca86ecb0428b11afeb/claims/claims.yaml#L604) asks how hostility spreads and converges on one person. [G5](https://github.com/weklund/mimetic-lab/blob/f61a8d1fcaf781319d3be6ca86ecb0428b11afeb/claims/claims.yaml#L651) asks why that person is selected. In a three-person vote, excluding 0 alone means both other voters opposed 0. They could also have voted against each other. A single simultaneous ballot cannot establish imitation, agreement about blame or the path to a common target.
 
 Keep ballots excluding nobody or several people in the denominator when measuring risk across ballots. They tell us about inclusion and concentration without identifying a sole victim. Whether a completed Girardian episode requires convergence on one victim remains a question for textual review. The ballot rule cannot settle it.
 

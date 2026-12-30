@@ -54,6 +54,10 @@ V0a takes a single decision from V0 and asks whether different social histories 
 
 [Preregistration](eval/models/m6q-design.md) after [#118](https://github.com/weklund/mimetic-lab/pull/118). Can departures produce unanimity without a single vote change? Prove sharp bounds on new support, lost support and total changes. Compare tallies, rosters, anonymous counts and linked ballots on artificial histories. Keep the empirical test unused.
 
+[Results](eval/models/m6q.md) · [Lean](lean/SackTheorem/VoteSwitches.lean) · [Replay](eval/m6q/README.md). Three results proved. Five finite forecasts reproduced and two were refuted. Of 170 distinct flips allowing departures alone as the membership change, 30 permit unchanged votes and 140 require new support. Every three of the four proposed extra counts identifies both directions on the grid.
+
+**Decision.** Track continuing voters separately. Require a positive lower bound before claiming anyone joined. When the last ballot is unanimous for exclusion, subtract earlier supporters among continuing voters from the overlap to get the exact gain. Any explanation of a vote change still needs independent evidence. Keep G4 and G5 open, P1 suspended, the five quarantines intact and the single empirical test unused.
+
 **[M6p, One, Many, or None](https://github.com/weklund/mimetic-lab/milestone/57)**
 
 [Preregistration](eval/models/m6p-design.md) after [#117](https://github.com/weklund/mimetic-lab/pull/117). Prove when an advantage among single exclusions survives unknown pairs. Compare four rules on full exclusion sets and test how voluntary exits affect interpretation. Use artificial inputs only.
@@ -452,7 +456,7 @@ The [registration](eval/models/r1-design.md) fixes five new claims about timing,
 | M6n-test | What can a single recorded choice distinguish across cases? | Prove L968 through L972 and check L973 through L976. | Publish guarded proofs, exact certificates and a screening procedure. | [Plan](eval/models/m6n-design.md) after [PR #115](https://github.com/weklund/mimetic-lab/pull/115). [Results](eval/models/m6n.md). |
 | M6o-feasibility | Can a first collective choice distinguish rival explanations at feasible precision? | Review blank protocols, compare V to its pooled alternatives and test L977 through L983. | Report a blinded decision and exact independent group budgets. | [Plan](eval/models/m6o-design.md) after [PR #116](https://github.com/weklund/mimetic-lab/pull/116). [Results](eval/models/m6o.md). |
 | M6p-exclusions | Can single exclusions reverse a ranking? | Prove L984 and L985 and test selection, dependence and departures in L986 through L993. | Publish guarded proofs, exact laws and all decisions. | [Plan](eval/models/m6p-design.md) after [PR #117](https://github.com/weklund/mimetic-lab/pull/117). [Results](eval/models/m6p.md). |
-| M6q-switches | Did anyone change sides? | Prove L994 through L996 and test L997 through L1003 by exact enumeration. | Publish guarded proofs, attainable counts, record comparisons and all decisions. | [Plan](eval/models/m6q-design.md) after [PR #118](https://github.com/weklund/mimetic-lab/pull/118). |
+| M6q-switches | Did anyone change sides? | Prove L994 through L996 and test L997 through L1003 by exact enumeration. | Publish guarded proofs, attainable counts, record comparisons and all decisions. | [Plan](eval/models/m6q-design.md) after [PR #118](https://github.com/weklund/mimetic-lab/pull/118). [Results](eval/models/m6q.md). |
 | M6-empirical-test | Does one differential prediction hold in data? | One prediction (P1, the victim question, preferred) tested on one dataset, with the expected result for each rival theory recorded on the map before the data is opened, and the result recorded whatever it is. | One test. A second needs a Lab decision. | Not started. Candidate data in the spec. |
 | M7-write-up | What survived? | A synthesis in the repo and in the vault stating, claim by claim, what was proved, reproduced, refuted, or left open. | The lab pauses after M7. | Not started. |
 
@@ -486,6 +490,8 @@ These describe the method and are not claims about mimesis, so they are not on t
 4. Grimm and others, the ODD protocol for describing agent based models (Ecological Modelling, 2006; updated 2010 and 2020). The spec in `eval/models` follows its headings.
 
 ## Change log
+
+- 2026-12-30 v0.58 reports M6q. Three Lean results, five reproduced checks and two refutations. No human outcomes.
 
 - 2026-12-30 v0.58 registers M6q before new proofs and calculations. The motivating example was proposed after M6p.
 

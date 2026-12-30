@@ -95,7 +95,8 @@ def evaluate():
         if n == "all" or n >= 4:
             require("L999", 2*counts["eligible_forced"] > counts["eligible"],
                     f"n={n} forced={counts['eligible_forced']} of {counts['eligible']}")
-    departures = [dict(n=n, **{k: counts[k] for k in summary})
+    # A single contribution in a Counter may still have type bool.
+    departures = [dict(n=n, **{k: int(counts[k]) for k in summary})
                   for n, counts in [*by_n.items(), ("all", summary)]]
     narrower = sum(row["narrowed"] for row in rows)
     forced = sum(row["jmin"] > 0 for row in rows)

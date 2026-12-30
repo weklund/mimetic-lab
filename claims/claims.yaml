@@ -36465,6 +36465,7 @@ claims:
       Given valid overlapping rosters and two binary tallies, the attainable number of continuing voters switching to yes is every integer from max(0,P-U) to min(Q,c-L). The reverse interval is max(0,L-Q) through min(U,c-P). Both pairs of endpoints are attained.
     source:
       - "M6q L994 in eval/models/m6q-design.md, following M6p."
+      - "lean/SackTheorem/VoteSwitches.lean and lean/SackTheorem/VoteSwitchesAxiomAudit.lean. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "Unbounded counts. The continuing yes intervals are [L,U] before and [P,Q] after."
@@ -36484,7 +36485,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require complete Lean proofs and individual axiom guards."
-    status: stated
+      - "Construct all intermediate gains with the smallest compatible initial continuing support. Reverse time for losses."
+    status: proved-in-lean
 
   - id: L995
     title: Sharp total switch bounds
@@ -36495,6 +36497,7 @@ claims:
       Under the same assumptions the minimum number changing either way is max(0,P-U,L-Q) and the maximum is min(c,U+Q,2c-L-P). Both endpoints are attainable. A completion with zero switches exists exactly when the two continuing support intervals intersect.
     source:
       - "M6q L995 in eval/models/m6q-design.md, following M6p."
+      - "lean/SackTheorem/VoteSwitches.lean and lean/SackTheorem/VoteSwitchesAxiomAudit.lean. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "Unbounded counts. The continuing yes intervals are [L,U] before and [P,Q] after."
@@ -36514,7 +36517,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require complete Lean proofs and individual axiom guards."
-    status: stated
+      - "Closest margins minimize changes. Disjoint, covering or complementary yes sets achieve the maximum. Bounds do not imply every intermediate total."
+    status: proved-in-lean
 
   - id: L996
     title: Departures without switches
@@ -36525,6 +36529,7 @@ claims:
       With departures only, a no-switch completion exists exactly when b <= a <= b+d. For fixed initial n and a with 0 < 2a <= n, a strict majority can first be reached by removing n-2a+1 dissenters, and unanimity by removing n-a. No smaller departure count suffices for the respective outcome.
     source:
       - "M6q L996 in eval/models/m6q-design.md, following M6p."
+      - "lean/SackTheorem/VoteSwitches.lean and lean/SackTheorem/VoteSwitchesAxiomAudit.lean. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "Unbounded counts. The continuing yes intervals are [L,U] before and [P,Q] after."
@@ -36544,7 +36549,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require complete Lean proofs and individual axiom guards."
-    status: stated
+      - "With no entrants all second voters are continuers. Removing only dissenters reaches the majority and unanimity thresholds."
+    status: proved-in-lean
 
   - id: L997
     title: Exact counts and attainable sets
@@ -36555,6 +36561,7 @@ claims:
       On the grid, labeled enumeration agrees with all three sharp results and with the independent table counts. The announced 2/4 to 2/2 record with departures only allows zero, one and two switches to yes.
     source:
       - "M6q L997 in eval/models/m6q-design.md, following M6p."
+      - "eval/m6q/records.csv. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
@@ -36574,7 +36581,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
-    status: stated
+      - "All 415064 vector pairs agree with the separate table counts. The motivating record permits zero, one and two gains."
+    status: reproduced
 
   - id: L998
     title: Apparent agreement
@@ -36585,6 +36593,7 @@ claims:
       On the departures-only grid every retention-to-exclusion record compatible with zero switches also allows at least one switch to yes. At least one such record ends in unanimity, and no unchanged-roster flip permits zero switches.
     source:
       - "M6q L998 in eval/models/m6q-design.md, following M6p."
+      - "eval/m6q/departures.csv. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
@@ -36604,7 +36613,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
-    status: stated
+      - "Of 170 departure-only flips, 30 permit zero switches and positive gains. Twenty such cases finish unanimously."
+    status: reproduced
 
   - id: L999
     title: How often a flip requires new support
@@ -36615,6 +36625,7 @@ claims:
       Among distinct departures-only retention-to-exclusion records with at least two final voters, strictly more than half require at least one switch to yes, both overall and separately for each initial size from four through seven.
     source:
       - "M6q L999 in eval/models/m6q-design.md, following M6p."
+      - "eval/m6q/departures.csv. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
@@ -36634,7 +36645,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
-    status: stated
+      - "133 of 151 eligible records require new support. The counts for sizes four through seven are 13/15, 22/24, 37/44 and 53/60."
+    status: reproduced
 
   - id: L1000
     title: Holes between the endpoints
@@ -36645,6 +36657,7 @@ claims:
       On the grid the attainable totals have a missing interior integer exactly when both continuing support counts are fixed and the total bounds differ. In those cases the attainable totals step by two.
     source:
       - "M6q L1000 in eval/models/m6q-design.md, following M6p."
+      - "eval/m6q/records.csv. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
@@ -36664,7 +36677,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
-    status: stated
+      - "All 91 records with a gap have fixed continuing margins and a two-step sequence of attainable totals."
+    status: reproduced
 
   - id: L1001
     title: What the roster adds
@@ -36675,6 +36689,7 @@ claims:
       With unrestricted turnover, tallies alone never force a switch to yes. Revealing the overlap forces one for some records and strictly narrows the interval for more than half of all distinct roster records.
     source:
       - "M6q L1001 in eval/models/m6q-design.md, following M6p."
+      - "eval/m6q/coverage.csv. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
@@ -36694,7 +36709,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
-    status: stated
+      - "Overlap forces new support in 714 cases but strictly narrows the interval in only 2099 of 5845. The majority clause fails."
+    status: refuted
 
   - id: L1002
     title: Anonymous cross-tabulation
@@ -36705,6 +36721,7 @@ claims:
       On the grid anonymous transition counts and linked ballots always agree on both directional counts and total switches. The two continuing margins suffice for both directions whenever the second ballot is unanimously yes but can fail even for a strict majority flip.
     source:
       - "M6q L1002 in eval/models/m6q-design.md, following M6p."
+      - "eval/m6q/supplements.csv. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
@@ -36724,7 +36741,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
-    status: stated
+      - "Anonymous tables recover both directions. With n=2, m=3, c=2, a=1 and b=2, the continuing margins can conceal a swap."
+    status: reproduced
 
   - id: L1003
     title: Least extra information
@@ -36735,6 +36753,7 @@ claims:
       On the full grid the only inclusion-minimal supplements among X,Y,K,T that always identify both directions are XYK and XYT. With departures only and unanimous final support, X alone is sufficient and the empty supplement is insufficient.
     source:
       - "M6q L1003 in eval/models/m6q-design.md, following M6p."
+      - "eval/m6q/minimal.csv. See eval/models/m6q.md and eval/m6q/README.md."
     assumptions:
       - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
       - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
@@ -36754,7 +36773,8 @@ claims:
     stands_in_for: G4
     review_flags:
       - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
-    status: stated
+      - "XKT and YKT also suffice and are minimal. In the departures-only unanimous subset, X alone suffices as forecast."
+    status: refuted
 
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
@@ -36936,3 +36956,4 @@ changelog:
   - "2026-12-29 v0.2.66 registers M6p L984 through L993 before implementation, proof or enumeration. The proposed bound and ten-group example are prior reasoning."
   - "2026-12-29 v0.2.66 reports M6p. L984 and L985 proved in Lean. L986, L987, L990 and L992 reproduced. L988, L989, L991 and L993 refuted. All 1022 prior records unchanged."
   - "2026-12-30 v0.2.67 registers M6q L994 through L1003 before new proof, implementation or enumeration. The 2/4 to 2/2 example was already known."
+  - "2026-12-30 v0.2.67 reports M6q. L994 through L996 proved in Lean. L997 through L1000 and L1002 reproduced. L1001 and L1003 refuted. All prior records unchanged."
