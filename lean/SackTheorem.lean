@@ -40,3 +40,5 @@ public import SackTheorem.Separation
 public import SackTheorem.SeparationAxiomAudit
 public import SackTheorem.ChoiceTest
 public import SackTheorem.ChoiceTestAxiomAudit
+public import SackTheorem.ExclusionSets
+public import SackTheorem.ExclusionSetsAxiomAudit

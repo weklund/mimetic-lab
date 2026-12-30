@@ -1,0 +1,4 @@
+s,cases,opportunity,gap_positive,joint_gain,below_one,raw_negative,adjusted_nonpositive,mistaken_flip
+1/8,1125,864,864,567,576,168,45,213
+1/4,1125,864,864,567,576,120,6,195
+1/2,1125,864,864,504,576,69,0,114

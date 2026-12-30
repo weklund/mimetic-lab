@@ -1,0 +1,9 @@
+claim,status,first_failure
+L986,reproduced,-
+L987,reproduced,-
+L988,refuted,b=1/2 s=1/2 V change=1/16
+L989,refuted,b=1/8 s=1/2 h=0 sets=3825853/7962624 names=3825853/7962624 count=2356189/7962624
+L990,reproduced,-
+L991,refuted,b=1/8 s=1/8 h=0 exits=1/2 0 0
+L992,reproduced,-
+L993,refuted,no positive gap

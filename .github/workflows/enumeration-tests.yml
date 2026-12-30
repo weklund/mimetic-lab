@@ -79,6 +79,8 @@ on:
       - 'eval/models/m6n*.md'
       - 'eval/m6o/**'
       - 'eval/models/m6o*.md'
+      - 'eval/m6p/**'
+      - 'eval/models/m6p*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -167,6 +169,8 @@ on:
       - 'eval/models/m6n*.md'
       - 'eval/m6o/**'
       - 'eval/models/m6o*.md'
+      - 'eval/m6p/**'
+      - 'eval/models/m6p*.md'
       - 'eval/feasibility.py'
       - 'eval/models/c3*.md'
       - 'eval/r1/**'
@@ -987,3 +991,19 @@ jobs:
       - run: python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6o.test_m6o -v
       - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6o --check
       - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6o.audit
+
+  m6p:
+    name: M6p exclusion sets, ranking reversals and selective exit (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m unittest eval.m6p.test_m6p -v
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6p --check
+      - run: python -X warn_default_encoding -W error::EncodingWarning -m eval.m6p.audit
