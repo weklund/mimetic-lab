@@ -1,4 +1,4 @@
-# Mimetic Lab claim map v0.2.66 (2026-12-29). Scheme: claims/README.md. Roadmap: ROADMAP.md
+# Mimetic Lab claim map v0.2.67 (2026-12-30). Scheme: claims/README.md. Roadmap: ROADMAP.md
 # No em or en dashes in this file by convention.
 
 milestones:
@@ -508,6 +508,14 @@ milestones:
       Prove the sharp count interval and direction criteria. Check histograms,
       all exclusion sets and selective exits exactly. Record all verdicts
       without opening outcomes or spending the one empirical test.
+  M6q-switches:
+    target: L994
+    needs: [L994, L995, L996, L997, L998, L999, L1000, L1001, L1002, L1003]
+    next: [G4, G5, L774]
+    done_when: >
+      Prove the directional, total and departure bounds in Lean. Enumerate
+      two ballots with changing eligibility and compare record formats.
+      Publish every decision without using human outcomes.
   M4-minimal-model:
     target: L2
     needs: [G4, O8, O11, O6, L1, L2, L6, L7]
@@ -36448,6 +36456,306 @@ claims:
       - "No positive gap survived the distinct capped exit profiles. All 27 positive-signal worst-case gaps were negative."
     status: refuted
 
+  - id: L994
+    title: Sharp directional bounds
+    priority: P1
+    milestone: M6q-switches
+    kind: theorem
+    statement: >
+      Given valid overlapping rosters and two binary tallies, the attainable number of continuing voters switching to yes is every integer from max(0,P-U) to min(Q,c-L). The reverse interval is max(0,L-Q) through min(U,c-P). Both pairs of endpoints are attained.
+    source:
+      - "M6q L994 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "Unbounded counts. The continuing yes intervals are [L,U] before and [P,Q] after."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      An infeasible interior count or an attainable count beyond either bound.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require complete Lean proofs and individual axiom guards."
+    status: stated
+
+  - id: L995
+    title: Sharp total switch bounds
+    priority: P1
+    milestone: M6q-switches
+    kind: theorem
+    statement: >
+      Under the same assumptions the minimum number changing either way is max(0,P-U,L-Q) and the maximum is min(c,U+Q,2c-L-P). Both endpoints are attainable. A completion with zero switches exists exactly when the two continuing support intervals intersect.
+    source:
+      - "M6q L995 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "Unbounded counts. The continuing yes intervals are [L,U] before and [P,Q] after."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      A total beyond either bound, an unattainable endpoint or a failed zero criterion.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require complete Lean proofs and individual axiom guards."
+    status: stated
+
+  - id: L996
+    title: Departures without switches
+    priority: P1
+    milestone: M6q-switches
+    kind: theorem
+    statement: >
+      With departures only, a no-switch completion exists exactly when b <= a <= b+d. For fixed initial n and a with 0 < 2a <= n, a strict majority can first be reached by removing n-2a+1 dissenters, and unanimity by removing n-a. No smaller departure count suffices for the respective outcome.
+    source:
+      - "M6q L996 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "Unbounded counts. The continuing yes intervals are [L,U] before and [P,Q] after."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      A feasible smaller departure count or a failed boundary construction.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require complete Lean proofs and individual axiom guards."
+    status: stated
+
+  - id: L997
+    title: Exact counts and attainable sets
+    priority: P1
+    milestone: M6q-switches
+    kind: model
+    statement: >
+      On the grid, labeled enumeration agrees with all three sharp results and with the independent table counts. The announced 2/4 to 2/2 record with departures only allows zero, one and two switches to yes.
+    source:
+      - "M6q L997 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      Any missing or extraneous value, count mismatch or missing announced witness.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
+    status: stated
+
+  - id: L998
+    title: Apparent agreement
+    priority: P1
+    milestone: M6q-switches
+    kind: model
+    statement: >
+      On the departures-only grid every retention-to-exclusion record compatible with zero switches also allows at least one switch to yes. At least one such record ends in unanimity, and no unchanged-roster flip permits zero switches.
+    source:
+      - "M6q L998 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      An unambiguous zero-switch flip, no unanimous example or a zero-switch flip on a fixed roster.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
+    status: stated
+
+  - id: L999
+    title: How often a flip requires new support
+    priority: P1
+    milestone: M6q-switches
+    kind: model
+    statement: >
+      Among distinct departures-only retention-to-exclusion records with at least two final voters, strictly more than half require at least one switch to yes, both overall and separately for each initial size from four through seven.
+    source:
+      - "M6q L999 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      A pooled or size-specific fraction at most one half.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
+    status: stated
+
+  - id: L1000
+    title: Holes between the endpoints
+    priority: P1
+    milestone: M6q-switches
+    kind: model
+    statement: >
+      On the grid the attainable totals have a missing interior integer exactly when both continuing support counts are fixed and the total bounds differ. In those cases the attainable totals step by two.
+    source:
+      - "M6q L1000 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      A gap with a variable margin or a failed parity pattern.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
+    status: stated
+
+  - id: L1001
+    title: What the roster adds
+    priority: P1
+    milestone: M6q-switches
+    kind: model
+    statement: >
+      With unrestricted turnover, tallies alone never force a switch to yes. Revealing the overlap forces one for some records and strictly narrows the interval for more than half of all distinct roster records.
+    source:
+      - "M6q L1001 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      A forced switch without overlap information, no forced case with rosters or too few strict reductions.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
+    status: stated
+
+  - id: L1002
+    title: Anonymous cross-tabulation
+    priority: P1
+    milestone: M6q-switches
+    kind: model
+    statement: >
+      On the grid anonymous transition counts and linked ballots always agree on both directional counts and total switches. The two continuing margins suffice for both directions whenever the second ballot is unanimously yes but can fail even for a strict majority flip.
+    source:
+      - "M6q L1002 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      A disagreement, an ambiguous unanimous case with both margins or no ambiguous majority flip.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
+    status: stated
+
+  - id: L1003
+    title: Least extra information
+    priority: P1
+    milestone: M6q-switches
+    kind: model
+    statement: >
+      On the full grid the only inclusion-minimal supplements among X,Y,K,T that always identify both directions are XYK and XYT. With departures only and unanimous final support, X alone is sufficient and the empty supplement is insufficient.
+    source:
+      - "M6q L1003 in eval/models/m6q-design.md, following M6p."
+    assumptions:
+      - "Two complete binary ballots on one fixed target. Known overlap c, leavers d and entrants e. All feasible assignments are permitted."
+      - "All electorate sizes 1 through 7 and all overlaps, subject to the stated restrictions. J counts new yes votes, R counts lost yes votes and T counts both."
+    depends_on:
+      - claim: G4
+        origin: girard
+        role: setup
+        note: "Motivates testing apparent convergence on one person."
+      - assumption: two-binary-ballots
+        origin: modeling-convenience
+        role: setup
+        note: "The lab fixes the target, eligibility and observation rules."
+    counterexample: >
+      A different minimal set or a failure of the restricted result.
+    formalization_delta: >
+      The lab counts changes in recorded support. Two votes cannot establish transmission of hostility or private belief. Target selection is held fixed.
+    stands_in_for: G4
+    review_flags:
+      - "Require every clause on the artificial grid. Retain failures and leave incomplete checks stated."
+    status: stated
+
   - id: W1
     title: Anti-mimesis converges on the rival (Wes, hypothesis)
     priority: P2
@@ -36627,3 +36935,4 @@ changelog:
   - "2026-12-29 v0.2.65 reports M6o. L979 through L981 reproduced. L977, L978, L982 and L983 refuted. All 1015 previous records unchanged. No empirical verdict."
   - "2026-12-29 v0.2.66 registers M6p L984 through L993 before implementation, proof or enumeration. The proposed bound and ten-group example are prior reasoning."
   - "2026-12-29 v0.2.66 reports M6p. L984 and L985 proved in Lean. L986, L987, L990 and L992 reproduced. L988, L989, L991 and L993 refuted. All 1022 prior records unchanged."
+  - "2026-12-30 v0.2.67 registers M6q L994 through L1003 before new proof, implementation or enumeration. The 2/4 to 2/2 example was already known."
